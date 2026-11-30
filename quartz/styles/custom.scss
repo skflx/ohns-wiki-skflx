@@ -201,7 +201,7 @@ article a:not(.tag-link) {
   }
 }
 
-article a.internal {
+article a.internal:not(.tag-link) {
   background-color: transparent !important;
   padding: 0 !important;
 }
@@ -211,9 +211,16 @@ article {
   color: var(--dark);
 }
 
-article p,
-article li {
-  line-height: 1.55;
+article > p,
+article > ul,
+article > ol {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  max-width: 38rem;
+}
+
+article li + li {
+  margin-top: 0.3em;
 }
 
 // Quartz colours prose --darkgray; the site sets prose in ink
@@ -227,7 +234,8 @@ article .katex {
 #quartz-body > .center > article,
 #quartz-body > .center > .page-header,
 #quartz-body > .center > .page-footer,
-#quartz-body > .center > .note-feedback {
+#quartz-body > .center > .note-feedback,
+#quartz-body > .center > .popover-hint {
   max-width: 42rem;
   margin-left: auto;
   margin-right: auto;
@@ -235,12 +243,20 @@ article .katex {
 
 // 5. Stretched Archivo headings
 h1.article-title {
-  font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); // note titles are full sentences
-  font-weight: 750;
-  font-stretch: 116%;
-  letter-spacing: -0.035em;
-  line-height: 1.1;
+  font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); // note titles are full sentences
+  font-weight: 650;
+  font-stretch: 100%;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  max-width: 34ch;
   text-wrap: balance;
+}
+
+.popover h1.article-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  font-stretch: 100%;
+  line-height: 1.25;
 }
 
 h2 {
@@ -338,8 +354,17 @@ ul.toc-content.overflow > li > a.in-view {
   font-weight: 500;
 }
 
-// Tag chips
-a.tag-link, .tags a {
+// Tag chips: mono metadata without leading #
+a.internal.tag-link,
+.tags a {
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--darkgray);
+  background: transparent;
+  border: 1px solid var(--lightgray);
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
   white-space: nowrap;
   transition: color 0.15s ease, border-color 0.15s ease;
 
@@ -347,6 +372,64 @@ a.tag-link, .tags a {
     color: var(--secondary);
     border-color: var(--secondary);
   }
+}
+
+a.internal.tag-link::before {
+  content: none;
+}
+
+// Search results: ink headings, mono tag chips, visible input focus ring
+.search > .search-container > .search-space > input:focus {
+  outline: 2px solid var(--secondary);
+  outline-offset: -2px;
+}
+
+.search > .search-container > .search-space > .search-layout .highlight {
+  background: var(--textHighlight);
+  color: var(--dark);
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card > h3 {
+  color: var(--dark);
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-stretch: 100%;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card > ul > li > p {
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--darkgray);
+  background-color: transparent;
+  border: 1px solid var(--lightgray);
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
+}
+
+// Folder and tag page lists
+li.section-li > .section > .desc > h3 > a {
+  color: var(--dark);
+  font-size: 1rem;
+  font-weight: 500;
+  font-stretch: 100%;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-decoration-color: var(--gray);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+
+  &:hover {
+    text-decoration-color: var(--secondary);
+  }
+}
+
+li.section-li > .section .meta {
+  opacity: 1;
+  font-family: var(--codeFont);
+  font-size: 0.78rem;
+  color: var(--darkgray);
 }
 
 // 7. Browser surfaces and active-state indicators
@@ -366,7 +449,7 @@ a.tag-link, .tags a {
   color: var(--secondary);
 }
 
-.backlinks-container a:hover,
+.backlinks a:hover,
 .recent-notes a:hover {
   text-decoration-color: var(--secondary);
 }
@@ -388,7 +471,7 @@ a:hover {
 
 .sidebar a,
 .toc a,
-.backlinks-container a,
+.backlinks a,
 .folder-container div > a,
 .folder-container div > button span,
 .folder-icon {
@@ -396,7 +479,7 @@ a:hover {
 }
 
 .sidebar a:hover,
-.backlinks-container a:hover,
+.backlinks a:hover,
 .folder-container div > a:hover,
 .folder-icon:hover,
 .page-title a:hover {
@@ -407,19 +490,51 @@ a:hover {
   color: var(--dark);
 }
 
+// Explorer and backlinks rail density: two-line clamp with full title preserved in text
+.explorer-content ul li > a,
+.backlinks a {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.explorer-content ul li + li,
+.backlinks ul li + li {
+  margin-top: 0.4rem;
+}
+
 // Every explorer link carries the same inset, so marking the active one moves nothing
 .explorer-content ul li > a {
-  display: inline-block; // padding on an inline link indents only its first line
   padding-left: 0.4rem;
+  opacity: 1;
 }
 
 .explorer-content ul li > a.active {
+  font-weight: 600;
   color: var(--dark);
   box-shadow: inset 2px 0 0 var(--secondary);
 }
 
-// Active Recall: the question reads in ink; red stays on the icon and the left rule
-.callout[data-callout="question"] .callout-title-inner,
+// Active Recall: the question reads in ink; red stays on the icon, label, and left rule
+.callout[data-callout="question"] .callout-title-inner {
+  font-weight: 500;
+  color: var(--dark);
+
+  &::before {
+    content: "RECALL";
+    display: block;
+    font-family: var(--codeFont);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    color: var(--secondary);
+    margin-bottom: 0.15rem;
+  }
+}
+
 .callout[data-callout="question"] .callout-title-inner p {
   color: var(--dark);
 }
@@ -427,10 +542,6 @@ a:hover {
 .breadcrumb-container a,
 .breadcrumb-element p {
   color: var(--darkgray);
-}
-
-.explorer-content ul li > a {
-  opacity: 1;
 }
 
 // Reader feedback under each note (quartz/components/NoteFeedback.tsx): a mono metadata line, one link
@@ -466,4 +577,23 @@ a:hover {
 
 .note-feedback-note {
   flex-basis: 100%;
+}
+
+// 8. Layering above the sticky top bar (z-index: 1000)
+:root {
+  --search-z-index: 1100;
+}
+
+#mermaid-container {
+  z-index: 1100;
+}
+
+.popover {
+  z-index: 1050;
+}
+
+// The TOC leads the right rail: it keeps its height and scrolls itself; backlinks give way instead
+.sidebar.right > .toc {
+  flex-shrink: 0;
+  max-height: 45vh;
 }
