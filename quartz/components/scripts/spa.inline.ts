@@ -8,12 +8,15 @@ const NODE_TYPE_ELEMENT = 1
 let announcer = document.createElement("route-announcer")
 const isElement = (target: EventTarget | null): target is Element =>
   (target as Node)?.nodeType === NODE_TYPE_ELEMENT
+// The main site (skflx.github.io) shares this origin, so a link is local only under the wiki's own root.
+// prescript.js sits at that root on every page, including the 404 page.
+const wikiRoot = () =>
+  new URL(".", document.querySelector<HTMLScriptElement>('script[src*="prescript"]')?.src ?? window.location.href)
+    .pathname
 const isLocalUrl = (href: string) => {
   try {
     const url = new URL(href)
-    if (window.location.origin === url.origin) {
-      return true
-    }
+    return window.location.origin === url.origin && url.pathname.startsWith(wikiRoot())
   } catch (e) {}
   return false
 }
