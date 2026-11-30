@@ -1,4 +1,5 @@
 import { QuartzComponent, QuartzComponentProps } from "./types"
+import { componentRegistry } from "./registry"
 
 // "Suggest a fix" under every note: inline zero-login form posting to the
 // skflx-feedback Cloudflare Worker (surface: "wiki"), with GitHub issue link fallback.
@@ -240,5 +241,9 @@ NoteFeedback.afterDOMLoaded = `
   }
 })();
 `
+
+// Rendered directly by DefaultFrame (not via the layout), so register it or its
+// afterDOMLoaded script is never bundled and the form never appears.
+componentRegistry.register("note-feedback", () => NoteFeedback, "quartz/components/NoteFeedback.tsx")
 
 export default NoteFeedback
