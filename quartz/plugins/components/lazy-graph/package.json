@@ -1,0 +1,32 @@
+{
+  "name": "quartz-lazy-graph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Click-to-load wrapper around @quartz-community/graph for sk.oto",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js"
+    },
+    "./components": {
+      "import": "./dist/index.js"
+    }
+  },
+  "quartz": {
+    "name": "lazy-graph",
+    "displayName": "Graph View",
+    "category": "component",
+    "defaultOrder": 50,
+    "components": {
+      "LazyGraph": {
+        "displayName": "Graph View",
+        "defaultPosition": "right",
+        "defaultPriority": 60
+      }
+    }
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "esbuild lazy-graph.tsx --bundle --format=esm --platform=node --jsx=automatic --jsx-import-source=preact --external:@quartz-community/graph --external:preact --external:preact/jsx-runtime --outfile=dist/index.js"
+  }
+}
