@@ -41,15 +41,26 @@ Welcome to the **Comprehensive Laryngology Residency Mastery Knowledge Graph**. 
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid
-%% Laryngology Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations — Microanatomy, Applied Biomechanics & Diagnostic Laryngology"] --> N2["Tier II: Benign Vocal Fold Mucosal Pathology, Phonomicrosurgery & Office Lasers"]
-  N2 --> N3["Tier III: Neurolaryngology, Glottic Insufficiency & Laryngeal Framework Surgery"]
-  N3 --> N4["Tier IV: Primary Surgical Airway Management, Tracheotomy Variations & Endoscopy"]
-  N4 --> N5["Tier V: Laryngotracheal Stenosis & Complex Open Airway Reconstruction"]
-  N5 --> N6["Tier VI: Deglutition, Hypopharyngeal Pathology & Benign Structural Lesions"]
-  N6 --> N7["Tier VII: Laryngeal Oncology, Conservation Surgery & Alaryngeal Voice Rehabilitation"]
+%% Laryngology Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
+flowchart TD
+  T1["Tier I: Bedrock Foundations — Microanatomy, Applied Biomechanics & Diagnostic Laryngology"]
+  T1 --> T2["Tier II: Benign Vocal Fold Mucosal Pathology, Phonomicrosurgery & Office Laser Applications"]
+  T2 --> T3["Tier III: Neurolaryngology, Glottic Insufficiency & Laryngeal Framework Surgery"]
+  T3 --> T4["Tier IV: Primary Surgical Airway Management, Tracheotomy Variations & Operative Endoscopy"]
+  T4 --> T5["Tier V: Laryngotracheal Stenosis & Complex Open Airway Reconstruction"]
+  T5 --> T6["Tier VI: Deglutition, Hypopharyngeal Pathology & Benign Structural Lesions"]
+  T6 --> T7["Tier VII: Laryngeal Oncology, Conservation Surgery & Alaryngeal Voice Rehabilitation"]
+  T7 -.->|"supplement"| TS["Tier S: Laryngeal Hypersensitivity, Trauma & Motility"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class T1,T2 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class T3,T4,T5 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class T6,T7 purple
+  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+  class TS orange
 ```
+*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
 
 ---
 

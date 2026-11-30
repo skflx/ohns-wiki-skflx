@@ -43,15 +43,26 @@ Welcome to the **Comprehensive Facial Plastic & Reconstructive Surgery (FPRS) Kn
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid
-%% FPRS Surgery Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations — Facial Subunits, SMAS & Danger Zones"] --> N2["Tier II: Cutaneous Local Flaps & Skin Graft Physiology"]
-  N2 --> N3["Tier III: Rhinoplasty Proportions, Grafts & Support Dynamics"]
-  N3 --> N4["Tier IV: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"]
-  N4 --> N5["Tier V: Otoplasty, Auricular Frameworks & Facial Reanimation"]
-  N5 --> N6["Tier VI: Craniomaxillofacial Trauma & AO Fixation Principles"]
-  N6 --> N7["Tier VII: Microvascular Free Tissue Transfer & Salvage Protocols"]
+%% FPRS Surgery Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
+flowchart TD
+  T1["Tier I: Bedrock Foundations — Angiosomes, Biomechanics, SMAS & Facial Nerve Planes"]
+  T1 --> T2["Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"]
+  T2 --> T3["Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"]
+  T3 --> T4["Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"]
+  T4 --> T5["Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"]
+  T5 --> T6["Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"]
+  T6 --> T7["Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"]
+  T7 -.->|"supplement"| TS["Tier S: Auricular & Adjunct Aesthetic Surgery Completion"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class T1,T2 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class T3,T4,T5 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class T6,T7 purple
+  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+  class TS orange
 ```
+*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
 
 ---
 

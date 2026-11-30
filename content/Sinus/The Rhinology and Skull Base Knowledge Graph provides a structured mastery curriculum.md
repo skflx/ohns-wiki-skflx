@@ -42,15 +42,23 @@ Welcome to the **Comprehensive Rhinology, Endoscopic Sinus & Anterior Skull Base
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid
-%% Rhinology & Skull Base Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations — Mucociliary Transit, Autonomics & Lateral Wall"] --> N2["Tier II: CT Sinus Mapping (CLOSE Checkpoints) & Spatial Variations"]
-  N2 --> N3["Tier III: Primary & Revision FESS Craft — Uncinectomy, Antrostomy & Ethmoidectomy"]
-  N3 --> N4["Tier IV: Frontal Outflow Anatomy (FSOT) & Draf I-III Extended Frontal Procedures"]
-  N4 --> N5["Tier V: CRS Endotypes, Refractory Epistaxis (SPA/AEA) & Neoplasms"]
-  N5 --> N6["Tier VI: Endoscopic CSF Leak Repair, Meningoencephaloceles & Vascularized Flaps"]
-  N6 --> N7["Tier VII: Expanded Endoscopic Skull Base (EEA) & ICA Crisis Protocols"]
+%% Rhinology & Skull Base Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
+flowchart TD
+  T1["Tier I: Bedrock Foundations — Mucociliary Clearance, Autonomics & Lateral Nasal Wall Anatomy"]
+  T1 --> T2["Tier II: High-Resolution CT Sinus Mapping, Spatial Variations & The CLOSE Checkpoints"]
+  T2 --> T3["Tier III: Primary Functional Endoscopic Sinus Surgery (FESS) Step-by-Step Execution"]
+  T3 --> T4["Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I–III Procedures"]
+  T4 --> T5["Tier V: CRS Endotypes, Biologics, Epistaxis (SPA/AEA) & Inverting Papilloma"]
+  T5 --> T6["Tier VI: Endoscopic CSF Leak Repair, Meningoencephaloceles & Vascularized Flaps"]
+  T6 --> T7["Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & Internal Carotid Artery (ICA) Crisis Management"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class T1,T2 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class T3,T4,T5 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class T6,T7 purple
 ```
+*Figure: Tiers I to VII build from foundations to advanced surgery. Source: this note.*
 
 ---
 

@@ -26,15 +26,26 @@ aliases:
 # The Pediatric Otolaryngology and Sleep Surgery Knowledge Graph provides a structured mastery curriculum
 
 ```mermaid
-%% Pediatric Otolaryngology & Sleep Surgery Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Pediatric SNHL"] --> N2["Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy"]
-  N2 --> N3["Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"]
-  N3 --> N4["Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"]
-  N4 --> N5["Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Care"]
-  N5 --> N6["Tier VI: Adult Sleep Apnea, Positional Therapy & Soft Tissue Modifications"]
-  N6 --> N7["Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & MMA"]
+%% Pediatric Otolaryngology & Sleep Surgery Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
+flowchart TD
+  T1["Tier I: Bedrock Foundations — Airway Embryology, Starling Resistor & Sleep Metrics"]
+  T1 --> T2["Tier II: Tonsils, Adenoids, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"]
+  T2 --> T3["Tier III: Congenital & Inflammatory Pediatric Airway Pathology"]
+  T3 --> T4["Tier IV: Pediatric Open Airway Reconstruction & Congenital Neck Masses"]
+  T4 --> T5["Tier V: Cleft Lip/Palate, Velopharyngeal Insufficiency (VPI) & Choanal Atresia"]
+  T5 --> T6["Tier VI: Surgical Palatopharyngoplasty (UPPP, ESP), Tongue Base & Epiglottopexy"]
+  T6 --> T7["Tier VII: Advanced Multilevel Sleep Surgery: Hypoglossal Nerve Stimulation & Skeletal MMA"]
+  T7 -.->|"supplement"| TS["Tier S: Congenital Midline, Airway & Development Completion"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class T1,T2 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class T3,T4,T5 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class T6,T7 purple
+  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+  class TS orange
 ```
+*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
 
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |

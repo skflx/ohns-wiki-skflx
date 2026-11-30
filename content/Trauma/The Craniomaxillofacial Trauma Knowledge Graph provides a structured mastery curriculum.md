@@ -41,15 +41,23 @@ Welcome to the **Comprehensive Craniomaxillofacial Trauma & Orthognathic Surgery
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid
-%% Trauma Surgery Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Biology & Buttress Anatomy (Primary vs Secondary Healing • Perren Strain • Buttresses)"] --> N2["Tier II: Biomaterials & AO Rigid Internal Fixation (Locking vs Non-Locking • Lag Screws • MMF)"]
-  N2 --> N3["Tier III: Mandibular Fractures & Craft (Symphysis • Champy Angle • Condyle Approaches • Luhr Atrophic)"]
-  N3 --> N4["Tier IV: Midfacial & Orbital Fractures (Le Fort I-III • Palatal Split • ZMC 4-Buttress • NOE • Orbit)"]
-  N4 --> N5["Tier V: Frontal Sinus, Skull Base & Calvarium (NFOT • Obliteration vs Cranialization • OCV vs OCS)"]
-  N5 --> N6["Tier VI: Complex Sequencing & Panfacial Trauma (Manson Protocol • Zygomatic Arch • Soft Tissue)"]
-  N6 --> N7["Tier VII: Pediatric Trauma & Orthognathic Surgery (Tooth Buds • BSSO • IVRO • SARPE • 2-Jaw)"]
+%% Trauma Surgery Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
+flowchart TD
+  T1["Tier I: Bedrock Biology & Buttress Anatomy"]
+  T1 --> T2["Tier II: Biomaterials & AO Rigid Fixation Principles"]
+  T2 --> T3["Tier III: Mandibular Fractures & Surgical Craft"]
+  T3 --> T4["Tier IV: Midfacial & Orbital Fractures"]
+  T4 --> T5["Tier V: Frontal Sinus, Skull Base & Calvarium"]
+  T5 --> T6["Tier VI: Complex Sequencing & Panfacial Trauma"]
+  T6 --> T7["Tier VII: Pediatric Trauma & Orthognathic Surgery"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class T1,T2 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class T3,T4,T5 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class T6,T7 purple
 ```
+*Figure: Tiers I to VII build from foundations to advanced surgery. Source: this note.*
 
 ---
 

@@ -28,15 +28,26 @@ aliases:
 # The Head and Neck Oncology Knowledge Graph provides a structured mastery curriculum
 
 ```mermaid
-%% Head & Neck Oncology & Endocrine Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations — Fascial Layers, Lymphatics, Staging & Molecular Biology"] --> N2["Tier II: Deep Neck Space Infections, Ludwig Angina & Necrotizing Fasciitis"]
-  N2 --> N3["Tier III: Thyroid & Parathyroid Surgery & Calcium Homeostasis"]
-  N3 --> N4["Tier IV: Major Salivary Gland Surgery & Facial Nerve Preservation"]
-  N4 --> N5["Tier V: Upper Aerodigestive Malignancies, TORS & Transoral Laser"]
-  N5 --> N6["Tier VI: Comprehensive & Selective Neck Dissections & Open Resections"]
-  N6 --> N7["Tier VII: Free Flap Reconstruction & Microvascular Crisis Salvage"]
+%% Head & Neck Oncology & Endocrine Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
+flowchart TD
+  T1["Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"]
+  T1 --> T2["Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"]
+  T2 --> T3["Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"]
+  T3 --> T4["Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"]
+  T4 --> T5["Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"]
+  T5 --> T6["Tier VI: Major Salivary Gland Oncology, Parotidectomy & Submandibular Excision"]
+  T6 --> T7["Tier VII: Microvascular Free Tissue Transfer & Advanced Defect Reconstruction"]
+  T7 -.->|"supplement"| TS["Tier S: Second-Echelon Oncology, Thyroid & Salivary Clinic"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class T1,T2 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class T3,T4,T5 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class T6,T7 purple
+  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+  class TS orange
 ```
+*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
 
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |

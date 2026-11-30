@@ -27,15 +27,26 @@ aliases:
 # The Otology and Lateral Skull Base Knowledge Graph provides a structured mastery curriculum
 
 ```mermaid
-%% Otology & Lateral Skull Base Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations, Cochlear Micromechanics & Electrophysiology"] --> N2["Tier II: Middle Ear & Mastoid Surgery, Tympanoplasty & Ossiculoplasty"]
-  N2 --> N3["Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"]
-  N3 --> N4["Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implants"]
-  N4 --> N5["Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"]
-  N5 --> N6["Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"]
-  N6 --> N7["Tier VII: Lateral Skull Base Surgery, Vestibular Schwannoma & Paraganglioma"]
+%% Otology & Lateral Skull Base Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
+flowchart TD
+  T1["Tier I: Bedrock Foundations — Micromechanics, Electrophysiology & Diagnostic Audiology"]
+  T1 --> T2["Tier II: Tympanic Membrane, Middle Ear Mechanics & Tympanoplasty"]
+  T2 --> T3["Tier III: Chronic Otitis Media, Cholesteatoma & Mastoidectomy"]
+  T3 --> T4["Tier IV: Otosclerosis, Stapedotomy & Implantable Auditory Devices"]
+  T4 --> T5["Tier V: Vestibular Disorders, Endolymphatic Sac & Semicircular Canal Dehiscence"]
+  T5 --> T6["Tier VI: Facial Nerve Disorders, Decompression & Intratemporal Trauma"]
+  T6 --> T7["Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma, Paragangliomas & Petroclival Corridors"]
+  T7 -.->|"supplement"| TS["Tier S: Otologic Emergencies, Clinical Audiology & Vestibular Medicine"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class T1,T2 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class T3,T4,T5 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class T6,T7 purple
+  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+  class TS orange
 ```
+*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
 
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
