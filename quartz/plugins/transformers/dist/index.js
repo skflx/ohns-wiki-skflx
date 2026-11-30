@@ -214,8 +214,34 @@ var dropDuplicateTitle = () => (tree, file) => {
   const min = Math.min(...kept.map((e) => e.depth));
   file.data.toc = kept.map((e) => ({ ...e, depth: e.depth - min }));
 };
+var MERMAID_CLASSDEF_RE = /^\s*classDef\s+(?:green|orange|red|purple|blue|cyan|yellow)\b.*$/;
+var MERMAID_OPEN_RE = /^[ \t]*(`{3,})\s*mermaid\b.*$/i;
+function stripMermaidClassDef(_ctx, src) {
+  if (!src.includes("mermaid")) return src;
+  const eol = src.includes("\r\n") ? "\r\n" : "\n";
+  const lines = src.split(/\r?\n/);
+  const out = [];
+  let fenceLen = 0;
+  for (const line of lines) {
+    if (fenceLen === 0) {
+      const m = MERMAID_OPEN_RE.exec(line);
+      if (m) fenceLen = m[1].length;
+      out.push(line);
+    } else {
+      const close = /^[ \t]*(`{3,})[ \t]*$/.exec(line);
+      if (close && close[1].length >= fenceLen) {
+        fenceLen = 0;
+        out.push(line);
+      } else if (!MERMAID_CLASSDEF_RE.test(line)) {
+        out.push(line);
+      }
+    }
+  }
+  return out.join(eol);
+}
 var Acronyms = () => ({
   name: "Acronyms",
+  textTransform: stripMermaidClassDef,
   htmlPlugins() {
     return [() => acronymsRehype(), dropDuplicateTitle];
   }
