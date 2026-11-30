@@ -29,7 +29,7 @@ aliases:
 > Therefore, rigid internal fixation must suppress motion so that strain is $< 2\%$, allowing direct osteoblastic bone formation.
 
 > [!question]- Why does resorption of fracture fragment ends paradoxically reduce mechanical strain in an unstable fracture?
-> *Answer / Clinical Rationale*: In an unstable fracture with micro-motion, if the initial gap width is tiny (e.g., $0.1	ext{ mm}$) and motion is $0.05	ext{ mm}$, the strain is an intolerable $50\%$. Osteoclasts resorb bone along the fracture edges, widening the gap from $0.1	ext{ mm}$ to $1.0	ext{ mm}$. If the motion remains $0.05	ext{ mm}$, the new strain drops to 5%. This biological resorption widens the denominator, dropping strain into the fibrocartilaginous tolerance zone ($< 10\%$) to enable soft callus bridging.
+> *Answer / Clinical Rationale*: In an unstable fracture with micro-motion, if the initial gap width is tiny (e.g., $0.1\text{ mm}$) and motion is $0.05\text{ mm}$, the strain is an intolerable $50\%$. Osteoclasts resorb bone along the fracture edges, widening the gap from $0.1\text{ mm}$ to $1.0\text{ mm}$. If the motion remains $0.05\text{ mm}$, the new strain drops to 5%. This biological resorption widens the denominator, dropping strain into the fibrocartilaginous tolerance zone ($< 10\%$) to enable soft callus bridging.
 
 ## Core Clinical & Mechanistic Principles
 

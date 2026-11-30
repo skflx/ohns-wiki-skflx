@@ -44,7 +44,7 @@ flowchart BT
 > | **Active Recall Questions** | **329 total (2.2/card)** | Integrated retrieval prompts with mechanistic rationales |
 > | **Illustrated Cards** | **40 notes (59 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
-> | **Active Wiki-Links** | **845 links** | Bidirectional knowledge graph traversal web |
+> | **Active Wiki-Links** | **846 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ---

@@ -54,7 +54,7 @@ flowchart TD
 
 Techniques for establishing MMF:
 1. **Erich Arch Bars**: The gold standard for stable, adaptable intermaxillary fixation. Secured with 24- or 26-gauge stainless steel wires looped around the cervical constriction of each tooth. Lug hooks allow multi-directional elastic guidance.
-2. **IMF Cortical Bone Screws**: Rapid, minimally invasive system using $2.0	ext{ mm}$ self-drilling screws placed into maxillary and mandibular alveolar bone between tooth roots. Screws are connected with 24-gauge wire loops.
+2. **IMF Cortical Bone Screws**: Rapid, minimally invasive system using $2.0\text{ mm}$ self-drilling screws placed into maxillary and mandibular alveolar bone between tooth roots. Screws are connected with 24-gauge wire loops.
 3. **Hybrid Arch Bars**: Pre-formed arch bar strips secured with self-drilling bone screws, combining the speed of IMF screws with the multi-tooth control of arch bars.
 4. **Palatal Consideration**: If an unrecognized sagittal palatal fracture exists, applying MMF wedging the maxilla against the wider mandibular arch flares the hemipalates into a severe crossbite.
 

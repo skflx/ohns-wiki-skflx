@@ -7,8 +7,8 @@ tags:
   - laser-safety
   - airway-fire
   - protocol
-last_revised: 2026-11-29
-modified: 2026-11-29
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.153–154"

@@ -11,6 +11,10 @@ modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.211–212"
+  - "CummingsPed, Ch25"
+  - "KJLee, Ch35"
+  - "Perkins2008, PMID 18503853"
+  - "deSerres1995, PMID 7727093"
 aliases:
   - "Lymphatic Malformation"
   - "LM"
@@ -27,12 +31,12 @@ aliases:
 > *Answer / Clinical Rationale*: **Macrocystic LMs have cysts $>2.0\text{ cm}$ and respond excellently to sclerotherapy ($>85\%$)**; **microcystic LMs have cysts $<2.0\text{ cm}$ and respond poorly to sclerotherapy** (requiring Sirolimus).
 
 > [!question]- Do lymphatic malformations spontaneously involute over time like infantile hemangiomas?
-> *Answer / Clinical Rationale*: **No**, lymphatic malformations are permanent structural malformations that never undergo spontaneous involution.
+> *Answer / Clinical Rationale*: **Rarely**. Unlike hemangiomas they have no proliferative-involution cycle and most persist, but **small macrocystic posterior-neck lesions with few septations can regress spontaneously**, usually in the first year (~12.5% in one series), so they can be observed.
 
 ## Core Clinical & Mechanistic Principles
 **Lymphatic Malformations (LMs / Cystic Hygromas)** are congenital, slow-flow vascular malformations resulting from abnormal sequestration of embryonic lymphatic channels:
 - **Core Biological Characteristics**:
-  - Present at birth (though may expand later); grow proportionally with the child; **NEVER spontaneously involute** (unlike hemangiomas).
+  - Present at birth (though may expand later); grow proportionally with the child; **rarely regress** and have no involution phase (unlike hemangiomas). **Exception**: small, unilocular or few-septated **macrocystic posterior-neck LMs can regress spontaneously**, often within the first year (CummingsPed Ch25; KJLee Ch35).
   - **GLUT-1 Negative**.
   - **Acute Swelling Trigger**: Rapid, painful enlargement occurs during viral upper respiratory infections or following intralesional hemorrhage.
 - **Morphological Classification (Macrocystic vs. Microcystic)**:
@@ -46,7 +50,7 @@ aliases:
 ```mermaid
 %% Lymphatic Malformation Classification and Therapy Protocol
 flowchart TD
-  N1(["Congenital Slow-Flow Vascular Malformation (GLUT-1 Negative, No Involution)"]) --> N2{"Morphological Classification on MRI T2-STIR"}
+  N1(["Congenital Slow-Flow Vascular Malformation (GLUT-1 Negative, Rarely Regresses)"]) --> N2{"Morphological Classification on MRI T2-STIR"}
   N2 -->|"Macrocystic LM (Cyst Cavities > 2.0 cm - Cystic Hygroma)"| N3{"Macrocystic Pathway"}
   N2 -->|"Microcystic LM (Infiltrative Cysts < 2.0 cm - Honeycomb / Sponge)"| N4{"Microcystic Pathway"}
   N2 -->|"Mixed Macrocystic / Microcystic LM"| N5["Mixed Pathway"]
@@ -71,6 +75,10 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **De Serres Staging (Stage I to V)**: Grades LMs based on unilateral vs. bilateral and suprahyoid vs. infrahyoid involvement; predicts surgical complication rates and tracheostomy requirements.
+
+### Primary Literature
+- **Spontaneous regression** — Perkins et al., *Otolaryngol Head Neck Surg* 2008: of 104 children with cervicofacial LMs, 13 (12.5%) regressed in 2–7 months, all macrocystic, mostly posterior neck with <5 septations, so such lesions can be observed. [doi:10.1016/j.otohns.2008.02.016](https://doi.org/10.1016/j.otohns.2008.02.016)
+- **Staging** — de Serres, Sie & Richardson, *Arch Otolaryngol Head Neck Surg* 1995: 56 patients staged I–V by side and hyoid level; complication rates rose from 17% (stage I) to 100% (stage V). [doi:10.1001/archotol.1995.01890050065012](https://doi.org/10.1001/archotol.1995.01890050065012)
 
 ## Connected Concepts & Graph Traversal
 - **Sclerotherapy**: [[Bleomycin and OK-432 picibanil sclerotherapy provide targeted ablation of macrocystic lymphatic malformations|Sclerotherapy]]

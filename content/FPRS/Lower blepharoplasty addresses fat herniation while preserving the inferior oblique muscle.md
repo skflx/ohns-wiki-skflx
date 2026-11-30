@@ -60,7 +60,7 @@ flowchart TD
   - *Medial vs. Central Separation*: Separated by the **inferior oblique muscle**, which arises from the anteromedial orbital floor just lateral to the lacrimal sac fossa.
   - *Central vs. Lateral Separation*: Separated by the **arcuate expansion of Lockwood's ligament** (a distinct fibrous band coursing from Lockwood's ligament across the orbital floor to the lateral orbital wall).
 - **Sensory Innervation**:
-  - Sensory innervation of the lower eyelid, cheek, and lateral nose is mediated by the **infraorbital nerve (CN $)**, emerging through the infraorbital foramen –8	ext{ mm}$ below the inferior orbital rim; extensive subperiosteal dissection or overzealous retraction risks infraorbital hypesthesia.
+  - Sensory innervation of the lower eyelid, cheek, and lateral nose is mediated by the **infraorbital nerve (CN $)**, emerging through the infraorbital foramen –8\text{ mm}$ below the inferior orbital rim; extensive subperiosteal dissection or overzealous retraction risks infraorbital hypesthesia.
 
 ### Postoperative Complications, Deformities & Rescue Protocols
 - **The Double Convexity Deformity**:

@@ -7,8 +7,8 @@ tags:
   - residency-mastery
   - map-of-content
   - obsidian-wiki
-last_revised: 2026-11-29
-modified: 2026-11-29
+last_revised: 2026-11-30
+modified: 2026-11-30
 vetted: ""
 status: complete
 aliases:
@@ -50,9 +50,9 @@ mindmap
 | **Facial Plastic & Reconstructive Surgery** (`FPRS/`) | 141 | 141/141 (100%) | 300 (2.1/card) | 52 (104 figs) | 929 | Angiosomes, Local Flaps, Rhinoplasty, Aging Face, Trauma, Free Tissue |
 | **Head & Neck Surgical Oncology & Reconstruction** (`Head_and_Neck/`) | 179 | 179/179 (100%) | 420 (2.3/card) | 51 (81 figs) | 1,325 | Fascia, Neck Dissection, Oral/Oropharynx, Larynx, Thyroid, Salivary, Free Flap Rescue |
 | **Otology, Neurotology & Lateral Skull Base** (`Otology/`) | 182 | 182/182 (100%) | 410 (2.3/card) | 36 (55 figs) | 1,282 | Micromechanics, Tympanoplasty, Cholesteatoma, Implants, Vestibular, Skull Base |
-| **Pediatric Otolaryngology & Sleep Surgery** (`Pediatrics/`) | 149 | 149/149 (100%) | 329 (2.2/card) | 40 (59 figs) | 845 | Branchial Embryology, Pediatric OSA, Stridor/LTR, Cleft, Soft Tissue Sleep, HGNS |
+| **Pediatric Otolaryngology & Sleep Surgery** (`Pediatrics/`) | 149 | 149/149 (100%) | 329 (2.2/card) | 40 (59 figs) | 846 | Branchial Embryology, Pediatric OSA, Stridor/LTR, Cleft, Soft Tissue Sleep, HGNS |
 | **Craniomaxillofacial Trauma & Orthognathic** (`Trauma/`) | 39 | 39/39 (100%) | 79 (2.0/card) | 39 (41 figs) | 233 | AO Principles, Mandibular Fractures, Midface Buttresses, Panfacial, Orthognathic |
-| **Total / Vault-Wide** | **1,003** | **1003/1003 (100%)** | **2,212 (2.2/card)** | **289 (445 figs)** | **7,299** | **Complete Residency & Fellowship Mastery Curriculum** |
+| **Total / Vault-Wide** | **1,003** | **1003/1003 (100%)** | **2,212 (2.2/card)** | **289 (445 figs)** | **7,300** | **Complete Residency & Fellowship Mastery Curriculum** |
 
 ---
 

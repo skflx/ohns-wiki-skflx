@@ -22,10 +22,10 @@ aliases:
 ## Active Recall
 
 > [!question]- Define load-bearing osteosynthesis and identify the four primary clinical indications in craniomaxillofacial trauma.
-> *Answer / Clinical Rationale*: **Load-bearing osteosynthesis** is a biomechanical construct wherein the internal fixation hardware assumes **100% of all functional masticatory, bending, and torsional loads**, because the underlying bone fragments cannot share compressive force. The four primary indications are: (1) **Comminuted fractures** with loss of bone buttressing; (2) **Segmental bone defects** (e.g., ballistic injury or tumor resection); (3) **Severely atrophic edentulous mandibles** (Luhr Class II and III, height $\le 15	ext{ mm}$); and (4) **Infected nonunions or osteoradionecrosis** requiring radical debridement.
+> *Answer / Clinical Rationale*: **Load-bearing osteosynthesis** is a biomechanical construct wherein the internal fixation hardware assumes **100% of all functional masticatory, bending, and torsional loads**, because the underlying bone fragments cannot share compressive force. The four primary indications are: (1) **Comminuted fractures** with loss of bone buttressing; (2) **Segmental bone defects** (e.g., ballistic injury or tumor resection); (3) **Severely atrophic edentulous mandibles** (Luhr Class II and III, height $\le 15\text{ mm}$); and (4) **Infected nonunions or osteoradionecrosis** requiring radical debridement.
 
 > [!question]- What are the minimum hardware specifications and screw purchase requirements for a mandibular load-bearing construct?
-> *Answer / Clinical Rationale*: Mandibular load-bearing fixation mandates a heavy **$2.4	ext{ mm}$ or $2.7	ext{ mm}$ titanium reconstruction plate** (preferably locking). The plate must be secured with a minimum of **three to four bicortical locking screws in solid, uninjured bone on each side of the defect or comminution zone**, spanning the inferior basilar border to resist massive masseteric elevator torque without hardware fatigue failure.
+> *Answer / Clinical Rationale*: Mandibular load-bearing fixation mandates a heavy **$2.4\text{ mm}$ or $2.7\text{ mm}$ titanium reconstruction plate** (preferably locking). The plate must be secured with a minimum of **three to four bicortical locking screws in solid, uninjured bone on each side of the defect or comminution zone**, spanning the inferior basilar border to resist massive masseteric elevator torque without hardware fatigue failure.
 
 ## Core Clinical & Mechanistic Principles
 
@@ -50,7 +50,7 @@ flowchart TD
 ```
 
 Key technical tenets:
-1. **Section Modulus and Fatigue Life**: Because the plate bears all functional forces, low-profile miniplates ($1.0	ext{--}2.0	ext{ mm}$) will fail rapidly due to cyclic fatigue bending. Heavy reconstruction plates have a cross-sectional thickness ($2.0	ext{--}3.0	ext{ mm}$) engineered to survive millions of chewing cycles.
+1. **Section Modulus and Fatigue Life**: Because the plate bears all functional forces, low-profile miniplates ($1.0\text{--}2.0\text{ mm}$) will fail rapidly due to cyclic fatigue bending. Heavy reconstruction plates have a cross-sectional thickness ($2.0\text{--}3.0\text{ mm}$) engineered to survive millions of chewing cycles.
 2. **Locking Screw Superiority**: Utilizing locking reconstruction plates creates a rigid fixed-angle frame that prevents screw toggle, stripping, and secondary plate pull-out in soft, osteopenic, or thin cortical bone.
 3. **Plate Contouring**: The plate must be contoured meticulously to match the mandibular basilar arch or pre-bent using 3D stereolithographic models or intraoperative malleable templates to avoid fragment rotation during screw insertion.
 

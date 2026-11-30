@@ -6,8 +6,8 @@ tags:
   - tracheostomy-complications
   - tif
   - surgical-emergencies
-last_revised: 2026-11-29
-modified: 2026-11-29
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Laryngology"

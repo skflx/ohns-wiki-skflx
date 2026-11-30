@@ -6,8 +6,8 @@ tags:
   - fess
   - draf-iii
   - osteoneogenesis
-last_revised: 2026-11-29
-modified: 2026-11-29
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Frontal Sinus Surgery & Ostial Clearance"

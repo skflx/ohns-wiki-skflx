@@ -6,8 +6,8 @@ tags:
   - oncology
   - snuc
   - skull-base-malignancy
-last_revised: 2026-11-29
-modified: 2026-11-29
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"

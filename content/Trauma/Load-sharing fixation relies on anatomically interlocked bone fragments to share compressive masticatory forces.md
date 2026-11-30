@@ -22,7 +22,7 @@ aliases:
 ## Active Recall
 
 > [!question]- Explain the biomechanical mechanism of load-sharing osteosynthesis and state its strict prerequisite.
-> *Answer / Clinical Rationale*: In **load-sharing osteosynthesis**, the stability of the repaired bone is distributed between the internal fixation hardware and the bone fragments themselves. The strict prerequisite is **anatomical reduction with stable bony contact across the fracture interface**. When reduced, the interlocking cortical bone surfaces absorb functional compressive forces, while low-profile miniplates ($1.5	ext{--}2.0	ext{ mm}$) neutralize tensile, rotational, and bending vectors.
+> *Answer / Clinical Rationale*: In **load-sharing osteosynthesis**, the stability of the repaired bone is distributed between the internal fixation hardware and the bone fragments themselves. The strict prerequisite is **anatomical reduction with stable bony contact across the fracture interface**. When reduced, the interlocking cortical bone surfaces absorb functional compressive forces, while low-profile miniplates ($1.5\text{--}2.0\text{ mm}$) neutralize tensile, rotational, and bending vectors.
 
 > [!question]- Why does applying load-sharing miniplate fixation to a fracture with a missing cortical gap result in hardware failure?
 > *Answer / Clinical Rationale*: Miniplates are engineered with low profile and limited section modulus; they are not designed to carry 100% of functional masticatory forces. When a cortical gap exists, the bone cannot transmit compressive loads across the fracture. The entire bending moment is concentrated across the unsupported plate bridge, causing rapid cyclic metal fatigue, plate bending, or screw pull-out. A cortical defect mandates conversion to a **load-bearing reconstruction plate**.
@@ -50,8 +50,8 @@ flowchart TD
 ```
 
 Key clinical applications:
-1. **Champy Tension Band Miniplates**: In the mandible, placing a $2.0	ext{ mm}$ monocortical miniplate along the external oblique line neutralizes tensile distraction. Chewing forces drive the inferior border into compression, which is shared by the intact lower cortical buttress.
-2. **Midfacial Buttress Miniplating**: In Le Fort fractures, $1.5	ext{ mm}$ or $2.0	ext{ mm}$ L-plates placed across the vertical pyriform and zygomaticomaxillary pillars stabilize vertical height, while the interdigitated bone interfaces absorb vertical occlusal loading.
+1. **Champy Tension Band Miniplates**: In the mandible, placing a $2.0\text{ mm}$ monocortical miniplate along the external oblique line neutralizes tensile distraction. Chewing forces drive the inferior border into compression, which is shared by the intact lower cortical buttress.
+2. **Midfacial Buttress Miniplating**: In Le Fort fractures, $1.5\text{ mm}$ or $2.0\text{ mm}$ L-plates placed across the vertical pyriform and zygomaticomaxillary pillars stabilize vertical height, while the interdigitated bone interfaces absorb vertical occlusal loading.
 3. **Lag Screw Fixation**: Lag screws represent the ultimate form of load sharing, converting functional loads into interfragmentary friction.
 
 ## Connected Concepts & Graph Traversal
