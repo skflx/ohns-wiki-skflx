@@ -6,6 +6,8 @@
 //   --darkgray=ink-muted  --dark=ink  --secondary=signal red (act)  --tertiary=signal blue (science)
 // =============================================================
 @use "./variables.scss" as *;
+@use "./sk-mobile";
+@use "./sk-mermaid";
 
 @font-face {
   font-family: "Archivo";

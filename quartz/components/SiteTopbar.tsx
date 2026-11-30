@@ -57,7 +57,11 @@ SiteTopbar.afterDOMLoaded = `
       searchBtn.__wired = true;
       searchBtn.addEventListener('click', () => {
         const searchBarBtn = document.querySelector('.search-button');
-        if (searchBarBtn) searchBarBtn.click();
+        if (searchBarBtn) {
+          searchBarBtn.click();
+        } else {
+          window.location.href = '/ohns-wiki-skflx/';
+        }
       });
     }
   }

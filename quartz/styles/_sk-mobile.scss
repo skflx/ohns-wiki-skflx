@@ -1,0 +1,67 @@
+@use "./variables.scss" as *;
+
+// Topbar already provides search; keep .search mounted so its modal still opens.
+#quartz-body .sidebar.left .search > .search-button {
+  display: none;
+}
+
+// Hide raw Mermaid source until it renders. Not visibility:hidden: the plugin re-reads the source with innerText on theme change.
+code.mermaid:not(:has(svg)) {
+  color: transparent;
+  min-height: 12rem;
+  display: block;
+}
+
+.mermaid .edgeLabel {
+  padding: 0 0.3em;
+}
+
+// Keep diagram pan/zoom control visible on touch devices without hover.
+@media (hover: none) {
+  pre > .expand-button {
+    opacity: 0.85;
+  }
+}
+
+@media all and ($mobile) {
+  .page > #quartz-body .sidebar.left {
+    padding-top: 0.75rem;
+
+    .page-title {
+      display: none;
+    }
+  }
+
+  .site-topbar .site-theme-toggle,
+  .site-topbar .site-search-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  // Let wide Mermaid charts scroll sideways at readable scale on phones.
+  article .mermaid {
+    justify-content: flex-start;
+
+    svg {
+      max-width: none;
+      min-width: 36rem;
+    }
+  }
+}
+
+// Minimal frame (404): pad content and center footer to the 42rem article measure.
+.page[data-frame="minimal"] > #quartz-body {
+  .center.minimal {
+    padding: 3rem 1rem 0;
+    box-sizing: border-box;
+  }
+
+  footer {
+    max-width: 42rem;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+  }
+}

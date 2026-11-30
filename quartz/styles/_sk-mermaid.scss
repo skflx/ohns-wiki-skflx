@@ -1,0 +1,104 @@
+// Two-signal Mermaid palette: beats Mermaid's #mermaid-id theme rules via #quartz-body specificity.
+:root {
+  --sk-outcome-bg: #E3EDDF;
+  --sk-outcome-line: #5C7A55;
+  --sk-caution-bg: #EFE6D8;
+  --sk-caution-line: #8A6A43;
+}
+
+html[saved-theme="dark"] {
+  --sk-outcome-bg: #1A2A1E;
+  --sk-outcome-line: #8FB287;
+  --sk-caution-bg: #2A2219;
+  --sk-caution-line: #C9A57A;
+}
+
+#quartz-body .mermaid svg {
+  // Default (unclassed) nodes
+  .node rect,
+  .node polygon,
+  .node circle,
+  .node path {
+    fill: var(--light);
+    stroke: var(--gray);
+    stroke-width: 1px;
+  }
+
+  // Action nodes
+  .node.red,
+  .node.orange {
+    rect,
+    polygon,
+    circle,
+    path {
+      fill: var(--light);
+      stroke: var(--secondary);
+      stroke-width: 1.5px;
+    }
+  }
+
+  // Science / anatomy nodes
+  .node.blue,
+  .node.purple,
+  .node.cyan {
+    rect,
+    polygon,
+    circle,
+    path {
+      fill: var(--highlight);
+      stroke: var(--tertiary);
+      stroke-width: 1px;
+    }
+  }
+
+  // Outcome nodes
+  .node.green {
+    rect,
+    polygon,
+    circle,
+    path {
+      fill: var(--sk-outcome-bg);
+      stroke: var(--sk-outcome-line);
+      stroke-width: 1px;
+    }
+  }
+
+  // Caution / pearl nodes
+  .node.yellow {
+    rect,
+    polygon,
+    circle,
+    path {
+      fill: var(--sk-caution-bg);
+      stroke: var(--sk-caution-line);
+      stroke-width: 1px;
+    }
+  }
+
+  // Node labels
+  .nodeLabel,
+  .node text,
+  foreignObject div {
+    color: var(--dark);
+    fill: var(--dark);
+    font-family: var(--codeFont);
+  }
+
+  // Edges, arrowheads, and edge label backgrounds
+  .edgePath .path,
+  .flowchart-link {
+    stroke: var(--darkgray);
+  }
+
+  .marker,
+  .arrowheadPath {
+    fill: var(--darkgray);
+    stroke: var(--darkgray);
+  }
+
+  .edgeLabel rect,
+  .labelBkg {
+    fill: var(--light);
+    background-color: var(--light);
+  }
+}
