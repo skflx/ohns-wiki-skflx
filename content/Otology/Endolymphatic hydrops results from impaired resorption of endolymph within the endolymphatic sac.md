@@ -7,6 +7,7 @@ tags:
   - endolymphatic-hydrops
   - pathophysiology
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch16, p.307"

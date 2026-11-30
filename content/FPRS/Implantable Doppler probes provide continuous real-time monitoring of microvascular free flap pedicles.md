@@ -6,7 +6,8 @@ tags:
   - microvascular
   - implantable-doppler
   - flap-monitoring
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
@@ -57,5 +58,5 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **Salvage Protocol**: [[Microvascular free flap salvage requires urgent re-exploration within two hours of vascular compromise|Free Flap Salvage]]
 - **Anticoagulation**: [[Postoperative free flap anticoagulation and antiplatelet protocols balance thrombosis against hematoma|Anticoagulation Protocols]]
-- **Complication Matrix**: [[High-stakes FPRS complications require proactive landmarking and emergency rescue protocols|High-Stakes FPRS Matrix]]
+- **Complication Matrix**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes FPRS Matrix]]
 - **Anatomical Foundation**: [[Chimeric free flaps combine independent bone, muscle, and skin paddles on a common vascular branch|Chimeric Free Tissue Transfer]]

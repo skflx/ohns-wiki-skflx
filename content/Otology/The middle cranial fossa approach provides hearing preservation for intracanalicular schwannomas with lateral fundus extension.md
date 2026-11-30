@@ -7,6 +7,7 @@ tags:
   - middle-cranial-fossa
   - hearing-preservation
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch1, p.53"

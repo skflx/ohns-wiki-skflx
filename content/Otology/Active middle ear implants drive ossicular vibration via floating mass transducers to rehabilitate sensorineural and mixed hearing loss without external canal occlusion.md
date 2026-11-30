@@ -8,6 +8,7 @@ tags:
   - middle-ear-implants
   - surgical-technique
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol I, p.103-105"

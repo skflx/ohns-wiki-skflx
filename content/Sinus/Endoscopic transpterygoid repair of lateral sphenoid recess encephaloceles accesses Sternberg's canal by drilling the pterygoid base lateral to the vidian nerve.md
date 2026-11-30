@@ -8,6 +8,7 @@ tags:
   - sphenoid-encephalocele
   - lateral-sphenoid-recess
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, Ch27, pp. 233-244"

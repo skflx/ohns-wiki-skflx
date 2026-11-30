@@ -8,7 +8,8 @@ tags:
   - guardian-suture
   - patient-safety
   - cervical-flexion
-last_revised: 2026-11-09
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "KJLee"
@@ -73,4 +74,4 @@ flowchart TD
 - **Open Airway Reconstruction**: [[Two-stage LTR maintains a tracheostomy with prolonged endolaryngeal stenting|Two-Stage LTR]]
 - **Stenosis Subsite Staging**: [[The McCaffrey classification stages laryngotracheal stenosis by anatomical subsite|McCaffrey Staging]]
 - **Luminal Stenosis Staging**: [[The Cotton-Myer classification grades subglottic stenosis by luminal reduction|Cotton-Myer Classification]]
-- **High-Stakes Rescue Protocols**: [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|Laryngeal Complications]]
+- **High-Stakes Rescue Protocols**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Laryngeal Complications]]

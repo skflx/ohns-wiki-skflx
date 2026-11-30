@@ -7,7 +7,8 @@ tags:
   - laser-safety
   - airway-fire
   - protocol
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.153–154"
@@ -96,4 +97,4 @@ sequenceDiagram
 - **KTP Photoangiolysis**: [[The KTP laser targets oxyhemoglobin at 532 nm for photoangiolysis|KTP Laser]]
 - **Emergency Airway Rescue**: [[Total laryngectomy stomas and tracheostomies require distinct emergency airway resuscitation algorithms|Emergency Airway Protocols]]
 - **Open Tracheostomy**: [[Standard open tracheotomy utilizes horizontal intersinusoidal or Bjork flap entry|Open Tracheostomy]]
-- **High-Stakes Rescue**: [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|Laryngeal Complication Protocols]]
+- **High-Stakes Rescue**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Laryngeal Complication Protocols]]

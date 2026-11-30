@@ -9,6 +9,7 @@ tags:
   - hybrid-fess
   - sinus-dilatation
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Ch13, pp.105-112"

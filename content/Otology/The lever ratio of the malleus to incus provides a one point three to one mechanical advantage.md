@@ -7,6 +7,7 @@ tags:
   - ossicular-lever
   - biomechanics
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch13, p.247"

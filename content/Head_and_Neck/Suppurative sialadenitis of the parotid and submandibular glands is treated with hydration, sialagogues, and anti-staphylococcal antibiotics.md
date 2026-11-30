@@ -8,6 +8,7 @@ tags:
   - infectious-disease
   - infection
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Head_and_Neck"

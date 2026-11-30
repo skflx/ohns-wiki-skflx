@@ -8,6 +8,7 @@ tags:
   - auricular-reconstruction
   - facial-reconstruction
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "BakerFlaps3e, Ch22, pp. 593-600, 624-625; Ch23, pp. 642-643"

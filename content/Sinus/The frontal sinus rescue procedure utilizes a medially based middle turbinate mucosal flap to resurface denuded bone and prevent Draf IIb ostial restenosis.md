@@ -9,6 +9,7 @@ tags:
   - middle-turbinate-flap
   - restenosis
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, Ch10, pp.83-92"

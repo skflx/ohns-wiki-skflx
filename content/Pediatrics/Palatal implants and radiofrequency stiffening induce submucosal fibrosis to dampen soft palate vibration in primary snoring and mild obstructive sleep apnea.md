@@ -9,6 +9,7 @@ tags:
   - radiofrequency-ablation
   - primary-snoring
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch9, p.192–193, 196"

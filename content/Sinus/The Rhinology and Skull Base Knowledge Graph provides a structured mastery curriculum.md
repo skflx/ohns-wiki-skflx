@@ -11,7 +11,8 @@ tags:
   - curriculum
   - source-document
   - self-assessment
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -32,12 +33,12 @@ Welcome to the **Comprehensive Rhinology, Endoscopic Sinus & Anterior Skull Base
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
 > | :--- | :--- | :--- |
-> | **Atomic Cards (Notes)** | **167** | Granular single-concept clinical and surgical factoids |
-> | **Source Coverage** | **167 / 167 (100%)** | Full attribution to authoritative surgical textbooks |
-> | **Active Recall Questions** | **368 total (2.2/card)** | Integrated retrieval prompts with mechanistic rationales |
+> | **Atomic Cards (Notes)** | **166** | Granular single-concept clinical and surgical factoids |
+> | **Source Coverage** | **166 / 166 (100%)** | Full attribution to authoritative surgical textbooks |
+> | **Active Recall Questions** | **366 total (2.2/card)** | Integrated retrieval prompts with mechanistic rationales |
 > | **Illustrated Cards** | **52 notes (82 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
-> | **Active Wiki-Links** | **1,302 links** | Bidirectional knowledge graph traversal web |
+> | **Active Wiki-Links** | **1,283 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid
@@ -357,7 +358,7 @@ The **[[Intraoperative ICA injury requires two-surgeon suction and crushed muscl
 
 ## Operative Verification & High-Stakes Sinonasal Complication Matrix
 
-For complete landmarking, failure modes, and systematic rescue drills across all seven tiers, refer to the master procedural safety note: **[[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|High-Stakes Sinonasal Complications & Rescue Protocols Matrix]]**.
+For complete landmarking, failure modes, and systematic rescue drills across all seven tiers, refer to the master procedural safety note: **[[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Sinonasal Complications & Rescue Protocols Matrix]]**.
 
 | Tier | Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
 | :---- | :---- | :---- | :---- | :---- |
@@ -369,7 +370,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
 | **VI** | Skull Base Reconstruction | Posterior septal artery pedicle; de-mucosalized bone margin | Flap necrosis from pedicle torsion or graft failure from leaving mucosal bed intact | Orient flap with mucosal side outward into nasal lumen; de-mucosalize bone $4\text{–}5\text{ mm}$ around defect. |
 | **VII** | Expanded Skull Base / ICA Management | Paraclival ICA; Sella; Clivus; Circle of Willis | Exsanguinating carotid laceration and fatal hypovolemic/ischemic stroke | Two-surgeon 4-hands technique; immediate continuous direct pressure; crushed muscle patch application; urgent angiography. |
 
-**Key Rescue & Safety Links**: [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|Comprehensive Sinonasal Complication Matrix]] · [[Retrobulbar hematoma requires emergent bedside lateral canthotomy and cantholysis|Retrobulbar Hematoma Rescue]] · [[Multi-layer skull base reconstruction combines underlay, inlay, and overlay barriers|Skull Base Reconstruction]] · [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|ICA Crisis Management]]
+**Key Rescue & Safety Links**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Comprehensive Sinonasal Complication Matrix]] · [[Retrobulbar hematoma requires emergent bedside lateral canthotomy and cantholysis|Retrobulbar Hematoma Rescue]] · [[Multi-layer skull base reconstruction combines underlay, inlay, and overlay barriers|Skull Base Reconstruction]] · [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|ICA Crisis Management]]
 
 ---
 
@@ -438,4 +439,4 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Transpterygoid EEA exposes juvenile nasopharyngeal angiofibromas and lateral sphenoid defects|Transpterygoid EEA & JNA]]
   - [[Transclival EEA provides midline access to clival chordomas and chondrosarcomas|Transclival EEA & chordomas]]
   - [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|ICA crisis protocol & crushed muscle patch]]
-  - [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|High-stakes sinonasal complication matrix]]
+  - [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-stakes sinonasal complication matrix]]

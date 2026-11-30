@@ -6,7 +6,8 @@ tags:
   - sphenoid-anatomy
   - carotid-artery
   - surgical-safety
-last_revised: 2026-11-09
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "AtlasESS19, part2_primary_ess"
@@ -64,4 +65,4 @@ flowchart TD
 - **Carotid Crisis**: [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|ICA Injury Protocol]]
 - **Sphenoid Ostium**: [[The sphenoid sinus ostium lies medial to the superior turbinate above the choana|Sphenoidotomy Execution]]
 - **Anatomical Foundation**: [[Image-guided surgery registration and real-time tracking enhance navigation in distorted anatomy|Image-Guided Surgery (IGS)]]
-- **High-Stakes Safety**: [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|Sinonasal Complication Matrix]]
+- **High-Stakes Safety**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Sinonasal Complication Matrix]]

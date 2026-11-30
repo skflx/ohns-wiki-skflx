@@ -8,6 +8,7 @@ tags:
   - maxillary-artery-ligation
   - juvenile-angiofibroma
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, Ch24, pp. 195-210"

@@ -9,6 +9,7 @@ tags:
   - non-hodgkin-lymphoma
   - cervical-lymphadenopathy
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch6, p.127–128"

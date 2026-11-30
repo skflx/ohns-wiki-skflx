@@ -7,6 +7,7 @@ tags:
   - arousal-threshold
   - sleep-fragmentation
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Ch2, p.15"

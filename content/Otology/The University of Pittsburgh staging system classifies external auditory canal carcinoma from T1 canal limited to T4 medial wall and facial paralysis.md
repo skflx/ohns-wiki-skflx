@@ -8,6 +8,7 @@ tags:
   - pittsburgh-staging
   - temporal-bone-resection
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch23, p.446"

@@ -7,6 +7,7 @@ tags:
   - stapes-fixation
   - bone-remodeling
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch13, p.259"

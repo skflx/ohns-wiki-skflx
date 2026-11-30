@@ -9,6 +9,7 @@ tags:
   - rln
   - diverticulum
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch31, p.589"

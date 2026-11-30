@@ -7,6 +7,7 @@ tags:
   - ramsay-hunt
   - herpes-zoster-oticus
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.22–24"

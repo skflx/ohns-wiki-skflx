@@ -8,6 +8,7 @@ tags:
   - mucosal-wave
   - biomechanics
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.148"

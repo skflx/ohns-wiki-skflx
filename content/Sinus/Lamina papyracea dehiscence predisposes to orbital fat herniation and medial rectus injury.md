@@ -7,6 +7,7 @@ tags:
   - lamina-papyracea
   - orbital-complications
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, part3_4_revision_orbit"

@@ -8,6 +8,7 @@ tags:
   - skull-base-reconstruction
   - encephalocele
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Ch26, pp. 223-232"

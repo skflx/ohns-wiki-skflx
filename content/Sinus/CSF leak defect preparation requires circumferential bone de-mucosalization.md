@@ -6,7 +6,8 @@ tags:
   - csf-leak
   - surgical-technique
   - de-mucosalization
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -68,5 +69,5 @@ flowchart TD
 - **Diagnostic Step**: [[Beta-2 transferrin and high-resolution CT localize sinonasal CSF fistulas|CSF Diagnostics]]
 - **Multi-Layering**: [[Multi-layer skull base reconstruction combines underlay, inlay, and overlay barriers|Multi-Layer Reconstruction]]
 - **Vascularized Flap**: [[The Hadad-Bassagasteguy nasoseptal flap is pedicled on the posterior septal artery|Nasoseptal Flap (NSF)]]
-- **Complication Matrix**: [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|High-Stakes Sinonasal Complications]]
+- **Complication Matrix**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Sinonasal Complications]]
 - **Anatomical Foundation**: [[Spontaneous CSF leaks are strongly associated with idiopathic intracranial hypertension and elevated BMI|Spontaneous CSF Leaks & IIH]]

@@ -8,6 +8,7 @@ tags:
   - three-stage-flap
   - cartilage-grafts
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch13, pp. 276-285, 298-312; Ch18, pp. 452-466"

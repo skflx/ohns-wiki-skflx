@@ -8,6 +8,7 @@ tags:
   - rigid-fixation
   - surgical-technique
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch3, p.47–48"

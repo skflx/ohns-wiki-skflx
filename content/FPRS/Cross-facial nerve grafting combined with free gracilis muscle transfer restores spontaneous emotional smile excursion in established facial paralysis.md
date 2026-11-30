@@ -8,6 +8,7 @@ tags:
   - free-gracilis-transfer
   - microsurgery
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol C, p.275"

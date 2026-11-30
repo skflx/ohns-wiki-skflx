@@ -7,6 +7,7 @@ tags:
   - frontal-recess
   - ct-imaging
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, Frontal Sinus Surgery & Ostial Clearance"

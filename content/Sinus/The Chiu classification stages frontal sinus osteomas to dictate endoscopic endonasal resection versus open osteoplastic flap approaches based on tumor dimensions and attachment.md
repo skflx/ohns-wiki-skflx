@@ -8,6 +8,7 @@ tags:
   - chiu-classification
   - fibro-osseous-tumors
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "EncycloOto, Vol B, p.88"

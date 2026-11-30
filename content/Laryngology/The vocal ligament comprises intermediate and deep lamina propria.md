@@ -7,6 +7,7 @@ tags:
   - vocal-ligament
   - biomechanics
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.148"

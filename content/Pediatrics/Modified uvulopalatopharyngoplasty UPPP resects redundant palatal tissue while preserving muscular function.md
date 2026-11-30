@@ -7,6 +7,7 @@ tags:
   - uppp
   - palatopharyngoplasty
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch2, p.82"

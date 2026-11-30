@@ -6,7 +6,8 @@ tags:
   - emergencies
   - retrobulbar-hematoma
   - lateral-canthotomy
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "AtlasESS19, part3_4_revision_orbit"
@@ -70,5 +71,5 @@ flowchart TD
 - **Vessel Origin**: [[Supraorbital ethmoid cells suspend the anterior ethmoidal artery below the skull base|AEA Mesentery & Injury]]
 - **Orbital Danger**: [[Lamina papyracea dehiscence predisposes to orbital fat herniation and medial rectus injury|Lamina Papyracea Dehiscence]]
 - **Ligation Technique**: [[The 24-12-6 rule governs anterior and posterior ethmoidal artery surgical localization|AEA Ligation]]
-- **Complication Matrix**: [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|High-Stakes Sinonasal Complications]]
+- **Complication Matrix**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Sinonasal Complications]]
 - **High-Stakes Safety**: [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|Internal Carotid Artery Crisis Protocol]]

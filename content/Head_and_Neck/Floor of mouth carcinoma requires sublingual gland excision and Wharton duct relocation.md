@@ -7,6 +7,7 @@ tags:
   - floor-of-mouth
   - sublingual-gland
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.213, 218"

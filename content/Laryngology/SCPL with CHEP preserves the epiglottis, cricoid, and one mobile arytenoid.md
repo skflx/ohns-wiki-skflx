@@ -9,6 +9,7 @@ tags:
   - chep
   - glottic-cancer
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch38, p.717"

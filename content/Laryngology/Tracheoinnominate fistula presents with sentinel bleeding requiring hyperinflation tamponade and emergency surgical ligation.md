@@ -6,7 +6,8 @@ tags:
   - tracheostomy-complications
   - tif
   - surgical-emergencies
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "CummingsReview2017, Laryngology"
@@ -72,4 +73,4 @@ flowchart TD
 - **Percutaneous Tracheostomy**: [[Percutaneous dilatational tracheostomy utilizes bronchoscopic guidance and Seldinger dilation between tracheal rings|Percutaneous Tracheostomy]]
 - **Emergency Resuscitation**: [[Total laryngectomy stomas and tracheostomies require distinct emergency airway resuscitation algorithms|Emergency Airway Algorithms]]
 - **Subcutaneous Emphysema**: [[Subcutaneous emphysema arises when tracheotomy incisions are closed too tightly|Subcutaneous Emphysema]]
-- **High-Stakes Rescue Protocols**: [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|Laryngeal Complication Protocols]]
+- **High-Stakes Rescue Protocols**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Laryngeal Complication Protocols]]

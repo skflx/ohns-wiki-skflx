@@ -7,6 +7,7 @@ tags:
   - bilateral-paralysis
   - congenital-laryngeal
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch54, p.1140"

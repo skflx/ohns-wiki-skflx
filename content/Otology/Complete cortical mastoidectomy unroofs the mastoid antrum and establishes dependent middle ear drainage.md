@@ -8,6 +8,7 @@ tags:
   - cortical-mastoidectomy
   - temporal-bone
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.7–8"

@@ -8,6 +8,7 @@ tags:
   - stridor
   - airway
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Frontal Sinus Surgery & Ostial Clearance"

@@ -7,6 +7,7 @@ tags:
   - fibromatosis-coli
   - torticollis
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch47, p.931"

@@ -6,7 +6,8 @@ tags:
   - rhinoplasty
   - pollybeak-deformity
   - complications
-last_revised: 2026-11-09
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "KJLee, Ch48, p.949"
@@ -58,4 +59,4 @@ flowchart TD
 - **Dorsal Restoration**: [[Spreader grafts restore internal nasal valve patency and prevent inverted-V deformity|Spreader Grafts]]
 - **Structural Control**: [[Tongue-in-groove and septal extension grafts provide rigid columellar and tip stabilization|Tongue-in-Groove]]
 - **Anatomical Foundation**: [[Cephalic trim of lower lateral cartilages must preserve at least six millimeters of lateral crus|Cephalic Trim 6-mm Rule]]
-- **High-Stakes Safety**: [[High-stakes FPRS complications require proactive landmarking and emergency rescue protocols|FPRS Complication Matrix]]
+- **High-Stakes Safety**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|FPRS Complication Matrix]]

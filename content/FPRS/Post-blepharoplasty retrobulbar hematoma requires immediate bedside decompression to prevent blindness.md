@@ -6,7 +6,8 @@ tags:
   - blepharoplasty
   - complications
   - retrobulbar-hematoma
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "KJLee"
@@ -59,5 +60,5 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **Surgical Technique**: [[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|Lateral Canthotomy Technique]]
 - **Lower Blepharoplasty**: [[Lower blepharoplasty addresses fat herniation while preserving the inferior oblique muscle|Lower Blepharoplasty]]
-- **Complication Matrix**: [[High-stakes FPRS complications require proactive landmarking and emergency rescue protocols|High-Stakes FPRS Matrix]]
+- **Complication Matrix**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes FPRS Matrix]]
 - **Canthal Support Parallel**: [[Lateral canthopexy and lateral tarsal strip suspension prevent post-blepharoplasty ectropion|Lateral Tarsal Strip (LTS)]]

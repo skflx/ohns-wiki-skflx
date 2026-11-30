@@ -8,6 +8,7 @@ tags:
   - transcochlear-approach
   - petrous-apex
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol T, p.141-143"

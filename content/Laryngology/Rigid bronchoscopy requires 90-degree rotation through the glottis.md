@@ -7,7 +7,8 @@ tags:
   - rigid-bronchoscopy
   - surgical-technique
   - airway-stenosis
-last_revised: 2026-11-09
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "KJLee"
@@ -78,5 +79,5 @@ flowchart TD
 - **Airway Dilation Technique**: [[Endoscopic airway dilation combines radial incisions with balloon bronchoplasty|Endoscopic Airway Dilation]]
 - **Airway Fire Prevention**: [[Airway fire prevention requires FiO2 below 30 percent and laser-safe tubes|Airway Fire Prevention]]
 - **Emergency Airway Resuscitation**: [[Total laryngectomy stomas and tracheostomies require distinct emergency airway resuscitation algorithms|Emergency Airway Resuscitation]]
-- **High-Stakes Rescue**: [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|Laryngeal Complications]]
+- **High-Stakes Rescue**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Laryngeal Complications]]
 - **Cotton-Myer Stenosis Staging**: [[The Cotton-Myer classification grades subglottic stenosis by luminal reduction|Cotton-Myer Classification]]

@@ -8,6 +8,7 @@ tags:
   - frontal-sinus
   - surgical-technique
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Ch2, pp. 17-18"

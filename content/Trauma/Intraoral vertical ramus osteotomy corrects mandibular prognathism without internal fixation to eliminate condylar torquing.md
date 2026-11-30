@@ -8,6 +8,7 @@ tags:
   - mandibular-prognathism
   - tmj-preservation
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch7.2, p.319"

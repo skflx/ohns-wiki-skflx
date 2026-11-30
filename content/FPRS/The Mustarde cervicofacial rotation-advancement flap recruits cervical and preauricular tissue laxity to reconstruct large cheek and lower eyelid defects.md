@@ -8,6 +8,7 @@ tags:
   - mustarde-flap
   - rotation-advancement
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch20, pp. 543-556"

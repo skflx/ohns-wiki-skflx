@@ -8,6 +8,7 @@ tags:
   - anaphylaxis
   - emergency-management
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "KJLee"

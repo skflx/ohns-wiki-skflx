@@ -7,6 +7,7 @@ tags:
   - translabyrinthine
   - surgical-approaches
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch43, p.782"

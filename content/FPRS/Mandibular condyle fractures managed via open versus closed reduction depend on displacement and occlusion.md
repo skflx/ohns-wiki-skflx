@@ -7,6 +7,7 @@ tags:
   - condyle-fractures
   - open-vs-closed-reduction
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "AtlasESS19, Surgical Danger Zones & Orbital Procedures"

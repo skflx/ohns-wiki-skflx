@@ -7,6 +7,7 @@ tags:
   - ltr
   - costal-cartilage
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch47, p.907"

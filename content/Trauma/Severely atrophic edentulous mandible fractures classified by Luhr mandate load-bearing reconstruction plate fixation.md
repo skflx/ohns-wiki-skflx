@@ -7,6 +7,7 @@ tags:
   - atrophic-mandible
   - load-bearing-fixation
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch2.4, p.169"

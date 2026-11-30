@@ -6,7 +6,8 @@ tags:
   - oncology
   - snuc
   - skull-base-malignancy
-last_revised: 2026-11-09
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -54,6 +55,6 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **Differential Pathology**: [[Esthesioneuroblastoma Kadish and Hyams staging determines craniofacial resection and adjuvant therapy|Esthesioneuroblastoma]]
 - **Corridor**: [[Transcribriform EEA provides access to olfactory groove meningiomas and esthesioneuroblastomas|Transcribriform EEA]]
-- **Complication Matrix**: [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|High-Stakes Skull Base Matrix]]
+- **Complication Matrix**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Skull Base Matrix]]
 - **Pathological Mechanism**: [[Sinonasal inverting papilloma requires subperiosteal excision and hyperostotic bone drill-out|Inverting Papilloma Resection]]
 - **Anatomical Foundation**: [[Sinonasal exophytic and oncocytic papillomas differ from inverting papilloma in malignant potential|Exophytic & Oncocytic Papillomas]]

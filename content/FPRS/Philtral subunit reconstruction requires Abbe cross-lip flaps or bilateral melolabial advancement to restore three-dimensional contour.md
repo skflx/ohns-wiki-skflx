@@ -8,6 +8,7 @@ tags:
   - abbe-flap
   - melolabial-flap
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch19, pp. 488-490, 506-512"

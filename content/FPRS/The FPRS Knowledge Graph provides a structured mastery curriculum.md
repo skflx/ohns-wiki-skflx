@@ -12,7 +12,8 @@ tags:
   - curriculum
   - source-document
   - self-assessment
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
@@ -33,12 +34,12 @@ Welcome to the **Comprehensive Facial Plastic & Reconstructive Surgery (FPRS) Kn
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
 > | :--- | :--- | :--- |
-> | **Atomic Cards (Notes)** | **142** | Granular single-concept clinical and surgical factoids |
-> | **Source Coverage** | **142 / 142 (100%)** | Full attribution to authoritative surgical textbooks |
-> | **Active Recall Questions** | **302 total (2.1/card)** | Integrated retrieval prompts with mechanistic rationales |
+> | **Atomic Cards (Notes)** | **141** | Granular single-concept clinical and surgical factoids |
+> | **Source Coverage** | **141 / 141 (100%)** | Full attribution to authoritative surgical textbooks |
+> | **Active Recall Questions** | **300 total (2.1/card)** | Integrated retrieval prompts with mechanistic rationales |
 > | **Illustrated Cards** | **52 notes (104 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
-> | **Active Wiki-Links** | **943 links** | Bidirectional knowledge graph traversal web |
+> | **Active Wiki-Links** | **929 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid
@@ -381,7 +382,7 @@ The **[[Microvascular free flap salvage requires urgent re-exploration within tw
 
 ## Operative Verification & High-Stakes FPRS Complication Matrix
 
-For complete landmarking, failure modes, and systematic rescue drills across all seven tiers, refer to the master procedural safety note: **[[High-stakes FPRS complications require proactive landmarking and emergency rescue protocols|High-Stakes FPRS Complications & Rescue Protocols Matrix]]**.
+For complete landmarking, failure modes, and systematic rescue drills across all seven tiers, refer to the master procedural safety note: **[[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes FPRS Complications & Rescue Protocols Matrix]]**.
 
 | Tier | Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
 | :---- | :---- | :---- | :---- | :---- |
@@ -393,7 +394,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
 | **VI** | Maxillofacial Trauma Fixation | Champy's tension band; Le Fort vertical and horizontal buttresses | Post-reduction malocclusion or retrobulbar hemorrhage during orbital floor exploration | Verify reproducible dental occlusion in MMF prior to plating; immediate lateral canthotomy/cantholysis for retrobulbar hematoma. |
 | **VII** | Microvascular Mandibular Reconstruction | Peroneal pedicle; distal $5\text{ cm}$ fibula; Microvascular anastomoses | Venous thrombosis resulting in total free flap congestion and loss | Perform immediate re-exploration in OR within 2 hours; thrombectomy, vein graft revision, and systemic heparinization. |
 
-**Key Rescue & Safety Links**: [[High-stakes FPRS complications require proactive landmarking and emergency rescue protocols|Comprehensive FPRS Complication Matrix]] · [[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|Retrobulbar Hematoma Rescue]] · [[Lateral canthopexy and lateral tarsal strip suspension prevent post-blepharoplasty ectropion|Ectropion Rescue]] · [[Microvascular free flap salvage requires urgent re-exploration within two hours of vascular compromise|Free Flap Salvage]]
+**Key Rescue & Safety Links**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Comprehensive FPRS Complication Matrix]] · [[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|Retrobulbar Hematoma Rescue]] · [[Lateral canthopexy and lateral tarsal strip suspension prevent post-blepharoplasty ectropion|Ectropion Rescue]] · [[Microvascular free flap salvage requires urgent re-exploration within two hours of vascular compromise|Free Flap Salvage]]
 
 ---
 
@@ -462,7 +463,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Preserving the distal five centimeters of the fibula prevents ankle instability and talar tilt|Distal fibula preservation]]
   - [[The subscapular system provides composite scapular bone and latissimus dorsi muscle flaps|Subscapular chimeric system]]
   - [[Microvascular free flap salvage requires urgent re-exploration within two hours of vascular compromise|Microvascular flap salvage protocol]]
-  - [[High-stakes FPRS complications require proactive landmarking and emergency rescue protocols|High-stakes FPRS complications matrix]]
+  - [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-stakes FPRS complications matrix]]
 
 ---
 

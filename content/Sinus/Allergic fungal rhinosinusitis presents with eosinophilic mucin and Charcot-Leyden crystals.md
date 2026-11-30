@@ -7,6 +7,7 @@ tags:
   - fungal-sinusitis
   - bent-kuhn-criteria
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch4, p.61–62"

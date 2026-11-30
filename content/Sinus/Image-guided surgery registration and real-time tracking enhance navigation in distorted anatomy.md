@@ -6,7 +6,8 @@ tags:
   - igs
   - navigation
   - surgical-safety
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -78,7 +79,7 @@ flowchart TD
 - **Checklist Planning**: [[The CLOSE checklist systematically evaluates critical radiological danger zones|CLOSE Checklist]]
 - **Skull Base Navigation**: [[Transcribriform EEA provides access to olfactory groove meningiomas and esthesioneuroblastomas|Transcribriform EEA]]
 - **Frontal Drill-out**: [[Draf III modified Lothrop unites both frontal sinuses into a common cavity|Draf III Drill-Out]]
-- **High-Stakes Safety**: [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|Sinonasal Complication Matrix]]
+- **High-Stakes Safety**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Sinonasal Complication Matrix]]
 - **Sphenoid Carotid Landmark**: [[Intersphenoid sinus septations frequently insert directly onto the internal carotid canal|Intersphenoid Septum Carotid Insertion]]
 - **Olfactory Fossa Metric**: [[The Keros classification stages olfactory fossa depth and lateral lamella vulnerability|Keros Classification]]
 - **Vascular Crisis Management**: [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|Carotid Artery Hemostasis]]

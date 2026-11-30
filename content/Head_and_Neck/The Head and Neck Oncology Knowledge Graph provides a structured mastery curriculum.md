@@ -10,6 +10,7 @@ tags:
   - microvascular-reconstruction
   - endocrine-surgery
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.200–212"
@@ -40,12 +41,12 @@ flowchart BT
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
 > | :--- | :--- | :--- |
-> | **Atomic Cards (Notes)** | **178** | Granular single-concept clinical and surgical factoids |
-> | **Source Coverage** | **178 / 178 (100%)** | Full attribution to authoritative surgical textbooks |
-> | **Active Recall Questions** | **416 total (2.3/card)** | Integrated retrieval prompts with mechanistic rationales |
+> | **Atomic Cards (Notes)** | **179** | Granular single-concept clinical and surgical factoids |
+> | **Source Coverage** | **179 / 179 (100%)** | Full attribution to authoritative surgical textbooks |
+> | **Active Recall Questions** | **420 total (2.3/card)** | Integrated retrieval prompts with mechanistic rationales |
 > | **Illustrated Cards** | **51 notes (81 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
-> | **Active Wiki-Links** | **1,269 links** | Bidirectional knowledge graph traversal web |
+> | **Active Wiki-Links** | **1,325 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid

@@ -9,6 +9,7 @@ tags:
   - aggressive-variants
   - surgical-pathology
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.241–246"

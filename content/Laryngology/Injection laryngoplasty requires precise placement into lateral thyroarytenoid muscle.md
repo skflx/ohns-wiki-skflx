@@ -8,6 +8,7 @@ tags:
   - thyroarytenoid
   - surgical-technique
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch44, p.785"

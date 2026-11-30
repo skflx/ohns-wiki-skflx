@@ -8,6 +8,7 @@ tags:
   - semicircular-flap
   - cantholysis
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch17, p.401"

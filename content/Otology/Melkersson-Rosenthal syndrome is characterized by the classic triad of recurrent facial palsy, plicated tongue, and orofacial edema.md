@@ -7,6 +7,7 @@ tags:
   - melkersson-rosenthal
   - cheilitis-granulomatosa
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch1, p.66"

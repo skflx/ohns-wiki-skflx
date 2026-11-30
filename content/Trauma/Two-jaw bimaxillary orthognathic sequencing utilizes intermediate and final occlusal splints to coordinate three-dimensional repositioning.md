@@ -8,6 +8,7 @@ tags:
   - intermediate-splint
   - surgical-sequencing
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch7.4, p.341"

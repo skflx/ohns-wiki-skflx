@@ -8,6 +8,7 @@ tags:
   - orbital-decompression
   - surgical-technique
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Ch18, p.149-156"

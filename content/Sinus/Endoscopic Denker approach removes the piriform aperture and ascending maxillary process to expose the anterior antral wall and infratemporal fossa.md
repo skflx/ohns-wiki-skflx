@@ -8,6 +8,7 @@ tags:
   - anterior-maxillotomy
   - infratemporal-fossa
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Ch22, p.1"

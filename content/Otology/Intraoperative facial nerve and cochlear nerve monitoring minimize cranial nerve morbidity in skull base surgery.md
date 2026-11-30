@@ -7,6 +7,7 @@ tags:
   - neuromonitoring
   - cranial-nerve-monitoring
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch15, p.305"

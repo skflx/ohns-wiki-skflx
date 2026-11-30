@@ -7,7 +7,8 @@ tags:
   - residency-mastery
   - map-of-content
   - obsidian-wiki
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 vetted: ""
 status: complete
 aliases:
@@ -42,14 +43,14 @@ flowchart TD
 
 | Subspecialty Domain | Cards | Source Coverage | Active Recall Qs | Illustrated Cards | Active Links | Mastery Scope |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| **Laryngology, Voice & Upper Airway** (`Laryngology/`) | 148 | 148/148 (100%) | 310 (2.1/card) | 19 (23 figs) | 1,433 | Vocal Fold Microanatomy, Phonosurgery, Lasers, Airway Stenosis, Dysphagia |
-| **Rhinology, Sinus & Anterior Skull Base** (`Sinus/`) | 167 | 167/167 (100%) | 368 (2.2/card) | 52 (82 figs) | 1,302 | CLOSE CT Checklist, FESS, Frontal Outflow (Draf I-III), CSF Leaks, EEA Corridors |
-| **Facial Plastic & Reconstructive Surgery** (`FPRS/`) | 142 | 142/142 (100%) | 302 (2.1/card) | 52 (104 figs) | 943 | Angiosomes, Local Flaps, Rhinoplasty, Aging Face, Trauma, Free Tissue |
-| **Head & Neck Surgical Oncology & Reconstruction** (`Head_and_Neck/`) | 178 | 178/178 (100%) | 416 (2.3/card) | 51 (81 figs) | 1,269 | Fascia, Neck Dissection, Oral/Oropharynx, Larynx, Thyroid, Salivary, Free Flap Rescue |
+| **Laryngology, Voice & Upper Airway** (`Laryngology/`) | 147 | 147/147 (100%) | 308 (2.1/card) | 19 (23 figs) | 1,402 | Vocal Fold Microanatomy, Phonosurgery, Lasers, Airway Stenosis, Dysphagia |
+| **Rhinology, Sinus & Anterior Skull Base** (`Sinus/`) | 166 | 166/166 (100%) | 366 (2.2/card) | 52 (82 figs) | 1,283 | CLOSE CT Checklist, FESS, Frontal Outflow (Draf I-III), CSF Leaks, EEA Corridors |
+| **Facial Plastic & Reconstructive Surgery** (`FPRS/`) | 141 | 141/141 (100%) | 300 (2.1/card) | 52 (104 figs) | 929 | Angiosomes, Local Flaps, Rhinoplasty, Aging Face, Trauma, Free Tissue |
+| **Head & Neck Surgical Oncology & Reconstruction** (`Head_and_Neck/`) | 179 | 179/179 (100%) | 420 (2.3/card) | 51 (81 figs) | 1,325 | Fascia, Neck Dissection, Oral/Oropharynx, Larynx, Thyroid, Salivary, Free Flap Rescue |
 | **Otology, Neurotology & Lateral Skull Base** (`Otology/`) | 182 | 182/182 (100%) | 410 (2.3/card) | 36 (55 figs) | 1,282 | Micromechanics, Tympanoplasty, Cholesteatoma, Implants, Vestibular, Skull Base |
 | **Pediatric Otolaryngology & Sleep Surgery** (`Pediatrics/`) | 149 | 149/149 (100%) | 329 (2.2/card) | 40 (59 figs) | 845 | Branchial Embryology, Pediatric OSA, Stridor/LTR, Cleft, Soft Tissue Sleep, HGNS |
 | **Craniomaxillofacial Trauma & Orthognathic** (`Trauma/`) | 39 | 39/39 (100%) | 79 (2.0/card) | 39 (41 figs) | 233 | AO Principles, Mandibular Fractures, Midface Buttresses, Panfacial, Orthognathic |
-| **Total / Vault-Wide** | **1,005** | **1005/1005 (100%)** | **2,214 (2.2/card)** | **289 (445 figs)** | **7,307** | **Complete Residency & Fellowship Mastery Curriculum** |
+| **Total / Vault-Wide** | **1,003** | **1003/1003 (100%)** | **2,212 (2.2/card)** | **289 (445 figs)** | **7,299** | **Complete Residency & Fellowship Mastery Curriculum** |
 
 ---
 
@@ -600,7 +601,7 @@ ACUTE INVASIVE FUNGAL RHINOSINUSITIS
 - **Angioinvasive Emergency Protocol**: [[Acute invasive fungal rhinosinusitis requires emergent surgical debridement and systemic amphotericin B|AIFRS Emergency Resection, Supplies & Biopsy Template]]
 - **Non-Invasive Allergic Differential**: [[Allergic fungal rhinosinusitis presents with eosinophilic mucin and Charcot-Leyden crystals|Allergic Fungal Rhinosinusitis]]
 - **Sinonasal Mycetoma**: [[Chronic non-invasive fungal ball presents with dense maxillary mycetoma without tissue invasion|Sinonasal Fungal Ball]]
-- **High-Stakes Sinonasal Crisis**: [[High-stakes sinonasal complications require proactive landmarking and emergency rescue protocols|High-Stakes Complication Matrix]]
+- **High-Stakes Sinonasal Crisis**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Complication Matrix]]
 
 FRONTAL BONE FRACTURES
 - **Anterior & Posterior Table Decision Tree**: [[Displaced posterior table frontal sinus fractures and nasofrontal outflow injury require obliteration or cranialization|Frontal Sinus Fractures, Supplies & Decision Tree]]

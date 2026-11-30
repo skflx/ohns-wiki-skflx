@@ -8,6 +8,7 @@ tags:
   - stamm-technique
   - stentless-repair
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, Ch5, pp. 33-38"

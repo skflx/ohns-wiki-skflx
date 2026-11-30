@@ -8,6 +8,7 @@ tags:
   - cartilage-grafts
   - external-valve
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch18, pp. 431-436, 442-455, 461-464"

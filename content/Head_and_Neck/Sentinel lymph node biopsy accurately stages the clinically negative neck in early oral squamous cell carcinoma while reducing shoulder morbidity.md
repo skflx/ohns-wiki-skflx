@@ -8,6 +8,7 @@ tags:
   - sentinel-lymph-node
   - neck-dissection
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol S, p.73-76"

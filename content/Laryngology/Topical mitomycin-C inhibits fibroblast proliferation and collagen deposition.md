@@ -8,6 +8,7 @@ tags:
   - antifibrotic
   - airway-stenosis
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"

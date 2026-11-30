@@ -8,6 +8,7 @@ tags:
   - ectropion-prevention
   - lower-eyelid
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch20, pp. 538-540, 544-546, 557-559"

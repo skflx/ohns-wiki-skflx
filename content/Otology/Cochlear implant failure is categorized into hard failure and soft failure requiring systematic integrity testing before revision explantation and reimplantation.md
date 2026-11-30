@@ -8,6 +8,7 @@ tags:
   - revision-surgery
   - complications
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "EncycloOto, Vol C, p.119-124"

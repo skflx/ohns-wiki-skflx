@@ -9,6 +9,7 @@ tags:
   - bilateral-vocal-paralysis
   - co2-laser
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "CummingsPed, Pediatric Airway & Stridor Evaluation"

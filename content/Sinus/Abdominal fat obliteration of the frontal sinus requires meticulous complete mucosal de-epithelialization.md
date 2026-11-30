@@ -7,6 +7,7 @@ tags:
   - fat-obliteration
   - surgical-technique
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "AtlasESS19, Frontal Sinus Surgery & Ostial Clearance"

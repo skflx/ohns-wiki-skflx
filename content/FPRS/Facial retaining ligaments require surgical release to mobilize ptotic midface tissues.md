@@ -7,6 +7,7 @@ tags:
   - retaining-ligaments
   - deep-plane-facelift
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"

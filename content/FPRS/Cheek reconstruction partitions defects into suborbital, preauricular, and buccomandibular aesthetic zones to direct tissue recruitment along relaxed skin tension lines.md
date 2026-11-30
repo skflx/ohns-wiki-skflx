@@ -8,6 +8,7 @@ tags:
   - local-flaps
   - skin-biomechanics
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Ch20, pp. 530-544, 550-558"

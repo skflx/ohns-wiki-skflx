@@ -8,6 +8,7 @@ tags:
   - facial-nerve
   - sensorineural-hearing-loss
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "AOCMF2012, Ch4.2, p.261"

@@ -7,6 +7,7 @@ tags:
   - callus-formation
   - relative-stability
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch1.3, p.32"

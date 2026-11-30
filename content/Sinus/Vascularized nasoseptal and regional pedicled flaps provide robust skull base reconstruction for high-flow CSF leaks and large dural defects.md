@@ -8,6 +8,7 @@ tags:
   - pedicled-flaps
   - vascularized-reconstruction
 last_revised: 2026-11-03
+modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, Ch31, pp. 285-300"

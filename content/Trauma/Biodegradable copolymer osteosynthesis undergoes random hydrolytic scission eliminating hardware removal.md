@@ -7,6 +7,7 @@ tags:
   - resorbable-plates
   - polymers
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "AOCMF2012, Ch1.4, p.45"

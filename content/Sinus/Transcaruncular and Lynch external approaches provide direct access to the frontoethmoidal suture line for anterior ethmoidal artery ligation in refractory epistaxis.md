@@ -8,6 +8,7 @@ tags:
   - transcaruncular-approach
   - frontoethmoidal-suture
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Ch4, pp. 30-32"

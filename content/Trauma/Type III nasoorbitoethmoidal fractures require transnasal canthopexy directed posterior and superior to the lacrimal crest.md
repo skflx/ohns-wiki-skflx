@@ -7,6 +7,7 @@ tags:
   - canthopexy
   - medial-canthal-tendon
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "AOCMF2012, Ch3.5, p.235"

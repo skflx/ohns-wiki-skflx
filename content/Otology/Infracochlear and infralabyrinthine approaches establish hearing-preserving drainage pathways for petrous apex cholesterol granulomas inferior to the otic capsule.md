@@ -8,6 +8,7 @@ tags:
   - cholesterol-granuloma
   - surgical-approach
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol P, p.98-107"

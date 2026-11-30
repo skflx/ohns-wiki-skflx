@@ -7,6 +7,7 @@ tags:
   - smas
   - rhytidectomy
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Cheek"

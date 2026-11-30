@@ -8,6 +8,7 @@ tags:
   - oral-surgery
   - surgical-pathology
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.221, 224"

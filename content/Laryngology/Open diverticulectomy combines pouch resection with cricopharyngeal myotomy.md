@@ -8,7 +8,8 @@ tags:
   - open-diverticulectomy
   - cp-myotomy
   - diverticulopexy
-last_revised: 2026-11-09
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.173"
@@ -79,4 +80,4 @@ flowchart TD
 - **Esophageal Manometry**: [[High-resolution manometry classifies achalasia and esophageal motility disorders by the Chicago criteria|High-Resolution Manometry]]
 - **Aspiration Staging**: [[The Rosenbek Scale standardizes the depth of airway penetration and aspiration|Rosenbek Penetration Scale]]
 - **PE Segment Tone**: [[Pharyngoesophageal segment hypertonicity causes TEP failure treated with Botox or myotomy|PE Segment Myotomy]]
-- **Emergency Airway Complications**: [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|Laryngeal Complication Protocols]]
+- **Emergency Airway Complications**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Laryngeal Complication Protocols]]

@@ -7,6 +7,7 @@ tags:
   - endoscopic-repair
   - transnasal
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "AtlasESS19, part1_nasal_surgery"

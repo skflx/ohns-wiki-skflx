@@ -7,6 +7,7 @@ tags:
   - geniculate-ganglion
   - gspn
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch21, p.387"

@@ -8,6 +8,7 @@ tags:
   - ptosis
   - periorbital-surgery
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol B, p.113"

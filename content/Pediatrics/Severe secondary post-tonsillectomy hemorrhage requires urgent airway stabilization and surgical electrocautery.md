@@ -7,6 +7,7 @@ tags:
   - tonsil-bleed-management
   - crisis-algorithm
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Post-Tonsillectomy Hemorrhage"

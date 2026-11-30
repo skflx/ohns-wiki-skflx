@@ -7,6 +7,7 @@ tags:
   - sphenopalatine-artery
   - surgical-technique
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, part1_nasal_surgery"

@@ -9,7 +9,8 @@ tags:
   - master-index
   - source-document
   - self-assessment
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "KJLee"
@@ -31,12 +32,12 @@ Welcome to the **Comprehensive Laryngology Residency Mastery Knowledge Graph**. 
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
 > | :--- | :--- | :--- |
-> | **Atomic Cards (Notes)** | **148** | Granular single-concept clinical and surgical factoids |
-> | **Source Coverage** | **148 / 148 (100%)** | Full attribution to authoritative surgical textbooks |
-> | **Active Recall Questions** | **310 total (2.1/card)** | Integrated retrieval prompts with mechanistic rationales |
+> | **Atomic Cards (Notes)** | **147** | Granular single-concept clinical and surgical factoids |
+> | **Source Coverage** | **147 / 147 (100%)** | Full attribution to authoritative surgical textbooks |
+> | **Active Recall Questions** | **308 total (2.1/card)** | Integrated retrieval prompts with mechanistic rationales |
 > | **Illustrated Cards** | **19 notes (23 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
-> | **Active Wiki-Links** | **1,433 links** | Bidirectional knowledge graph traversal web |
+> | **Active Wiki-Links** | **1,402 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ```mermaid
@@ -239,7 +240,7 @@ In unilateral vocal fold paralysis (UVFP), management choice depends on the reve
 > 1. **Why is an isolated Type I thyroplasty insufficient to resolve severe aspiration in high vagal injuries?**  
 >    - *Answer / Clinical Rationale*: High vagal paralysis denervates the LCA, TA, IA, and CT muscles, causing loss of vocal fold bulk, vertical level mismatch, and a wide posterior cartilaginous gap. A Type I medialization thyroplasty primarily addresses the anterior 2/3 (membranous vocal fold) but fails to rotate the cartilaginous posterior vocal process or correct vertical level discrepancy without an arytenoid adduction.  
 > 2. **What anatomical hazard must be avoided when dissecting the muscular process during an arytenoid adduction?**  
->    - *Answer / Clinical Rationale*: The pyriform sinus hypopharyngeal mucosa lies immediately posterior and lateral to the muscular process. Breaching this mucosal plane converts a clean neck space into a contaminated field communicating with pharyngeal secretions, dramatically elevating the risk of neck abscess, fistula, and implant extrusion (see [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|High-Stakes Complication Matrix]]).
+>    - *Answer / Clinical Rationale*: The pyriform sinus hypopharyngeal mucosa lies immediately posterior and lateral to the muscular process. Breaching this mucosal plane converts a clean neck space into a contaminated field communicating with pharyngeal secretions, dramatically elevating the risk of neck abscess, fistula, and implant extrusion (see [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Complication Matrix]]).
 
 ---
 
@@ -613,7 +614,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Periprosthetic TEP leaks occur around the shaft due to tissue atrophy or dilation|Periprosthetic TEP leaks]]
   - [[Pharyngoesophageal segment hypertonicity causes TEP failure treated with Botox or myotomy|PE segment hypertonicity & Botox]]
   - [[Hands-free stomaplasty stabilizes the peristomal contour using fascia lata slings|Hands-free stomaplasty]]
-  - [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|High-Stakes Complication Matrix]]
+  - [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Complication Matrix]]
 
 ---
 

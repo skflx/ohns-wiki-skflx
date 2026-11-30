@@ -6,7 +6,8 @@ tags:
   - free-flaps
   - microvascular-salvage
   - thrombosis-protocol
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
@@ -63,6 +64,6 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **🔗 Donor Flaps (Head and Neck)**: [[The radial forearm free flap provides thin, pliable fasciocutaneous tissue for oral and pharyngeal defects|Radial Forearm]]
 - **Anatomical Foundation**: [[The fibula free flap provides vascularized cortical bone for composite mandibular reconstruction|Fibula Flap]]
-- **Complication Matrix**: [[High-stakes FPRS complications require proactive landmarking and emergency rescue protocols|High-Stakes FPRS Complications]]
+- **Complication Matrix**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes FPRS Complications]]
 - **Surgical Craft**: [[Preserving the distal five centimeters of the fibula prevents ankle instability and talar tilt|Distal Fibular Preservation Rule]]
 - **Soft Tissue Flap Donor**: [[The anterolateral thigh free flap provides versatile soft tissue volume based on the LCFA|Anterolateral Thigh (ALT) Flap]]

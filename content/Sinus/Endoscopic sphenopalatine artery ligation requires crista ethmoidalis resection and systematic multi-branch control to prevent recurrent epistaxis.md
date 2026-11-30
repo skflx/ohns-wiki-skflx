@@ -8,6 +8,7 @@ tags:
   - crista-ethmoidalis
   - surgical-technique
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Ch3, pp. 19-24"

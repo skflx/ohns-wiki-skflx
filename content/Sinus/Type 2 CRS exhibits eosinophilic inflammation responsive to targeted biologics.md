@@ -7,6 +7,7 @@ tags:
   - type-2-inflammation
   - biologics
 last_revised: 2026-11-09
+modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.177, 179–183"

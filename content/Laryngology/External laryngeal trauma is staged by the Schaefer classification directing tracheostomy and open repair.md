@@ -7,7 +7,8 @@ tags:
   - airway
   - emergency
   - schaefer
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.166–167"
@@ -65,4 +66,4 @@ flowchart TD
 - **Open Tracheostomy Rescue**: [[Standard open tracheotomy utilizes horizontal intersinusoidal or Bjork flap entry|Open Tracheostomy]]
 - **Cricoarytenoid Dislocation**: [[The cricoarytenoid joint moves via coupled rocking and sliding|Cricoarytenoid Joint]]
 - **Broyles Ligament Avulsion**: [[Broyles' ligament anchors the vocal ligament to thyroid cartilage|Broyles' Ligament]]
-- **High-Stakes Rescue**: [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|Laryngeal Rescue Protocols]]
+- **High-Stakes Rescue**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Laryngeal Rescue Protocols]]

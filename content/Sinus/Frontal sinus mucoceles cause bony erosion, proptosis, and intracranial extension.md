@@ -7,6 +7,7 @@ tags:
   - mucocele
   - bony-erosion
 last_revised: 2026-11-20
+modified: 2026-11-20
 status: complete
 sources:
   - "AtlasESS19, Ch10, p.1"

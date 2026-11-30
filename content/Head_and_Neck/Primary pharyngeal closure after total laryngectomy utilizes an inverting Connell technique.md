@@ -11,7 +11,8 @@ tags:
   - pharyngocutaneous-fistula
   - connell-suture
   - surgical-craft
-last_revised: 2026-11-20
+last_revised: 2026-11-29
+modified: 2026-11-29
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.89"
@@ -83,4 +84,4 @@ flowchart TD
 - **Circumferential Resection**: [[Circumferential laryngopharyngectomy requires tubed microvascular or visceral flap reconstruction|Circumferential Pharyngeal Reconstruction]]
 - **Postcricoid Infiltration**: [[Postcricoid hypopharyngeal carcinoma frequently invades the cervical esophagus and bilateral RLNs|Postcricoid Carcinoma Resection]]
 - **🔗 Alaryngeal Voice Restoration (Laryngology)**: [[Tracheoesophageal puncture diverts pulmonary air through a one-way valve into the neopharynx|TEP Voice Prosthesis Craft]]
-- **🔗 High-Stakes Complication Matrix (Laryngology)**: [[High-stakes laryngeal complications require proactive landmarking and rescue protocols|Laryngeal Complication Matrix]]
+- **🔗 High-Stakes Complication Matrix (Laryngology)**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Laryngeal Complication Matrix]]
