@@ -591,3 +591,9 @@ a:hover {
 .popover {
   z-index: 1050;
 }
+
+// The TOC leads the right rail: it keeps its height and scrolls itself; backlinks give way instead
+.sidebar.right > .toc {
+  flex-shrink: 0;
+  max-height: 45vh;
+}
