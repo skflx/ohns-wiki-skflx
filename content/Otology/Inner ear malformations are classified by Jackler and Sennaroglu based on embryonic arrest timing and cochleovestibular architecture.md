@@ -7,8 +7,8 @@ tags:
   - congenital-hearing-loss
   - inner-ear-malformations
   - temporal-bone-ct
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee"
@@ -38,24 +38,39 @@ aliases:
 Inner ear organogenesis progresses from the **otic placode** (3rd gestational week) through otocyst invagination, differential outpocketing, and full $2.5-2.75$ cochlear turn coiled maturation (8th to 10th week):
 
 ```mermaid
-%% Sennaroglu Inner Ear Malformation Embryological Spectrum
-flowchart TD
-  N1(["Congenital Sensorineural Hearing Loss: High-Resolution Temporal Bone CT/MRI Classification"]) --> N2{"Sennaroglu Embryological Arrest Classification"}
-  N2 -->|"Complete Labyrinthine Aplasia (Michel Aplasia: Gestational Week 3 Arrest)"| N3["Complete Absence of Cochlea, Vestibule & Semicircular Canals (ABI Only)"]
-  N2 -->|"Rudimentary Otocyst (Week 4 Arrest)"| N4["Small Primitive Otic Capsule Cavity without Internal Differentiation"]
-  N2 -->|"Cochlear Aplasia (Week 5 Arrest)"| N5["Complete Absence of Cochlea with Normal / Dilated Vestibule"]
-  N2 -->|"Common Cavity (Week 4-5 Arrest)"| N6["Single Undifferentiated Confluent Cystic Chamber for Cochlea and Vestibule"]
-  N2 -->|"Incomplete Partition Type I (IP-I: Week 5 Arrest - 'Cystic Cochleovestibular Defect')"| N7["Cochlea Lacks Modiolus & Interscalar Septa (Empty Shell) + Enlarged Vestibule"]
-  N2 -->|"Incomplete Partition Type II (IP-II / Classic Mondini: Week 7 Arrest)"| N8["Normal Basal Turn + Confluent Cystic Middle & Apical Turns + Enlarged Vestibular Aqueduct (EVA)"]
-  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
-  class N5,N6,N7 cyan
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N8 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N3 red
+%% Inner Ear Malformation Classification Map | mode: mindmap | why: a classification is a set of siblings, not a sequence, so a map shows it whole without false arrows
+mindmap
+  root(("Congenital SNHL, inner ear malformations on CT and MRI"))
+    Bony labyrinth, Jackler and Sennaroglu by week of arrest
+      Michel aplasia, week 3
+        No cochlea, vestibule or canals
+        ABI only, no cochlear implant
+      Rudimentary otocyst, week 4
+        Small otic capsule cavity, no internal differentiation
+      Common cavity, week 4
+        One cystic chamber for cochlea and vestibule
+        CI electrode sits along the outer wall
+      Cochlear aplasia, week 5
+        No cochlea, normal or dilated vestibule
+      Cochlear hypoplasia
+      Incomplete partition
+        IP-I, week 5, cystic cochleovestibular defect
+          Empty cochlea, no modiolus or interscalar septa
+          Enlarged vestibule
+          High gusher risk
+        IP-II, classic Mondini, week 7
+          Normal basal turn, confluent cystic middle and apical turns
+          EVA over 1.5 mm, SLC26A4 and Pendred
+          Low gusher risk
+        IP-III, X-linked POU3F4
+          No modiolus, septa present, wide IAC fundus
+          Highest gusher risk
+    Membranous only, normal CT
+      Scheibe, cochlea and saccule
+      Alexander, basal turn
+      Bing-Siebenmann, complete
 ```
+*Figure: The earlier the arrest, the less inner ear forms, from Michel aplasia at week 3 (ABI only) to Mondini IP-II at week 7; IP-I and IP-III carry the gusher risk, and membranous dysplasias hide behind a normal CT. Source: this note*
 
 ### Classification of Pure Membranous Dysplasias (Normal Bony Labyrinth on CT)
 While the Jackler and Sennaroglu schemas classify radiographically visible **osseous labyrinth malformations**, pure membranous malformations display a completely normal bony otic capsule on high-resolution temporal bone CT:

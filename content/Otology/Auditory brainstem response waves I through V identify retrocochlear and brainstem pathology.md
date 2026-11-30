@@ -11,6 +11,9 @@ modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch15, p.305"
+  - "KJLee, Ch54, p.1067"
+  - "ENTSecrets"
+  - "EncycloOto, Vol H, p.95"
 aliases:
   - "Auditory Brainstem Response"
   - "ABR"
@@ -32,10 +35,11 @@ aliases:
 The **Auditory Brainstem Response (ABR)** records far-field surface electrical potentials generated within the first **$10\text{ milliseconds}$** following [[Acoustic reflex thresholds and reflex decay testing identify retrocochlear lesions and facial nerve pathology|acoustic]] click stimulation:
 - **Anatomical Wave Generators (E-COLI Mnemonic)**:
   - **Wave I**: Distal (cochlear) segment of the **Auditory Nerve (CN VIII)**.
-  - **Wave II**: Proximal (brainstem) segment of the **Auditory Nerve** / **Cochlear Nucleus**.
+  - **Wave II**: **Cochlear Nucleus** (proximal CN VIII entering the brainstem).
   - **Wave III**: **Superior Olivary Complex (SOC)** in lower pons.
   - **Wave IV**: **Lateral Lemniscus** in mid-pons.
   - **Wave V**: **Inferior Colliculus** in midbrain / Lateral lemniscus termination.
+- **Pearl: sources diverge on waves II–IV.** E-COLI (ENT Secrets) is the tested mapping. Lee's ordinal list shifts the brainstem waves one step: I distal CN VIII, II proximal CN VIII, III cochlear nucleus, IV olivary complex, V lateral lemniscus (KJLee Ch54). The Encyclopedia calls E-COLI "an inaccurate mnemonic": wave III arises from the caudal auditory pons, and each wave has multiple generators (EncycloOto Vol H, p.95). Waves I and V agree across all sources.
 - **Diagnostic Interpeak Latency Norms (Click at 70–80 dB nHL)**:
   - **I–III Interpeak Latency**: Normal $\approx 2.0\text{ ms}$.
   - **III–V Interpeak Latency**: Normal $\approx 1.8\text{ ms}$.

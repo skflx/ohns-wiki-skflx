@@ -8,8 +8,8 @@ tags:
   - embryology
   - anatomy
   - craniosynostosis
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch6, p.141"
@@ -45,29 +45,19 @@ aliases:
 The cranial base develops through endochondral ossification within the embryonic cartilaginous chondrocranium. Unlike the calvarial vault (which expands via intramembranous ossification under brain pressure), the skull base is governed by intrinsic cartilaginous growth plates called **synchondroses**, which feature bipolar growth zones that expand bidirectionally.
 
 ```mermaid
-%% Pediatric Skull Base Synchondrosis Maturation
-flowchart TD
-  N1(["Embryonic Chondrocranium: Cartilaginous Midline Growth Centers"]) --> N2["Between Presphenoid & Basisphenoid"]
-  N2 -->|"Earliest Fusing Synchondrosis"| N3["Intersphenoid Synchondrosis: Fuses at Birth"]
-  N3 --> N4["Between Mesethmoid & Presphenoid"]
-  N4 -->|"Second Synchondrosis to Fuse"| N5["Sphenoethmoidal Synchondrosis: Fuses at 6-7 Years"]
-  N5 --> N6["Establishes Anterior Cranial Fossa Length & Nasoethmoidal Depth"]
-  N6 --> N7["Between Basisphenoid & Basiocciput (Clivus)"]
-  N7 -->|"Last Synchondrosis to Fuse"| N8["Spheno-Occipital Synchondrosis: Fuses at 12-18 Years"]
-  N8 --> N9["Primary Driver of Postnatal Cranial Base & Midfacial Projection"]
-  N9 --> N10{"Pathologic Aberrations & Clinical Manifestations"}
-  N10 -->|"Gain of Function FGFR2/FGFR1 Mutations (Apert, Crouzon, Pfeiffer)"| N11["Premature Synostosis: Severe Midface Hypoplasia & Pediatric OSA"]
-  N10 -->|"Pediatric Trauma CT Evaluation (<12 Years)"| N12["Normal Open Lucency: Do NOT Mistake for Clival Fracture"]
-  N10 -->|"Embryonic Notochord / Cartilaginous Rests"| N13["Spheno-Occipital: Chordoma; Petroclival: Chondrosarcoma"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N5,N6 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N8,N9 orange
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N11,N12,N13 red
+%% Skull Base Synchondrosis Fusion Timeline | mode: timeline | why: the fusion ages are the fact to learn, so they belong on a time axis
+timeline
+  title Skull base synchondroses of the embryonic chondrocranium fuse front to back
+  section Midline growth plates
+    Birth : Intersphenoid, between presphenoid and basisphenoid : Earliest to fuse
+    6-7 years : Sphenoethmoidal, between mesethmoid and presphenoid : Second to fuse, sets anterior cranial fossa length and nasoethmoidal depth
+    12-18 years : Spheno-occipital, between basisphenoid and basiocciput (clivus) : Last to fuse, main driver of postnatal cranial base and midfacial projection : Open lucency on trauma CT under 12 years is normal, do not call it a clival fracture : Notochord rests here give clival chordoma
+  section Lateral plate
+    Over 16 years : Petroclival, between petrous apex and basiocciput : Cartilage rests here give chondrosarcoma
+  section Premature fusion
+    FGFR2 or FGFR1 gain of function : Apert, Crouzon, Pfeiffer : Early synostosis causes severe midface hypoplasia and pediatric OSA
 ```
+*Figure: The midline synchondroses fuse front to back (intersphenoid at birth, sphenoethmoidal at 6–7 years, spheno-occipital last at 12–18 years), so the clival plate is the one still open in children: it drives midface growth, mimics a fracture on CT, and seeds chordoma. Source: this note*
 
 ### Anatomical & Chronological Ledger: Skull Base Synchondroses
 

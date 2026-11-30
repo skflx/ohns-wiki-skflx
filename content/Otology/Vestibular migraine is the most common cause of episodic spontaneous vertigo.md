@@ -6,8 +6,8 @@ tags:
   - vestibular
   - migraine
   - neuro-otology
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch16, p.309"
@@ -37,7 +37,7 @@ aliases:
 flowchart TD
   N1(["Recurrent Episodic Vertigo Attacks: Most Common Cause of Episodic Spontaneous Vertigo"]) --> N2{"Barany Society / IHS International Diagnostic Criteria for Vestibular Migraine"}
   N2 --> N3["At least 5 Episodes of Moderate-to-Severe Vestibular Symptoms Lasting 5 Min to 72 Hours"]
-  N2 --> N4["History of Migraine (with/without Aura) + >=50% of Vertigo Episodes Feature >=1 Migraine Symptom: Throbbing Headache, Photophobia, Phonophobia, Visual Aura"]
+  N2 --> N4["Migraine History (with/without Aura) + Migraine Features in >=50% of Vertigo Episodes"]
   N2 --> N5["Rule Out Meniere Disease (Normal Pure Tone Audiogram / Zero Progressive Low-Frequency SNHL)"]
   N5 --> N6{"Two-Tier Pharmacological Treatment Protocol"}
   N6 -->|"Acute Abortive Therapy (During Attack)"| N7["Triptans (Sumatriptan / Rizatriptan) + Vestibular Suppressants (Meclizine / Ondansetron)"]

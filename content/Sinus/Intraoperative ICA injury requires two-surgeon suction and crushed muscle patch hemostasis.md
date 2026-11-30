@@ -11,6 +11,8 @@ modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
+  - "KJLee, Ch29"
+  - "AtlasESS19, Ch30"
 aliases:
   - "Internal Carotid Artery Crisis Protocol"
   - "Crushed Muscle Patch Technique"
@@ -33,30 +35,43 @@ Intraoperative laceration of the **Internal Carotid Artery (ICA)** during [[Diag
 Immediate survival and cerebral perfusion depend on a rehearsed, step-by-step **two-surgeon crisis protocol**.
 
 ```mermaid
-%% Endoscopic Skull Base ICA Hemostasis Protocol
-flowchart TD
-  N1(["Endoscopic Skull Base High-Pressure ICA Laceration (100-300 mL/min)"]) --> N2{"Immediate Two-Surgeon Four-Hands Mobilization"}
-  N2 --> N3["Primary Surgeon: 2 Large-Bore Suction Catheters (Fr 10-12) Over Tear"]
-  N2 --> N4["Secondary Surgeon: Continuous Warm Irrigation to Clear Lens & Hold Scope"]
-  N2 --> N5{"Direct Hemostatic Control & Resuscitation"}
-  N5 --> N6["Place Firm Cottonoid Patty (NO BLIND CAUTERY / NO RIGID PACKING)"]
-  N5 --> N7["Activate MTP & Maintain MAP >= 70-80 mmHg for Circle of Willis Perfusion"]
-  N5 --> N8{"CRUSHED MUSCLE PATCH DEFINITIVE HEMOSTASIS"}
-  N8 --> N9["Harvest Autologous Skeletal Muscle from Vastus Lateralis / Temporalis"]
-  N8 --> N10["Crush in Cottle Clamp: Lyses Myocytes & Releases Concentrated Tissue Factor (III)"]
-  N8 --> N11["Inset Muscle Patch Directly onto Arterial Defect Under Suction Control"]
-  N8 --> N12["Maintain Continuous Steady Pressure Over Muscle Patch for 10 to 15 Minutes"]
-  N8 --> N13["Endovascular Neuroradiology Escalation"]
-  N13 --> N14["Immediate Transfer to Interventional Suite for Angiography & Covered Stenting"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3,N4 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N9,N10,N11,N12 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N6,N7 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N14 purple
+%% ICA Injury Two-Surgeon Crisis Drill | mode: sequenceDiagram | why: the drill is about who does what at the same moment, which par and alt show directly
+%% VERIFY: 10-12 Fr suction size (checked: KJLee Ch29, AtlasESS19 Ch30; neither states it)
+%% VERIFY: MAP >= 70-80 mmHg target (checked: KJLee Ch29 says lower the blood pressure, AtlasESS19 Ch30 says controlled hypotension; sources conflict)
+%% VERIFY: temporalis as muscle donor (checked: KJLee Ch29 names neck or thigh muscle only)
+%% VERIFY: Cottle clamp as the crushing tool (checked: KJLee Ch29 meshed muscle, AtlasESS19 Ch30 crushed muscle plug; tool not named)
+%% VERIFY: 10-15 minutes of pressure (checked: KJLee Ch29, AtlasESS19 Ch30; neither states it)
+%% VERIFY: criterion for stent versus occlusion (checked: KJLee Ch29 stenting or embolization, AtlasESS19 Ch30 occlusion or stenting; no criterion given)
+sequenceDiagram
+  participant S1 as Primary surgeon
+  participant S2 as Second surgeon
+  participant An as Anaesthesia
+  participant IR as Neurointerventional radiology
+  Note over S1,IR: ICA tear in endoscopic skull base surgery bleeds 100-300 mL/min and blinds the scope in seconds
+  S1->>An: ICA injury, call for help
+  par Four hands
+    S1->>S1: Two large-bore suctions (10-12 Fr ⚠︎) over the tear
+  and
+    S2->>S2: Hold the scope, warm irrigation clears the lens
+  and
+    An->>An: Activate massive transfusion protocol
+  end
+  S1->>S1: Firm cottonoid patty on the tear, no blind cautery, no rigid packing
+  par Patch and perfusion
+    Note over S1,S2: Harvest vastus lateralis or temporalis ⚠︎ muscle, crush it in a Cottle clamp ⚠︎ to lyse myocytes and release tissue factor (III)
+  and
+    An->>An: Hold MAP ≥ 70-80 mmHg for Circle of Willis perfusion ⚠︎
+  end
+  S1->>S1: Inset the crushed muscle patch on the arterial defect under suction control
+  S1->>S1: Steady pressure on the patch for 10-15 minutes ⚠︎
+  S1->>IR: Immediate transfer for angiography
+  alt Vessel can be preserved ⚠︎
+    IR->>IR: Covered stent
+  else Vessel cannot be preserved ⚠︎
+    IR->>IR: Endovascular occlusion or embolization
+  end
 ```
+*Figure: One surgeon holds suction on the tear while the other keeps the scope clear and anaesthesia resuscitates, all at once; a crushed muscle patch holds the bleed until angiography chooses stent or occlusion. Source: this note; KJLee, Ch29; AtlasESS19, Ch30*
 
 ### Why Crushed Muscle Outperforms Synthetic Hemostatics
 - **Tissue Factor (Factor III) Release**: Crushing skeletal muscle mechanically lyses myocytes, releasing massive concentrations of **Tissue Factor** directly onto the high-velocity arterial tear, rapidly initiating the extrinsic clotting cascade.

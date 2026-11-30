@@ -9,11 +9,13 @@ tags:
   - photoangiolysis
   - cidofovir
   - bevacizumab
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.158–159"
+  - "CummingsPed, Ch29, p.3"
+  - "CummingsPed, Ch29, p.5"
 aliases:
   - "Recurrent Respiratory Papillomatosis (RRP)"
   - "Laryngeal Papillomatosis"
@@ -41,32 +43,41 @@ aliases:
 - **Derkay Staging Score**: Standardized scoring system quantifying anatomical disease severity and progression across aerodigestive subsites.
 
 ```mermaid
-%% RRP Pathophysiology and Therapeutic Decision Matrix
-flowchart TD
-  N1(["HPV-6 / HPV-11 Infection of Basal Keratinocytes at Junctional Mucosa"]) --> N2{"Viral Oncoprotein Proliferation"}
-  N2 --> N3["E6 (p53 Degradation) & E7 (Rb Inactivation) -> Exophytic Papillomas with Fibrovascular Cores"]
-  N3 --> N4["Derkay Clinical Staging (Subsite Severity & Progression Score)"]
-  N2 --> N5{"Phonomicrosurgical Clearance Principles"}
-  N5 --> N6["532 nm KTP Laser Photoangiolysis: Selectively Thromboses Central Vessels Sparing SLP"]
-  N5 --> N7["Microdebrider Skimmer Blade: Rapid Non-Thermal Mechanical Debulking"]
-  N2 --> N8{"Adjuvant Systemic / Intralesional Therapy (>4 Surgeries/Year)"}
-  N8 --> N9["Intralesional Bevacizumab (Avastin: Anti-VEGF Monoclonal Antibody)"]
-  N8 --> N10["Intralesional Cidofovir (Viral DNA Polymerase Inhibitor)"]
-  N8 --> N11["Therapeutic 9-Valent HPV Vaccination (Immune System Booster)"]
-  N5 --> N12{"Critical Oncologic Proscriptions"}
-  N12 --> N13["Radiation Therapy Strictly Contraindicated: Triggers Fatal Malignant SCC Transformation"]
-  N12 --> N14["Avoid Aggressive Simultaneous Bilateral Anterior Stripping: Prevents Webbing"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N6,N7 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N9,N10,N11 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N13,N14 red
+%% RRP Debulk and Regrowth Cycle | mode: stateDiagram-v2 | why: RRP returns after every clearance, so a loop with exits shows the course better than a one-way flowchart
+stateDiagram-v2
+  direction TB
+  state "Active papillomas" as Active
+  state "Debulking surgery" as Surgery {
+    state "KTP 532 nm photoangiolysis thromboses core vessels and spares SLP" as KTP
+    state "Microdebrider skimmer blade gives rapid non-thermal debulking" as MD
+  }
+  state "Cleared, latent HPV DNA persists in normal-looking mucosa" as Latent
+  state "Adjuvant therapy" as Adjuvant {
+    state "Intralesional bevacizumab, anti-VEGF antibody" as Bev
+    state "Intralesional cidofovir, viral DNA polymerase inhibitor" as Cido
+    state "9-valent HPV vaccine boosts host immunity" as Vax
+  }
+  state "Spontaneous remission" as Remission
+  state "Anterior glottic web" as Web
+  state "Malignant SCC transformation" as SCC
+  note right of Active
+    HPV-6 or HPV-11 in basal keratinocytes at junctional mucosa
+    E6 degrades p53, E7 inactivates Rb
+    Exophytic papillomas with fibrovascular cores
+    Derkay score tracks subsite severity and progression
+  end note
+  [*] --> Active : HPV-6 or HPV-11 infects junctional mucosa
+  Active --> Surgery : debulk for airway and voice
+  Surgery --> Latent : visible disease cleared
+  Latent --> Active : regrowth
+  Active --> Adjuvant : over 4 surgeries a year, rapid obstruction or distal tracheal spread
+  Adjuvant --> Surgery : added to debulking, lengthens intersurgical intervals
+  Latent --> Remission : spontaneous remission
+  Remission --> Active : reactivation, even after years
+  Surgery --> Web : simultaneous bilateral anterior stripping
+  Active --> SCC : radiation therapy (contraindicated), higher risk with HPV-11
 ```
+*Figure: Debulking clears visible papillomas but latent HPV stays in normal mucosa, so the disease loops back until it remits or adjuvants stretch the intervals; radiation and bilateral anterior stripping are the exits to avoid. Source: this note; CummingsPed, Ch29, p.3, p.5*
 
 ## Surgical Principles & Laser Photoangiolysis
 - **Preservation of Native Laryngeal Architecture**: The goal of surgery is **safe debulking and airway clearance while preventing iatrogenic scarring**. Aggressive mucosal stripping or deep laser vaporizations are contraindicated.

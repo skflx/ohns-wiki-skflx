@@ -6,8 +6,8 @@ tags:
   - trauma
   - condyle-fractures
   - open-vs-closed-reduction
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Surgical Danger Zones & Orbital Procedures"
@@ -37,7 +37,7 @@ aliases:
 %% Mandibular Condyle ORIF vs Closed Reduction Algorithm
 flowchart TD
   N1(["Mandibular Condylar Process / Neck / Head Fracture on Maxillofacial CT"]) --> N2{"Zide & Kent Absolute vs Relative Surgical Indications"}
-  N2 -->|"Absolute Indications for ORIF (Displacement into Middle Cranial Fossa, Foreign Body, Loss of Vertical Ramus Height >4 mm, Inability to Restore Occlusion)"| N3["Open Reduction and Internal Fixation (ORIF)"]
+  N2 -->|"Absolute: Middle Cranial Fossa Displacement, Foreign Body, Ramus Height Loss >4 mm, Occlusion Unrestorable"| N3["Open Reduction and Internal Fixation (ORIF)"]
   N3 --> N4["Select Surgical Approach: Transparotid, Retromandibular, Preauricular or Endoscopic Intraoral"]
   N4 --> N5["Rigid Fixation with Double 2.0 mm Miniplates along Anterior & Posterior Borders"]
   N2 -->|"Relative Indications / Non-Displaced / Intracapsular Head Fracture in Children"| N6["Closed Reduction & Functional Therapy"]

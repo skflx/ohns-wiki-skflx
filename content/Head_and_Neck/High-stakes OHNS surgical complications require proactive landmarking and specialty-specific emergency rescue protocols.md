@@ -9,8 +9,8 @@ tags:
   - complications
   - emergency-protocols
   - surgical-safety
-last_revised: 2026-11-29
-modified: 2026-11-29
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Frontal Sinus Surgery & Ostial Clearance"
@@ -52,7 +52,7 @@ High-stakes complications across **Rhinology/Skull Base**, **Facial Plastic & Re
 %% Multidisciplinary OHNS High-Stakes Emergency Triage Protocol
 flowchart TD
   N1(["Acute High-Stakes OHNS Surgical Complication"]) --> N2{"Primary Specialty & Crisis Domain"}
-  N2 -->|"Rhinology / EEA"| N3["Orbit (AEA Bleed) -> Bedside Canthotomy<br/>ICA Tear -> 2-Surgeon Suction + Crushed Muscle Patch<br/>CSF Leak -> De-mucosalize 4-5mm + Multi-Layer NSF"]
+  N2 -->|"Rhinology / EEA"| N3["Orbital AEA Bleed -> Canthotomy<br/>ICA Tear -> 2-Surgeon Suction + Muscle Patch<br/>CSF Leak -> Demucosalize 4-5mm + Layered NSF"]
   N2 -->|"FPRS / Microvascular"| N4["Retrobulbar Hematoma -> Bedside Canthotomy<br/>Filler Ischemia -> High-Dose Hyaluronidase (1500+ IU)<br/>Flap Thrombosis -> OR Re-exploration <2h"]
   N2 -->|"Laryngology / Airway"| N5["Airway Fire -> Stop O2 + Extubate + Flood<br/>False Tract -> Stay Sutures + Dermal Pexy<br/>CTR RLN Risk -> Subperichondrial Cricoid Plane"]
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
