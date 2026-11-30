@@ -1,0 +1,36 @@
+// Click-to-load graph toggle in the right sidebar
+.lazy-graph-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 44px;
+  padding: 0 0.75rem;
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    border-color: var(--gray);
+  }
+
+}
+
+.lazy-graph-panel {
+  margin-top: 0.5rem;
+
+  &[hidden] {
+    display: none;
+  }
+
+  // Hide the inner heading since the toggle button already labels the panel
+  .graph > h3 {
+    display: none;
+  }
+}

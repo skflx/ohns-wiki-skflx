@@ -179,10 +179,14 @@ plugins:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
+    enabled: false # sk: wrapped by local lazy-graph plugin below so d3/pixi load on click
+  - source:
+      repo: ./quartz/plugins/components/lazy-graph
+      name: lazy-graph
     enabled: true
     layout:
       position: right
-      priority: 10
+      priority: 60
   - source: "@quartz-community/search"
     enabled: true
     layout:

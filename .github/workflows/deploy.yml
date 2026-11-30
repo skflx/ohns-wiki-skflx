@@ -37,6 +37,12 @@ jobs:
           git diff --exit-code quartz/plugins/transformers/dist/ || {
             echo "::error::quartz/plugins/transformers/dist is stale: run npm run build there and commit"; exit 1; }
 
+      - name: Lazy-graph bundle is current
+        run: |
+          (cd quartz/plugins/components/lazy-graph && npm run build)
+          git diff --exit-code quartz/plugins/components/lazy-graph/dist/ || {
+            echo "::error::quartz/plugins/components/lazy-graph/dist is stale: run npm run build there and commit"; exit 1; }
+
       - name: Install Quartz plugins
         run: npx quartz plugin install
 
