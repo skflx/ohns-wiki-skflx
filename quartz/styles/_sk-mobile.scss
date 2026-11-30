@@ -5,9 +5,9 @@
   display: none;
 }
 
-// Prevent raw Mermaid source from flashing before client-side SVG render.
+// Hide raw Mermaid source until it renders. Not visibility:hidden: the plugin re-reads the source with innerText on theme change.
 code.mermaid:not(:has(svg)) {
-  visibility: hidden;
+  color: transparent;
   min-height: 12rem;
   display: block;
 }
