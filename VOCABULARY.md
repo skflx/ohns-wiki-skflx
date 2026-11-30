@@ -87,7 +87,7 @@ A vault note lists the things that teach it in an optional `ids:` frontmatter fi
 | Form | Points at | Owned by | Example |
 | :--- | :--- | :--- | :--- |
 | `<module>:<concept>` | a concept in an OKSAT module | site, `js/oksat/modules/<module>.js` | `allergy-testing:ige-sensitization` |
-| `<glossary id>` | an anatomy structure | atlas OLSB glossary (the site holds a copy) | `antrum` |
+| `<glossary id>` | an anatomy structure | site, `js/oksat/glossary.js` (the one glossary; the atlas links to it) | `antrum` |
 | `<prefix>.<slug>` | an atlas node | atlas `ssb/content/` | `s.lateral-lamella`, `c.keros` |
 
 A fact taught in a module, guide or atlas node must also be written in the vault note. The `ids:` entry links to where the fact is taught and never replaces the fact itself.
