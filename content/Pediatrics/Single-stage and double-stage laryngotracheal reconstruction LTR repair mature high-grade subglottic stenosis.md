@@ -6,8 +6,8 @@ tags:
   - airway-reconstruction
   - ltr
   - costal-cartilage
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch47, p.907"
@@ -46,7 +46,7 @@ aliases:
 ```mermaid
 %% LTR SingleStage vs DoubleStage Protocol
 flowchart TD
-  N1(["Mature Pediatric Subglottic / Glotto-Subglottic Stenosis [Grade II to IV]"]) --> N2{"Reconstructive Staging Decision Algorithm"}
+  N1(["Mature Pediatric Subglottic / Glotto-Subglottic Stenosis (Grade II to IV)"]) --> N2{"Reconstructive Staging Decision Algorithm"}
   N2 -->|"Grade II-III + Good Pulmonary Reserve + Controlled GERD"| N3{"SSLTR Pathway"}
   N2 -->|"Grade III-IV / Posterior Glottic Fixation / Tracheomalacia / Lung Disease"| N4{"DSLTR Pathway"}
   N3 --> N5["Single-Stage LTR: Tracheostomy Stoma Excised at Incision"]

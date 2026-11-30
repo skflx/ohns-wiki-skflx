@@ -6,8 +6,8 @@ tags:
   - sleep-surgery
   - z-palatoplasty
   - palatal-advancement
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Local Flap Mechanics & Transposition"
@@ -44,7 +44,7 @@ aliases:
 ```mermaid
 %% ZPalatoplasty Geometric Expansion Protocol
 flowchart TD
-  N1(["Retropalatal OSA: Severe Anteroposterior [AP] Velar Collapse & Webbed Soft Palate"]) --> N2{"Friedman Z-Palatoplasty (ZPP) Candidate Selection"}
+  N1(["Retropalatal OSA: Severe Anteroposterior (AP) Velar Collapse & Webbed Soft Palate"]) --> N2{"Friedman Z-Palatoplasty (ZPP) Candidate Selection"}
   N2 --> N3["Step 1: Bilateral Extracapsular Palatine Tonsillectomy"]
   N2 --> N4["Step 2: Midline Vertical Split of Soft Palate & Uvula"]
   N2 --> N5["Step 3: Opposing Diagonal Incisions Create Interdigitating Triangular Flaps"]

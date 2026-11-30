@@ -6,8 +6,8 @@ tags:
   - sleep-medicine
   - pharmacology
   - sedation-dise
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology Core Principles"
@@ -44,7 +44,7 @@ Selecting and titrating anesthetic agents during [[Drug-induced sleep endoscopy 
 ```mermaid
 %% DISE Anesthetic Titration and Physiological Protocol
 flowchart TD
-  N1(["Drug-Induced Sleep Endoscopy [DISE]: Goal to Simulate Natural NREM Sleep Architecture"]) --> N2{"Anesthetic Agent Selection & Titration"}
+  N1(["Drug-Induced Sleep Endoscopy (DISE): Goal to Simulate Natural NREM Sleep Architecture"]) --> N2{"Anesthetic Agent Selection & Titration"}
   N2 -->|"Dexmedetomidine (Precedex: Selective Alpha-2 Adrenergic Agonist)"| N3{"Dexmedetomidine Protocol"}
   N2 -->|"Propofol (Target-Controlled Infusion TCI: GABA-A Agonist)"| N4{"Propofol Protocol"}
   N3 --> N5["Locus Coeruleus Action: Closely Mimics Physiological Stage N2/N3 NREM Sleep"]

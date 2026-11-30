@@ -6,8 +6,8 @@ tags:
   - airway-surgery
   - balloon-dilation
   - endoscopic-airway
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch44, p.815"
@@ -47,7 +47,7 @@ aliases:
 ```mermaid
 %% Endoscopic Balloon Dilation and Adjuvant Protocol
 flowchart TD
-  N1(["Early Immature Soft Subglottic Stenosis: Myer-Cotton Grade I/II [<70% Luminal Narrowing]"]) --> N2{"Prerequisite Lesion Assessment"}
+  N1(["Early Immature Soft Subglottic Stenosis: Myer-Cotton Grade I/II (<70% Luminal Narrowing)"]) --> N2{"Prerequisite Lesion Assessment"}
   N2 --> N3["Confirm Soft Pliable Scar <1.0 cm Length with Intact Cartilaginous Framework"]
   N2 --> N4{"Step 1: Controlled Radial Incisions"}
   N4 --> N5["Direct Laryngoscopy Suspension Under Spontaneous / Jet Ventilation"]

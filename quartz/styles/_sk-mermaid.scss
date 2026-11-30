@@ -13,8 +13,13 @@ html[saved-theme="dark"] {
   --sk-caution-line: #C9A57A;
 }
 
+// Pele (diagramRenderer: pele) writes classDef colours as inline styles, so classed rules below need !important to win.
 #quartz-body .mermaid svg {
   // Default (unclassed) nodes
+  .pele-node rect,
+  .pele-node polygon,
+  .pele-node circle,
+  .pele-node path,
   .node rect,
   .node polygon,
   .node circle,
@@ -26,13 +31,15 @@ html[saved-theme="dark"] {
 
   // Action nodes
   .node.red,
-  .node.orange {
+  .node.orange,
+  .pele-node.red,
+  .pele-node.orange {
     rect,
     polygon,
     circle,
     path {
-      fill: var(--light);
-      stroke: var(--secondary);
+      fill: var(--light) !important;
+      stroke: var(--secondary) !important;
       stroke-width: 1.5px;
     }
   }
@@ -40,37 +47,42 @@ html[saved-theme="dark"] {
   // Science / anatomy nodes
   .node.blue,
   .node.purple,
-  .node.cyan {
+  .node.cyan,
+  .pele-node.blue,
+  .pele-node.purple,
+  .pele-node.cyan {
     rect,
     polygon,
     circle,
     path {
-      fill: var(--highlight);
-      stroke: var(--tertiary);
+      fill: var(--highlight) !important;
+      stroke: var(--tertiary) !important;
       stroke-width: 1px;
     }
   }
 
   // Outcome nodes
-  .node.green {
+  .node.green,
+  .pele-node.green {
     rect,
     polygon,
     circle,
     path {
-      fill: var(--sk-outcome-bg);
-      stroke: var(--sk-outcome-line);
+      fill: var(--sk-outcome-bg) !important;
+      stroke: var(--sk-outcome-line) !important;
       stroke-width: 1px;
     }
   }
 
   // Caution / pearl nodes
-  .node.yellow {
+  .node.yellow,
+  .pele-node.yellow {
     rect,
     polygon,
     circle,
     path {
-      fill: var(--sk-caution-bg);
-      stroke: var(--sk-caution-line);
+      fill: var(--sk-caution-bg) !important;
+      stroke: var(--sk-caution-line) !important;
       stroke-width: 1px;
     }
   }
@@ -78,26 +90,30 @@ html[saved-theme="dark"] {
   // Node labels
   .nodeLabel,
   .node text,
+  .pele-label,
   foreignObject div {
-    color: var(--dark);
-    fill: var(--dark);
+    color: var(--dark) !important;
+    fill: var(--dark) !important;
     font-family: var(--codeFont);
   }
 
   // Edges, arrowheads, and edge label backgrounds
   .edgePath .path,
-  .flowchart-link {
+  .flowchart-link,
+  .pele-edge path:not(.pele-marker) {
     stroke: var(--darkgray);
   }
 
   .marker,
-  .arrowheadPath {
+  .arrowheadPath,
+  .pele-marker {
     fill: var(--darkgray);
     stroke: var(--darkgray);
   }
 
   .edgeLabel rect,
-  .labelBkg {
+  .labelBkg,
+  .pele-edge-label rect {
     fill: var(--light);
     background-color: var(--light);
   }

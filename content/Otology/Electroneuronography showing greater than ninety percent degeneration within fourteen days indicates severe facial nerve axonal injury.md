@@ -7,8 +7,8 @@ tags:
   - electroneuronography
   - enog
   - bell-palsy-prognostication
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee"
@@ -41,7 +41,7 @@ flowchart TD
   N1(["Complete Acute Facial Paralysis (House-Brackmann Grade VI) post-Trauma / Bell's Palsy"]) --> N2["Optimal ENoG Diagnostic Window: Days 3 to 14 post-Onset (Wallerian Degeneration Complete)"]
   N2 --> N3["Supramaximal Transcutaneous Electrical Stimulation of Main CN VII Trunk at Stylomastoid Foramen"]
   N3 --> N4["Record Compound Muscle Action Potential (CMAP) Peak-to-Peak Amplitude at Nasolabial Fold"]
-  N4 --> N5{"Calculate Percent Degeneration: (1 - [Paralyzed CMAP / Normal CMAP]) x 100"}
+  N4 --> N5{"Calculate Percent Degeneration: (1 - (Paralyzed CMAP / Normal CMAP)) x 100"}
   N5 -->|"Degeneration <90% within 14 Days (>=10% Intact Functional Axons Remaining)"| N6["Favorable Prognosis: High Spontaneous Recovery Rate (>85-90%)"]
   N5 -->|"Degeneration >=90% within 14 Days + Voluntary EMG Silence"| N7["Severe Axonal Injury: Candidate for Surgical Facial Nerve Decompression"]
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a

@@ -10,8 +10,8 @@ tags:
   - mad
   - adult-osa
   - cpap-alternative
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Ch3, p.12"
@@ -53,7 +53,7 @@ aliases:
 ```mermaid
 %% Mandibular Advancement Device Protocol
 flowchart TD
-  N1(["Mild-to-Moderate OSA / CPAP Failure or Intolerance [AHI 5 to 30]"]) --> N2{"Prerequisite Dental & TMJ Screening"}
+  N1(["Mild-to-Moderate OSA / CPAP Failure or Intolerance (AHI 5 to 30)"]) --> N2{"Prerequisite Dental & TMJ Screening"}
   N2 --> N3["Confirm >=8 to 10 Stable Sound Teeth per Dental Arch"]
   N2 --> N4["Rule Out Severe Active TMJ Arthropathy / Degenerative Joint Disease"]
   N2 --> N5{"Custom Titratable Appliance Delivery"}

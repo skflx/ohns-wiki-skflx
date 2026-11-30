@@ -6,8 +6,8 @@ tags:
   - interventional-neuroradiology
   - ica-injury
   - pseudoaneurysm
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -35,7 +35,7 @@ Immediate postoperative transfer to **Interventional Neuroradiology (INR)** for 
 ```mermaid
 %% ICA Pseudoaneurysm Endovascular Protocol
 flowchart TD
-  N1(["Post-Intraoperative ICA Hemostasis via Crushed Muscle Patch"]) --> N2{"Emergent INR Angiographic Assessment [<24 Hours]"}
+  N1(["Post-Intraoperative ICA Hemostasis via Crushed Muscle Patch"]) --> N2{"Emergent INR Angiographic Assessment (<24 Hours)"}
   N2 --> N3["Digital Subtraction Angiography (DSA) Evaluates Wall Defect & Flow"]
   N2 --> N4{"POST-INJURY VASCULAR PATHOLOGIES"}
   N4 --> N5["Traumatic Pseudoaneurysm (30-40% Risk: False Wall Prone to Delayed Exsanguination)"]

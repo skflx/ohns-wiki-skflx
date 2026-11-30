@@ -6,8 +6,8 @@ tags:
   - septal-perforation
   - mucosal-flaps
   - interposition-graft
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
@@ -31,21 +31,19 @@ aliases:
 Surgical closure of a symptomatic **nasal septal perforation** (causing whistling, crusting, epistaxis, and nasal obstruction) requires a **three-layer tension-free closure**: bilateral vascularized mucosal [[Advancement flaps recruit adjacent tissue laxity along a linear vector without rotation|advancement flaps]] separated by an interposition graft.
 
 ```mermaid
-%% Microvascular Vein Grafting Strategy
+%% Septal Perforation Repair by Defect Size | mode: flowchart TD | why: one decision (size) branches into mutually exclusive repairs
 flowchart TD
-  N1(["Vascular Pedicle Tension / Distance Defect"]) --> N2["Harvest Great Saphenous Vein"]
-  N2 --> N3{"Arterial vs Venous Reconstruction"}
-  N3 -->|"Arterial Interposition Graft"| N4["REVERSE Vein Orientation to Avoid Valve Obstruction"]
-  N4 --> N5["End-to-End Microvascular Anastomoses"]
-  N3 -->|"Venous Interposition Graft"| N6["Maintain Anatomic Direction or Reverse"]
-  N6 --> N7["Spasm Prevention & Tension-Free Loop"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N2 blue
+  N1(["Symptomatic Septal Perforation: Whistling, Crusting, Epistaxis, Obstruction"]) --> N2{"Perforation Size"}
+  N2 -->|"Small under 1.0 cm"| N3["Local Bipedicled Mucosal Flaps (over 90-95% Closure)"]
+  N2 -->|"Medium 1.0-2.0 cm"| N4["Bilateral Inferior and Superior Bipedicled Advancement Flaps"]
+  N4 --> N5["ADM Interposition Graft Between Flaps"]
+  N2 -->|"Large over 2.0 cm"| N6["FAMM Flap, Radial Forearm Free Flap, or Silicone Septal Button"]
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N5,N6,N7 green
+  class N3,N5 green
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N4 red
+  class N6 red
 ```
+*Figure: Septal perforation repair escalates with defect size. Source: this note*
 
 ### Surgical Sizing Thresholds
 - **Small ($<1.0\text{ cm}$)**: $>90\text{–}95\%$ closure rate with local bipedicled mucosal flaps.

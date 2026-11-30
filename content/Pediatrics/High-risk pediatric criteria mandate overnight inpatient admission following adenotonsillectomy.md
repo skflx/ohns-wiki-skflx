@@ -6,8 +6,8 @@ tags:
   - tonsillectomy
   - inpatient-admission
   - high-risk-pediatrics
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Tonsils, Adenoids, and Pediatric Sleep Disorders"
@@ -46,7 +46,7 @@ While elective [[Adenotonsillectomy is the first-line surgical treatment for ped
 ```mermaid
 %% HighRisk Pediatric PostTA Inpatient Admission Protocol
 flowchart TD
-  N1(["Pediatric Patient Scheduled for Adenotonsillectomy [T&A]"]) --> N2{"AAO-HNS & AAP Guideline Risk Stratification"}
+  N1(["Pediatric Patient Scheduled for Adenotonsillectomy (T&A)"]) --> N2{"AAO-HNS & AAP Guideline Risk Stratification"}
   N2 --> N3["Age < 3.0 Years (Immature Airway Caliber & High Dehydration Risk)"]
   N2 --> N4["Severe PSG Parameters: oAHI >= 10.0 events/hr OR SpO2 Nadir < 80% (McGill 3/4)"]
   N2 --> N5["Craniofacial Syndromes (Pierre Robin, Apert, Treacher Collins) / Trisomy 21"]

@@ -7,8 +7,8 @@ tags:
   - antibiotics
   - microbiology
   - mrsa
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.202–203"
@@ -46,17 +46,27 @@ aliases:
   4. *Diabetic / Immunocompromised*: **Piperacillin-tazobactam $4.5\text{ g}$ IV q6h + Vancomycin**.
 
 ```mermaid
-%% Deep Neck Space Infection Spread Pathways
+%% Empiric DNSI Antimicrobial Tier Ladder | mode: flowchart | why: host risk factors branch to escalating regimens
 flowchart TD
-  N1["Parapharyngeal / Peritonsillar Space"] -->|"Spreads Posteriorly"| N2["Retropharyngeal Space"]
-  N2 -->|"Terminates at T1-T2"| N3["Fuses at Superior Mediastinum"]
-  N1 -->|"Breaches Alar Fascia"| N4["Danger Space (Skull Base to Diaphragm)"]
-  N4 -->|"Rapid Caudal Extension"| N5["Descending Necrotizing Mediastinitis"]
+  N1["Severe deep neck space infection<br>polymicrobial oral flora"] --> N2{"Host risk profile?"}
+  N2 -->|"Immunocompetent"| N3["Ampicillin-sulbactam 3 g IV q6h"]
+  N2 -->|"Penicillin allergy"| N4["Ceftriaxone 2 g q24h + metronidazole 500 mg q8h<br>OR moxifloxacin 400 mg q24h"]
+  N2 -->|"MRSA risk or septic shock"| N5["Add vancomycin 15-20 mg/kg q12h<br>or linezolid 600 mg q12h"]
+  N2 -->|"Diabetic or immunocompromised"| N6["Piperacillin-tazobactam 4.5 g q6h + vancomycin"]
+  N3 --> N7{"Improving within 24-48 h?"}
+  N4 --> N7
+  N5 --> N7
+  N6 --> N7
+  N7 -->|"Yes"| N8(["Narrow to culture and sensitivity"])
+  N7 -->|"No"| N9["Repeat neck and chest CT<br>urgent incision and drainage"]
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
   class N1 blue
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class N8 green
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N4,N5 red
+  class N5,N9 red
 ```
+*Figure: Host risk sets the empiric regimen; failure to improve by 48 hours triggers re-imaging and drainage. Source: this note*
 
 ### Surgical Drainage Trigger & Pharmacotherapy Escalation
 - **Failure of Medical Management**: If clinical fevers, leukocytosis, or neck induration fail to improve within **$24\text{–}48\text{ hours}$** of intravenous antibiotics, repeat contrast-enhanced CT of the neck and chest and perform urgent operative incision and drainage.

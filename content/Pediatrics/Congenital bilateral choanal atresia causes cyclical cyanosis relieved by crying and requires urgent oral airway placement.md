@@ -6,8 +6,8 @@ tags:
   - choanal-atresia
   - neonatal-airway
   - charge-syndrome
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Ch27, p.2"
@@ -47,7 +47,7 @@ aliases:
 ```mermaid
 %% Bilateral Choanal Atresia Neonatal Management Protocol
 flowchart TD
-  N1(["Neonate with Obligate Nasal Breathing & Cyclical Cyanosis [Pink When Crying, Cyanotic at Rest]"]) --> N2{"Bedside Diagnostic Screening"}
+  N1(["Neonate with Obligate Nasal Breathing & Cyclical Cyanosis (Pink When Crying, Cyanotic at Rest)"]) --> N2{"Bedside Diagnostic Screening"}
   N2 --> N3["Inability to Pass 6-8 French Suction Catheter >32 mm from Anterior Nares"]
   N2 --> N4{"EMERGENCY NEONATAL AIRWAY RESCUE"}
   N4 --> N5["Immediate Insertion of Modified McGovern Nipple Oral Airway / Oral Guedel Airway"]

@@ -6,8 +6,8 @@ tags:
   - ifac-classification
   - frontal-recess
   - ct-imaging
-last_revised: 2026-11-03
-modified: 2026-11-03
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Frontal Sinus Surgery & Ostial Clearance"
@@ -33,7 +33,7 @@ In 2016, the **International [[The uncinate process superior attachment dictates
 ```mermaid
 %% IFAC Frontal Cell Classification Protocol
 flowchart TD
-  N1(["International Frontal Sinus Anatomy Classification [IFAC 2016]"]) --> N2{"3D Spatial Cell Categories Relative to Ostium"}
+  N1(["International Frontal Sinus Anatomy Classification (IFAC 2016)"]) --> N2{"3D Spatial Cell Categories Relative to Ostium"}
   N2 -->|"ANTERIOR CELLS (Pneumatize Anterior to Frontal Ostium)"| N3{"AnteriorCellPath"}
   N2 -->|"POSTERIOR CELLS (Pneumatize Posterior to Frontal Ostium)"| N4{"PosteriorCellPath"}
   N2 -->|"MEDIAL CELLS (Pneumatize from Interfrontal Septum)"| N5{"MedialCellPath"}

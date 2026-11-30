@@ -6,8 +6,8 @@ tags:
   - physiology
   - nasal-cycle
   - autonomic-control
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -36,17 +36,17 @@ It occurs in approximately **$80\%$ of healthy individuals**, with a cycle perio
   2. **Decongestion Phase (Sympathetic Dominance)**: Superior cervical ganglion sympathetic fibers release norepinephrine and neuropeptide Y onto $\alpha_1$ and $\alpha_2$ adrenergic receptors, causing profound arteriolar and sinusoidal vasoconstriction, shrinking the turbinates and expanding the cross-sectional airway area.
 
 ```mermaid
-%% Nasal Cycle Autonomic Regulation
+%% Nasal Cycle Autonomic Regulation | mode: stateDiagram-v2 | why: a cyclic two-phase oscillation with an obstructive exit
 stateDiagram-v2
   [*] --> PhaseA: Hypothalamic Ultradian Pacemaker (Every 2-6 Hours)
   state "Phase A: Left Patent / Right Congested" as PhaseA {
-    L_Decon: Left Fossa: Sympathetic Alpha-Adrenergic Tone -> Venous Sinusoid Constriction (Low Resistance)
-    R_Con: Right Fossa: Parasympathetic Vidian Tone -> Venous Sinusoid Engorgement & Secretion (Resting Mucosa)
+    L_Decon: Left Fossa: Sympathetic Alpha-Adrenergic Tone leads to Venous Sinusoid Constriction (Low Resistance)
+    R_Con: Right Fossa: Parasympathetic Vidian Tone leads to Venous Sinusoid Engorgement & Secretion (Resting Mucosa)
   }
   PhaseA --> PhaseB: Reciprocal Autonomic Switch (Total Bilateral Resistance Remains Constant)
   state "Phase B: Right Patent / Left Congested" as PhaseB {
-    R_Decon: Right Fossa: Sympathetic Vasoconstriction -> Unobstructed Airflow
-    L_Con: Left Fossa: Parasympathetic Engorgement -> Mucosal Conditioning & Ciliary Recovery
+    R_Decon: Right Fossa: Sympathetic Vasoconstriction leads to Unobstructed Airflow
+    L_Con: Left Fossa: Parasympathetic Engorgement leads to Mucosal Conditioning & Ciliary Recovery
   }
   PhaseB --> PhaseA: Continuous Ultradian Oscillation
   PhaseA --> ParadoxicalBlock: Fixed Unilateral Septal Deviation Present

@@ -6,8 +6,8 @@ tags:
   - cleft-palate
   - palatoplasty
   - furlow-z-plasty
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Local Flap Mechanics & Transposition"
@@ -48,7 +48,7 @@ Surgical repair of cleft palate (**Palatoplasty**) aims to close the oral-nasal 
 ```mermaid
 %% Palatoplasty TwoFlap vs Furlow ZPlasty Protocol
 flowchart TD
-  N1(["Congenital Cleft Palate: Disrupted Levator Veli Palatini [LVP] Muscle Sling"]) --> N2{"Palatoplasty Technique Selection at 9-12 Months"}
+  N1(["Congenital Cleft Palate: Disrupted Levator Veli Palatini (LVP) Muscle Sling"]) --> N2{"Palatoplasty Technique Selection at 9-12 Months"}
   N2 -->|"Wide Complete Cleft of Hard & Soft Palate"| N3{"Two-Flap Bardach Pathway"}
   N2 -->|"Narrow Cleft or Submucous Cleft Palate"| N4{"Furlow Z-Plasty Pathway"}
   N3 --> N5["Elevate Bilateral Axial Mucoperiosteal Flaps on Greater Palatine Arteries"]

@@ -81,6 +81,7 @@ plugins:
       wikilinks: true
       callouts: true
       mermaid: true
+      diagramRenderer: pele # sk: same engine as Obsidian 1.15 (Mermaid 12.1 syntax); version pinned by package-lock pele
       parseTags: true
       parseArrows: true
       parseBlockReferences: true

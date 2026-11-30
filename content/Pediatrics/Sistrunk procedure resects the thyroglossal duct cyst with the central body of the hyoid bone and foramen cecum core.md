@@ -6,8 +6,8 @@ tags:
   - thyroglossal-duct
   - sistrunk-procedure
   - surgical-craft
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
@@ -41,7 +41,7 @@ The **Sistrunk Procedure (Walter Sistrunk, 1920)** is the gold standard surgical
 ```mermaid
 %% Sistrunk Resection Triad and CN XII Safety Protocol
 flowchart TD
-  N1(["Midline Anterior Neck Mass: Thyroglossal Duct Cyst [TGDC]"]) --> N2{"Microscopic Ductule Arborization"}
+  N1(["Midline Anterior Neck Mass: Thyroglossal Duct Cyst (TGDC)"]) --> N2{"Microscopic Ductule Arborization"}
   N2 --> N3["Epithelial Duct Traverses Hyoid Periosteum to Foramen Cecum"]
   N2 -->|"Simple Cyst Enucleation"| N4["LEAVES MICROSCOPIC ARBORIZATIONS -> >50% RECURRENCE RATE"]
   N2 -->|"EN-BLOC SISTRUNK TRIPLE RESECTION PROTOCOL"| N5{"Sistrunk Components"}

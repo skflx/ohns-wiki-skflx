@@ -6,8 +6,8 @@ tags:
   - hht
   - osler-weber-rendu
   - epistaxis
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.211–212"
@@ -35,7 +35,7 @@ Mutations occur in **ENG (Endoglin / HHT1)** and **ACVRL1 (ALK1 / HHT2)** in the
 ```mermaid
 %% HHT Diagnostic and Staged Epistaxis Protocol
 flowchart TD
-  N1(["Recurrent Epistaxis & Cutaneous Telangiectasias: HHT / Osler-Weber-Rendu Suspect"]) --> N2{"Curaçao Diagnostic Criteria [>=3 = Definite]"}
+  N1(["Recurrent Epistaxis & Cutaneous Telangiectasias: HHT / Osler-Weber-Rendu Suspect"]) --> N2{"Curaçao Diagnostic Criteria (>=3 = Definite)"}
   N2 --> N3["1. Recurrent Epistaxis + 2. Telangiectasias + 3. Visceral AVMs + 4. Family History"]
   N2 --> N4["Genetics: ENG / Endoglin (HHT1: Pulmonary AVMs) vs ACVRL1 / ALK1 (HHT2: Hepatic)"]
   N2 --> N5{"STAGED MULTI-TIER EPISTAXIS LADDER"}

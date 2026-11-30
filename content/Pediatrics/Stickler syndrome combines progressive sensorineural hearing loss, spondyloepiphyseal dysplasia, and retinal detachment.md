@@ -7,8 +7,8 @@ tags:
   - hearing-loss
   - stickler
   - collagen-disorder
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology Core Principles"
@@ -38,7 +38,7 @@ Stickler syndrome is an autosomal dominant collagenopathy affecting approximatel
 ```mermaid
 %% Stickler Syndrome Multiorgan Manifestation and Surveillance Protocol
 flowchart TD
-  N1(["Autosomal Dominant Collagenopathy: COL2A1 [70%], COL11A1, COL11A2 Mutations"]) --> N2{"Multisystem Organ Involvement"}
+  N1(["Autosomal Dominant Collagenopathy: COL2A1 (70%), COL11A1, COL11A2 Mutations"]) --> N2{"Multisystem Organ Involvement"}
   N2 -->|"Ophthalmologic Manifestations (50-60% Incidence)"| N3{"Ocular Pathology"}
   N2 -->|"Craniofacial & Airway Manifestations"| N4{"Craniofacial Pathology"}
   N2 -->|"Otologic & Audiological Manifestations"| N5["Otologic Pathology"]

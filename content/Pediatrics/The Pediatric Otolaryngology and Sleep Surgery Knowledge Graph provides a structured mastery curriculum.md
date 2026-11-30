@@ -8,8 +8,8 @@ tags:
   - knowledge-graph
   - master-moc
   - residency-curriculum
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology Core Principles"
@@ -46,17 +46,6 @@ flowchart BT
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **845 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
-
-```mermaid
-%% Pediatric Otolaryngology & Sleep Surgery Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Pediatric SNHL"] --> N2["Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy"]
-  N2 --> N3["Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"]
-  N3 --> N4["Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"]
-  N4 --> N5["Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Care"]
-  N5 --> N6["Tier VI: Adult Sleep Apnea, Positional Therapy & Soft Tissue Modifications"]
-  N6 --> N7["Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & MMA"]
-```
 
 ---
 

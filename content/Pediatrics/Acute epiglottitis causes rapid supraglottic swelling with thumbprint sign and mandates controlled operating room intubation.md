@@ -6,8 +6,8 @@ tags:
   - emergencies
   - acute-epiglottitis
   - thumbprint-sign
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch32, p.619"
@@ -46,7 +46,7 @@ aliases:
 ```mermaid
 %% Acute Epiglottitis Emergency Airway Protocol
 flowchart TD
-  N1(["Toxic Child in Sniffing/Tripod Posture: The 4 Ds [Drooling, Dysphagia, Dysphonia, Distress]"]) --> N2{"Clinical & Radiographic Suspicion"}
+  N1(["Toxic Child in Sniffing/Tripod Posture: The 4 Ds (Drooling, Dysphagia, Dysphonia, Distress)"]) --> N2{"Clinical & Radiographic Suspicion"}
   N2 --> N3["Lateral Soft-Tissue Neck X-Ray: Swollen Enlarged Epiglottis (Thumbprint Sign)"]
   N2 --> N4{"MANDATORY BEDSIDE SAFETY RULE: DO NOT AGITATE CHILD"}
   N4 --> N5["STRICT PROSCRIPTION: NEVER Use Tongue Blade, Draw Blood, or Force Supine"]

@@ -6,8 +6,8 @@ tags:
   - pyriform-aperture
   - congenital-nasal
   - holoprosencephaly
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch47, p.886"
@@ -44,7 +44,7 @@ aliases:
 ```mermaid
 %% Congenital Pyriform Aperture Stenosis Protocol
 flowchart TD
-  N1(["Neonate with Anterior Nasal Obstruction [Suction Catheter Obstructed at <1.0 cm from Nares]"]) --> N2{"Axial Maxillofacial CT Protocol"}
+  N1(["Neonate with Anterior Nasal Obstruction (Suction Catheter Obstructed at <1.0 cm from Nares)"]) --> N2{"Axial Maxillofacial CT Protocol"}
   N2 --> N3["Pyriform Aperture Transverse Width <11 mm in Full-Term Infant (<5 mm per inlet)"]
   N2 --> N4{"MANDATORY SMMCI & MIDLINE CRANIOFACIAL SCREENING"}
   N4 --> N5["Oral Exam: Solitary Median Maxillary Central Incisor (SMMCI) in 50-60%"]

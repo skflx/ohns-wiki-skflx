@@ -6,8 +6,8 @@ tags:
   - sleep-surgery
   - vsp
   - splint-guided-fixation
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.200–201"
@@ -44,7 +44,7 @@ aliases:
 ```mermaid
 %% VSP and CADCAM Splint Guided MMA Protocol
 flowchart TD
-  N1(["Preoperative Severe OSA Workup: Maxillomandibular Advancement [MMA] Candidate"]) --> N2{"Digital VSP Workflow"}
+  N1(["Preoperative Severe OSA Workup: Maxillomandibular Advancement (MMA) Candidate"]) --> N2{"Digital VSP Workflow"}
   N2 --> N3["Merge High-Resolution Maxillofacial CT & Optical Intraoral STL Scans"]
   N2 --> N4["Virtual 3D Osteotomy Simulation: 10-12 mm Advancement + CCW Rotation"]
   N2 --> N5["Computational Fluid Dynamics (CFD) Quantifies Velopharyngeal Volume Gain"]

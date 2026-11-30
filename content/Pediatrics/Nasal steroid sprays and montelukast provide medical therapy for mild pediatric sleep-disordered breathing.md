@@ -6,8 +6,8 @@ tags:
   - sleep-medicine
   - medical-therapy
   - montelukast-fluticasone
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology Core Principles"
@@ -46,7 +46,7 @@ For children with **mild obstructive sleep apnea ($\text{oAHI } 1.0\text{–}4.9
 ```mermaid
 %% Pediatric SDB Medical Anti-Inflammatory Protocol
 flowchart TD
-  N1(["Pediatric Patient with Mild OSA [oAHI 1.0 to 4.9 events/hr] or Post-T&A Residual OSA"]) --> N2{"12-Week Anti-Inflammatory Medical Protocol"}
+  N1(["Pediatric Patient with Mild OSA (oAHI 1.0 to 4.9 events/hr) or Post-T&A Residual OSA"]) --> N2{"12-Week Anti-Inflammatory Medical Protocol"}
   N2 -->|"Topical Corticosteroid Pathway"| N3["Intranasal Steroid"]
   N2 -->|"Leukotriene Receptor Antagonist"| N4{"Oral Montelukast"}
   N3 --> N5["Fluticasone / Mometasone: 1 Spray Daily for 12 Weeks (Reduces Adenoid Volume)"]

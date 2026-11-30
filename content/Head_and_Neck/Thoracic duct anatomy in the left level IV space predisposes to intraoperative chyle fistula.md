@@ -6,8 +6,8 @@ tags:
   - anatomy
   - thoracic-duct
   - chyle-leak
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee"
@@ -52,20 +52,21 @@ The **thoracic duct** is the largest lymphatic conduit in the body, transporting
   - *Midline Anomalies*: The **thyroidea ima artery** (present in 3–10%, arising directly from the innominate trunk or aortic arch) ascends the anterior trachea to the thyroid isthmus, presenting as an unexpected high-pressure arterial bleeder during low tracheostomy or central neck dissection.
 
 ```mermaid
-%% Cervical Chyle Leak Management Ladder
+%% Thoracic Duct Course and Level IV Injury Risk | mode: flowchart TD | why: an anatomic course in order, with a hazard branch off the arch
 flowchart TD
-  N1(["Post-Neck Dissection Chylous Drainage"]) --> N2{"Daily Drainage Volume Threshold"}
-  N2 -->|"Low-Output (<500 mL/24h)"| N3["Non-Operative Care"]
-  N3 --> N4["MCT Diet & Octreotide"]
-  N2 -->|"High-Output (>500-1000 mL/24h)"| N5["Refractory Fistula"]
-  N5 --> N6["Thoracic Duct Ligation / Muscle Flap"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N4 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N3 green
+  N1(["Thoracic Duct: 2-4 L/day of Chyle"]) --> N2["Ascends Superior Mediastinum Along Left Esophagus"]
+  N2 --> N3["Arches 3-5 cm Above Clavicle Behind Common Carotid and IJV"]
+  N3 --> N4["Passes Anterior to Vertebral Artery, Phrenic Nerve, Thyrocervical Trunk"]
+  N4 --> N5["Inserts at Left Venous Angle (IJV and Subclavian Confluence)"]
+  N3 -.->|"Gossamer Wall, Delta Branching"| N6["Shears Easily: Chyle Leak"]
+  N6 --> N7["Titanium Clips or Silk Ligatures, No Unipolar Cautery"]
+  N1 --> N8["Right Lymphatic Duct Enters Right Venous Angle: Right Level IV Can Also Leak"]
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N5,N6 red
+  class N6,N8 red
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class N7 green
 ```
+*Figure: The thoracic duct arch above the left clavicle is the site of intraoperative chyle injury. Source: this note*
 
 ### Surgical Technique & Critical Safety Checks
 - **Intraoperative Safeguards**:

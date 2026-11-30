@@ -6,8 +6,8 @@ tags:
   - vascular-malformations
   - lymphatic-malformation
   - cystic-hygroma
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.211–212"
@@ -46,7 +46,7 @@ aliases:
 ```mermaid
 %% Lymphatic Malformation Classification and Therapy Protocol
 flowchart TD
-  N1(["Congenital Slow-Flow Vascular Malformation [GLUT-1 Negative, No Involution]"]) --> N2{"Morphological Classification on MRI T2-STIR"}
+  N1(["Congenital Slow-Flow Vascular Malformation (GLUT-1 Negative, No Involution)"]) --> N2{"Morphological Classification on MRI T2-STIR"}
   N2 -->|"Macrocystic LM (Cyst Cavities > 2.0 cm - Cystic Hygroma)"| N3{"Macrocystic Pathway"}
   N2 -->|"Microcystic LM (Infiltrative Cysts < 2.0 cm - Honeycomb / Sponge)"| N4{"Microcystic Pathway"}
   N2 -->|"Mixed Macrocystic / Microcystic LM"| N5["Mixed Pathway"]

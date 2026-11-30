@@ -6,8 +6,8 @@ tags:
   - vestibular
   - caloric-testing
   - jongkees-formula
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch16, p.323"
@@ -47,9 +47,9 @@ flowchart TD
   N2 -->|"Warm Water (44°C) / Air (50°C)"| N4["Endolymph Rises: Ampullopetal Flow -> Nystagmus Beats SAME Ear"]
   N2 --> N5["Measure Maximum Slow Phase Velocity (SPV) across All 4 Irrigations (RW, RC, LW, LC)"]
   N5 --> N6{"Apply Jongkees Formula Calculations"}
-  N6 -->|"Unilateral Weakness (UW % = [(RW + RC) - (LW + LC)] / Total SPV x 100)"| N7["UW Interpretation"]
+  N6 -->|"Unilateral Weakness (UW % = ((RW + RC) - (LW + LC)) / Total SPV x 100)"| N7["UW Interpretation"]
   N7 --> N8["UW >=25%: Confirms Clinically Significant Unilateral Horizontal Canal Peripheral Hypofunction"]
-  N6 -->|"Directional Preponderance (DP % = [(RW + LC) - (LW + RC)] / Total SPV x 100)"| N9["DP Interpretation"]
+  N6 -->|"Directional Preponderance (DP % = ((RW + LC) - (LW + RC)) / Total SPV x 100)"| N9["DP Interpretation"]
   N9 --> N10["DP >=30%: Indicates Vestibular Asymmetry / Incomplete Central Compensation"]
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
   class N5 blue

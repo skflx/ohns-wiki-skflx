@@ -26,16 +26,18 @@ aliases:
 Welcome to **sk.oto** — the **Unified Comprehensive Otolaryngology — Head & Neck Surgery Knowledge Graph**. This interconnected Obsidian repository unifies **1,036 granular, atomic knowledge notes** across all seven core subspecialty domains into a single load-bearing, bidirectional knowledge graph:
 
 ```mermaid
-%% Otolaryngology Knowledge Graph
-flowchart TD
-  ROOT(["Otolaryngology Knowledge Graph"]) --> N1["Laryngology, Voice: (`Laryngology/`)"]
-  ROOT --> N2["Rhinology, Endoscopi: (`Sinus/`)"]
-  ROOT --> N3["Facial Plastic &: (`FPRS/`)"]
-  ROOT --> N4["Head & Neck: (`HeadandNeck/`)"]
-  ROOT --> N5["Otology, Neurotology: (`Otology/`)"]
-  N5 --> N6["Pediatric Otolaryngo: (`Pediatrics/`)"]
-  N6 --> N7["Craniomaxillofacial: (`Trauma/`)"]
+%% Otolaryngology Knowledge Graph | mode: mindmap | why: seven parallel subspecialties radiate from one root with no sequence
+mindmap
+  root(("Otolaryngology Knowledge Graph"))
+    ("Laryngology, Voice and Airway - Laryngology folder")
+    ("Rhinology and Skull Base - Sinus folder")
+    ("Facial Plastic and Reconstructive Surgery - FPRS folder")
+    ("Head and Neck Oncology - Head_and_Neck folder")
+    ("Otology and Lateral Skull Base - Otology folder")
+    ("Pediatric Otolaryngology and Sleep Surgery - Pediatrics folder")
+    ("Craniomaxillofacial Trauma - Trauma folder")
 ```
+*Figure: Seven subspecialties branch in parallel from one root. Source: this note*
 
 ---
 

@@ -6,8 +6,8 @@ tags:
   - vasculitis
   - gpa-wegener
   - c-anca
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.184–185"
@@ -35,7 +35,7 @@ The sinonasal tract is involved in **$>90\%$ of patients** and is frequently the
 ```mermaid
 %% GPA Diagnostic and Management Protocol
 flowchart TD
-  N1(["Granulomatosis with Polyangiitis [GPA / Wegener's]: Small-Vessel Vasculitis"]) --> N2{"Classical Organ-System Triad"}
+  N1(["Granulomatosis with Polyangiitis (GPA / Wegener's): Small-Vessel Vasculitis"]) --> N2{"Classical Organ-System Triad"}
   N2 --> N3["1. UPPER AIRWAY (>90%): Friable Granular Mucosa, Septal Perforation & Crusting"]
   N2 --> N4["2. LOWER AIRWAY: Cavitary Pulmonary Nodules & Diffuse Alveolar Hemorrhage"]
   N2 --> N5["3. RENAL: Rapidly Progressive Pauci-Immune Crescentic Glomerulonephritis"]

@@ -6,8 +6,8 @@ tags:
   - neck-dissection
   - level-vii
   - superior-mediastinum
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee"
@@ -39,22 +39,21 @@ aliases:
 - **Surgical Approach**: Can often be accessed via a transcervical collar incision with blunt and sharp dissection into the anterior mediastinum; manubriotomy or median sternotomy is required for bulky, fixed disease.
 
 ```mermaid
-%% Level VI Central Neck Dissection
+%% Level VII Boundaries and Surgical Access | mode: flowchart TD | why: parallel boundaries plus one access decision
 flowchart TD
-  N1["Level VI Boundaries"] -->|"Superior Border"| N2["Hyoid Bone"]
-  N1 -->|"Inferior Border"| N3["Suprasternal Notch"]
-  N1 -->|"Lateral Border"| N4["Carotid Sheaths Bilateral"]
-  N1 -->|"Posterior Plane"| N5["Prevertebral Fascia"]
-  N5 --> N6["Preserve RLN & Parathyroids"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N2 blue
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N3,N5 purple
+  N1(["Level VII Superior Mediastinal Nodes"]) -->|"Superior"| N2["Manubrium and Suprasternal Notch"]
+  N1 -->|"Inferior"| N3["Innominate Artery Bifurcation and Aortic Arch"]
+  N1 -->|"Lateral"| N4["Mediastinal Pleura and Common Carotid Arteries"]
+  N1 -->|"Anterior"| N5["Posterior Surface of Manubrium"]
+  N1 -->|"Posterior"| N6["Trachea and Esophagus (T1-T4)"]
+  N1 --> N7{"Disease Bulk and Mobility"}
+  N7 -->|"Mobile"| N8["Transcervical Collar Incision, Blunt and Sharp Dissection"]
+  N7 -->|"Bulky and Fixed"| N9["Manubriotomy or Median Sternotomy"]
+  N8 -.->|"Hazard"| N10["Protect Innominate Artery and Both Recurrent Laryngeal Nerves"]
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N6 red
+  class N10 red
 ```
+*Figure: Level VII boundaries and the choice between transcervical and sternal access. Source: this note*
 
 ### Surgical Technique & Critical Safety Checks
 - **Technical Hazards**:

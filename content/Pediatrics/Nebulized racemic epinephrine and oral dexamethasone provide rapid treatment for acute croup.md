@@ -6,8 +6,8 @@ tags:
   - pharmacology
   - croup-treatment
   - racemic-epinephrine
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Ch22, p.7"
@@ -44,7 +44,7 @@ Evidence-based medical management of acute croup relies on two core synergistic 
 ```mermaid
 %% Croup Pharmacotherapy and Rebound Protocol
 flowchart TD
-  N1(["Acute Viral Laryngotracheobronchitis [Croup]: Barking Cough & Subglottic Edema"]) --> N2{"Westley Croup Clinical Stratification"}
+  N1(["Acute Viral Laryngotracheobronchitis (Croup): Barking Cough & Subglottic Edema"]) --> N2{"Westley Croup Clinical Stratification"}
   N2 -->|"Mild Croup (Barking Cough, No Stridor at Rest)"| N3{"Mild Croup Pathway"}
   N2 -->|"Moderate to Severe Croup (Biphasic Stridor at Rest, Retractions)"| N4{"Mod-Severe Pathway"}
   N3 --> N5["Single Oral Dexamethasone Dose: 0.15 to 0.60 mg/kg PO (Max 16 mg)"]

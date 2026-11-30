@@ -6,8 +6,8 @@ tags:
   - skin-grafts
   - ftsg
   - stsg
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Eyelids"
@@ -38,7 +38,7 @@ flowchart TD
   N3 -->|"High Primary Contraction (Immediate Elastin Recoil on Harvest)"| N4["Minimal Secondary Contraction During Healing"]
   N3 -->|"High Metabolic Demand: Slower Inosculation (Requires Highly Vascular Bed)"| N5["Superior Color Match & Contour (Face/Eyelid)"]
   N3 -->|"Donor Site Requires Primary Layered Closure (Preauricular, Supraclavicular)"| N6["Limited Donor Quantity"]
-  N2 -->|"Split-Thickness Skin Graft (STSG: Epidermis + Partial Dermis [0.010-0.018 in])"| N7{"STSG Characteristics"}
+  N2 -->|"Split-Thickness Skin Graft (STSG: Epidermis + Partial Dermis (0.010-0.018 in))"| N7{"STSG Characteristics"}
   N7 -->|"Low Primary Contraction on Harvest"| N8["High Secondary Cicatricial Contraction During Healing (Up to 30-50%)"]
   N7 -->|"Low Metabolic Demand: Rapid Robust Vascular Take (Takes on Marginal Beds)"| N9["Poor Color/Texture Match (Scalp/Trunk)"]
   N7 -->|"Donor Site Re-Epithelializes from Deep Appendages (Thigh)"| N10["Abundant Donor Harvest Area"]

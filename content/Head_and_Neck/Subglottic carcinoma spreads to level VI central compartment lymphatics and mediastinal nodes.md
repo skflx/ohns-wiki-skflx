@@ -6,8 +6,8 @@ tags:
   - larynx
   - subglottic-carcinoma
   - level-vi
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.88–89"
@@ -39,22 +39,21 @@ Primary **subglottic squamous cell carcinoma** is rare ($<2\%$ of laryngeal canc
   - [[Total laryngectomy achieves en bloc laryngeal resection with permanent end-stoma|Total laryngectomy]] with total thyroidectomy, bilateral Level VI central compartment neck dissection, and superior mediastinal (Level VII) clearance.
 
 ```mermaid
-%% Level VI Central Neck Dissection
+%% Subglottic Carcinoma Presentation and Nodal Spread | mode: flowchart TD | why: one primary tumor fans out to parallel nodal basins that converge on one operation
 flowchart TD
-  N1["Level VI Boundaries"] -->|"Superior Border"| N2["Hyoid Bone"]
-  N1 -->|"Inferior Border"| N3["Suprasternal Notch"]
-  N1 -->|"Lateral Border"| N4["Carotid Sheaths Bilateral"]
-  N1 -->|"Posterior Plane"| N5["Prevertebral Fascia"]
-  N5 --> N6["Preserve RLN & Parathyroids"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N2 blue
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N3,N5 purple
+  N1(["Subglottic SCC (under 2% of Laryngeal Cancers)"]) --> N2["Silent Early Course: No Sensory Innervation, Phonation Spared"]
+  N2 --> N3["Late Stridor at over 50-75% Lumen Obstruction"]
+  N1 -->|"Pierces Cricothyroid Membrane"| N4["Delphian (Prelaryngeal) Nodes"]
+  N1 -->|"Pierces Cricothyroid Membrane"| N5["Level VI Paratracheal Nodes"]
+  N1 -->|"Drains Inferiorly Along Trachea"| N6["Level VII Superior Mediastinal Nodes"]
+  N4 --> N7["Total Laryngectomy + Total Thyroidectomy + Bilateral Level VI and Level VII Clearance"]
+  N5 --> N7
+  N6 --> N7
+  N7 --> N8["Highest Stomal Recurrence Risk: Wide Mediastinal Stoma + Postoperative Radiation"]
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N6 red
+  class N3,N8 red
 ```
+*Figure: Subglottic SCC presents late and drains to Delphian, level VI, and level VII nodes. Source: this note*
 
 ### Surgical Technique & Critical Safety Checks
 - **Stomal Recurrence Risk**: Highest stomal recurrence rate among all laryngeal cancers; requires wide mediastinal tracheostoma creation and postoperative radiation.

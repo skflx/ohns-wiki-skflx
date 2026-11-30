@@ -7,8 +7,8 @@ tags:
   - renal
   - hearing-loss
   - bor-syndrome
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
@@ -39,7 +39,7 @@ Branchio-Oto-Renal (BOR) syndrome accounts for approximately $2\%$ of children w
 ```mermaid
 %% BOR Syndrome Genetics Diagnosis and Management Protocol
 flowchart TD
-  N1(["Autosomal Dominant EYA1 [40%] / SIX1 [5%] / SIX5 Transcription Factor Mutations"]) --> N2{"Chang Clinical Diagnostic Criteria"}
+  N1(["Autosomal Dominant EYA1 (40%) / SIX1 (5%) / SIX5 Transcription Factor Mutations"]) --> N2{"Chang Clinical Diagnostic Criteria"}
   N2 --> N3["3 Major Criteria OR 2 Major + 2 Minor Criteria (or 1 Major + 1st Degree Relative)"]
   N2 --> N4["Major: 1. Branchial Cleft Fistula/Cyst | 2. Preauricular Pit | 3. Hearing Loss | 4. Renal Anomaly | 5. Pinna Deformity"]
   N2 --> N5["MANDATORY RENAL SCREENING"]

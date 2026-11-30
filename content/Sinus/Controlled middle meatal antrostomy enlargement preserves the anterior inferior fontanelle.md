@@ -6,8 +6,8 @@ tags:
   - maxillary-antrostomy
   - surgical-craft
   - lacrimal-safety
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, part2_primary_ess"
@@ -33,7 +33,7 @@ During maxillary antrostomy, enlarging the natural ostium must follow precise an
 ```mermaid
 %% Maxillary Antrostomy Enlargement Vectors Protocol
 flowchart TD
-  N1(["Identified Natural Maxillary Sinus Ostium [Anterosuperior Infundibulum]"]) --> N2{"Directional Enlargement Vectors"}
+  N1(["Identified Natural Maxillary Sinus Ostium (Anterosuperior Infundibulum)"]) --> N2{"Directional Enlargement Vectors"}
   N2 -->|"POSTERO-INFERIOR VECTOR (UNIVERSAL SAFE ZONE)"| N3{"SafeFontanelleZone"}
   N2 -->|"ANTERIOR VECTOR (HARD BONY CONTACT HAZARD)"| N4{"NLDDangerZone"}
   N2 -->|"SUPERIOR VECTOR (ROOF ELEVATION HAZARD)"| N5{"OrbitDangerZone"}

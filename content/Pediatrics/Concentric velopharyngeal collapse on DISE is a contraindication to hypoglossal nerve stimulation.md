@@ -6,8 +6,8 @@ tags:
   - sleep-medicine
   - concentric-collapse
   - hgns-contraindication
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Cleft Lip and Palate Reconstruction"
@@ -42,7 +42,7 @@ aliases:
 ```mermaid
 %% Complete Concentric Collapse and HGNS Decision Protocol
 flowchart TD
-  N1(["Preoperative Evaluation for Hypoglossal Nerve Stimulation [HGNS / Inspire]"]) --> N2{"Mandatory FDA Pre-Implant DISE Protocol"}
+  N1(["Preoperative Evaluation for Hypoglossal Nerve Stimulation (HGNS / Inspire)"]) --> N2{"Mandatory FDA Pre-Implant DISE Protocol"}
   N2 -->|"Anteroposterior (AP) Palatal Collapse"| N3{"AP Palate Pathway"}
   N2 -->|"Complete Concentric Collapse (CCC) at Velum"| N4{"CCC Velum Pathway"}
   N3 --> N5["Tongue Protrusion Pulls Soft Palate Forward via Palatoglossus Mechanical Coupling"]

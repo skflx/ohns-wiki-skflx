@@ -6,8 +6,8 @@ tags:
   - airway-infections
   - croup
   - steeple-sign
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch44, p.809"
@@ -45,7 +45,7 @@ aliases:
 ```mermaid
 %% Croup Pathophysiology and Westley Protocol
 flowchart TD
-  N1(["Parainfluenza Type 1 Viral Laryngotracheobronchitis [Age 6 Mo to 3 Yr]"]) --> N2{"Subglottic Inflammation & Fluid Dynamics"}
+  N1(["Parainfluenza Type 1 Viral Laryngotracheobronchitis (Age 6 Mo to 3 Yr)"]) --> N2{"Subglottic Inflammation & Fluid Dynamics"}
   N2 --> N3["Submucosal Edema Enclosed by Rigid Unyielding Cricoid Cartilage Ring"]
   N2 --> N4["1.0 mm Edema Decreases Infant Lumen Area by >60% (Poiseuille Law: R ~ 1/r^4)"]
   N2 --> N5{"Clinical Triad & Radiographic Findings"}

@@ -7,8 +7,8 @@ tags:
   - immunotherapy
   - pembrolizumab
   - hnscc
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.77"
@@ -49,21 +49,20 @@ The landmark **KEYNOTE-689 Phase III Trial** redefined the management paradigm f
   - Neoadjuvant pembrolizumab did not increase intraoperative surgical complications, wound dehiscence, microvascular flap thrombosis, or delay planned surgical resection (surgery was safely executed within 2–4 weeks of the final neoadjuvant dose).
 
 ```mermaid
-%% Systemic Targeted & Immunotherapy in HNSCC
+%% KEYNOTE-689 Perioperative Trial Design | mode: flowchart TD | why: two randomized arms run in parallel and converge on shared endpoints
 flowchart TD
-  N1(["Recurrent / Metastatic HNSCC"]) --> N2{"Biomarker & Target Profiling"}
-  N2 -->|"EGFR Overexpression"| N3["Cetuximab mAb"]
-  N3 --> N4["Inhibits Ligand Binding & Radio-Sensitizes"]
-  N2 -->|"PD-L1 Expression Status"| N5["Combined Positive Score (CPS)"]
-  N5 -->|"CPS >=1 or >=20"| N6["Pembrolizumab / Nivolumab"]
-  N6 --> N7["Reactivates T-Cell Antitumor Immunity"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3,N4 blue
+  N1(["Resectable Stage III-IVa HNSCC: Oral Cavity, Larynx, Hypopharynx, p16-negative Oropharynx"]) --> N2{"Randomized Arm"}
+  N2 -->|"Intervention"| N3["Neoadjuvant Pembrolizumab 200 mg Every 3 Weeks x 2"]
+  N3 --> N4["Surgery + Neck Dissection Within 2-4 Weeks of Last Dose"]
+  N4 --> N5["Adjuvant Pembrolizumab x 15 + Risk-Directed RT or CRT"]
+  N2 -->|"Control"| N6["Upfront Surgery"]
+  N6 --> N7["Standard Adjuvant RT or CRT"]
+  N5 --> N8["Endpoints: Event-Free Survival Improved, Major Pathological Response = 10% or Less Residual Tumor"]
+  N7 --> N8
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N6,N7 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N5 orange
+  class N3,N5 green
 ```
+*Figure: KEYNOTE-689 compares perioperative pembrolizumab with upfront surgery. Source: this note*
 
 ### Surgical Technique & Critical Safety Checks
 - **Pathological Response Grading**: Synoptic surgical pathology reports must quantify the percentage of residual viable tumor versus treatment-induced necrosis, histiocytic reaction, and keratin granulomas to assess mPR and guide post-surgical prognosis.

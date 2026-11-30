@@ -6,8 +6,8 @@ tags:
   - sleep-medicine
   - starling-resistor
   - pcrit
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Airway & Stridor Evaluation"
@@ -43,7 +43,7 @@ The human upper airway during sleep functions as a **collapsible Starling resist
 ```mermaid
 %% Starling Resistor and Pcrit Fluid Dynamics Protocol
 flowchart TD
-  N1(["Starling Resistor Model: Pup [Inlet], Pdown [Tracheal/Diaphragm], Pcrit [Tissue Collapsibility]"]) --> N2{"Three Fluid Dynamic Airway Regimes"}
+  N1(["Starling Resistor Model: Pup (Inlet), Pdown (Tracheal/Diaphragm), Pcrit (Tissue Collapsibility)"]) --> N2{"Three Fluid Dynamic Airway Regimes"}
   N2 -->|"Regime 1: Pdown > Pcrit (Unobstructed Airway)"| N3["Regime 1 Flow"]
   N2 -->|"Regime 2: Pup > Pcrit > Pdown (Flow Limitation / Hypopnea)"| N4{"Regime 2 Flow"}
   N2 -->|"Regime 3: Pcrit > Pup > Pdown (Complete Airway Collapse / Apnea)"| N5{"Regime 3 Flow"}

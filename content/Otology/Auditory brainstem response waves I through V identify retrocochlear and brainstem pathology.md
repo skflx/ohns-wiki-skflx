@@ -6,8 +6,8 @@ tags:
   - audiology
   - abr
   - retrocochlear
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch15, p.305"
@@ -42,32 +42,24 @@ The **Auditory Brainstem Response (ABR)** records far-field surface electrical p
   - **I–V Interpeak Latency**: Normal $\approx 4.0\text{ ms}$.
 
 ```mermaid
-%% ABR Wave Generators and Neurotologic Latency
+%% ABR Retrocochlear Screen | mode: flowchart | why: four latency criteria converge on one MRI decision
 flowchart TD
-  N1(["Acoustic Click Stimulus (70-90 dB nHL) Scalp Electrode Far-Field Recording"]) --> N2{"ABR Positive Peak Wave Sequence"}
-  N2 -->|"Peripheral Components (Waves I & II: Distal to Proximal Auditory Nerve)"| N3{"Peripheral Peaks"}
-  N3 --> N4["Wave I: Distal Auditory Nerve Segment at Cochlea (~1.6 ms)"]
-  N3 --> N5["Wave II: Proximal Auditory Nerve at Brainstem Entrance (~2.8 ms)"]
-  N2 -->|"Central Brainstem Components (Waves III, IV, V: Pons to Midbrain)"| N6{"Central Peaks"}
-  N6 --> N7["Wave III: Ventral Cochlear Nucleus in Lower Pons (~3.8 ms)"]
-  N6 --> N8["Wave IV: Superior Olivary Complex in Mid-Pons (~4.6 ms)"]
-  N6 --> N9["Wave V: Lateral Lemniscus & Inferior Colliculus (~5.6 ms)"]
-  N9 --> N10{"Diagnostic Criteria for Retrocochlear Lesion (Vestibular Schwannoma)"}
-  N10 --> N11["Wave I-V Interpeak Latency Prolongation (>4.4 ms) or Interaural Wave V Latency Difference (ITD >0.4 ms)"]
-  N10 --> N12["Triggers Mandatory Contrast-Enhanced MRI IAC / Brain"]
+  N1(["Click ABR at 70-80 dB nHL"]) --> N2["Read waves I, III, V<br>norms: I-III 2.0 ms, III-V 1.8 ms, I-V 4.0 ms"]
+  N2 --> N3{"Any retrocochlear criterion?"}
+  N3 -->|"Interaural wave V difference > 0.4 ms"| N4["Retrocochlear pattern"]
+  N3 -->|"Absolute wave V > 6.1 ms"| N4
+  N3 -->|"I-V interpeak > 4.4 ms"| N4
+  N3 -->|"Poor or absent III and V with intact wave I"| N4
+  N3 -->|"None"| N5(["Normal neural conduction"])
+  N4 --> N6["Contrast-enhanced MRI of the IAC"]
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N4 blue
-  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
-  class N5 cyan
+  class N2 blue
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N7 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N8 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N9 purple
+  class N5 green
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N11,N12 red
+  class N4,N6 red
 ```
+*Figure: Any one of four latency or morphology criteria makes the ABR retrocochlear and sends the patient to MRI. Source: this note*
 
 ### Surgical Technique & Critical Safety Checks
 - **Retrocochlear Tumor Criteria**:

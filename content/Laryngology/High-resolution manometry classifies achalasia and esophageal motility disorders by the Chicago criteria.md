@@ -6,8 +6,8 @@ tags:
   - esophagus
   - motility
   - dysphagia
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.170–172"
@@ -36,7 +36,7 @@ aliases:
 ```mermaid
 %% Chicago Classification Achalasia Subtyping and Myotomy Strategy
 flowchart TD
-  N1(["Solids + Liquids Dysphagia: Elevated Integrated Relaxation Pressure [IRP] on HRM"]) --> N2{"Aperistalsis Pattern / Chicago Classification v4.0"}
+  N1(["Solids + Liquids Dysphagia: Elevated Integrated Relaxation Pressure (IRP) on HRM"]) --> N2{"Aperistalsis Pattern / Chicago Classification v4.0"}
   N2 -->|"Type I: 100% Failed Peristalsis with NO Esophageal Pressurization"| N3["Type I Classic Achalasia (Dilation / Heller / POEM Responsive)"]
   N2 -->|"Type II: >=20% Swallows with Panesophageal Pressurization (Highest Success)"| N4["Type II Achalasia (Excellent Response to Heller Myotomy / Dilation / POEM)"]
   N2 -->|"Type III: >=20% Premature Spastic Contractions (DCI >450 mmHg s cm)"| N5["Type III Spastic Achalasia (POEM Preferred for Long Tunneled Myotomy)"]

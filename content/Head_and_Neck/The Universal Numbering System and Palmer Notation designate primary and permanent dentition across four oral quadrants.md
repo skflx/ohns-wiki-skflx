@@ -7,8 +7,8 @@ tags:
   - dental-anatomy
   - dentition
   - occlusion
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.200–201"
@@ -40,36 +40,24 @@ aliases:
 Precise dental documentation is foundational for maxillofacial trauma, reconstructive surgery, and orthognathic planning. The oral cavity is anatomically partitioned into four quadrants (maxillary right, maxillary left, mandibular left, mandibular right) centered on the mid-sagittal inter-incisal dental midline:
 
 ```mermaid
-%% Dental Notation and Angle Malocclusion Classification
-classDiagram
-  class OralDentitionSystem {
-    +4 Quadrants: UR, UL, LL, LR
-    +Clockwise Sequence: UR -> UL -> LL -> LR
-  }
-  class PermanentDentition {
-    +Total: 32 Teeth (8 per Quadrant)
-    +Universal: 1 (UR 3rd Molar) to 32 (LR 3rd Molar)
-    +Palmer: 1 (Central Incisor) to 8 (3rd Molar)
-    +Maxillary Canines: #6 (Right) & #11 (Left)
-    +Mandibular 1st Molars: #19 (Left) & #30 (Right)
-  }
-  class PrimaryDentition {
-    +Total: 20 Deciduous Teeth (5 per Quadrant)
-    +Universal: A (UR 2nd Molar) to T (LR 2nd Molar)
-    +Palmer: A (Central Incisor) to E (2nd Molar)
-    +Zero Premolars Present
-  }
-  class AngleOcclusionClassification {
-    +Reference Key: Maxillary 1st Molar Mesiobuccal Cusp
-    +Class I (Neutrocclusion): Cusp in Mandibular 1st Molar Buccal Groove
-    +Class II Div 1 (Distocclusion): Cusp Mesial to Groove + Proclined Incisors (Overjet)
-    +Class II Div 2 (Distocclusion): Cusp Mesial to Groove + Retroclined Incisors (Deep Bite)
-    +Class III (Mesiocclusion): Cusp Distal to Groove (Prognathism / Anterior Crossbite)
-  }
-  OralDentitionSystem <|-- PermanentDentition : Succedaneous (6-20 Yr)
-  OralDentitionSystem <|-- PrimaryDentition : Deciduous (6-24 Mo)
-  PermanentDentition --> AngleOcclusionClassification : 1st Molar (#3/#14 vs #19/#30)
+%% Dental Notation and Angle Malocclusion Classification | mode: flowchart TD | why: a dentition hierarchy with parallel permanent and primary branches plus a classification branch
+flowchart TD
+  N1(["Oral Dentition: 4 Quadrants UR, UL, LL, LR (Clockwise Sequence)"]) -->|"Succedaneous 6-20 Years"| N2["Permanent Dentition: 32 Teeth, 8 per Quadrant"]
+  N1 -->|"Deciduous 6-24 Months"| N3["Primary Dentition: 20 Teeth, 5 per Quadrant, No Premolars"]
+  N2 --> N4["Universal: 1 (UR 3rd Molar) to 32 (LR 3rd Molar)"]
+  N2 --> N5["Palmer: 1 (Central Incisor) to 8 (3rd Molar)"]
+  N2 --> N6["Maxillary Canines: Tooth 6 (Right) and Tooth 11 (Left)"]
+  N2 --> N7["Mandibular 1st Molars: Tooth 19 (Left) and Tooth 30 (Right)"]
+  N3 --> N8["Universal: A (UR 2nd Molar) to T (LR 2nd Molar)"]
+  N3 --> N9["Palmer: A (Central Incisor) to E (2nd Molar)"]
+  N2 -->|"1st Molars: Tooth 3 and 14 vs Tooth 19 and 30"| N10{"Angle Class by Maxillary 1st Molar Mesiobuccal Cusp"}
+  N10 -->|"In Mandibular Buccal Groove"| N11["Class I Neutrocclusion"]
+  N10 -->|"Mesial to Groove"| N12["Class II Distocclusion"]
+  N12 --> N13["Div 1: Proclined Incisors, Overjet"]
+  N12 --> N14["Div 2: Retroclined Incisors, Deep Bite"]
+  N10 -->|"Distal to Groove"| N15["Class III Mesiocclusion: Prognathism, Anterior Crossbite"]
 ```
+*Figure: Dental numbering systems and Angle molar classification. Source: this note*
 
 ### Dental Surface Terminology
 - **Incisal**: Biting edge of anterior dentition (incisors and canines).

@@ -7,8 +7,8 @@ tags:
   - glottal-closure
   - videostroboscopy
   - biomechanics
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.149"
@@ -45,13 +45,13 @@ During maximum phonatory adduction on [[Videostroboscopy visualizes mucosal wave
 **Key Links**: [[Vocal fold nodules are bilateral mid-membranous lesions treated with voice therapy|Nodules]] · [[Vocal fold polyps arise from phonotraumatic microvascular injury in Reinke's space|Polyps]] · [[Epidermoid cysts adhere to the vocal ligament and require sharp dissection|Cysts]] · [[Sulcus vocalis manifests as mucosal furrowing staged by the Ford classification|Sulcus vocalis]] · [[The thyroarytenoid muscle modulates glottal stiffness and adduction|TA muscle]] · [[The interarytenoid muscle closes the posterior glottic chink|IA muscle]] · [[The lateral cricoarytenoid is the primary membranous fold adductor|LCA muscle]] · [[Vocal fold scar results from disorganized Type I collagen deposition|Vocal fold scar]] · [[Recurrent respiratory papillomatosis is caused by HPV and managed with serial debulking|RRP]] · [[Unilateral vocal fold paralysis causes glottic insufficiency, breathiness, and aspiration|UVFP]]
 
 ```mermaid
-%% Stroboscopic Glottal Closure Patterns and Biomechanical Triage
+%% Stroboscopic Glottal Closure Patterns and Biomechanical Triage | mode: flowchart TD | why: one classification step branches into mutually exclusive closure phenotypes
 flowchart TD
   N1(["Maximum Phonation on Videostroboscopy: Glottal Aperture Geometry"]) --> N2{"Glottic Closure Phenotype Classification"}
-  N2 -->|"Complete Midline Linear Closure (|)"| N3["Normal Glottal Competence & Pliability"]
-  N2 -->|"Hourglass Gap: Mid-Fold Contact with Ant & Post Gaps )(-\"| N4["Mid-Membranous Mucosal Lesions (Nodules, Polyps, Cysts)"]
+  N2 -->|"Complete Midline Linear Closure"| N3["Normal Glottal Competence & Pliability"]
+  N2 -->|"Hourglass Gap: Mid-Fold Contact with Anterior and Posterior Gaps"| N4["Mid-Membranous Mucosal Lesions (Nodules, Polyps, Cysts)"]
   N4 --> N5["Voice Therapy -> Phonomicrosurgical Epithelial-Sparing Microflap"]
-  N2 -->|"Spindle / Elliptical Bowing Gap ()"| N6["Loss of TA Muscle Bulk / SLP Volume (Presbylarynx, Sulcus)"]
+  N2 -->|"Spindle / Elliptical Bowing Gap"| N6["Loss of TA Muscle Bulk / SLP Volume (Presbylarynx, Sulcus)"]
   N6 --> N7["Voice Therapy (PhoRTE/VFE) -> Bilateral Injection Augmentation"]
   N2 -->|"Large Parallel Longitudinal Gap with Height Mismatch"| N8["Unilateral Vocal Fold Paralysis (RLN / Vagal Denervation)"]
   N8 --> N9["Type I Medialization Thyroplasty +/- Arytenoid Adduction"]

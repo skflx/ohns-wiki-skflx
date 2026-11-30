@@ -6,8 +6,8 @@ tags:
   - fess
   - uncinectomy
   - surgical-technique
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, part3_4_revision_orbit"
@@ -33,7 +33,7 @@ aliases:
 ```mermaid
 %% Uncinectomy Technique and Safety Protocol
 flowchart TD
-  N1(["FESS Step 1: Uncinectomy [Mandatory Gateway to Ostiomeatal Complex]"]) --> N2{"Surgical Approach Selection"}
+  N1(["FESS Step 1: Uncinectomy (Mandatory Gateway to Ostiomeatal Complex)"]) --> N2{"Surgical Approach Selection"}
   N2 -->|"Sickle Knife Incisive Technique"| N3["Superior-to-Inferior Vertical Incision Along Anterior Bony Attachment"]
   N2 -->|"Backbiting Forceps Technique"| N4["Engage Free Posterior Edge of Uncinate Midpoint & Bite Anteriorly"]
   N2 --> N5{"CRITICAL ANATOMICAL DANGER ZONES"}

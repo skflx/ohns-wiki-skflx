@@ -6,8 +6,8 @@ tags:
   - anatomy
   - agger-nasi
   - frontal-recess
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch4, p.56–57"
@@ -33,7 +33,7 @@ The **agger nasi cell** is the most anterior ethmoid air cell, present in **$>90
 ```mermaid
 %% Agger Nasi Marsupialization Protocol
 flowchart TD
-  N1(["Most Anterior Ethmoid Air Cell: Agger Nasi [>90% Population]"]) --> N2{"3D Spatial Boundaries & Relationships"}
+  N1(["Most Anterior Ethmoid Air Cell: Agger Nasi (>90% Population)"]) --> N2{"3D Spatial Boundaries & Relationships"}
   N2 --> N3["Posterior Wall of Agger Nasi Forms ANTERIOR BOUNDARY of Frontal Recess"]
   N2 --> N4["Anterior Boundary Abuts Lacrimal Groove & Nasolacrimal Duct (NLD)"]
   N2 --> N5["Superior Extension Forms Bony Floor of Frontal Sinus Outflow Tract"]

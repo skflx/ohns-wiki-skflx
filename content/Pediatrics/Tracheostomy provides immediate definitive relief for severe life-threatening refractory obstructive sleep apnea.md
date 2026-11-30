@@ -6,8 +6,8 @@ tags:
   - sleep-surgery
   - tracheostomy-osa
   - definitive-bypass
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology Core Principles"
@@ -44,7 +44,7 @@ aliases:
 ```mermaid
 %% Tracheostomy in Refractory OSA Protocol
 flowchart TD
-  N1(["Severe Life-Threatening Refractory OSA [AHI >60-100] + Cor Pulmonale / CPAP Failure"]) --> N2{"Definitive Surgical Airway Bypass"}
+  N1(["Severe Life-Threatening Refractory OSA (AHI >60-100) + Cor Pulmonale / CPAP Failure"]) --> N2{"Definitive Surgical Airway Bypass"}
   N2 --> N3["Tracheostomy Placement: 2nd/3rd Tracheal Ring Window + Bjork Flap"]
   N2 --> N4{"DIURNAL 'PLUG-AND-UNPLUG' CAPPING REGIMEN"}
   N4 -->|"Daytime Protocol"| N5["Tracheostomy Tube Capped/Plugged (Restores Normal Phonation & Speech)"]

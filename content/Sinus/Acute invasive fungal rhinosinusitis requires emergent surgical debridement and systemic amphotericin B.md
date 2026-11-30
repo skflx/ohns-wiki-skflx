@@ -6,8 +6,8 @@ tags:
   - emergencies
   - aifr
   - mucormycosis
-last_revised: 2026-11-29
-modified: 2026-11-29
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Sinus"
@@ -35,7 +35,7 @@ Mortality exceeds **$50\text{–}80\%$** without immediate surgical and medical 
 ```mermaid
 %% AIFRS Diagnostic and Emergent Management Protocol
 flowchart TD
-  N1(["Immunocompromised Host [Severe Neutropenia / DKA / Post-Transplant] with Facial Pain & Fever"]) --> N2{"Emergency Bedside Rigid Nasal Endoscopy"}
+  N1(["Immunocompromised Host (Severe Neutropenia / DKA / Post-Transplant) with Facial Pain & Fever"]) --> N2{"Emergency Bedside Rigid Nasal Endoscopy"}
   N2 --> N3["IDENTIFY CARDINAL SIGN: Pale, Blanched, Anesthetic, Non-Bleeding Mucosa"]
   N2 --> N4{"Bedside Cup Forceps Biopsy Protocol"}
   N4 --> N5["Harvest Full-Thickness Mucosal Biopsy at Transition Zone to Viable Tissue"]

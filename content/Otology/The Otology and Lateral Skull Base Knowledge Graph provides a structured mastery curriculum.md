@@ -8,8 +8,8 @@ tags:
   - knowledge-graph
   - master-moc
   - residency-curriculum
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch35, p.679"
@@ -47,17 +47,6 @@ flowchart BT
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **1,282 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
-
-```mermaid
-%% Otology & Lateral Skull Base Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations, Cochlear Micromechanics & Electrophysiology"] --> N2["Tier II: Middle Ear & Mastoid Surgery, Tympanoplasty & Ossiculoplasty"]
-  N2 --> N3["Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"]
-  N3 --> N4["Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implants"]
-  N4 --> N5["Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"]
-  N5 --> N6["Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"]
-  N6 --> N7["Tier VII: Lateral Skull Base Surgery, Vestibular Schwannoma & Paraganglioma"]
-```
 
 ---
 

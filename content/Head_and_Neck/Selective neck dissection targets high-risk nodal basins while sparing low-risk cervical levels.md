@@ -6,8 +6,8 @@ tags:
   - neck-dissection
   - selective-neck-dissection
   - snd
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.78"
@@ -47,21 +47,18 @@ aliases:
   - **Central Compartment Neck Dissection (SND VI)**: Standard for **thyroid carcinomas, subglottic larynx, and cervical trachea**.
 
 ```mermaid
-%% Elective Neck Dissection Decision Threshold
+%% Selective Neck Dissection Type by Primary Site | mode: flowchart TD | why: mutually exclusive site-to-levels mapping
 flowchart TD
-  N1(["Clinically N0 Oral Cavity SCC"]) --> N2{"Measure Pathological Depth of Invasion (DOI)"}
-  N2 -->|"DOI <=4 mm with Low-Risk Features"| N3["Active Ultrasound Surveillance"]
-  N2 -->|"DOI >4 mm (Occult Metastasis Risk >20-30%)"| N4["Elective Neck Dissection (Levels I-III)"]
-  N4 --> N5{"Histopathological Nodal Status"}
-  N5 -->|"Pathologically N0"| N6["Routine Postoperative Follow-Up"]
-  N5 -->|"Pathologically N+ / ENE+"| N7["Adjuvant Radiotherapy / Chemo-RT"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N5 blue
+  N1(["Selective Neck Dissection: Clears Only High-Risk Levels"]) --> N2{"Primary Site"}
+  N2 -->|"Oral Cavity cN0"| N3["Supraomohyoid: Levels I-III"]
+  N2 -->|"Larynx, Hypopharynx, Oropharynx"| N4["Anterolateral: Levels II-IV, Spares I and V"]
+  N2 -->|"Posterior Scalp or Neck Skin, Melanoma"| N5["Posterolateral: Levels II-V + Postauricular and Suboccipital"]
+  N2 -->|"Thyroid, Subglottis, Cervical Trachea"| N6["Central Compartment: Level VI"]
+  N3 --> N7["Tata Memorial: 3-Year OS 80.0% Elective vs 67.5% Therapeutic"]
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N3,N6 green
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N4,N7 red
+  class N7 green
 ```
+*Figure: Selective neck dissection type is matched to the primary site. Source: this note*
 
 ### Surgical Technique & Craft Nuances for SND I–III
 1. **Level I Dissection (Submental & Submandibular)**:

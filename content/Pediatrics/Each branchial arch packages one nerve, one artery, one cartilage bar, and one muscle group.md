@@ -7,8 +7,8 @@ tags:
   - branchial-apparatus
   - head-and-neck-development
   - cranial-nerves
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
@@ -60,7 +60,7 @@ The **branchial (pharyngeal) apparatus** develops between the 4th and 7th gestat
 ```mermaid
 %% Branchial Arch Generative Code and Anatomical Derivatives
 flowchart TD
-  N1(["Gestational Weeks 4-7: Branchial Apparatus Organogenesis [Nerve + Artery + Cartilage + Muscle]"]) --> N2{"Branchial Arch Units"}
+  N1(["Gestational Weeks 4-7: Branchial Apparatus Organogenesis (Nerve + Artery + Cartilage + Muscle)"]) --> N2{"Branchial Arch Units"}
   N2 -->|"1st Arch: Mandibular (CN V3)"| N3["Arch 1 Derivatives"]
   N2 -->|"2nd Arch: Hyoid / Reichert (CN VII)"| N4["Arch 2 Derivatives"]
   N2 -->|"3rd Arch (CN IX)"| N5["Arch 3 Derivatives"]

@@ -6,8 +6,8 @@ tags:
   - deep-neck-spaces
   - cervical-fascia
   - danger-space
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.93"
@@ -43,20 +43,19 @@ aliases:
   - **Parapharyngeal Space**: Inverted pyramid divided by the styloid process into the **pre-styloid compartment** (internal maxillary artery, fat, medial pterygoid; trismus) and **post-styloid compartment** (carotid sheath: ICA, IJV, CN IX–XII, sympathetic chain; Horner syndrome, lower cranial neuropathies).
 
 ```mermaid
-%% Deep Cervical Fascia Anatomy
+%% Deep Neck Space Spread Routes | mode: flowchart TD | why: one source branches into distinct spaces with different consequences
 flowchart TD
-  N1["Deep Cervical Fascia"] -->|"Superficial (Investing) Layer"| N2["Invests SCM & Trapezius"]
-  N1 -->|"Middle (Visceral) Layer"| N3["Encloses Pharynx, Trachea, Thyroid"]
-  N3 --> N4["Buccopharyngeal Fascia"]
-  N1 -->|"Deep (Prevertebral) Layer"| N5["Splits into Alar & Prevertebral"]
-  N5 --> N6["Binds Danger Space to Diaphragm"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N2 blue
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N5 purple
+  N1(["Odontogenic, Tonsillar, or Salivary Source"]) --> N2{"Fascial Space Reached"}
+  N2 -->|"Retropharyngeal"| N3["Skull Base to T1-T4 Where Alar and Visceral Fascia Fuse"]
+  N2 -->|"Danger Space"| N4["Skull Base to Diaphragm at T12"]
+  N4 --> N5["Descending Necrotizing Mediastinitis"]
+  N2 -->|"Parapharyngeal"| N6{"Styloid Compartment"}
+  N6 -->|"Pre-styloid"| N7["Trismus: Medial Pterygoid and Fat"]
+  N6 -->|"Post-styloid"| N8["Carotid Sheath, CN IX-XII, Horner Syndrome"]
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N6 red
+  class N5 red
 ```
+*Figure: Deep neck infection consequences depend on the fascial space reached. Source: this note*
 
 ### Key Consultation Supplies
 - Personal protective equipment (PPE): Eye protection/face shield, mask, gown, gloves

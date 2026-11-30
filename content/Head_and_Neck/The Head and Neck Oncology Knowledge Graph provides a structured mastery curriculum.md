@@ -9,8 +9,8 @@ tags:
   - surgical-oncology
   - microvascular-reconstruction
   - endocrine-surgery
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.200–212"
@@ -48,17 +48,6 @@ flowchart BT
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **1,325 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
-
-```mermaid
-%% Head & Neck Oncology & Endocrine Mastery Progression
-flowchart BT
-  N1["Tier I: Bedrock Foundations — Fascial Layers, Lymphatics, Staging & Molecular Biology"] --> N2["Tier II: Deep Neck Space Infections, Ludwig Angina & Necrotizing Fasciitis"]
-  N2 --> N3["Tier III: Thyroid & Parathyroid Surgery & Calcium Homeostasis"]
-  N3 --> N4["Tier IV: Major Salivary Gland Surgery & Facial Nerve Preservation"]
-  N4 --> N5["Tier V: Upper Aerodigestive Malignancies, TORS & Transoral Laser"]
-  N5 --> N6["Tier VI: Comprehensive & Selective Neck Dissections & Open Resections"]
-  N6 --> N7["Tier VII: Free Flap Reconstruction & Microvascular Crisis Salvage"]
-```
 
 ---
 

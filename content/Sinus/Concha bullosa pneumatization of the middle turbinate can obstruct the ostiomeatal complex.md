@@ -6,8 +6,8 @@ tags:
   - concha-bullosa
   - middle-turbinate
   - anatomical-variants
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch4, p.55–56"
@@ -33,7 +33,7 @@ A **Concha Bullosa** is an anatomical variant characterized by **pneumatization 
 ```mermaid
 %% Concha Bullosa Resection Protocol
 flowchart TD
-  N1(["Concha Bullosa: Pneumatized Middle Turbinate [30-50% Prevalence]"]) --> N2{"Anatomical Classification Subtypes"}
+  N1(["Concha Bullosa: Pneumatized Middle Turbinate (30-50% Prevalence)"]) --> N2{"Anatomical Classification Subtypes"}
   N2 --> N3["1. Lamellar (Vertical Lamella) / 2. Bulbous (Inferior Bulb) / 3. True Concha (Both)"]
   N2 --> N4{"Pathophysiological Manifestations"}
   N4 --> N5["Lateral Bulging Compresses Ethmoid Infundibulum & Uncinate Process"]

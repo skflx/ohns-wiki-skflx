@@ -8,8 +8,8 @@ tags:
   - omalizumab
   - mepolizumab
   - t2-inflammation
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.179–183"
@@ -52,7 +52,7 @@ aliases:
 ```mermaid
 %% CRS Biologics Molecular Targets and EPOS Protocol
 flowchart TD
-  N1(["Severe Recalcitrant Type 2 CRSwNP Post-FESS and Topical Steroids"]) --> N2{"EPOS 2020 Eligibility Criteria [>=3 Required]"}
+  N1(["Severe Recalcitrant Type 2 CRSwNP Post-FESS and Topical Steroids"]) --> N2{"EPOS 2020 Eligibility Criteria (>=3 Required)"}
   N2 --> N3["Type 2 Biomarkers + >=2 Steroid Courses/Yr + SNOT-22 >=40 + Anosmia + Asthma"]
   N2 --> N4{"Targeted Monoclonal Antibody Selection"}
   N4 -->|"Anti-IL 4R alpha Pathway (First-Line Dual Blockade)"| N5{"Dupilumab Mechanism"}

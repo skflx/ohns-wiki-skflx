@@ -6,8 +6,8 @@ tags:
   - emergencies
   - internal-carotid-artery
   - crushed-muscle-patch
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -35,7 +35,7 @@ Immediate survival and cerebral perfusion depend on a rehearsed, step-by-step **
 ```mermaid
 %% Endoscopic Skull Base ICA Hemostasis Protocol
 flowchart TD
-  N1(["Endoscopic Skull Base High-Pressure ICA Laceration [100-300 mL/min]"]) --> N2{"Immediate Two-Surgeon Four-Hands Mobilization"}
+  N1(["Endoscopic Skull Base High-Pressure ICA Laceration (100-300 mL/min)"]) --> N2{"Immediate Two-Surgeon Four-Hands Mobilization"}
   N2 --> N3["Primary Surgeon: 2 Large-Bore Suction Catheters (Fr 10-12) Over Tear"]
   N2 --> N4["Secondary Surgeon: Continuous Warm Irrigation to Clear Lens & Hold Scope"]
   N2 --> N5{"Direct Hemostatic Control & Resuscitation"}
