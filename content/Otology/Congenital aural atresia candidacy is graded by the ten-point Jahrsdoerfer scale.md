@@ -6,8 +6,8 @@ tags:
   - congenital
   - atresia
   - microtia
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "KJLee, Ch45, p.845"
@@ -36,7 +36,7 @@ aliases:
 - Bone-conduction implants are the alternative for low scores or family preference, with excellent audiologic outcomes.
 
 ```mermaid
-%% Jahrsdoerfer Grading Scale for Aural Atresia Candidacy
+%% Jahrsdoerfer Grading Scale for Aural Atresia Candidacy | mode: flowchart | why: scored criteria branch to a candidacy decision
 flowchart TD
   N1(["Congenital Aural Atresia / Microtia: High-Resolution Temporal Bone CT Scan"]) --> N2{"Evaluate 10-Point Jahrsdoerfer Radiographic Parameter Spectrum"}
   N2 -->|"High-Weight Parameter (2 Points)"| N3["Stapes Superstructure Present & Mobile (2 Pts: Single Most Critical Feature)"]

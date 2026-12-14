@@ -6,8 +6,8 @@ tags:
   - facial-nerve
   - danger-zones
   - pitanguys-line
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Cheek"

@@ -11,8 +11,8 @@ tags:
   - curriculum
   - source-document
   - self-assessment
-last_revised: 2026-11-30
-modified: 2026-11-30
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"

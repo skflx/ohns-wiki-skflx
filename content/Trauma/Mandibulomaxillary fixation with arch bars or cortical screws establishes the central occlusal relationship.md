@@ -6,8 +6,8 @@ tags:
   - mmf
   - arch-bars
   - occlusion
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AOCMF2012, Ch1.5, p.115"

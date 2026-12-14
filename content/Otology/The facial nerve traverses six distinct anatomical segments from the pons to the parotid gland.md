@@ -6,8 +6,8 @@ tags:
   - facial-nerve
   - anatomy
   - fallopian-canal
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, CH02"
@@ -43,7 +43,7 @@ The **facial nerve (CN VII)** has the longest intra-osseous course of any crania
   - **Extratemporal Segment ($15\text{–}20\text{ mm}$)**: Exits the stylomastoid foramen, bifurcates at the pes anserinus within the parotid gland into temporofacial and cervicofacial divisions.
 
 ```mermaid
-%% Facial Nerve Six Anatomical Segments
+%% Facial Nerve Six Anatomical Segments | mode: flowchart | why: segments follow the nerve's course in order
 flowchart TD
   N1(["Pontomedullary Junction: Motor, Sensory & Parasympathetic Fibers Emerge"]) --> N2{"Six Sequential Anatomical Segments of CN VII"}
   N2 -->|"1. Intracranial / Cisternal Segment (23-24 mm: Traverses Cerebellopontine Angle with CN VIII)"| N3["CPA Cistern"]

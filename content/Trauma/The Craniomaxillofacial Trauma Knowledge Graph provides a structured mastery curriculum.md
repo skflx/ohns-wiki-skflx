@@ -10,8 +10,8 @@ tags:
   - residency-guide
   - curriculum
   - self-assessment
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "AOCMF2012, Principles of Internal Fixation of the Craniomaxillofacial Skeleton"

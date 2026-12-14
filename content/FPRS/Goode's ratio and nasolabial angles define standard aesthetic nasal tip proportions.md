@@ -6,8 +6,8 @@ tags:
   - rhinoplasty
   - nasal-analysis
   - aesthetic-proportions
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Reconstruction of the Nose"

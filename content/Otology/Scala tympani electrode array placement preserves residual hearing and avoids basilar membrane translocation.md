@@ -6,8 +6,8 @@ tags:
   - cochlear-implantation
   - scala-tympani
   - translocation
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "KJLee"

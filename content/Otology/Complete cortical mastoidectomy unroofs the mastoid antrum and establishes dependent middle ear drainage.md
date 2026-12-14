@@ -7,8 +7,8 @@ tags:
   - surgical-technique
   - cortical-mastoidectomy
   - temporal-bone
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.7–8"
@@ -48,7 +48,7 @@ aliases:
   - **Lateral Semicircular Canal (LSCC) Dome**: Forms the medial wall of the aditus ad antrum in immutable endochondral [[The otic capsule is an immutable endochondral bone that provides fixed surgical reference landmarks|otic capsule]] bone; serves as the constant depth governor and landmark for the tympanic segment and second genu of [[The facial nerve traverses six distinct anatomical segments from the pons to the parotid gland|CN VII]].
 
 ```mermaid
-%% Cortical Mastoidectomy Step-by-Step Sequence
+%% Cortical Mastoidectomy Step-by-Step Sequence | mode: flowchart | why: ordered drilling steps with branch points
 flowchart TD
   N1(["Acute Coalescent Mastoiditis / Access for Facial Recess / Endolymphatic Sac Surgery"]) --> N2["Postauricular Incision & Complete Subperiosteal Exposure of Macewen Triangle"]
   N2 --> N3["Delineate Surgical Boundaries with Large Cutting Burr: Tegmen Superiorly & Sigmoid Posteriorly"]

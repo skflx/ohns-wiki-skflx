@@ -7,8 +7,8 @@ tags:
   - gustatory-anatomy
   - chorda-tympani
   - cranial-nerves
-last_revised: 2026-11-03
-modified: 2026-11-03
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
@@ -37,7 +37,7 @@ aliases:
 Gustatory sensation operates through specialized **taste buds** (aggregations of 50–100 neuroepithelial cells) embedded within lingual papillae (fungiform, foliate, and circumvallate) and extralingual mucosa, transmitted by four cranial nerve pathways including the [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|chorda tympani]] ($CN\ VII$), GSPN ($CN\ VII$), glossopharyngeal nerve ($CN\ IX$), and the internal branch of the [[The superior laryngeal nerve provides supraglottic sensation and cricothyroid motor control|superior laryngeal nerve]] ($CN\ X$):
 
 ```mermaid
-%% Central Gustatory Neuroanatomical Pathway
+%% Central Gustatory Neuroanatomical Pathway | mode: flowchart | why: afferent nerves converge along one relay pathway
 flowchart TD
   N1(["Taste Receptor Stimulation: Tongue / Palate / Epiglottis"]) --> N2{"Peripheral Nerve Routing"}
   N2 -->|"Anterior 2/3 Tongue"| N3["Chorda Tympani (CN VII)"]

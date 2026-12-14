@@ -6,8 +6,8 @@ tags:
   - vascular-malformations
   - lymphatic-malformation
   - cystic-hygroma
-last_revised: 2026-11-30
-modified: 2026-11-30
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.211–212"
@@ -48,7 +48,7 @@ aliases:
      - *Treatment*: Poor response to sclerotherapy; managed with **Sirolimus (mTOR inhibitor)**, bleomycin, CO2/radiofrequency mucosal ablation, or targeted partial debulking.
 
 ```mermaid
-%% Lymphatic Malformation Classification and Therapy Protocol
+%% Lymphatic Malformation Classification and Therapy Protocol | mode: flowchart | why: cyst type branches to its treatment
 flowchart TD
   N1(["Congenital Slow-Flow Vascular Malformation (GLUT-1 Negative, Rarely Regresses)"]) --> N2{"Morphological Classification on MRI T2-STIR"}
   N2 -->|"Macrocystic LM (Cyst Cavities > 2.0 cm - Cystic Hygroma)"| N3{"Macrocystic Pathway"}

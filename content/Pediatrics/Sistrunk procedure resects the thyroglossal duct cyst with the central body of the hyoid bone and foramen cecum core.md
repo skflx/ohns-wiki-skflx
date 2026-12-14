@@ -6,8 +6,8 @@ tags:
   - thyroglossal-duct
   - sistrunk-procedure
   - surgical-craft
-last_revised: 2026-11-30
-modified: 2026-11-30
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
@@ -39,7 +39,7 @@ The **Sistrunk Procedure (Walter Sistrunk, 1920)** is the gold standard surgical
   3. **Core of Tongue Base Musculature to Foramen Cecum**: Core out a **$5\text{–}10\text{-mm}$ cylindrical cone of [[Geniohyoid and genioglossus muscles are primary upper airway dilators maintaining pharyngeal patency|genioglossus muscle]]** along the tract up to, but not through, the mucosa of the **foramen cecum** (placing an assistant's finger in the oral cavity to push the foramen cecum forward).
 
 ```mermaid
-%% Sistrunk Resection Triad and CN XII Safety Protocol
+%% Sistrunk Resection Triad and CN XII Safety Protocol | mode: flowchart | why: ordered resection steps with a safety branch
 flowchart TD
   N1(["Midline Anterior Neck Mass: Thyroglossal Duct Cyst (TGDC)"]) --> N2{"Microscopic Ductule Arborization"}
   N2 --> N3["Epithelial Duct Traverses Hyoid Periosteum to Foramen Cecum"]

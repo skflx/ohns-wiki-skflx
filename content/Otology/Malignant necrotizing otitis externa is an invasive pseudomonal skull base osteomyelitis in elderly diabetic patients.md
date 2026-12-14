@@ -6,8 +6,8 @@ tags:
   - skull-base-osteomyelitis
   - malignant-otitis-externa
   - pseudomonas
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Otology"

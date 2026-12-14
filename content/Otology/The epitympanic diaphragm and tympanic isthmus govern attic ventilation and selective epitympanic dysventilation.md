@@ -7,8 +7,8 @@ tags:
   - ventilation-pathways
   - prussak-space
   - cholesteatoma
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, CH02"
@@ -56,7 +56,7 @@ The middle ear cleft functions as a compartmentalized aerodynamic system partiti
     2. **Posterosuperior Mesotympanic Pathway (Pars Tensa Retraction)**: Posterosuperior tensa retraction $\rightarrow$ incudostapedial joint $\rightarrow$ retrotympanum $\rightarrow$ [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|facial recess]] and **sinus tympani** (the primary site of recidivism).
 
 ```mermaid
-%% Epitympanic Diaphragm and Attic Dysventilation
+%% Epitympanic Diaphragm and Attic Dysventilation | mode: flowchart | why: airflow pathway with a blocked-isthmus branch
 flowchart TD
   N1(["Middle Ear Mucosal Folds Form Epitympanic Diaphragm (Malleal, Incudal & Stapedial Folds)"]) --> N2["Separates Upper Epitympanum (Attic) from Lower Mesotympanum"]
   N2 --> N3["Tympanic Isthmus (Anterior & Posterior Isthmus Openings): Sole Ventilation Route from Mesotympanum to Attic"]

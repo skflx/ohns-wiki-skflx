@@ -6,8 +6,8 @@ tags:
   - skin-resurfacing
   - chemical-peels
   - co2-laser
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-11-30
+modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
