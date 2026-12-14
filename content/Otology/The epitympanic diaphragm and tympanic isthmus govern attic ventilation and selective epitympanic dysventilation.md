@@ -53,7 +53,7 @@ The middle ear cleft functions as a compartmentalized aerodynamic system partiti
   - *Selective Epitympanic Dysventilation*: Occurs when a **complete tensor fold is present and mucosal swelling or scarring blocks the tympanic isthmus**. Even with a fully patent, normally functioning Eustachian tube and a well-aerated mesotympanum, the epitympanum experiences isolated chronic negative pressure, driving selective pars flaccida retraction.
   - *Two Classic Cholesteatoma Propagation Highways*:
     1. **Attic Pathway (Pars Flaccida Retraction)**: Pars flaccida $\rightarrow$ [[Primary acquired cholesteatoma arises from retraction pocket invagination of the pars flaccida into Prussak space|Prussak's space]] $\rightarrow$ posterior pouch of von Tröltsch $\rightarrow$ superior incudal space $\rightarrow$ aditus ad antrum $\rightarrow$ mastoid antrum.
-    2. **Posterosuperior Mesotympanic Pathway (Pars Tensa Retraction)**: Posterosuperior tensa retraction $\rightarrow$ incudostapedial joint $\rightarrow$ retrotympanum $\rightarrow$ [[The facial recess is bounded by the facial nerve, chorda tympani, and fossa incudis|facial recess]] and **sinus tympani** (the primary site of recidivism).
+    2. **Posterosuperior Mesotympanic Pathway (Pars Tensa Retraction)**: Posterosuperior tensa retraction $\rightarrow$ incudostapedial joint $\rightarrow$ retrotympanum $\rightarrow$ [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|facial recess]] and **sinus tympani** (the primary site of recidivism).
 
 ```mermaid
 %% Epitympanic Diaphragm and Attic Dysventilation
@@ -84,4 +84,4 @@ flowchart TD
 - **Endoscopic Ear Surgery**: [[Transcanal endoscopic ear surgery TEES provides line-of-sight visualization into the sinus tympani and epitympanum|TEES Line of Sight]]
 - **Cortical Mastoidectomy**: [[Complete cortical mastoidectomy unroofs the mastoid antrum and establishes dependent middle ear drainage|Mastoidectomy Gate Sequence]]
 - **Otic Capsule Foundation**: [[The otic capsule is an immutable endochondral bone that provides fixed surgical reference landmarks|Otic Capsule Invariant]]
-- **Facial Recess Keyhole**: [[The facial recess is bounded by the facial nerve, chorda tympani, and fossa incudis|Facial Recess Boundaries]]
+- **Facial Recess Keyhole**: [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|Facial Recess Boundaries]]

@@ -6,11 +6,13 @@ tags:
   - frontal-sinus
   - mucocele
   - bony-erosion
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "AtlasESS19, Ch10, p.1"
+  - "AtlasESS19, Ch10, p.4–5"
+  - "KJLee, Ch26, p.485, 505"
 aliases:
   - "Frontal Sinus Mucocele"
   - "Frontoethmoidal Mucocele"
@@ -31,31 +33,42 @@ aliases:
 A **mucocele** is an expansile, mucus-filled, epithelial-lined cyst resulting from complete obstruction of a sinus ostium. The **frontal and frontoethmoidal sinuses** are the most common sites ($>60\text{–}70\%$ of all paranasal sinus mucoceles).
 
 ```mermaid
-%% Frontal Mucocele Pathophysiology and Marsupialization Protocol
+%% Frontal Sinus Mucocele Pathophysiology and Marsupialization | mode: flowchart | why: traces the sequential pressure-cytokine resorption cascade into parallel bony erosion sites and stepwise Draf marsupialization
+%% VERIFY: Inferolateral direction of proptosis (checked: note body [states proptosis], AtlasESS19 Ch10, KJLee, ENT Secrets, cummings_raw, encyclo_raw, Study Guides)
 flowchart TD
-  N1(["Complete Frontal Sinus Ostial Blockade: Post-Surgical, Post-Traumatic, or Inflammatory"]) --> N2{"Intracavity Secretory Dynamics"}
-  N2 --> N3["Continuous Mucus Production Inside Closed, Epithelial-Lined Bony Chamber"]
-  N2 --> N4["Elevated Intraluminal Hydrostatic Pressure & Inflammatory Secretions"]
-  N2 --> N5{"CYTOKINE-DRIVEN OSTEOCLASTIC RESORPTION"}
-  N5 --> N6["High Levels of PGE2, IL-1, IL-6 & TNF-alpha Activate Subperiosteal Osteoclasts"]
-  N5 --> N7["Progressive Bony Remodeling & Thinning of Orbital Roof & Posterior Table"]
-  N5 --> N8["Clinical Manifestations: Inferolateral Proptosis, Diplopia & Dural Exposure"]
-  N5 --> N9{"ENDOSCOPIC MARSUPIALIZATION GOLD STANDARD"}
-  N9 --> N10["Step 1: Wide Endoscopic Drainage (Draf IIa, IIb, or III Modified Lothrop)"]
-  N9 --> N11["Step 2: Evacuate Inspissated Viscous Mucus & Unroof Cavity"]
-  N9 --> N12["Step 3: STRICT PRESERVATION OF MUCOCELE WALL (Viable Ciliated Epithelium)"]
-  N9 --> N13["DO NOT STRIP MUCOSA: Stripping Bare Bone Induces Severe Cicatricial Restenosis"]
+  subgraph Pathophysiology ["Pathophysiology & Osteoclastic Resorption"]
+    direction TB
+    N1(["Complete frontal ostial blockade: surgery, trauma, or inflammation"]) --> N2["Continuous mucus production in closed epithelial chamber"]
+    N2 --> N3["Elevated hydrostatic pressure & PGE2, IL-1, IL-6, TNF-alpha"]
+    N3 --> N4["Subperiosteal osteoclast activation & bony remodeling"]
+  end
+
+  subgraph Erosion ["Bony Erosion & Presentation"]
+    direction TB
+    N4 --> E1["Orbital roof thinning: inferolateral proptosis ⚠︎ & diplopia"]
+    N4 --> E2["Posterior table erosion: dural exposure & intracranial extension"]
+  end
+
+  subgraph Surgery ["Endoscopic Marsupialization Protocol"]
+    direction TB
+    N4 ==> M1["1. Wide endoscopic drainage: Draf IIa, IIb, or III"]
+    M1 --> M2["2. Unroof cavity & evacuate inspissated viscous mucus"]
+    M2 --> M3["3. Preserve mucocele wall (viable ciliated epithelium)"]
+    M3 -.->|"Stripping mucosa"| M4["AVOID: Bare bone causes osteoneogenesis & cicatricial restenosis"]
+  end
+
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3,N4 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N10,N11 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N7,N8 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N12,N13 purple
+  class N2,N3 blue
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N6 red
+  class N4 red
+  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+  class E1,E2 orange
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class M1,M2 green
+  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class M3,M4 purple
 ```
+*Figure: Complete frontal ostial obstruction drives pressure- and cytokine-mediated osteoclastic thinning of the orbital roof and posterior table, managed by wide Draf IIa–III marsupialization while preserving viable respiratory epithelium to prevent osteoneogenesis and restenosis. Source: AtlasESS19, Ch10, p.1, 4–5; KJLee, Ch26, p.485, 505; this note.*
 
 ### Endoscopic Marsupialization Gold Standard
 - **Wide Marsupialization**: Endoscopic Draf IIa, IIb, or III procedure to widely unroof the mucocele and integrate it into the nasal cavity.

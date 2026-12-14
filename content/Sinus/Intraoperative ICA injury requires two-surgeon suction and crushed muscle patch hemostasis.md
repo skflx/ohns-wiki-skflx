@@ -6,13 +6,14 @@ tags:
   - emergencies
   - internal-carotid-artery
   - crushed-muscle-patch
-last_revised: 2026-11-30
-modified: 2026-11-30
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
   - "KJLee, Ch29"
   - "AtlasESS19, Ch30"
+  - "Lum 2019, Acta Otorhinolaryngol Ital 39(2):130-136, doi:10.14639/0392-100X-1312"
 aliases:
   - "Internal Carotid Artery Crisis Protocol"
   - "Crushed Muscle Patch Technique"
@@ -37,7 +38,7 @@ Immediate survival and cerebral perfusion depend on a rehearsed, step-by-step **
 ```mermaid
 %% ICA Injury Two-Surgeon Crisis Drill | mode: sequenceDiagram | why: the drill is about who does what at the same moment, which par and alt show directly
 %% VERIFY: 10-12 Fr suction size (checked: KJLee Ch29, AtlasESS19 Ch30; neither states it)
-%% VERIFY: MAP >= 70-80 mmHg target (checked: KJLee Ch29 says lower the blood pressure, AtlasESS19 Ch30 says controlled hypotension; sources conflict)
+%% VERIFY: MAP > 75 mmHg is an owner rule (checked: Lum 2019 recommends normotension and its case held MAP 60 intra-op, 90-100 post-op; KJLee Ch29 and AtlasESS19 Ch30 say lower the BP / controlled hypotension; adenosine case reports use transient hypotension to seat the patch)
 %% VERIFY: temporalis as muscle donor (checked: KJLee Ch29 names neck or thigh muscle only)
 %% VERIFY: Cottle clamp as the crushing tool (checked: KJLee Ch29 meshed muscle, AtlasESS19 Ch30 crushed muscle plug; tool not named)
 %% VERIFY: 10-15 minutes of pressure (checked: KJLee Ch29, AtlasESS19 Ch30; neither states it)
@@ -60,7 +61,7 @@ sequenceDiagram
   par Patch and perfusion
     Note over S1,S2: Harvest vastus lateralis or temporalis ⚠︎ muscle, crush it in a Cottle clamp ⚠︎ to lyse myocytes and release tissue factor (III)
   and
-    An->>An: Hold MAP ≥ 70-80 mmHg for Circle of Willis perfusion ⚠︎
+    An->>An: Resuscitate toward normotension, MAP > 75 ⚠︎, for cerebral perfusion
   end
   S1->>S1: Inset the crushed muscle patch on the arterial defect under suction control
   S1->>S1: Steady pressure on the patch for 10-15 minutes ⚠︎
@@ -71,7 +72,7 @@ sequenceDiagram
     IR->>IR: Endovascular occlusion or embolization
   end
 ```
-*Figure: One surgeon holds suction on the tear while the other keeps the scope clear and anaesthesia resuscitates, all at once; a crushed muscle patch holds the bleed until angiography chooses stent or occlusion. Source: this note; KJLee, Ch29; AtlasESS19, Ch30*
+*Figure: One surgeon holds suction on the tear while the other keeps the scope clear and anaesthesia resuscitates, all at once; a crushed muscle patch holds the bleed until angiography chooses stent or occlusion. KJLee and AtlasESS19 advise controlled hypotension; Lum 2019 recommends normotension to protect cerebral perfusion. Source: this note; KJLee, Ch29; AtlasESS19, Ch30; Lum 2019*
 
 ### Why Crushed Muscle Outperforms Synthetic Hemostatics
 - **Tissue Factor (Factor III) Release**: Crushing skeletal muscle mechanically lyses myocytes, releasing massive concentrations of **Tissue Factor** directly onto the high-velocity arterial tear, rapidly initiating the extrinsic clotting cascade.

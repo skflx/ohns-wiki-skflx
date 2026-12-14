@@ -6,11 +6,13 @@ tags:
   - sleep-medicine
   - genioglossus
   - pharyngeal-dilators
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsPed, Pediatric Airway & Stridor Evaluation"
+  - "CummingsReview2017, Ch9, p.190"
+  - "EncycloOto, Vol O, p.49–50"
 aliases:
   - "Genioglossus Muscle"
   - "Geniohyoid Muscle"
@@ -46,27 +48,41 @@ Pharyngeal patency during inspiration relies on the active phasic contraction of
   - Subatmospheric pressure during inspiration stimulates mucosal mechanoreceptors in the larynx/pharynx, triggering **reflex phasic activation of the genioglossus preceding diaphragmatic movement**.
 
 ```mermaid
-%% Upper Airway Dilator Neuromuscular Reflex Protocol
+%% Genioglossus, Geniohyoid, and Upper Airway Dilator Reflex | mode: flowchart | why: splits the negative pressure reflex at a true sleep-state branch separating coordinated parallel dilator recruitment from Pcrit collapse
+%% VERIFY: CN IX/X afferent pathway for negative pressure reflex (checked: note body [states mucosal mechanoreceptors], CummingsPed, CummingsReview2017 Ch9, KJLee, ENT Secrets, encyclo_raw, Study Guides)
+%% VERIFY: Old diagram grouped NREM with wakeful recruitment while EncycloOto Vol O p.50 and note body state dilator tone declines from wakefulness to NREM and further in REM
 flowchart TD
-  N1(["Inspiratory Subatmospheric Suction Pressure within Pharyngeal Airway"]) --> N3["Mucosal Mechanoreceptors Trigger Pre-Inspiratory Reflex via CN IX / X Afferents"]
-  N3 --> N4{"Wakeful / NREM Recruitment vs REM Sleep Atonia"}
-  N4 -->|"Genioglossus Muscle (CN XII Medial Branch)"| N6(["Protrudes & Depresses Tongue to Expand Retroglossal & Retropalatal Lumen"])
-  N4 -->|"Geniohyoid Muscle (C1 Nerve via CN XII)"| N8(["Pulls Hyoid Bone & Larynx Anterosuperiorly to Stabilize Hypopharynx"])
-  N4 -->|"Tensor Veli Palatini (CN V3) & Palatopharyngeus (CN X)"| N10(["Tenses Velum & Splints Lateral Pharyngeal Walls Against Inward Collapse"])
-  N4 -.->|"Sleep-State Onset & REM Sleep Atonia"| N11["Loss of Phasic Neuromuscular Dilator Tone"]
-  N11 --> N12A["Intraluminal Suction Exceeds Critical Closing Pressure (Pcrit)"]
-  N12A --> N12(["Dynamic Pharyngeal Airway Collapse"])
+  N1(["Inspiratory subatmospheric suction in pharyngeal airway"]) --> N2["Mucosal mechanoreceptors trigger pre-inspiratory reflex (CN IX/X ⚠︎)"]
+  N2 --> D1{"Sleep-state neuromuscular tone?"}
+
+  D1 -->|"Wakeful intact reflex"| M0["Coordinated Phasic Dilator Recruitment"]
+  D1 -.->|"Sleep onset blunting or REM atonia"| C1["Loss of phasic neuromuscular dilator tone"]
+
+  subgraph Dilators ["Upper Airway Dilator Effectors"]
+    direction TB
+    M0 --> M1["Genioglossus (CN XII medial): protrudes/depresses tongue"]
+    M0 --> M2["Geniohyoid (C1 via CN XII): pulls hyoid/larynx anterosuperiorly"]
+    M0 --> M3["Tensor veli palatini (V3) & palatopharyngeus/glossus (X): splint palate/walls"]
+  end
+
+  subgraph Collapse ["Sleep-Disordered Collapse"]
+    direction TB
+    C1 --> C2["Intraluminal suction exceeds critical closing pressure (Pcrit)"]
+    C2 --> C3(["Dynamic pharyngeal airway collapse"])
+  end
+
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
+  class N2,M0 blue
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N6 green
+  class M1 green
   classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N8 orange
+  class M2 orange
   classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N10 purple
+  class M3 purple
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N11,N12A,N12 red
+  class C1,C2,C3 red
 ```
+*Figure: Pharyngeal mechanoreceptors trigger pre-inspiratory recruitment of the genioglossus, geniohyoid, palatal, and lateral wall dilators while awake, whereas sleep-onset blunting and REM atonia drop neuromuscular tone below Pcrit and precipitate collapse. Source: CummingsReview2017, Ch9, p.190; EncycloOto, Vol O, p.49–50; this note.*
 
 ### Surgical Technique & Critical Safety Checks
 - **Sleep-State Depletion**: In OSA patients, this reflex is blunted during sleep onset and completely abolished during REM sleep, permitting airway collapse (see [[Hypoglossal nerve stimulation HGNS activates the medial branch of CN XII to advance the tongue during inspiration|HGNS Stimulation]]).

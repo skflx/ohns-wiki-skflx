@@ -6,11 +6,12 @@ tags:
   - lymph-nodes
   - staging
   - neck-levels
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.77–78"
+  - "ENTSecrets"
 aliases:
   - "Cervical Lymph Node Levels"
   - "Robbins Classification"
@@ -51,22 +52,19 @@ The Robbins / AAO-HNS classification categorizes cervical lymphatics into seven 
   - **Virchow's Node (Troisier's Sign — Left Level VB)**: Left supraclavicular node sitting at the confluence of the thoracic duct and left subclavian vein; indicates **infradiaphragmatic malignancy** (gastric, pancreatic, pelvic).
 
 ```mermaid
-%% Cervical Lymph Node Levels
-flowchart TD
-  N1["Neck Drainage Basins"] -->|"Level I (Submental / Submandibular)"| N2["Oral Cavity & Lips"]
-  N1 -->|"Levels II-IV (Internal Jugular Chain)"| N3["Pharynx & Larynx"]
-  N1 -->|"Level V (Posterior Triangle)"| N4["Scalp & Nasopharynx"]
-  N1 -->|"Level VI (Central Compartment)"| N5["Thyroid & Subglottis"]
-  N1 -->|"Level VII (Superior Mediastinum)"| N6["Tracheoesophageal Spread"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N2 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N5 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N6 purple
+%% Cervical Lymph Node Levels and Drainage Basins | mode: mindmap | why: Unordered anatomic classification of Robbins nodal basins and primary drainage sites
+mindmap
+  root(("Neck Drainage Basins: Levels I-VII"))
+    ("Anterior & Lateral Neck")
+      ("Level I — Submental IA / Submandibular IB: Oral Cavity & Lips")
+      ("Levels II-IV — Internal Jugular Chain: Pharynx & Larynx")
+    ("Posterior Triangle")
+      ("Level V — VA / VB Posterior Triangle: Scalp & Nasopharynx")
+    ("Central & Mediastinal")
+      ("Level VI — Central Compartment: Thyroid & Subglottis")
+      ("Level VII — Superior Mediastinum: Tracheoesophageal Spread")
 ```
+*Figure: Robbins cervical lymph node levels organized by anatomic neck compartment and primary metastatic drainage basins; key sentinel nodes include perifacial (IB), jugulodigastric (II), jugulo-omohyoid (III/IV), Virchow (left VB), and Delphian (VI). Source: CummingsReview2017, Ch5, p.77–78; ENTSecrets; this note.*
 
 ### Surgical Technique & Critical Safety Checks
 - **Predictable Metastatic Patterns**: Oral cavity drains to Levels I, II, III; larynx/pharynx to Levels II, III, IV; thyroid to Levels VI, III, IV, VB; cutaneous posterior scalp to Level V.

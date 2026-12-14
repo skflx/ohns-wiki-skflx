@@ -6,11 +6,14 @@ tags:
   - vasculitis
   - gpa-wegener
   - c-anca
-last_revised: 2026-11-30
-modified: 2026-11-30
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.184–185"
+  - "KJLee, Ch12, p.203–204"
+  - "CummingsReview2017, Ch4, p.68"
+  - "EncycloOto, Vol V, p.15–16"
 aliases:
   - "Granulomatosis with Polyangiitis (GPA)"
   - "Wegener's Granulomatosis"
@@ -33,31 +36,45 @@ aliases:
 The sinonasal tract is involved in **$>90\%$ of patients** and is frequently the presenting site.
 
 ```mermaid
-%% GPA Diagnostic and Management Protocol
+%% Granulomatosis with Polyangiitis Presentation, Diagnosis, and Management | mode: flowchart | why: separates organ triad and saddle nose sequela from diagnostic workup and medical-surgical management without a false single-node fan-out
+%% VERIFY: Microabscesses in GPA biopsy triad (checked: note body, KJLee Ch12 p.203, ENT Secrets, CummingsReview2017 Ch11 p.234-235 [shows vasculitis and fibrinoid collagen degeneration; microabscesses appears only in ch11_gap_analysis.md], EncycloOto Vol V p.16)
 flowchart TD
-  N1(["Granulomatosis with Polyangiitis (GPA / Wegener's): Small-Vessel Vasculitis"]) --> N2{"Classical Organ-System Triad"}
-  N2 --> N3["1. UPPER AIRWAY (>90%): Friable Granular Mucosa, Septal Perforation & Crusting"]
-  N2 --> N4["2. LOWER AIRWAY: Cavitary Pulmonary Nodules & Diffuse Alveolar Hemorrhage"]
-  N2 --> N5["3. RENAL: Rapidly Progressive Pauci-Immune Crescentic Glomerulonephritis"]
-  N2 --> N6{"SEROLOGICAL & HISTOLOGICAL CONFIRMATION"}
-  N6 --> N7["c-ANCA (PR3-ANCA) Positive in >90% of Active Systemic Disease"]
-  N6 --> N8["Biopsy: Triad of Necrotizing Vasculitis, Granulomas & Microabscesses"]
-  N2 --> N9["STRUCTURAL COMPLICATIONS"]
-  N9 --> N10["Necrotizing Chondritis of Quadrangular Cartilage -> SADDLE NOSE DEFORMITY"]
-  N2 --> N11{"MEDICAL REMISSION & SURGICAL RESTRAINT PROTOCOL"}
-  N11 --> N12["First-Line Induction: RITUXIMAB (Anti-CD20) or CYCLOPHOSPHAMIDE + High-Dose Steroids"]
-  N11 --> N13["ELECTIVE SURGERY CONTRAINDICATED IN ACTIVE FLARES (Triggers Cicatricial Collapse)"]
+  N1(["GPA (Wegener's): Necrotizing Small-to-Medium Vessel Vasculitis"]) --> C1["Classical Organ-System Triad"]
+  N1 --> C2["Diagnostic Confirmation"]
+  N1 --> C3["Medical Induction & Surgical Restraint"]
+
+  subgraph Triad ["Organ Triad & Structural Sequela"]
+    direction TB
+    C1 --> U1["Upper Airway (>90%): friable mucosa, crusting, septal perforation"]
+    C1 --> U2["Lower Airway: cavitary nodules & diffuse alveolar hemorrhage"]
+    C1 --> U3["Renal: rapidly progressive pauci-immune crescentic GN"]
+    U1 --> U4["Necrotizing chondritis of quadrangular cartilage -> saddle nose"]
+  end
+
+  subgraph Workup ["Serology & Histopathology"]
+    direction TB
+    C2 --> D1["c-ANCA (PR3-ANCA): positive in >90% of active systemic disease"]
+    C2 --> D2["Biopsy: necrotizing vasculitis, granulomas & microabscesses ⚠︎"]
+  end
+
+  subgraph Management ["Remission Induction & Operative Timing"]
+    direction TB
+    C3 --> T1["First-line: rituximab (anti-CD20) or cyclophosphamide + steroids"]
+    C3 -.->|"Active flare"| T2["CONTRAINDICATED: elective FESS/septorhinoplasty (cicatricial collapse)"]
+  end
+
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3,N4,N5 blue
+  class U1,U2,U3 blue
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N12 green
+  class T1 green
   classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N13 orange
+  class T2 orange
   classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N7,N8 purple
+  class D1,D2 purple
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N10 red
+  class U4 red
 ```
+*Figure: GPA links a classic upper airway, pulmonary, and renal triad—progressing locally to cartilaginous septal destruction and saddle nose—with PR3 c-ANCA and biopsy confirmation before rituximab or cyclophosphamide induction, deferring elective sinonasal surgery during active flares. Source: KJLee, Ch12, p.203–204; CummingsReview2017, Ch4, p.68; EncycloOto, Vol V, p.15–16; this note.*
 
 ### Medical First-Line vs Surgical Restraint
 - **Medical Remission**: Induction with **Rituximab (anti-CD20)** or Cyclophosphamide + high-dose [[The Lund-Kennedy endoscopic staging system tracks mucosal edema, polyps, and discharge|systemic]] Corticosteroids.

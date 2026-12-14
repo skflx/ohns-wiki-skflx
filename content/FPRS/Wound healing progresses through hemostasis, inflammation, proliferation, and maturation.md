@@ -6,11 +6,15 @@ tags:
   - wound-healing
   - collagen-synthesis
   - tensile-strength
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "CummingsReview2017, Ch3, p.42"
+  - "ENTSecrets"
+  - "KJLee"
+  - "EncycloOto"
 aliases:
   - "Four Phases of Wound Healing"
   - "Collagen Deposition & Maturation"
@@ -31,25 +35,24 @@ aliases:
 Cutaneous wound [[O-to-Z rotation-advancement flaps and secondary intention healing reconstruct lateral forehead defects and concave anatomical transition zones|healing]] is an orchestrated biological cascade divided into four continuous, overlapping phases: **Hemostasis, Inflammation, Proliferation (Fibroplasia), and Maturation (Remodeling)**.
 
 ```mermaid
-%% Four Phases of Cutaneous Wound Healing
-flowchart TD
-  N1(["Cutaneous Incision / Soft Tissue Injury"]) --> N2{"Four Sequential Temporal Phases"}
-  N2 -->|"Phase 1: Hemostasis (Minutes to Hours post-Injury)"| N3["Platelet Aggregation (GPIIb/IIIa), Fibrin Mesh Clot & Release of PDGF/TGF-beta"]
-  N2 -->|"Phase 2: Inflammation (Days 1 to 4 post-Injury)"| N4["Neutrophil Influx (First 24-48h) followed by Essential Macrophage Phagocytosis & Growth Factor Secretion"]
-  N2 -->|"Phase 3: Proliferation (Days 4 to 21 post-Injury)"| N5["Angiogenesis, Fibroblast Proliferation, Granulation Tissue & Type III Collagen Synthesis"]
-  N2 -->|"Phase 4: Maturation / Remodeling (Day 21 to 1-2 Years)"| N6["Type III Collagen Replaced by Dense Crosslinked Type I Collagen along Stress Vectors"]
-  N6 --> N7["Final Scar Reaches Maximum 80% of Pre-Injury Unwounded Skin Tensile Strength"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
-  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
-  class N4 cyan
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N5 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N7 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N6 purple
+%% Cutaneous Wound Healing Phases Timeline | mode: timeline | why: the four phases and tensile strength milestones unfold in strict chronological order over minutes to years
+%% VERIFY: Hemostasis timeframe "minutes to hours" (checked: this note, CummingsReview2017 Ch3 p.42, ENTSecrets, KJLee, EncycloOto Vol W)
+%% VERIFY: Proliferation "days 4-21" and maturation start "day 21" (checked: this note, CummingsReview2017 Ch3 p.42, ENTSecrets — Cummings gives 4 days-2 weeks and 2 weeks-2 years; ENTSecrets starts remodeling at 3 weeks)
+%% VERIFY: Collagen crosslinks align "along stress vectors" (checked: this note, CummingsReview2017 Ch3 p.42, ENTSecrets — sources state parallel bundles)
+timeline
+  title Four overlapping phases and tensile strength of cutaneous wound healing
+  section Biological phases
+    Minutes to hours ⚠︎ : Hemostasis after cutaneous injury : Platelet aggregation (GPIIb/IIIa), fibrin mesh clot, PDGF and TGF-beta release
+    Days 1-4 : Inflammation : Neutrophil influx in first 24-48 hours : Essential macrophage phagocytosis (48-72h) and growth factor secretion
+    Days 4-21 ⚠︎ : Proliferation : Angiogenesis, fibroblast proliferation, granulation tissue, Type III collagen synthesis
+    Day 21 to 1-2 years ⚠︎ : Maturation and remodeling : Type III replaced by crosslinked Type I collagen along stress vectors ⚠︎ : Final scar plateaus at max 80% unwounded skin tensile strength
+  section Tensile strength milestones
+    1 week : 3-5% tensile strength (sutures removed)
+    3 weeks : About 20% tensile strength (rapid collagen deposition)
+    6 weeks : 50-60% tensile strength
+    3 months to 1 year : Maximum 80% of pre-injury skin tensile strength
 ```
+*Figure: Cutaneous repair progresses sequentially from platelet-fibrin hemostasis and macrophage-orchestrated inflammation to Type III collagen fibroplasia and Type I remodeling, plateauing at 80% native tensile strength. Source: this note; CummingsReview2017, Ch3, p.42; ENTSecrets; KJLee; EncycloOto*
 
 ### Tensile Strength Timeline
 - **1 Week**: $3\text{–}5\%$ of normal uninjured skin tensile strength (sutures removed).

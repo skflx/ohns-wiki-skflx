@@ -7,11 +7,13 @@ tags:
   - ilo
   - stridor
   - airway
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "AtlasESS19, Frontal Sinus Surgery & Ostial Clearance"
+  - "KJLee, Ch7"
+  - "ENTSecrets"
 aliases:
   - "Paradoxical Vocal Fold Motion"
   - "PVFM"
@@ -36,29 +38,38 @@ aliases:
 - Associations: [[Chronic refractory cough reflects laryngeal hypersensitivity treated with neuromodulators and behavioral suppression therapy|laryngeal hypersensitivity/chronic cough]], reflux, anxiety, high-performance athletics, irritant exposures — treat the neighbors.
 
 ```mermaid
-%% PVFM Inducible Laryngeal Obstruction and Rescue Breathing Cascade
-flowchart TD
-  N1(["Episodic Inspiratory Stridor / Dyspnea Triggered by Exercise / Irritants / Stress"]) --> N2["Paradoxical True Vocal Fold Adduction During INSPIRATION"]
-  N2 --> N3{"Diagnostic Stroboscopy & Spirometry Features"}
-  N3 --> N4["1. Flexible Scopy: Anterior 2/3 Adduction with Posterior Glottic Chink During Inspiration"]
-  N3 --> N5["2. Spirometry: Truncated / Flattened Variable Extrathoracic INSPIRATORY Loop (Normal Expiratory)"]
-  N3 --> N6["3. Asthma Discrimination: Inspiratory > Expiratory, Abrupt On/Off, Normal SpO2, Refractory to Albuterol"]
-  N3 --> N7{"Acute Episode Emergency Rescue Protocol"}
-  N7 --> N8["Rapid Quick Nasal Sniffs / Pursed-Lip Breathing"]
-  N8 --> N9["Triggers Reflex Posterior Cricoarytenoid (PCA) Abduction -> Opens Glottis"]
-  N9 --> N10["Avoids Unnecessary Emergency Intubation / Tracheostomy"]
-  N7 --> N11["Definitive: SLP Respiratory Retraining Therapy + Treat Reflux/Allergies"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N6 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N8,N9,N10 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N5 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N11 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N2,N4 red
+%% PVFM Episodic Adduction and Rescue Breathing Cycle | mode: stateDiagram-v2 | why: PVFM cycles between normal interictal glottic motion and triggered inspiratory adduction reversed by rescue breathing
+%% VERIFY: Anterior 2/3 vocal fold adduction on flexible laryngoscopy (checked: note body, KJLee, ENT Secrets)
+%% VERIFY: Refractory specifically to albuterol and avoidance of unnecessary tracheostomy (checked: note body, KJLee, ENT Secrets; note body states poor bronchodilator response and avoiding intubation)
+stateDiagram-v2
+  direction TB
+  state "Normal interictal baseline" as Baseline {
+    state "Normal vocal fold abduction and exam between episodes" as NormalExam
+  }
+  state "Acute PVFM / ILO episode" as Episode {
+    state "Paradoxical inspiratory vocal fold adduction" as Adduct
+    state "Scopy: anterior 2/3 adduction ⚠︎ with posterior chink" as Scopy
+    state "Spirometry: flat inspiratory, normal expiratory loop" as Spiro
+    state "Vs asthma: inspiratory > expiratory, abrupt, normal SpO2, no albuterol ⚠︎" as Asthma
+  }
+  state "Acute rescue breathing" as Rescue {
+    state "Rapid nasal sniffs / pursed-lip or straw breathing" as Sniff
+    state "Reflex PCA abduction opens glottis" as PCA
+    state "Avoids unnecessary intubation / tracheostomy ⚠︎" as AvoidAirway
+  }
+  state "Definitive laryngeal control" as Definitive {
+    state "SLP respiratory retraining therapy" as SLP
+    state "Treat reflux, allergies, hypersensitivity neighbors" as Neighbors
+  }
+  [*] --> Baseline : Abrupt offset / asymptomatic baseline
+  Baseline --> Episode : Exercise (EILO), irritants, or stress / anxiety
+  Episode --> Rescue : Coached rescue maneuver (+/- rare heliox)
+  Rescue --> Baseline : Spasm broken, airway opens
+  Baseline --> Definitive : Confirmed on laryngoscopy / spirometry
+  Definitive --> Baseline : Reduced triggers and relapse frequency
+  Definitive --> Episode : Breakthrough trigger exposure
 ```
+*Figure: PVFM cycles between normal interictal glottic motion and episodic inspiratory adduction with a posterior chink; coached nasal sniffs or pursed-lip breathing trigger reflex PCA abduction to restore baseline without intubation, while SLP retraining and reflux/allergy control curb recurrences. Source: this note; KJLee, Ch7; ENTSecrets.*
 
 ### Management & Critical Safety Checks
 - Acute rescue: coached **sniff or pursed-lip/straw breathing** (inspiratory nasal flow reflexively abducts), reassurance, heliox rarely; intubation is almost never the answer to a functional larynx.

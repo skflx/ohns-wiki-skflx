@@ -7,11 +7,12 @@ tags:
   - neck-rejuvenation
   - aging-face
   - facial-analysis
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "KJLee, Ch48, p.944"
+  - "CummingsReview2017, Ch3, p.28"
 aliases:
   - "Dedo Classification"
   - "Dedo Neck Classification"
@@ -32,24 +33,26 @@ aliases:
 The [[Deep-plane rhytidectomy mobilizes the skin and SMAS as a composite flap across retaining ligaments|aging neck and cervicomental angle]] represent a multi-tissue complex composed of skin, subcutaneous fat, the [[Corset platysmaplasty and lateral suspension restore the youthfulness of the cervicomental angle|platysma muscle]], subplatysmal structures (submandibular glands and anterior digastric bellies), and underlying osseous foundations. The **Dedo Classification** provides an algorithmic framework to dissect which anatomical layer generates the aesthetic deficit, guiding tailored surgical interventions.
 
 ```mermaid
-%% Dedo Cervical Aging Decision Cascade
-flowchart TD
-  N1["Preoperative Cervical Evaluation"] --> N2{"Structural Pathology Level"}
-  N2 -->|"Superficial Defect"| N3["Class II: Skin Laxity Alone"]
-  N3 --> N4["Cervicofacial Rhytidectomy & Redraping"]
-  N2 -->|"Submental Lipodystrophy"| N5["Class III: Pre/Subplatysmal Fat"]
-  N5 --> N6["Submental Liposuction & Direct Lipectomy"]
-  N2 -->|"Deep Musculoskeletal"| N7{"Deep Tissue Fork"}
-  N7 -->|"Platysmal Banding (Class IV)"| N8["Corset Platysmaplasty & Transection"]
-  N7 -->|"Microgenia / Retrognathia (Class V)"| N9["Alloplastic Chin Augmentation / Genioplasty"]
-  N7 -->|"Low-Lying Hyoid (Class VI)"| N10(["Anatomical Constraint: Guarded Counseling"])
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3,N4,N5,N6 blue
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N8,N9 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N10 red
+%% Dedo Cervical Aging Classification | mode: mindmap | why: categorical anatomical deformity classes with no sequential progression
+mindmap
+  root(("Dedo Cervical Aging Classification"))
+    ("Normal Profile")
+      ("Class I: Normal cervicomental angle, good tone, minimal laxity")
+    ("Superficial Defect")
+      ("Class II: Skin laxity alone")
+        ("Cervicofacial rhytidectomy and redraping")
+    ("Submental Lipodystrophy")
+      ("Class III: Preplatysmal and subplatysmal fat")
+        ("Submental liposuction and direct lipectomy")
+    ("Deep Musculoskeletal")
+      ("Class IV: Platysmal banding")
+        ("Corset platysmaplasty and transection")
+      ("Class V: Microgenia / retrognathia")
+        ("Alloplastic chin augmentation / genioplasty")
+      ("Class VI: Low-lying hyoid")
+        ("Anatomical constraint: guarded counseling")
 ```
+*Figure: Dedo classification maps cervical aging by anatomical layer—from normal profile (I) and skin laxity (II) to submental fat (III), platysmal banding (IV), microgenia (V), and the non-repositionable low hyoid (VI). Source: KJLee, Ch48, p.944; CummingsReview2017, Ch3, p.28*
 
 ### Anatomical Subunits & Craft Nuances
 1. **Targeted Interventions by Layer**:

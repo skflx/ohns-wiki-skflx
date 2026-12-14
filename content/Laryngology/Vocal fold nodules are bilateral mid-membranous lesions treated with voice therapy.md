@@ -7,11 +7,13 @@ tags:
   - nodules
   - phonotrauma
   - voice-therapy
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch7, p.154–155"
+  - "KJLee, Ch44, p.780"
+  - "ENTSecrets"
 aliases:
   - "Vocal Fold Nodules"
   - "Vocal Cord Nodules"
@@ -38,28 +40,31 @@ aliases:
 - **Histopathology**: Demonstrates thickening and duplication of the BMZ, stromal hyalinization, parakeratosis/hyperkeratosis, and focal fibrosis without cellular atypia.
 
 ```mermaid
-%% Vocal Fold Nodules Etiology and Treatment Protocol
+%% Vocal Fold Nodules Pathogenesis and Treatment | mode: flowchart | why: Sequential phonotraumatic pathophysiology feeding into a clinical management decision tree
+%% VERIFY: "6-12 Weeks" voice therapy duration not in note body; ENT Secrets specifies 4-6 weeks and CummingsReview2017 Ch7 p.155 specifies >3 months (checked: note body, CummingsReview2017 Ch7 p.154-155, KJLee Ch44 p.780, entsecrets Ch71 & Ch75)
+%% VERIFY: ">90%" resolution rate in compliant patients not in note body or sources (checked: note body, CummingsReview2017 Ch7 p.154-155, KJLee Ch44 p.780, entsecrets Ch71 & Ch75)
 flowchart TD
-  N1(["Repetitive Phonotrauma / Hyperfunctional Vocal Misuse"]) --> N2{"Peak Collision Impact Biomechanics"}
-  N2 --> N3["Maximum Oscillatory Amplitude at Junction of Ant 1/3 & Post 2/3 of Cord"]
-  N3 --> N4["BMZ Microvascular Shearing + Stromal Hyalinization & Fibrosis in Reinke's Space"]
-  N4 --> N5["Bilateral Symmetric Mid-Membranous Lesions (Classic Hourglass Glottic Gap)"]
-  N2 --> N6["Clinical Decision Tree & Management"]
-  N2 --> N7["FIRST-LINE MANDATE: 6-12 Weeks Behavioral Voice Therapy with Specialized SLP"]
-  N2 --> N8["Complete Resolution / Softening in >90% of Compliant Patients"]
-  N2 -->|"CRITICAL PITFALL: Premature Surgery on Soft/Acute Nodules"| N9["Iatrogenic Lamina Propria Scarring & Rapid Recurrence"]
-  N2 -->|"Dense, Mature Fibrotic Nodules Failing Rigorous Therapy"| N10["Epithelial-Sparing Phonomicrosurgical Microflap Excision"]
+  N1(["Repetitive Phonotrauma / Vocal Misuse"]) --> N2["Peak Collision: Ant 1/3 - Post 2/3 Junction"]
+  N2 --> N3["BMZ Shearing, Hyalinization & Reinke Fibrosis"]
+  N3 --> N4["Bilateral Symmetric Nodules (Hourglass Gap)"]
+  N4 --> N5{"Clinical Status & Timing"}
+  N5 -->|"Initial / Unrehabilitated"| N6["First-Line: 6-12 Wk SLP Voice Therapy ⚠︎"]
+  N5 -.->|"Pitfall: Premature Surgery"| N7["Iatrogenic Lamina Propria Scar & Recurrence"]
+  N6 --> N8{"Outcome After Compliant Therapy?"}
+  N8 -->|"Resolves / Softens"| N9["Complete Resolution or Softening (>90%) ⚠︎"]
+  N8 -->|"Dense Mature Fibrosis Fails Therapy"| N10["Epithelial-Sparing Microflap Excision"]
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
+  class N2 blue
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N7,N8,N10 green
+  class N6,N9,N10 green
   classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4 orange
+  class N3 orange
   classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N5 purple
+  class N4 purple
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N9 red
+  class N7 red
 ```
+*Figure: Mid-membranous collision stress drives BMZ microvascular shearing and Reinke space remodeling, resolving with SLP voice therapy while premature excision risks permanent scarring. Source: CummingsReview2017, Ch7, p.154–155; KJLee, Ch44, p.780; ENTSecrets.*
 
 ## Diagnostic Findings on Videostroboscopy
 - **Hourglass Glottal Gap**: Symmetric lesions meet at mid-fold during adduction, producing a classic hourglass [[Glottal closure patterns identify specific laryngeal biomechanical deficits|glottal closure pattern]] with persistent anterior and posterior chinks.

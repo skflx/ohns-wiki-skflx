@@ -83,6 +83,6 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **Sclerotherapy**: [[Bleomycin and OK-432 picibanil sclerotherapy provide targeted ablation of macrocystic lymphatic malformations|Sclerotherapy]]
 - **Infantile Hemangiomas**: [[Infantile hemangiomas exhibit rapid neonatal proliferation followed by slow involution driven by GLUT-1 positivity|Infantile Hemangiomas]]
-- **First Branchial Cleft**: [[First branchial cleft Work Type I and Type II anomalies require superficial parotidectomy with facial nerve dissection|First Branchial Cleft]]
+- **First Branchial Cleft**: [[First branchial cleft anomalies present as periauricular cysts or sinus tracts parallel to the external auditory canal|First Branchial Cleft]]
 - **🔗 Fast-Flow Vascular Anomaly Differential (Head & Neck)**: [[Head and neck arteriovenous malformations are staged by the Schobinger classification to guide embolization and complete surgical nidus resection|AVM & Schobinger Staging]]
 - **Slow-Flow Venous Differential**: [[Venous malformations are slow-flow vascular anomalies characterized by bluish compressible swelling, dependent engorgement, and pathognomonic phleboliths|Venous Malformations]]

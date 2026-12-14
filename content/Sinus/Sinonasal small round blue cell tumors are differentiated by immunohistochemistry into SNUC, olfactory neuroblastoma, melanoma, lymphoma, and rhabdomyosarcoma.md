@@ -7,11 +7,13 @@ tags:
   - pathology
   - small-round-blue-cell
   - immunohistochemistry
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "KJLee, Ch28, p.533"
+  - "CummingsReview2017, Ch11, p.232-234"
+  - "EncycloOto"
 aliases:
   - "Sinonasal Small Round Blue Cell Tumors"
   - "Sinonasal Tumor IHC Differential"
@@ -39,23 +41,28 @@ The sinonasal tract represents the most common site in the adult body where **sm
 ### Comprehensive Sinonasal SRBCT Immunohistochemical Matrix
 
 ```mermaid
-%% Sinonasal Small Round Blue Cell Tumor Diagnostic Algorithm
-flowchart TD
-  N1(["Destructive Sinonasal Mass: Small Round Blue Cell Proliferation on H&E"]) --> N2{"Comprehensive Immunohistochemical Profiling Panel"}
-  N2 -->|"Pankeratin (AE1/AE3) & CK7/8 Positive, S100/Synapto Negative"| N3["Sinonasal Undifferentiated Carcinoma (SNUC) / NUT Carcinoma"]
-  N2 -->|"Synaptophysin, Chromogranin, CD56 Positive & S100 Sustentacular Margin"| N4["Olfactory Neuroblastoma (Esthesioneuroblastoma)"]
-  N2 -->|"SOX10, S100, Melan-A, HMB-45 Positive, Keratin Negative"| N5["Mucosal Melanoma"]
-  N2 -->|"CD45 (LCA), CD20 (B-Cell), CD3 / CD56 (NK/T-Cell) Positive"| N6["Sinonasal Lymphoma (DLBCL / Extranodal NK/T-Cell Lymphoma)"]
-  N2 -->|"Desmin, Myogenin, MyoD1 Positive (Pediatric / Adolescent)"| N7["Rhabdomyosarcoma (Embryonal / Alveolar)"]
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N4 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N3,N6 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N5 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N7 red
+%% Sinonasal Small Round Blue Cell Tumor IHC Differential | mode: mindmap | why: unordered immunohistochemical differential of five sinonasal tumor lineages
+%% VERIFY: CK7/8 positivity in SNUC/NUT carcinoma (note body states CK8/18 positive; CK7/8 not found in note or sources) (checked: note body, KJLee, entsecrets, cummings_raw, cummings_ped_raw, encyclo_raw, Study Guides)
+mindmap
+  root(("Sinonasal Small Round Blue Cell Tumors on H&E"))
+    ("SNUC / NUT Carcinoma")
+      ("Pankeratin AE1/AE3 positive, S100 and Synaptophysin negative")
+      ("CK7/8 positive ⚠︎")
+    ("Olfactory Neuroblastoma / Esthesioneuroblastoma")
+      ("Synaptophysin, Chromogranin, CD56 positive")
+      ("S100 sustentacular margin")
+    ("Mucosal Melanoma")
+      ("SOX10, S100, Melan-A, HMB-45 positive")
+      ("Keratin negative")
+    ("Sinonasal Lymphoma: DLBCL / Extranodal NK/T-Cell")
+      ("CD45 LCA positive")
+      ("CD20 positive in B-cell DLBCL")
+      ("CD3 and CD56 positive in NK/T-cell")
+    ("Rhabdomyosarcoma: Embryonal / Alveolar")
+      ("Desmin, Myogenin, MyoD1 positive")
+      ("Pediatric and adolescent predilection")
 ```
+*Figure: Immunohistochemical profiling separates histologically overlapping sinonasal small round blue cell malignancies into epithelial (SNUC/NUT), neuroendocrine (ENB), melanocytic, lymphoid, and skeletal muscle lineages; note body specifies CK8/18 rather than CK7/8 for SNUC. Source: KJLee, Ch28, p.533; CummingsReview2017, Ch11, p.232-234; EncycloOto*
 
 ### Pathological Subtypes & Rosette Architecture
 - **Homer Wright Rosettes**: True pseudorosettes with tumor cells encircling a central tangle of eosinophilic neurofibrillary neuropil (pathognomonic for **[[Esthesioneuroblastoma Kadish and Hyams staging determines craniofacial resection and adjuvant therapy|Esthesioneuroblastoma]]** and Neuroblastoma).

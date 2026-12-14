@@ -7,11 +7,13 @@ tags:
   - stridor
   - respiratory-mechanics
   - bernoulli-principle
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology"
+  - "CummingsPed, Ch27"
+  - "KJLee, Ch47"
 aliases:
   - "Inspiratory, biphasic, and expiratory stridor localize pediatric airway obstruction to supraglottic, subglottic, and tracheobronchial subsites"
   - "Stridor Timing & Localization"
@@ -43,25 +45,29 @@ Stridor is a harsh, high-pitched musical respiratory sound produced by turbulent
    - *Hallmark Pathologies*: [[Tracheobronchial foreign body aspiration presents with choking and air trapping requiring rigid bronchoscopy|Tracheobronchial foreign body]], [[Tracheomalacia causes dynamic expiratory tracheal collapse and is managed with posterior tracheobronchopexy|tracheomalacia]], vascular rings (double aortic arch, [[Complete tracheal rings present with generalized tracheal stenosis and stovepipe appearance on imaging|pulmonary artery sling]]), and bronchogenic cysts.
 
 ```mermaid
-%% Pediatric Stridor Phase Subsite Localization
-flowchart TD
-  N1(["Pediatric High-Pitched Harsh Breath Sound (Stridor): Microscopic / Bedside Assessment"]) --> N2{"Respiratory Phase Categorization"}
-  N2 -->|"Inspiratory Stridor (High-Pitched Inspiratory Noise Produced During Inhalation)"| N3["Inspiratory Subsite"]
-  N3 --> N4["Localizes Obstruction to EXTRATHORACIC SUPRAGLOTTIC AIRWAY (Laryngomalacia, Vocal Cord Paralysis, Epiglottitis)"]
-  N2 -->|"Biphasic Stridor (Continuous Musical Sound During Both Inspiration & Expiration)"| N5["Biphasic Subsite"]
-  N5 --> N6["Localizes Obstruction to FIXED / RIGID SUBGLOTTIC OR GLOTTIC AIRWAY (Subglottic Stenosis, Subglottic Hemangioma, Croup)"]
-  N2 -->|"Expiratory Stridor (Wheeze-Like Sound Produced Exclusively During Exhalation)"| N7["Expiratory Subsite"]
-  N7 --> N8["Localizes Obstruction to INTRATHORACIC TRACHEOBRONCHIAL TREE (Tracheomalacia, Vascular Ring, Foreign Body)"]
-  N2 --> N9["Awake Flexible Fiberoptic Laryngoscopy (FFL) + Dynamic Direct Laryngoscopy & Bronchoscopy (DLB)"]
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N4 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N6 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N9 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N8 red
+%% Pediatric Stridor Respiratory Phase Localization | mode: mindmap | why: differential localization by respiratory phase has no sequential order
+mindmap
+  root(("Pediatric Stridor: High-Pitched Harsh Breath Sound"))
+    ("Inspiratory Stridor: Noise During Inhalation")
+      ("Extrathoracic supraglottic airway")
+        ("Laryngomalacia")
+        ("Vocal cord paralysis")
+        ("Epiglottitis")
+    ("Biphasic Stridor: Continuous Inspiratory and Expiratory")
+      ("Fixed or rigid subglottic or glottic airway")
+        ("Subglottic stenosis")
+        ("Subglottic hemangioma")
+        ("Croup")
+    ("Expiratory Stridor: Wheeze-Like During Exhalation")
+      ("Intrathoracic tracheobronchial tree")
+        ("Tracheomalacia")
+        ("Vascular ring")
+        ("Foreign body")
+    ("Endoscopic Evaluation")
+      ("Awake flexible fiberoptic laryngoscopy FFL")
+      ("Dynamic direct laryngoscopy and bronchoscopy DLB")
 ```
+*Figure: Stridor phase localizes pediatric airway obstruction by transmural compliance—inspiratory to extrathoracic supraglottis, biphasic to fixed glottis/subglottis, and expiratory to intrathoracic tracheobronchial tree—confirmed via awake FFL and dynamic DLB. Source: CummingsPed, Ch27; KJLee, Ch47*
 
 ### Bedside Triage & Physical Examination
 - **Acoustic Differentiation**:

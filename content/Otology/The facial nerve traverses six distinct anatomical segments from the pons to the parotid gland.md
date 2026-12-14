@@ -84,6 +84,5 @@ flowchart TD
 - **Labyrinthine Vulnerability**: [[The labyrinthine segment is the narrowest portion of the Fallopian canal and most vulnerable to edema|Labyrinthine Segment]]
 - **Geniculate Ganglion**: [[The first genu marks the location of the geniculate ganglion and origin of the greater superficial petrosal nerve|Geniculate Ganglion & GSPN]]
 - **Bell's Palsy**: [[Acute Bell's palsy presents with unilateral lower motor neuron facial paralysis treated with early oral steroids|Bell's Palsy]]
-- **Facial Recess Keyhole**: [[The facial recess is bounded by the facial nerve, chorda tympani, and fossa incudis|Facial Recess Boundaries]]
-- **Posterior Tympanotomy**: [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|Posterior Tympanotomy Craft]]
+- **Facial Recess Keyhole**: [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|Facial Recess and Posterior Tympanotomy]]
 - **🔗 Referred Otalgia (Head and Neck)**: [[Referred otalgia originates from shared sensory pathways of cranial nerves V, VII, IX, X, and cervical roots C2-C3|Referred Otalgia Dashboard]]

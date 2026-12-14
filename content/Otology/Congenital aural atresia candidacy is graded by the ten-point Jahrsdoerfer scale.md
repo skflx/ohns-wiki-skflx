@@ -67,7 +67,7 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **🔗 Auricular Reconstruction Staging (FPRS)**: [[Microtia autologous costal cartilage framework stages balance four-stage Brent and two-stage Nagata reconstruction protocols|Microtia Reconstruction]]
 - **Bone Conduction Pathway**: [[Bone-anchored hearing implants BAHA stimulate the cochlea directly via bone conduction pathways|BAHA Systems]]
-- **🔗 Branchial Cleft Lineage (Pediatrics)**: [[First branchial cleft Work Type I and Type II anomalies require superficial parotidectomy with facial nerve dissection|Work I and II Anomalies]]
+- **🔗 Branchial Cleft Lineage (Pediatrics)**: [[First branchial cleft anomalies present as periauricular cysts or sinus tracts parallel to the external auditory canal|Work I and II Anomalies]]
 - **Facial Nerve Course Distortion**: [[The infant mastoid lacks a developed tip placing the facial nerve in a subcutaneous vulnerable position at the stylomastoid foramen|Aberrant Fallopian Canal Course]]
 - **Middle Ear Transformer Mechanics**: [[The middle ear transformer ratio provides twenty-seven decibels of acoustic impedance matching|Middle Ear Transformer Gain]]
 - **🔗 Surgical Technique (Pediatrics)**: [[Congenital aural atresiaplasty utilizes an anterior surgical approach along the glenoid fossa with split-thickness skin grafting to reconstruct the external auditory canal|Congenital Aural Atresiaplasty]]

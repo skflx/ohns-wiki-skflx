@@ -39,7 +39,7 @@ aliases:
 
 - **Indications**:
   - [[Acute coalescent mastoiditis causes trabecular osteoclasis and subperiosteal abscess formation|Acute coalescent mastoiditis]] refractory to medical therapy or presenting with subperiosteal abscess.
-  - Initial staging step for posterior tympanotomy ([[The facial recess is bounded by the facial nerve, chorda tympani, and fossa incudis|facial recess]] approach for cochlear implantation).
+  - Initial staging step for posterior tympanotomy ([[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|facial recess]] approach for cochlear implantation).
   - Exposure corridor for lateral skull base approaches ([[The translabyrinthine approach provides direct exposure of the internal auditory canal with complete hearing sacrifice|translabyrinthine]], retrolabyrinthine).
   - Traumatic facial nerve decompression or temporal bone CSF leak repair.
 - **Surgical Landmarks & Relational Geometry**:
@@ -92,6 +92,6 @@ flowchart TD
 - **Otic Capsule Constant**: [[The otic capsule is an immutable endochondral bone that provides fixed surgical reference landmarks|Otic Capsule Foundation]]
 - **Canal Wall Up Technique**: [[Canal wall up mastoidectomy preserves the posterior bony external auditory canal wall|Canal Wall Up Mastoidectomy]]
 - **Canal Wall Down Alternative**: [[Canal wall down mastoidectomy lowers the facial ridge and exteriorizes the mastoid into the ear canal|Canal Wall Down Mastoidectomy]]
-- **Facial Recess & Cochlear Implantation**: [[The facial recess is bounded by the facial nerve, chorda tympani, and fossa incudis|Facial Recess Anatomy]]
+- **Facial Recess & Cochlear Implantation**: [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|Facial Recess Anatomy]]
 - **Facial Nerve Landmarks**: [[The facial nerve traverses six distinct anatomical segments from the pons to the parotid gland|Facial Nerve Segments]]
 - **Lateral Skull Base Corridors**: [[The translabyrinthine approach provides direct exposure of the internal auditory canal with complete hearing sacrifice|Translabyrinthine Approach]]

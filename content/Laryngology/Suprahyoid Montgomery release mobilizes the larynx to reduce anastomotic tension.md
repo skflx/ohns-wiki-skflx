@@ -8,11 +8,14 @@ tags:
   - laryngeal-release
   - montgomery-release
   - tension-reduction
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "KJLee"
+  - "KJLee, Ch54, p.1095"
+  - "CummingsPed, Ch30, p.11"
+  - "EncycloOto, Vol T, p.115"
 aliases:
   - "Suprahyoid Montgomery Release"
   - "Laryngeal Release Maneuvers"
@@ -38,26 +41,37 @@ aliases:
 - **Suprahyoid (Montgomery) Release**: Preserves the thyrohyoid membrane, [[The pre-epiglottic space enables rapid supraglottic cancer spread|pre-epiglottic space]], and bilateral superior laryngeal neurovascular bundles intact, **maintaining normal deglutition sensation and [[Horizontal supraglottic laryngectomy resects supraglottic cancer while preserving vocal folds|epiglottic deflection]]** while delivering equivalent or superior inferior laryngeal mobilization.
 
 ```mermaid
-%% Suprahyoid Montgomery Release and Mobilization Protocol
+%% Suprahyoid Montgomery Release Steps, Danger Zone, and Endpoints | mode: flowchart | why: models the sequential suprahyoid dissection steps, a deep superior neurovascular hazard, and three parallel functional endpoints
+%% VERIFY: Resection threshold >3-4 cm (checked: note body omits threshold; CummingsPed Ch30 p.11 states pediatric resections >2-3 cm require mobilization; KJLee, ENT Secrets, encyclo_raw, Study Guides)
+%% VERIFY: 1.5-2.5 cm descent contradicts textbooks (note body states 1.5-2.5 cm; CummingsPed Ch30 p.11 states 2-3 cm for suprahyoid release and 2-2.5 cm for infrahyoid release; KJLee Ch54 p.1095 states 5 cm for suprahyoid release)
+%% VERIFY: Zero aspiration phrasing vs source nuance (note body states prevents severe intractable aspiration; CummingsPed Ch30 p.11 notes postoperative dysphagia/aspiration can still occur after laryngeal release, especially infrahyoid)
 flowchart TD
-  N1(["Extensive Cricotracheal / Tracheal Resection >3-4 cm with High Anastomotic Tension"]) --> N2{"Surgical Mobilization Technique"}
-  N2 --> N3["Expose Anterior Surface & Superior Border of Hyoid Bone Body"]
-  N2 --> N4["Detach Mylohyoid, Geniohyoid & Hyoglossus Directly Along Superior Hyoid Rim"]
-  N2 --> N5["Section Hyoid Bone Bilaterally Medial to Digastric Tendon Pulleys"]
-  N2 --> N6{"Biomechanical & Functional Endpoints"}
-  N6 --> N7["Yields 1.5 to 2.5 cm of Inferior Laryngeal Descent (Ensures Tension-Free Anastomosis)"]
-  N6 --> N8["Preserves Thyrohyoid Membrane & Bilateral iSLN Neurovascular Bundles Intact"]
-  N6 --> N9["Maintains Normal Supraglottic Sensation & Epiglottic Deflection (Zero Aspiration)"]
-  N2 -->|"Deep Superior Dissection Beyond Hyoid Rim"| N10["CRITICAL DANGER: Lingual Artery Laceration & Hypoglossal (CN XII) Injury"]
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N4,N5 green
+  N1(["CTR / tracheal resection >3-4 cm with anastomotic tension ⚠︎"]) --> S1["1. Expose anterior surface & superior border of hyoid body"]
+
+  subgraph Operative ["Sequential Suprahyoid Release"]
+    direction TB
+    S1 --> S2["2. Detach mylohyoid, geniohyoid & hyoglossus on superior rim"]
+    S2 --> S3["3. Section hyoid bone medial to digastric tendon pulleys"]
+    S2 -.->|"Deep superior drift"| D1["CRITICAL DANGER: Lingual artery bleed & CN XII injury"]
+  end
+
+  subgraph Endpoints ["Biomechanical & Functional Endpoints"]
+    direction TB
+    S3 --> E1["Yields 1.5-2.5 cm inferior laryngeal descent ⚠︎"]
+    S3 --> E2["Preserves thyrohyoid membrane & bilateral iSLN bundles"]
+    S3 --> E3["Maintains sensation & epiglottic deflection (zero aspiration ⚠︎)"]
+  end
+
   classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N3 orange
+  class S1 orange
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class S2,S3 green
   classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N7,N8,N9 purple
+  class E1,E2,E3 purple
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N10 red
+  class D1 red
 ```
+*Figure: Suprahyoid Montgomery release drops the larynx sequentially along the superior hyoid rim—staying on bone to protect CN XII and the lingual artery—while preserving the thyrohyoid membrane and iSLN to avoid the severe aspiration of infrahyoid release. Source: CummingsPed, Ch30, p.11; KJLee, Ch54, p.1095; EncycloOto, Vol T, p.115; this note.*
 
 ## Step-by-Step Surgical Execution
 1. **Hyoid Exposure**: Dissect superiorly above the thyroid notch to expose the anterior surface and superior border of the body and greater cornua of the hyoid bone.

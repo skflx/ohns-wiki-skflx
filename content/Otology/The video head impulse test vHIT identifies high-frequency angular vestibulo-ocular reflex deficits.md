@@ -6,11 +6,11 @@ tags:
   - vestibular
   - vhit
   - vor
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
-  - "KJLee, Ch16, p.324"
+  - "KJLee, Ch16"
 aliases:
   - "Video Head Impulse Test"
   - "vHIT"
@@ -41,26 +41,37 @@ The **video Head Impulse Test (vHIT)** is the modern clinical gold standard for 
   - **Normal Vertical Canal (LARP / RALP) Gain**: **$0.70\text{–}1.00$**.
 
 ```mermaid
-%% vHIT Multi-Canal High-Frequency Testing
-flowchart TD
-  N1(["High-Speed Digital Video-Oculography Goggles (250 Hz Infrared Camera)"]) --> N2{"Deliver Passive, Unpredictable, High-Acceleration Head Impulses (10-20° at >2000°/s2)"}
-  N2 -->|"Horizontal Plane Impulses (Left / Right Yaw)"| N3["Tests Horizontal Semicircular Canals & Superior Vestibular Nerves"]
-  N2 -->|"LARP Plane (Left Anterior - Right Posterior Diagonal Pitch)"| N4["Tests Left Anterior & Right Posterior Semicircular Canals"]
-  N2 -->|"RALP Plane (Right Anterior - Left Posterior Diagonal Pitch)"| N5["Tests Right Anterior & Left Posterior Semicircular Canals"]
-  N2 --> N6{"Evaluate Canal-Specific VOR Gain & Corrective Saccades"}
-  N6 -->|"Normal Response: VOR Gain 0.8-1.0 with Smooth Compensatory Tracking"| N7["Intact Peripheral Canal Function"]
-  N6 -->|"Pathologic Response: Reduced VOR Gain (<0.7) + Covert / Overt Catch-Up Saccades"| N8["Localizes Deficit to Exact Individual Semicircular Canal End-Organ"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
-  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
-  class N7 cyan
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N4 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N5 orange
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N8 red
+%% vHIT Angular VOR Reflex Arc and Multi-Canal Testing | mode: sequenceDiagram | why: Traces the high-frequency angular VOR reflex arc across horizontal, LARP, and RALP planes with goggle gain and saccade outcomes
+%% VERIFY: Head impulse amplitude 10-20 deg and acceleration >2000 deg/s2 (checked: note body, KJLee Ch16 p.318/324, entsecrets, cummings_raw, cummings_ped_raw, encyclo_raw, Study Guides)
+%% VERIFY: Pathologic VOR gain threshold <0.7 across canals (checked: note body [lists normal horizontal 0.80-1.00, vertical 0.70-1.00], KJLee Ch16 p.324, entsecrets, cummings_raw, cummings_ped_raw, encyclo_raw, Study Guides)
+sequenceDiagram
+  autonumber
+  participant E as Examiner
+  participant C as Semicircular Canals Afferent
+  participant V as VOR Relay and Eye Efferent
+  participant G as 250 Hz IR vHIT Goggles
+
+  par High-Acceleration Head Impulse and Gyroscope Capture
+    E->>C: Passive unpredictable impulse 10-20 deg at >2000 deg/s2 ⚠︎
+  and
+    E->>G: Gyroscope tracks head rotation during high-frequency impulses
+  end
+  alt Horizontal Plane (Left or Right Yaw)
+    C->>V: Endolymph flow activates horizontal SCCs and superior vestibular nerve
+  else LARP Diagonal Pitch
+    C->>V: Endolymph flow activates left anterior and right posterior SCCs
+  else RALP Diagonal Pitch
+    C->>V: Endolymph flow activates right anterior and left posterior SCCs
+  end
+  V->>G: Compensatory opposite eye rotation tracked by 250 Hz IR camera
+  G->>E: Calculate canal-specific VOR gain and corrective saccades
+  alt Normal - VOR gain 0.8-1.0 with smooth compensatory tracking
+    G-->>E: Intact peripheral semicircular canal function
+  else Pathologic - reduced VOR gain <0.7 with covert or overt catch-up saccades ⚠︎
+    G-->>E: Localizes deficit to exact semicircular canal end-organ
+  end
 ```
+*Figure: vHIT evaluates the high-frequency angular VOR reflex arc across horizontal (superior vestibular nerve), LARP, and RALP planes using 250 Hz infrared goggles and gyroscopes (normal gain 0.80-1.00 horizontal, 0.70-1.00 vertical). Source: this note; KJLee, Ch16.*
 
 ### Surgical Technique & Critical Safety Checks
 - **Canal Planes Tested**:

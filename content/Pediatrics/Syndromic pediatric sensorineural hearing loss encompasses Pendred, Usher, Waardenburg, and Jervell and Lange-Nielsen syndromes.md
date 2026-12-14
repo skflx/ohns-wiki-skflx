@@ -8,11 +8,16 @@ tags:
   - pendred
   - usher
   - waardenburg
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsPed, Ch13, p.12"
+  - "CummingsPed, Ch13"
+  - "KJLee, Ch17"
+  - "ENTSecrets"
+  - "Kirtane, Ch10"
+  - "EncycloOto"
 aliases:
   - "Syndromic SNHL"
   - "Pendred Syndrome"
@@ -65,27 +70,30 @@ Genetic etiologies account for $>50\%$ of congenital sensorineural hearing loss 
      - *Hallmarks*: Progressive high-frequency SNHL starting in late childhood + anterior lenticonus + progressive hematuric glomerulonephritis advancing to ESRD.
 
 ```mermaid
-%% Syndromic Pediatric SNHL Diagnostic Matrix
-flowchart TD
-  N1(["Congenital / Early Childhood SNHL: Structured Clinical & Genetic Evaluation"]) --> N2{"Core Syndromic SNHL Phenotype Categories"}
-  N2 -->|"Metabolic & Sensory Ciliopathy Syndromes"| N3{"Metabolic & Ciliopathy"}
-  N3 -->|"Pendred Syndrome (SLC26A4 Mutation: Anion Exchanger Pendrin Defect)"| N4["Bilateral EVA + Mondini Malformation + Euthyroid Goiter / Perchlorate +"]
-  N3 -->|"Usher Syndrome (MYO7A, USH2A, CLRN1: Hair Cell Cilia Defect)"| N5["Congenital SNHL + Vestibular Areflexia + Retinitis Pigmentosa Blindness"]
-  N2 -->|"Pigmentary & Cardiac Channelopathy Syndromes"| N6{"Pigmentary & Cardiac"}
-  N6 -->|"Waardenburg Syndrome (PAX3, MITF, SOX10: Neural Crest Melanocyte Defect)"| N7["Heterochromia Iridis, White Forelock, Dystopia Canthorum + SNHL"]
-  N6 -->|"Jervell and Lange-Nielsen Syndrome (KCNQ1, KCNE1: Potassium Channel Defect)"| N8["Bilateral Profound SNHL + Prolonged QTc (>500 ms) + Torsades de Pointes / Sudden Death"]
-  N8 --> N9["MANDATORY SCREENING: Screening EKG on All Infants with Congenital SNHL + Targeted NGS Panel"]
-  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
-  class N5 cyan
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N4 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N7 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N9 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N8 red
+%% Syndromic Pediatric SNHL Classification | mode: mindmap | why: unordered taxonomy of core congenital syndromic sensorineural hearing loss phenotypes
+%% VERIFY: Hair cell cilia defect phrasing for Usher syndrome (Kirtane, Ch10 specifies stereocilia; note body omits mechanism) (checked: note body, KJLee, entsecrets, cummings_ped_raw, kirtane_oto_raw, encyclo_raw, Study Guides)
+%% VERIFY: QTc >500 ms vs >440 ms threshold for Jervell and Lange-Nielsen (Encyclopedia of Otolaryngology, p.996 states >500 ms, contradicting note body >440 ms) (checked: note body, KJLee, entsecrets, cummings_ped_raw, kirtane_oto_raw, encyclo_raw, Study Guides)
+mindmap
+  root(("Syndromic Pediatric SNHL: Clinical & Genetic Evaluation"))
+    ("Metabolic & Sensory Ciliopathy Syndromes")
+      ("Pendred Syndrome: SLC26A4 pendrin anion exchanger")
+        ("Bilateral EVA and Mondini malformation")
+        ("Euthyroid goiter and positive perchlorate test")
+      ("Usher Syndrome: MYO7A, USH2A, CLRN1")
+        ("Hair cell cilia defect ⚠︎")
+        ("Congenital SNHL and vestibular areflexia")
+        ("Retinitis pigmentosa blindness")
+    ("Pigmentary & Cardiac Channelopathy Syndromes")
+      ("Waardenburg Syndrome: PAX3, MITF, SOX10")
+        ("Neural crest melanocyte defect")
+        ("Heterochromia iridis, white forelock, dystopia canthorum, SNHL")
+      ("Jervell and Lange-Nielsen: KCNQ1, KCNE1 K+ channel")
+        ("Bilateral profound SNHL")
+        ("Prolonged QTc >500 ms ⚠︎")
+        ("Torsades de Pointes and sudden death")
+        ("Mandatory screening EKG in congenital SNHL + targeted NGS panel")
 ```
+*Figure: Core syndromic SNHL phenotypes span anion transport (Pendred), sensory stereocilia/ciliopathy (Usher), neural crest pigmentary (Waardenburg), and cardiac potassium channel (Jervell and Lange-Nielsen) defects, making screening ECG mandatory in unexplained congenital SNHL (note body cites QTc >440 ms vs Encyclopedia >500 ms). Source: CummingsPed, Ch13; KJLee, Ch17; Kirtane, Ch10; EncycloOto; ENTSecrets; this note*
 
 ### Surgical Technique & Critical Safety Checks
 - **Universal Newborn Hearing Screening (UNHS)**: Early identification via OAE and automated ABR allows intervention before 6 months of age (Joint Committee on Infant Hearing 1-3-6 benchmark).

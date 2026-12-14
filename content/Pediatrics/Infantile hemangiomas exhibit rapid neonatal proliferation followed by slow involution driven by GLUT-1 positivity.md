@@ -6,11 +6,13 @@ tags:
   - vascular-anomalies
   - hemangioma
   - glut-1
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.211"
+  - "CummingsPed, Ch25, p.1, p.3, p.5"
+  - "KJLee"
 aliases:
   - "Infantile Hemangioma"
   - "Strawberry Hemangioma"
@@ -40,30 +42,19 @@ aliases:
   - *Distinction*: Congenital hemangiomas (RICH, NICH) and vascular malformations are **strictly GLUT-1 NEGATIVE**.
 
 ```mermaid
-%% Infantile Hemangioma Lifecycle and GLUT1 Protocol
-flowchart TD
-  N1(["ISSVA True Vascular Neoplasm: Infantile Hemangioma Natural Lifecycle"]) --> N2{"Triphasic Life Cycle Progression"}
-  N2 -->|"Phase 1: Neonatal Precursor (0 to 2 Weeks)"| N3["Subtle Pale Macule, Telangiectatic Faint Red Patch, or Bruise"]
-  N2 -->|"Phase 2: Proliferative Growth (1 to 9 Months)"| N4["Proliferative Phase Pathway"]
-  N2 -->|"Phase 3: Spontaneous Involution (1 to 10 Years)"| N5["Involuting Phase Pathway"]
-  N4 --> N6["Rapid Clonal Endothelial Proliferation -> Strawberry Hemangioma Mass (Peaks 5-9 Mo)"]
-  N5 --> N7["Endothelial Apoptosis & Fibrofatty Replacement: 50% by Age 5, 70% by Age 7, 90% by Age 9"]
-  N2 --> N8{"IMMUNOHISTOCHEMISTRY & DIAGNOSTIC DISCRIMINATION"}
-  N8 --> N9["GLUT-1 (Glucose Transporter-1) POSITIVE AT ALL STAGES (Placental Endothelium)"]
-  N8 --> N10["Congenital Hemangiomas (RICH/NICH) & Vascular Malformations are GLUT-1 NEGATIVE"]
-  N2 --> N11["HIGH-RISK SUBSITES: MANDATE EARLY PROPRANOLOL"]
-  N11 --> N12["Beard Distribution (Airway / Subglottis), Periorbital (Amblyopia), Nasal Tip (Cyrano)"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N7 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N6 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N9,N10 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N12 red
+%% Infantile Hemangioma Lifecycle and GLUT-1 Timeline | mode: timeline | why: infantile hemangioma follows a predictable postnatal age curve from precursor to proliferation and involution
+timeline
+  title ISSVA true vascular neoplasm lifecycle, GLUT-1 identity, and high-risk intervention
+  section Triphasic natural lifecycle
+    0-2 weeks : Neonatal precursor : Subtle pale macule, faint telangiectatic red patch, or bruise
+    1-9 months : Proliferative growth (peaks 5-9 months) : Rapid clonal endothelial proliferation forms strawberry mass
+    1-10 years : Spontaneous involution : Endothelial apoptosis and fibrofatty replacement : 50% resolved by age 5, 70% by age 7, 90% by age 9
+  section Diagnostic discrimination
+    All stages : GLUT-1 positive (placental-like endothelium) : Congenital hemangiomas (RICH, NICH) and vascular malformations are GLUT-1 negative
+  section High-risk subsites
+    Early proliferation : Mandate early oral propranolol : Beard distribution (airway/subglottis), periorbital (amblyopia), nasal tip (Cyrano)
 ```
+*Figure: Unlike GLUT-1 negative congenital hemangiomas and vascular malformations, GLUT-1 positive infantile hemangiomas proliferate rapidly over months 1–9 and slowly involute over years 1–10; high-risk airway, periorbital, and nasal tip lesions require early propranolol. Source: this note; CummingsReview2017, Ch10, p.211; CummingsPed, Ch25, p.1, p.3, p.5; KJLee*
 
 ### Surgical Technique & Critical Safety Checks
 - **High-Risk Locations**: "Beard distribution" (airway hemangioma risk), periorbital (amblyopia/astigmatism), nasal tip (Cyrano deformity), lip, and lumbosacral region (LUMBAR syndrome).

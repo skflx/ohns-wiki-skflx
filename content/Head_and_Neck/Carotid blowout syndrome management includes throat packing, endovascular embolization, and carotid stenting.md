@@ -7,11 +7,12 @@ tags:
   - carotid-blowout
   - endovascular-embolization
   - covered-stenting
-last_revised: 2026-11-03
-modified: 2026-11-03
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Head_and_Neck"
+  - "ENTSecrets"
 aliases:
   - "Carotid Blowout Management Protocol"
   - "Acute Carotid Hemorrhage Rescue"
@@ -43,27 +44,36 @@ aliases:
   - **Resuscitation**: Activate Massive Transfusion Protocol (MTP), maintain mean arterial pressure, and reverse therapeutic coagulopathy.
 
 ```mermaid
-%% Acute Carotid Blowout Syndrome Emergency Rescue Cascade
-flowchart TD
-  N1(["Acute High-Volume Pulsatile Neck / Pharyngeal Hemorrhage"]) --> N2["EMERGENT AIRWAY FIRST: Cuffed ETT or Open Tracheotomy"]
-  N2 --> N3{"Bedside Mechanical Hemostasis"}
-  N3 -->|"Oropharyngeal / Pharyngeal Bleed"| N4["Tight Transoral Packing with 3-4 Kerlix Rolls"]
-  N3 -->|"Transcervical Neck Wound Bleed"| N5["Direct Digital Pressure Against Cervical Transverse Processes"]
-  N4 --> N6["Activate Massive Transfusion Protocol & Rapid Transport to IR Suite"]
-  N5 --> N6
-  N6 --> N7{"Catheter Angiography & Circle of Willis Patency"}
-  N7 -->|"ECA Branch or ICA with Intact Cross-Flow"| N8["Permanent Coil / Onyx / Plug Embolization"]
-  N7 -->|"ICA with Inadequate Collateral Cross-Flow"| N9["PTFE-Covered Stent-Graft (Bridge to Muscle Flap)"]
-  N9 --> N10["Elective Vascularized Pectoralis Major or ALT Coverage"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N9,N10 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N8 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4,N5,N6 orange
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N2 red
+%% Acute Carotid Blowout Syndrome Multi-Role Rescue Drill | mode: sequenceDiagram | why: Coordinates airway-first stabilization, bedside tamponade, massive transfusion, IR endovascular control, and vascularized flap coverage across teams
+sequenceDiagram
+  autonumber
+  participant P as Patient Carotid
+  participant A as Airway Team
+  participant S as ENT Surgeon
+  participant B as Nursing and Blood Bank
+  participant IR as Interventional Radiology
+
+  P->>A: Acute high-volume pulsatile neck or pharyngeal hemorrhage
+  A->>P: EMERGENT AIRWAY FIRST - cuffed ETT or open tracheotomy
+  par Bedside Mechanical Hemostasis and Resuscitation
+    alt Oropharyngeal or Pharyngeal Bleed
+      S->>P: Tight transoral packing with 3-4 Kerlix gauze rolls
+    else Transcervical Neck Wound Bleed
+      S->>P: Direct digital pressure against cervical transverse processes
+    end
+  and
+    B->>P: Activate Massive Transfusion Protocol and prep rapid IR transport
+  end
+  B->>IR: Urgent transfer of stabilized patient to IR suite
+  IR->>P: Catheter angiography and Circle of Willis collateral check
+  alt ECA Branch or ICA with Intact Cross-Flow
+    IR->>P: Permanent coil, Onyx, or vascular plug embolization
+  else ICA with Inadequate Collateral Cross-Flow
+    IR->>P: Deploy PTFE-covered stent-graft (bridge to muscle flap)
+    S->>P: Elective vascularized pectoralis major or ALT flap coverage
+  end
 ```
+*Figure: Acute carotid blowout rescue prioritizes cuffed airway protection before transfusion to prevent asphyxiation, pairs bedside Kerlix packing or digital compression with MTP activation, and stratifies IR embolization vs PTFE stent-grafting plus vascularized flap coverage by Circle of Willis collateral flow. Source: this note; ENTSecrets.*
 
 ### Key Consultation Supplies
 - Coaxial surgical headlight

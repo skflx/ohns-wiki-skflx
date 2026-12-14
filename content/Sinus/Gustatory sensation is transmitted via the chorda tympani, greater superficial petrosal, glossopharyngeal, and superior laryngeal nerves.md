@@ -34,7 +34,7 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 
-Gustatory sensation operates through specialized **taste buds** (aggregations of 50–100 neuroepithelial cells) embedded within lingual papillae (fungiform, foliate, and circumvallate) and extralingual mucosa, transmitted by four cranial nerve pathways including the [[The facial recess is bounded by the facial nerve, chorda tympani, and fossa incudis|chorda tympani]] ($CN\ VII$), GSPN ($CN\ VII$), glossopharyngeal nerve ($CN\ IX$), and the internal branch of the [[The superior laryngeal nerve provides supraglottic sensation and cricothyroid motor control|superior laryngeal nerve]] ($CN\ X$):
+Gustatory sensation operates through specialized **taste buds** (aggregations of 50–100 neuroepithelial cells) embedded within lingual papillae (fungiform, foliate, and circumvallate) and extralingual mucosa, transmitted by four cranial nerve pathways including the [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|chorda tympani]] ($CN\ VII$), GSPN ($CN\ VII$), glossopharyngeal nerve ($CN\ IX$), and the internal branch of the [[The superior laryngeal nerve provides supraglottic sensation and cricothyroid motor control|superior laryngeal nerve]] ($CN\ X$):
 
 ```mermaid
 %% Central Gustatory Neuroanatomical Pathway
@@ -65,7 +65,7 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **Olfactory Evaluation**: [[UPSIT and CCCRC tests quantify olfactory thresholds and odor identification in chemosensory disorders|UPSIT & Chemosensory Workup]]
 - **Olfactory Neuroepithelium**: [[Olfactory neuroepithelium contains bipolar sensory neurons and basal stem cells|Olfactory vs Gustatory Transduction]]
-- **🔗 Chorda Tympani Course (Otology)**: [[The facial recess is bounded by the facial nerve, chorda tympani, and fossa incudis|Chorda Tympani Surgical Anatomy]]
+- **🔗 Chorda Tympani Course (Otology)**: [[Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani|Chorda Tympani Surgical Anatomy]]
 - **🔗 Topodiagnostic Testing (Otology)**: [[Topodiagnostic testing localizes facial nerve injury through Schirmer testing, stapedius reflexometry, and electrogustometry|Electrogustometry in Facial Palsy]]
 - **🔗 GSPN Autonomic Couriers (Otology)**: [[The greater and lesser petrosal nerves function as parasympathetic couriers connecting middle ear nerves to the lacrimal and parotid glands|GSPN Parasympathetic & Taste Pathways]]
 - **🔗 Cranial Nerve Reflexes (Otology)**: [[The twelve cranial nerves are evaluated by functional components, skull base exits, and clinical reflexes|Cranial Nerve Nuclei & NTS]]

@@ -6,11 +6,14 @@ tags:
   - tonsillitis-complications
   - peritonsillar-abscess
   - quinsy
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "KJLee, Ch32, p.618"
+  - "KJLee, Ch32, p.593, 601"
+  - "CummingsReview2017, Ch6, p.144"
+  - "ENTSecrets"
 aliases:
   - "Peritonsillar Abscess"
   - "PTA"
@@ -47,31 +50,28 @@ aliases:
   - **Quinsy Tonsillectomy (Abscess Tonsillectomy)**: Indicated in uncooperative young children, recurrent tonsillitis, or failure of drainage.
 
 ```mermaid
-%% Peritonsillar Abscess Management and ICA Safety Protocol
+%% Peritonsillar Abscess Presentation, Drainage & ICA Safety | mode: flowchart | why: Clinical presentation feeding into age- and cooperation-based drainage decision with carotid safety guard
 flowchart TD
-  N1(["Suppurative Peritonsillar Cellulitis Penetrates Tonsillar Capsule"]) --> N2{"Cardinal Clinical Quartet"}
-  N2 --> N3["1. Unilateral Superior Palatal Bulging & Contralateral Uvular Deviation"]
-  N2 --> N4["2. Severe Trismus: Inflammatory Spasm of Adjacent Internal Pterygoid Muscle"]
-  N2 --> N5["3. 'Hot Potato' Muffled Voice & Unilateral Referred Otalgia (CN IX)"]
-  N2 --> N6["4. Intense Localized Fluctuance at Superior Tonsillar Pole"]
-  N2 --> N7{"Surgical Drainage & Airway Management"}
-  N7 -->|"Adult / Cooperative Adolescent"| N8{"Incision and Drainage"}
-  N7 -->|"Uncooperative Child / Recurrent Severe Pharyngitis"| N9["Quinsy Tonsillectomy"]
-  N8 --> N10["Local Anesthesia Infiltration + Incision at Maximal Fluctuance"]
-  N8 --> N11["Curved Kelly Clamp Spread to Evacuate Loculated Purulent Collection"]
-  N8 --> N12{"CRITICAL INTERNAL CAROTID ARTERY (ICA) SAFEGUARD"}
-  N12 --> N13["ICA Lies 2.0 to 2.5 cm Posterolateral to Superior Tonsil Pole"]
-  N12 --> N14["GUARD BLADE/NEEDLE WITH TAPE: Expose Only <=0.5 cm of Scalpel Tip"]
-  N9 --> N15["Immediate Hot Abscess Tonsillectomy Under General Endotracheal Anesthesia"]
+  N1(["Suppurative Cellulitis Penetrates Tonsillar Capsule"]) --> N2["Exam: Superior Palatal Bulge, Pole Fluctuance & Uvular Shift"]
+  N1 --> N3["Symptoms: Trismus (Int. Pterygoid), Hot Potato Voice, CN IX Otalgia"]
+  N2 --> N4{"Cooperative Adult / Adolescent?"}
+  N3 --> N4
+  N4 -->|"Yes: Awake Drainage"| N5["Local Infiltration + Incision at Max Fluctuance"]
+  N4 -->|"No: Uncooperative Child / Recurrent"| N6["Quinsy Tonsillectomy Under General Anesthesia"]
+  N5 --> N7["Curved Kelly Clamp Spread to Evacuate Pus"]
+  N5 -.->|"ICA Safeguard: 2.0-2.5 cm Posterolateral"| N8["Guard Blade/Needle with Tape: Expose <=0.5 cm"]
+  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  class N4 blue
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N10,N11 green
+  class N5,N7 green
   classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N3,N4,N5,N6 orange
+  class N2,N3 orange
   classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N15 purple
+  class N6 purple
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N13,N14 red
+  class N8 red
 ```
+*Figure: Peritonsillar abscess irritates the internal pterygoid and CN IX while displacing the tonsil and uvula; awake I&D requires guarding the blade or needle to <=0.5 cm to avoid the internal carotid artery 2.0–2.5 cm posterolaterally, whereas uncooperative children or recurrent cases require quinsy tonsillectomy. Source: KJLee, Ch32, p.593, 601; CummingsReview2017, Ch6, p.144; ENTSecrets; this note.*
 
 ### Surgical Technique & Critical Safety Checks
 - **Pharmacotherapy**: IV Ampicillin-Sulbactam or Clindamycin + a single dose of IV Dexamethasone ($0.6\text{ mg/kg}$) to rapidly reduce pain and trismus (see [[Paradise criteria define evidence-based indications for pediatric tonsillectomy in recurrent throat infections|Paradise Tonsillectomy Criteria]]).

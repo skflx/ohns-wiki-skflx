@@ -6,11 +6,14 @@ tags:
   - rrp
   - hpv-papilloma
   - airway-neoplasms
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsPed, Ch29, p.17"
+  - "CummingsPed, Ch29, p.2–5"
+  - "CummingsPed, Ch29, p.8–9"
+  - "CummingsPed, Ch29, p.15"
 aliases:
   - "Recurrent Respiratory Papillomatosis"
   - "RRP"
@@ -46,31 +49,40 @@ aliases:
   - **Derkay Severity Score**: Standardized scoring system grading lesion extent across 25 anatomical airway sites, used to monitor disease trajectory.
 
 ```mermaid
-%% RRP Pathobiology and Derkay Staging Protocol
-flowchart TD
-  N1(["Perinatal Transmission of HPV Types 6 & 11 via Birth Canal"]) --> N2{"Squamociliary Junctional Tropism"}
-  N2 --> N3["1. Undersurface of True Vocal Folds & Laryngeal Ventricle"]
-  N2 --> N4["2. Lingual Epiglottis, Tracheobronchial Carina, & Stoma Sites"]
-  N2 --> N5{"Clinical Phenotype & Derkay Staging Score"}
-  N5 --> N6["Progressive Hoarseness / Dysphonia -> Biphasic Stridor & Dyspnea"]
-  N5 --> N7["Derkay Anatomical Scoring System Across 25 Airway Subsites"]
-  N5 --> N8{"HPV Subtype Virulence Differentiation"}
-  N8 -->|"HPV-6 Subtype (Most Common)"| N9["Indolent Disease Course with Slower Inter-Surgical Regrowth"]
-  N8 -->|"HPV-11 Subtype (High Virulence)"| N10["Aggressive Rapid Recurrence, Subglottic Extension, Malignant Risk"]
-  N5 --> N11{"CRITICAL TRACHEOSTOMY CONTRAINDICATION"}
-  N11 --> N12["TRACHEOSTOMY CREATES IATROGENIC SQUAMOCILIARY JUNCTION"]
-  N11 --> N13["MANDATE: Avoid Tracheostomy to Prevent Distal Bronchopulmonary Seeding"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N9 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N3,N4 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N6,N7 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N10 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N12,N13 red
+%% Juvenile RRP Airway Course and Regrowth Cycle | mode: stateDiagram-v2 | why: Juvenile RRP cycles through debulking, regrowth, or remission with subtype-dependent recurrence and airway risk
+%% VERIFY: HPV-6 is the single most common subtype (checked: note body, CummingsPed Ch29, KJLee, ENT Secrets)
+stateDiagram-v2
+  direction TB
+  state "Perinatal HPV-6 or HPV-11 exposure" as Exposure
+  state "Active junctional papillomas" as Active {
+    state "Sites: TVF undersurface, ventricle, lingual epiglottis, carina, stoma" as Sites
+    state "Course: hoarseness to biphasic stridor and dyspnea" as Airway
+    state "Derkay score tracks 25 airway subsites" as Derkay
+  }
+  state "HPV-6 indolent trajectory" as HPV6 {
+    state "HPV-6 most common ⚠︎, slower inter-surgical regrowth" as Course6
+  }
+  state "HPV-11 aggressive trajectory" as HPV11 {
+    state "Rapid recurrence, subglottic spread, malignant risk" as Course11
+  }
+  state "Endoscopic debulking clearance" as Debulk
+  state "Clinical remission or latency" as Remission
+  state "Tracheostomy avoided: iatrogenic seeding hazard" as Trach {
+    state "Stoma creates squamociliary junction" as Stoma
+    state "Distal tracheal and bronchopulmonary seeding" as Seed
+  }
+  [*] --> Exposure : Birth canal vertical transmission
+  Exposure --> Active : Squamociliary junction tropism
+  Active --> HPV6 : HPV-6 infection
+  Active --> HPV11 : HPV-11 infection
+  HPV6 --> Debulk : Periodic airway debulking
+  HPV11 --> Debulk : Frequent debulking and adjuvant therapy
+  Debulk --> Remission : Airway cleared
+  Remission --> Active : Latent HPV reactivation and regrowth
+  Active --> Trach : Severe obstruction if trach placed
+  Trach --> Active : Stoma sites accelerate distal spread
 ```
+*Figure: Juvenile RRP cycles between active squamociliary papillomas, endoscopic debulking, and remission or regrowth; HPV-11 drives aggressive subglottic spread, and tracheostomy is avoided to prevent iatrogenic distal seeding. Source: this note; CummingsPed, Ch29, p.2–5, p.8–9, p.15.*
 
 ### Surgical Technique & Critical Safety Checks
 - **The Tracheostomy Seeding Hazard**: Tracheostomy is strictly avoided whenever possible, as the stoma creates a new squamociliary junction that promotes **distal tracheal and bronchopulmonary seeding** (see [[Microdebrider debulking and intralesional cidofovir provide surgical and adjuvant control of RRP|RRP Surgical Management]]).

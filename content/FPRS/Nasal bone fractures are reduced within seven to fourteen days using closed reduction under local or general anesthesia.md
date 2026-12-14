@@ -6,11 +6,15 @@ tags:
   - trauma
   - nasal-fracture
   - closed-reduction
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, FPRS"
+  - "CummingsReview2017, Ch3, p.49"
+  - "CummingsPed, Ch7, p.8"
+  - "ENTSecrets"
+  - "EncycloOto"
 aliases:
   - "Nasal Bone Fractures"
   - "Closed Reduction of Nasal Fractures"
@@ -91,28 +95,21 @@ The optimal window for **closed reduction is within 7 to 14 days in adults (3 to
 3. Gillman, G.S., Rivera-Serrano, C.M. (2013). Nasal Fractures. In Johnson, J.J., Rosen, C.A. (Eds.), *Bailey’s Head and Neck Surgery-Otolaryngology* 5e (pp. 1241-1254). Baltimore, MD: Lippincott Williams & Wilkins.
 
 ```mermaid
-%% Nasal Bone Fracture Timing and Closed Reduction
-flowchart TD
-  N1(["Blunt Nasal Trauma: Obvious Nasal Deviation, Epistaxis, Palpable Bony Crepitus"]) --> N2{"EMERGENT Speculum Examination: Exclude Septal Hematoma"}
-  N2 -->|"Septal Hematoma Present"| N3["Immediate L-Shaped Incision & Drainage + Bilateral Quilting / Splints (Prevents Avascular Saddle Nose)"]
-  N2 -->|"No Hematoma (Isolated Nasal Bone Fracture)"| N4{"Determine Surgical Reduction Timing Window"}
-  N4 -->|"Acute Window (Immediate <24h Before Severe Edema or Days 7-14 Post-Edema Resolution)"| N5["Ideal Window for Closed Reduction"]
-  N4 -->|"Delayed Presentation >14-21 Days (Early Malunion / Fibrous Consolidation)"| N6["Requires Formal Open Rhinoplasty / Osteotomies at 3-6 Months"]
-  N5 --> N7["Local Anesthetic + Topical Decongestant / General Anesthesia"]
-  N7 --> N8["Boies / Goldman Elevator Placed in Nasal Vault Beneath Depressed Bony Fragment"]
-  N8 --> N9["Upward-Outward Vector Elevates Fragment while External Thumb Narrows Opposite Wall"]
-  N9 --> N10["Internal Packing + External Thermoplastic Splint for 7-10 Days"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N5 blue
-  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
-  class N7 cyan
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N8,N9 green
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N10 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N3,N6 red
+%% Nasal Bone Fracture Reduction Timeline | mode: timeline | why: management is gated by post-trauma time windows from emergent hematoma drainage to delayed osteotomy
+%% VERIFY: L-shaped incision for septal hematoma I&D (checked: this note, KJLee, ENTSecrets, CummingsReview2017 Ch3, CummingsPed Ch7 p.8, AOCMF2012 Ch3.6, EncycloOto Vol N — CummingsPed Ch7 p.8 states hemitransfixion or Killian incision)
+%% VERIFY: Immediate closed reduction window under 24h (checked: this note, KJLee, ENTSecrets, CummingsReview2017 Ch3, EncycloOto Vol N — sources state 1-3 hours before swelling)
+%% VERIFY: External splint duration 7-10 days (checked: this note, KJLee, ENTSecrets, CummingsReview2017 Ch3, AOCMF2012 Ch3.6, EncycloOto Vol N — sources state 5-7, 7, or 7-14 days)
+timeline
+  title Nasal bone fracture evaluation, closed reduction, and delayed repair windows
+  section Emergent triage and acute window
+    Under 24 hours ⚠︎ : Trauma signs — nasal deviation, epistaxis, palpable bony crepitus : Emergent speculum exam to exclude septal hematoma : Hematoma — immediate L-shaped I&D, quilting, splints (avascular saddle nose) ⚠︎ : No hematoma — immediate closed reduction possible before severe edema ⚠︎
+  section Closed reduction and splinting
+    Days 7-14 post-edema : Ideal closed reduction window after edema resolves : Local anesthetic plus topical decongestant or general anesthesia : Boies or Goldman elevator placed beneath depressed nasal bone : Upward-outward elevation while external thumb narrows opposite wall : Internal packing and external thermoplastic splint for 7-10 days ⚠︎
+  section Delayed presentation
+    Over 14-21 days : Early malunion and fibrous consolidation prevent closed reduction
+    3-6 months : Definitive formal open rhinoplasty and osteotomies
 ```
+*Figure: Exclude septal hematoma on emergent anterior rhinoscopy, then perform closed reduction either before edema sets in or at days 7–14 before fibrous consolidation locks malunion; CummingsReview2017 sets definitive rhinoplasty at 6–12 months versus 3–6 months in ENTSecrets. Source: this note; CummingsReview2017, Ch3, p.49; CummingsPed, Ch7, p.8; ENTSecrets; EncycloOto*
 
 ## Connected Concepts & Graph Traversal
 - **Adjacent Complex Fractures**: [[Naso-orbito-ethmoid NOE fractures staged by Markowitz and Manson require medial canthal tendon fixation|NOE Fractures]]

@@ -71,4 +71,4 @@ flowchart TD
 ## Connected Concepts & Graph Traversal
 - **TGDC Overview**: [[Thyroglossal duct cyst tract tracks from the foramen cecum through the hyoid bone to the anterior neck|TGDC Overview]]
 - **Second Branchial Cleft**: [[Second branchial cleft anomalies represent the most common branchial anomaly situated anterior to the sternocleidomastoid|Second Branchial Cleft]]
-- **First Branchial Parotid**: [[First branchial cleft Work Type I and Type II anomalies require superficial parotidectomy with facial nerve dissection|First Branchial Parotid]]
+- **First Branchial Parotid**: [[First branchial cleft anomalies present as periauricular cysts or sinus tracts parallel to the external auditory canal|First Branchial Parotid]]

@@ -7,11 +7,13 @@ tags:
   - anesthesia
   - malignant-hyperthermia
   - emergency-rescue
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "KJLee, Ch4, p.91"
+  - "KJLee, Ch54"
+  - "CummingsPed, Ch2, p.11"
 aliases:
   - "Malignant Hyperthermia"
   - "MH Protocol & Dantrolene"
@@ -36,30 +38,40 @@ aliases:
 **Malignant Hyperthermia (MH)** is a life-threatening, hypermetabolic pharmacogenetic emergency triggered by exposure to halogenated volatile [[Local anesthetic systemic toxicity LAST is managed with airway stabilization and twenty percent intravenous lipid emulsion|anesthetics]] and succinylcholine:
 
 ```mermaid
-%% Malignant Hyperthermia Pathophysiology and Crisis Protocol
-flowchart TD
-  N1(["Exposure to Volatile Anesthetics / Succinylcholine in RYR1 Mutation"]) --> N2["Uncontrolled Sarcoplasmic Reticulum Ca2+ Efflux"]
-  N2 --> N3["Continuous Myofibrillar Contraction & Massive Hypermetabolism"]
-  N3 --> N4{"Early Clinical Presentation in OR"}
-  N4 --> N5["1. Refractory EtCO2 Spike + Tachycardia + Masseter Spasm (MMR)"]
-  N4 --> N6["2. LATE: Hyperthermia (>40°C), Rhabdomyolysis, Acidosis & Hyperkalemia"]
-  N4 --> N7{"Immediate OR Resuscitation Protocol"}
-  N7 --> N8["1. HALT All Trigger Gases & Succinylcholine Immediately"]
-  N7 --> N9["2. Hyperventilate with 100% O2 at Max Flow (>=10 L/min)"]
-  N7 --> N10["3. IV Dantrolene Sodium: 2.5 mg/kg Rapid Push (Repeat q5-10m to 10 mg/kg)"]
-  N7 --> N11["4. Active Body Cooling (Cold Saline, Ice Packs) to Temp <38.5°C"]
-  N7 --> N12["5. Treat Hyperkalemia & Acidosis: Bicarb, Insulin/D50, Calcium Chloride"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N5 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N8,N9,N10 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N2,N3 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N11,N12 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N6 red
+%% Malignant Hyperthermia OR Crisis Resuscitation Drill | mode: sequenceDiagram | why: Coordinates simultaneous multi-role OR resuscitation across anesthesiology, surgery, and nursing during RYR1-mediated hypermetabolic crisis
+%% VERIFY: Late hyperthermia threshold >40 deg C (checked: note body [states 1-2 deg C per 5 min rise], KJLee Ch4 p.91 & Ch54 p.1138, CummingsPed Ch2 p.11, entsecrets, cummings_raw, encyclo_raw, Study Guides)
+sequenceDiagram
+  autonumber
+  participant A as Anesthesiologist
+  participant P as Patient RYR1 Muscle
+  participant S as Surgeon
+  participant T as OR Team and Nurse
+
+  A->>P: Trigger exposure (volatile anesthetics or succinylcholine)
+  Note over P: Uncontrolled SR Ca2+ efflux causes continuous contraction and hypermetabolism
+  P->>A: Early signs - refractory EtCO2 spike, tachycardia, masseter spasm (MMR)
+  Note over P: Late signs - rhabdomyolysis, acidosis, hyperkalemia, hyperthermia >40 C ⚠︎
+  par Immediate OR Crisis Intervention
+    A->>P: HALT trigger gases and succinylcholine, hyperventilate 100% O2 (>=10 L/min)
+  and
+    S->>T: Halt procedure, call for MH cart and additional help
+  and
+    T->>A: Mix IV Dantrolene sodium and prepare cold saline with ice packs
+  end
+  par Targeted Pharmacologic and Supportive Rescue
+    A->>P: IV Dantrolene 2.5 mg/kg rapid push (repeat q5-10m up to 10 mg/kg)
+  and
+    T->>P: Active body cooling (cold saline, ice packs) to core temp <38.5 C
+  and
+    A->>P: Treat hyperkalemia and acidosis (bicarb, insulin/D50, CaCl2)
+  end
+  alt Hypermetabolism Abates
+    P-->>A: EtCO2, heart rate, and muscle rigidity stabilize
+  else Persistent Crisis
+    A->>P: Repeat IV Dantrolene up to 10 mg/kg and continue active rescue
+  end
 ```
+*Figure: Malignant hyperthermia triggered by volatile anesthetics or succinylcholine in RYR1-susceptible patients requires simultaneous cessation of triggers, 100% O2 hyperventilation, rapid IV dantrolene (2.5 mg/kg q5-10m up to 10 mg/kg), active cooling (<38.5 C), and hyperkalemia/acidosis rescue. Source: this note; KJLee, Ch4, p.91; KJLee, Ch54; CummingsPed, Ch2, p.11.*
 
 ### Preoperative Preparation for Susceptible Patients
 - Patients with known family history of MH, central core disease, or prior unexplained masseter spasm require a **"clean machine"** (flushed with $10\text{ L/min O}_2$ for 20–90 minutes with vaporizers removed/locked and new charcoal filters placed), total intravenous anesthesia (TIVA), and avoidance of succinylcholine.

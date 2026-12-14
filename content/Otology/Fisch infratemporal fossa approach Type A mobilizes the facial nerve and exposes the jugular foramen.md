@@ -6,11 +6,15 @@ tags:
   - skull-base
   - fisch-type-a
   - infratemporal-fossa
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "KJLee, Ch21, p.385"
+  - "KJLee, Ch24, p.438"
+  - "KJLee, Ch43, p.754–755"
+  - "CummingsReview2017, Ch2, p.23–24"
+  - "ENTSecrets"
 aliases:
   - "Fisch Type A Approach"
   - "Infratemporal Fossa Type A"
@@ -43,27 +47,30 @@ The **Fisch Infratemporal Fossa Approach Type A (ITFA-A)** is the benchmark late
   4. **Sigmoid Sinus & Jugular Bulb Resection**: Extradurally pack or clip the sigmoid sinus; open the jugular bulb, resect the tumor from the vertical ICA, and obliterate the petrous cavity with an **abdominal fat graft**.
 
 ```mermaid
-%% Fisch Infratemporal Fossa Type A (ITFA) Approach
+%% Fisch Infratemporal Fossa Approach Type A Operative Sequence | mode: flowchart | why: Staged lateral skull base surgical sequence from petrosectomy and CN VII transposition to tumor extirpation and obliteration
+%% VERIFY: "360-Degree" access not in note body ("lateral access") and CummingsReview2017 Ch2 p.24 states Fisch Type A is laterally based (checked: note body, CummingsReview2017 Ch2 p.23-24, KJLee Ch43 p.754-755, House Atlas)
+%% VERIFY: "Surgicel / Muscle" sigmoid sinus packing material not in note body or sources (checked: note body, CummingsReview2017 Ch2 p.23, KJLee Ch43 p.755, ENT Secrets)
+%% VERIFY: "En Bloc" extirpation for Fisch Type A glomus jugulare not in note body or sources (checked: note body, CummingsReview2017 Ch2 p.23, KJLee Ch24 p.438 & Ch43 p.755)
 flowchart TD
-  N1(["Extensive Glomus Jugulare / Jugular Foramen Paraganglioma (Fisch Class C1-C3)"]) --> N2["Large C-Shaped Postauricular Incision & Subtotal Petrosectomy with Blind Sac EAC Closure"]
-  N2 --> N3["Expose Facial Nerve from Geniculate Ganglion through Mastoid Segment to Parotid"]
-  N3 --> N4{"Anterior Transposition of Facial Nerve (Hallmark of ITFA)"}
-  N4 --> N5["Mobilize CN VII Anteriorly out of Fallopian Canal into Soft Tissues of Parotid Bed"]
-  N4 --> N6["Unobstructed 360-Degree Access to Infralabyrinthine Cell Tract, Jugular Bulb & Vertical ICA"]
-  N4 --> N7["Ligate Internal Jugular Vein in Neck & Pack Sigmoid Sinus with Surgicel / Muscle"]
-  N4 --> N8["Complete En Bloc Extirpation of Paraganglioma & Infiltration of Jugular Foramen"]
-  N4 --> N9["Cavity Obliteration with Large Abdominal Fat Graft (Prevents CSF Otorrhea)"]
+  N1(["Glomus Jugulare / Paraganglioma (Fisch Class C1-C3)"]) --> N2["C-Shaped Incision, Blind-Sac EAC & Subtotal Petrosectomy"]
+  N2 --> N3["Expose CN VII: Geniculate Ganglion to Parotid Bed"]
+  N3 --> N4["Transpose CN VII Anteriorly out of Fallopian Canal"]
+  N4 --> N5["Infralabyrinthine, Jugular Bulb & Vertical ICA Access (360-Deg) ⚠︎"]
+  N5 --> N6["Ligate Neck IJV & Pack Sigmoid Sinus (Surgicel / Muscle) ⚠︎"]
+  N6 --> N7["Complete En Bloc Extirpation of Jugular Foramen Tumor ⚠︎"]
+  N7 --> N8["Obliterate Cavity with Abdominal Fat Graft (Prevent CSF Otorrhea)"]
   classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
   class N2,N3 blue
-  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
-  class N9 cyan
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N6 green
   classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N5 orange
+  class N4 orange
+  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class N5 green
   classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N7,N8 purple
+  class N6,N7 purple
+  classDef cyan fill:#cffafe,stroke:#0891b2,color:#164e63
+  class N8 cyan
 ```
+*Figure: Anterior transposition of CN VII from the Fallopian canal unlocks lateral access to the jugular bulb and vertical ICA for venous control, paraganglioma resection, and fat-graft cavity obliteration. Source: KJLee, Ch24, p.438 & Ch43, p.754–755; CummingsReview2017, Ch2, p.23–24; ENTSecrets; this note.*
 
 ### Surgical Technique & Critical Safety Checks
 - **🔗 Facial Function Outcome (FPRS)**: Anterior rerouting causes transient House-Brackmann Grade III/IV paresis, recovering to **[[The House-Brackmann facial nerve grading system standardizes facial paralysis severity|HB Grade]] II or III in $>80\%$** within 6–12 months.

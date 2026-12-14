@@ -6,11 +6,14 @@ tags:
   - vestibular
   - meniere-disease
   - endolymphatic-hydrops
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.15–16"
+  - "KJLee, Ch1"
+  - "KJLee, Ch16"
+  - "ENTSecrets"
 aliases:
   - "Meniere's Disease"
   - "Idiopathic Endolymphatic Hydrops"
@@ -40,26 +43,54 @@ aliases:
   - **Bilateral involvement occurs in $20\text{–}40\%$ of patients** over 10–20 years of follow-up.
 
 ```mermaid
-%% Meniere Disease Diagnostic Tetrad and Escalation
-flowchart TD
-  N1(["AAO-HNS Diagnostic Criteria for Definite Meniere Disease"]) --> N2{"Four Cardinal Clinical Symptoms (Meniere Tetrad)"}
-  N2 -->|"1. Episodic True Vertigo Attacks: At least 2 Spontaneous Episodes Lasting 20 Min to 12 Hours"| N3["Vertigo Episodes"]
-  N2 -->|"2. Fluctuating Low-to-Mid Frequency Sensorineural Hearing Loss on Audiogram"| N4["Low-Frequency SNHL"]
-  N2 -->|"3. Fluctuating Ipsilateral Tinnitus (Roaring Low-Pitched Tinnitus during Attack)"| N5["Tinnitus"]
-  N2 -->|"4. Ipsilateral Aural Fullness / Hydraulic Pressure Sensation in Affected Ear"| N6["Aural Fullness"]
-  N2 --> N7{"Therapeutic Stepwise Escalation Ladder"}
-  N7 -->|"Tier 1: Low-Sodium Diet (<1.5-2 g/day) + Thiazide Diuretic + Betahistine"| N8["First-Line Control"]
-  N7 -->|"Tier 2: Intratympanic Dexamethasone Injections or Endolymphatic Sac Decompression"| N9["Second-Line Hearing Sparing"]
-  N7 -->|"Tier 3: Chemical Ablation (IT Gentamicin) or Surgical Labyrinthectomy / Vestibular Neurectomy"| N10["Third-Line Ablation"]
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N8 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N9 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N10 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N3,N4,N5,N6 red
+%% Meniere Disease Attack Cycle and Treatment Escalation | mode: stateDiagram-v2 | why: Meniere disease cycles between acute hydrops attacks and interictal recovery before burn-out or stepwise escalation
+%% VERIFY: Old diagram cited AAO-HNS for 20 min-12 hr criteria while note body cites Barany Society and KJLee Ch16 p.307 lists >=20 min (checked: note body, KJLee, ENT Secrets)
+%% VERIFY: Low-Na <1.5-2 g/day, thiazide, betahistine, and IT dexamethasone specifics (checked: note body, KJLee, ENT Secrets list low-salt, diuretics, IT steroids)
+stateDiagram-v2
+  direction TB
+  state "Interictal early phase" as Interictal {
+    state "Fluctuating low-freq SNHL recovers between attacks" as EarlySNHL
+    state "AAO-HNS / Barany definite criteria ⚠︎" as Criteria
+  }
+  state "Acute Meniere attack" as Attack {
+    state "Vertigo: >=2 episodes, 20 min to 12 hr" as Vertigo
+    state "Low-to-mid freq SNHL on audiogram" as SNHL
+    state "Roaring tinnitus and aural fullness" as Tinnitus
+  }
+  state "Lermoyez variant" as Lermoyez {
+    state "Hydrops worsens SNHL then vertigo relieves hearing" as LermoyezTxt
+  }
+  state "Tumarkin otolithic crisis" as Tumarkin {
+    state "Sudden drop attack without LOC" as Drop
+  }
+  state "Late burn-out phase" as Burnout {
+    state "Permanent flat 50-70 dB SNHL, chronic unsteadiness" as BurnTxt
+  }
+  state "Tier 1: First-line medical control" as Tier1 {
+    state "Low-Na <1.5-2 g/day ⚠︎, thiazide ⚠︎, betahistine ⚠︎" as Med1
+  }
+  state "Tier 2: Hearing-sparing salvage" as Tier2 {
+    state "IT dexamethasone ⚠︎ or ELS decompression" as Med2
+  }
+  state "Tier 3: Ablative control" as Tier3 {
+    state "IT gentamicin, labyrinthectomy, vestibular neurectomy" as Med3
+  }
+  [*] --> Interictal : Idiopathic endolymphatic hydrops
+  Interictal --> Attack : Pressure buildup / trigger
+  Attack --> Interictal : Attack resolves
+  Interictal --> Lermoyez : Progressive scala media distension
+  Lermoyez --> Interictal : Micro-rupture temporarily restores hearing
+  Interictal --> Tumarkin : Acute otolith deformation
+  Tumarkin --> Interictal : Immediate recovery
+  Attack --> Tier1 : Initial medical therapy
+  Tier1 --> Interictal : Symptoms controlled
+  Tier1 --> Tier2 : Refractory to medical therapy
+  Tier2 --> Interictal : Vertigo controlled, hearing spared
+  Tier2 --> Tier3 : Disabling refractory vertigo
+  Tier3 --> Burnout : Ablation stops vertigo spells
+  Attack --> Burnout : Years of recurrent hydrops
 ```
+*Figure: Meniere disease cycles between acute endolymphatic hydrops attacks and interictal recovery before either burn-out or stepwise escalation from medical control to hearing-sparing or ablative intervention. Source: this note; KJLee, Ch1, Ch16, p.307–308; ENTSecrets.*
 
 ### Surgical Technique & Critical Safety Checks
 - **Atypical Variants & Syndromic Phenotypes**:

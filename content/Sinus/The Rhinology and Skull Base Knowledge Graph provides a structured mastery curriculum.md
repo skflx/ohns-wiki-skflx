@@ -343,7 +343,7 @@ The **[[Intraoperative ICA injury requires two-surgeon suction and crushed muscl
    - DO NOT perform blind bipolar cautery or packing with hard instruments (risks pseudoaneurysm).  
 3. SYSTEMIC RESUSCITATION & ANESTHETIC COORDINATION:  
    - Call for immediate blood transfusion protocol (Massive Transfusion Protocol - MTP).  
-   - Maintain MAP to ensure cerebral perfusion through Circle of Willis (MAP >= 70–80 mmHg).  
+   - Resuscitate toward normotension for cerebral perfusion through the Circle of Willis (owner rule MAP > 75; KJLee and AtlasESS19 advise controlled hypotension).  
 4. DEFINITIVE ENDOSCOPIC HEMOSTASIS (The Muscle Patch Technique):  
    - Harvest autologous skeletal muscle graft from vastus lateralis, sternocleidomastoid, or temporalis.  
    - Crush muscle graft in a Cottle clamp to release active tissue factor/thromboplastin.  

@@ -8,11 +8,14 @@ tags:
   - granulomatous-disease
   - histology
   - rhinoscleroma
-last_revised: 2026-11-09
-modified: 2026-11-09
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.213, 214, 234, 235"
+  - "CummingsReview2017, Ch4, p.60"
+  - "KJLee, Ch12"
+  - "ENTSecrets"
 aliases:
   - "Granulomatous Diseases of the Head and Neck"
   - "Rhinoscleroma and Mikulicz Cells"
@@ -38,26 +41,30 @@ aliases:
 Granulomatous diseases of the head and neck encompass infectious, autoimmune, and idiopathic chronic inflammatory disorders that mimic sinonasal or mucosal malignancy:
 
 ```mermaid
-%% Head and Neck Granulomatous Disease Pathognomonic Diagnostic Matrix
-flowchart TD
-  N1(["Chronic Head & Neck Granulomatous Mass / Ulceration"]) --> N2{"Histopathologic & Serologic Stratification"}
-  N2 -->|"Foamy Vacuolated Histiocytes (Mikulicz Cells) + Russell Bodies (Warthin-Starry+)"| N3["Rhinoscleroma: Klebsiella rhinoscleromatis (Ciprofloxacin / Tetracycline)"]
-  N2 -->|"Branching Gram+ Filaments + Macroscopic Yellow Sulfur Granules Crossing Planes"| N4["Actinomycosis: Actinomyces israelii (High-Dose IV Penicillin x 4-6 wks)"]
-  N2 -->|"Caseating Central Necrosis + Langhans Giant Cells (Acid-Fast Ziehl-Neelsen+)"| N5["Tuberculosis: Mycobacterium tuberculosis (Rifampin/INH/PZA/EMB RIPE)"]
-  N2 -->|"Stellate Microabscesses + Palisading Histiocytes + Warthin-Starry+ Bacilli"| N6["Cat Scratch Disease: Bartonella henselae (Azithromycin / Doxycycline)"]
-  N2 -->|"Endarteritis Obliterans + Plasma Cells (RPR/VDRL Activity + FTA-ABS Confirmation)"| N7["Syphilis: Treponema pallidum / Hutchinson Triad (Penicillin G)"]
-  N2 -->|"Broad-Based Budding Yeasts / Intracellular Macrophages / Endospore Spherules (GMS/PAS+)"| N8["Deep Fungal: Blastomyces / Histoplasma / Coccidioides (Itraconazole / Ampho B)"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class N3 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N6 green
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class N4 orange
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N7 purple
-  classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N5 red
+%% Head and Neck Granulomatous Diseases Differential | mode: mindmap | why: unordered differential of six granulomatous diseases by pathognomonic histology and serology
+%% VERIFY: Doxycycline as treatment for cat scratch disease Bartonella henselae (checked: note body, KJLee, entsecrets, cummings_raw, encyclo_raw, Study Guides)
+mindmap
+  root(("Head & Neck Granulomatous Mass or Ulceration"))
+    ("Rhinoscleroma: Klebsiella rhinoscleromatis")
+      ("Mikulicz foamy histiocytes + Russell bodies, Warthin-Starry+")
+      ("Ciprofloxacin / Tetracycline")
+    ("Actinomycosis: Actinomyces israelii")
+      ("Branching Gram+ filaments + yellow sulfur granules crossing planes")
+      ("High-dose IV Penicillin x 4-6 wks")
+    ("Tuberculosis: Mycobacterium tuberculosis")
+      ("Caseating central necrosis + Langhans giant cells, Ziehl-Neelsen+")
+      ("Rifampin, INH, PZA, EMB RIPE")
+    ("Cat Scratch Disease: Bartonella henselae")
+      ("Stellate microabscesses + palisading histiocytes + Warthin-Starry+")
+      ("Azithromycin / Doxycycline ⚠︎")
+    ("Syphilis: Treponema pallidum / Hutchinson Triad")
+      ("Endarteritis obliterans + plasma cells, RPR/VDRL + FTA-ABS")
+      ("Penicillin G")
+    ("Deep Fungal: Blastomyces / Histoplasma / Coccidioides")
+      ("Broad-based budding, macrophage yeasts, endospore spherules, GMS/PAS+")
+      ("Itraconazole / Amphotericin B")
 ```
+*Figure: Pathognomonic histology, special stains (Warthin-Starry, Ziehl-Neelsen, GMS/PAS), and treponemal serology differentiate infectious head and neck granulomas from carcinoma. Source: CummingsReview2017, Ch4, p.60; CummingsReview2017, Ch11, p.216; KJLee, Ch12; ENTSecrets*
 
 ### High-Yield Clinical Pearls
 - **Pseudoepitheliomatous Hyperplasia (PEH)**: Blastomycosis, granular cell tumor, and rhinoscleroma frequently produce severe PEH on superficial biopsy, often misdiagnosed as well-differentiated squamous cell carcinoma; always perform fungal GMS/PAS and acid-fast stains before radical oncologic resection (see [[Granulomatosis with polyangiitis presents with necrotizing sinonasal granulomas and saddle nose|GPA Wegener Granulomatosis]]).

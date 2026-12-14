@@ -7,11 +7,15 @@ tags:
   - craniosynostosis
   - crouzon
   - airway
-last_revised: 2026-11-20
-modified: 2026-11-20
+last_revised: 2026-12-14
+modified: 2026-12-14
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology Core Principles"
+  - "CummingsPed, Ch3"
+  - "CummingsPed, Ch6"
+  - "CummingsReview2017, Ch6, p.143"
+  - "KJLee, Ch47, p.860–861"
 aliases:
   - "Crouzon Syndrome"
   - "Craniofacial Dysostosis"
@@ -36,26 +40,32 @@ aliases:
 Crouzon syndrome (craniofacial dysostosis) represents the most common craniosynostosis syndrome, occurring in $1\text{ in }25,000$ live births:
 
 ```mermaid
-%% Crouzon Syndrome Staged Reconstruction Protocol
+%% Crouzon Syndrome Phenotype and Staged Reconstruction | mode: flowchart | why: Genetic etiology and phenotypic domains driving age-staged craniofacial reconstruction
+%% VERIFY: "10q26" in note body vs "chromosome 26" (print typo) in KJLee Ch47 p.860 (checked: note body, KJLee Ch47 p.860, CummingsPed Ch6 p.85)
+%% VERIFY: "Exophthalmos" in note body vs "exorbitism" (decreased bony orbital volume) distinguished in CummingsPed Ch6 p.85 (checked: note body, CummingsPed Ch6 p.85, CummingsReview2017 Ch6 p.143, KJLee Ch47 p.861)
+%% VERIFY: "4 to 8 Yr" distraction timing in note body vs "7 to 9 years" typically in CummingsPed Ch3 p.55 and ">2 to 4 years" in Ch6 p.95 (checked: note body, CummingsPed Ch3 p.55 & Ch6 p.95)
+%% VERIFY: "BSSO Mandibular Setback" not in note body ("BSSO" only) and CummingsPed Ch6 p.85 notes mandible is typically close to normal (checked: note body, CummingsPed Ch6 p.85, Study Guides/BSSO)
 flowchart TD
-  N1(["Autosomal Dominant FGFR2 Mutations on Chromosome 10q26"]) --> N2{"Crouzon Phenotypic Triad"}
-  N2 --> N3["1. Bicoronal/Pancraniosynostosis -> Elevated Intracranial Pressure (ICP)"]
-  N2 --> N4["2. Shallow Orbits -> Severe Exophthalmos, Exposure Keratopathy & Globe Subluxation"]
-  N2 --> N5["3. Severe Midface Hypoplasia -> Class III Malocclusion & Severe Nasopharyngeal OSA"]
-  N2 --> N6["CRITICAL DISTINCTION FROM APERT: Completely Normal Hands/Feet & Preserved Cognition"]
-  N2 --> N7{"STAGED SURGICAL RECONSTRUCTIVE ALGORITHM"}
-  N7 -->|"Infancy (0 to 12 Months)"| N8["Fronto-Orbital Advancement (FOA) / Vault Expansion + Ocular Protection"]
-  N7 -->|"Early Childhood (4 to 8 Years)"| N9["Le Fort III / Monobloc Distraction Osteogenesis (RED Frame Advancing 15-25 mm)"]
-  N7 -->|"Adolescence (Skeletal Maturity)"| N10["Final Orthognathic Surgery: Le Fort I Osteotomy + BSSO Mandibular Setback"]
+  N1(["AD FGFR2 Mutation on Chr 10q26 ⚠︎"]) --> N2["Crouzon Phenotypic Triad"]
+  N1 --> N6["vs Apert: Normal Hands/Feet & Preserved Cognition"]
+  N2 --> N3["Bicoronal/Pancraniosynostosis -> Elevated ICP"]
+  N2 --> N4["Shallow Orbits -> Exophthalmos, Keratopathy & Subluxation ⚠︎"]
+  N2 --> N5["Midface Hypoplasia -> Class III Occlusion & Severe OSA"]
+  N3 --> N7["Infancy (0-12 Mo): FOA / Vault Expansion + Ocular Protection"]
+  N4 --> N7
+  N5 --> N8["Childhood (4-8 Yr): Le Fort III/Monobloc RED (15-25 mm) ⚠︎"]
+  N7 --> N8
+  N8 --> N9["Adolescence (Skeletal Maturity): Le Fort I + BSSO Setback ⚠︎"]
   classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class N8 green
+  class N7 green
   classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
   class N3,N4,N5,N6 orange
   classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class N9 purple
+  class N8 purple
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
-  class N10 red
+  class N9 red
 ```
+*Figure: FGFR2-driven craniosynostosis and midface hypoplasia (distinguished from Apert by normal extremities) mandate staged vault decompression, Le Fort III/monobloc distraction, and final orthognathic correction. Source: CummingsPed, Ch3 & Ch6, p.85, 95–96; CummingsReview2017, Ch6, p.143; KJLee, Ch47, p.860–861; this note.*
 
 ### Staged Surgical Algorithm
 1. **Infancy ($0\text{–}12\text{ months}$)**:

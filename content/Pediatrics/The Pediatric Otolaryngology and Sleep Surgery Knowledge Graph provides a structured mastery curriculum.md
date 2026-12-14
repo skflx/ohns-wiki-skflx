@@ -50,12 +50,12 @@ flowchart TD
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
 > | :--- | :--- | :--- |
-> | **Atomic Cards (Notes)** | **149** | Granular single-concept clinical and surgical factoids |
-> | **Source Coverage** | **149 / 149 (100%)** | Full attribution to authoritative surgical textbooks |
+> | **Atomic Cards (Notes)** | **148** | Granular single-concept clinical and surgical factoids |
+> | **Source Coverage** | **148 / 148 (100%)** | Full attribution to authoritative surgical textbooks |
 > | **Active Recall Questions** | **329 total (2.2/card)** | Integrated retrieval prompts with mechanistic rationales |
 > | **Illustrated Cards** | **40 notes (59 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
-> | **Active Wiki-Links** | **846 links** | Bidirectional knowledge graph traversal web |
+> | **Active Wiki-Links** | **844 links** | Bidirectional knowledge graph traversal web |
 > | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ---
