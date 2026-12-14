@@ -1,6 +1,5 @@
 ---
 title: "High-risk papillary thyroid carcinoma histologic variants portend aggressive extrathyroidal invasion, radioiodine refractoriness, and adverse prognosis"
-tier: "Tier VII: Thyroid, Parathyroid & Endocrine Neck Surgery"
 tags:
   - head-and-neck
   - endocrine

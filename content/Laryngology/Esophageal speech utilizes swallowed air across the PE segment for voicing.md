@@ -1,6 +1,5 @@
 ---
 title: "Esophageal speech utilizes swallowed air across the PE segment for voicing"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - alaryngeal-voice

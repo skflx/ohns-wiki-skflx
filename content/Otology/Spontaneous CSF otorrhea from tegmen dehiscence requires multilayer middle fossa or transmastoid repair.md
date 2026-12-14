@@ -1,6 +1,5 @@
 ---
 title: "Spontaneous CSF otorrhea from tegmen dehiscence requires multilayer middle fossa or transmastoid repair"
-tier: "Tier S: Otologic Emergencies & Complications of Otitis Media"
 tags:
   - otology
   - csf-leak

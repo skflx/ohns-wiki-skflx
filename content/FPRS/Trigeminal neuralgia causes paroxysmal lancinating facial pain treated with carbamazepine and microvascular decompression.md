@@ -1,6 +1,5 @@
 ---
 title: "Trigeminal neuralgia causes paroxysmal lancinating facial pain treated with carbamazepine and microvascular decompression"
-tier: "Tier V: Facial Reanimation, Dynamic Muscle Transfers & Facial Paralysis Rehabilitation"
 tags:
   - fprs
   - craniofacial-pain

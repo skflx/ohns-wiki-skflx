@@ -1,6 +1,5 @@
 ---
 title: "Inner ear malformations are classified by Jackler and Sennaroglu based on embryonic arrest timing and cochleovestibular architecture"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - pediatrics

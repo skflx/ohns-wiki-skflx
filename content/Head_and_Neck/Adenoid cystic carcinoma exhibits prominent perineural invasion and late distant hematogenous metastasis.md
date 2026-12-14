@@ -1,6 +1,5 @@
 ---
 title: "Adenoid cystic carcinoma exhibits prominent perineural invasion and late distant hematogenous metastasis"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

@@ -1,6 +1,5 @@
 ---
 title: "Pediatric DISE identifies persistent multi-level airway collapse following adenotonsillectomy"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - sleep-medicine

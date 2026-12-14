@@ -1,6 +1,5 @@
 ---
 title: "Frontal recess cell dissection requires systematic uncapping of agger nasi and Kuhn cells along mucosal transition zones to preserve drainage patency"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - fess

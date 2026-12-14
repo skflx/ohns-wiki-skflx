@@ -1,6 +1,5 @@
 ---
 title: "Partial epiglottectomy and epiglottopexy correct dynamic epiglottic retroversion during inspiration"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

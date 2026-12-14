@@ -1,6 +1,5 @@
 ---
 title: "Sentinel bleeding in head and neck cancer patients requires urgent CT angiography to evaluate for threatened carotid blowout"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - vascular-emergencies

@@ -1,6 +1,5 @@
 ---
 title: "A nonrecurrent laryngeal nerve arises directly from the vagus due to an aberrant retroesophageal right subclavian artery"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - thyroid-surgery

@@ -1,6 +1,5 @@
 ---
 title: "Petrous apex cholesteatoma requires infracochlear, translabyrinthine, or middle cranial fossa exteriorization"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - skull-base

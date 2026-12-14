@@ -1,6 +1,5 @@
 ---
 title: "Traumatic perilymphatic fistula and stapes subluxation present with pneumolabyrinth, vertigo, and mixed hearing loss"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - perilymph-fistula

@@ -1,6 +1,5 @@
 ---
 title: "The Anderson tripod theory governs nasal tip projection, rotation, and support dynamics"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

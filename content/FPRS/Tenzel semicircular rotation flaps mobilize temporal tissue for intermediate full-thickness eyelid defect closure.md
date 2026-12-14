@@ -1,6 +1,5 @@
 ---
 title: "Tenzel semicircular rotation flaps mobilize temporal tissue for intermediate full-thickness eyelid defect closure"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - eyelid-reconstruction

@@ -1,6 +1,5 @@
 ---
 title: "Lateral medullary syndrome Wallenberg syndrome results from PICA occlusion causing distinct cranial neuropathies and sensory dissociation"
-tier: "Tier I: Bedrock Foundations — Temporal Bone Anatomy & Lateral Skull Base Osteology"
 tags:
   - otology
   - skull-base

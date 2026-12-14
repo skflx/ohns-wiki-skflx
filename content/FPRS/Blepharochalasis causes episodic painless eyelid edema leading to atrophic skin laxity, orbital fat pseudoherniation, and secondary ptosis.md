@@ -1,6 +1,5 @@
 ---
 title: "Blepharochalasis causes episodic painless eyelid edema leading to atrophic skin laxity, orbital fat pseudoherniation, and secondary ptosis"
-tier: "Tier III: Periorbital Rejuvenation, Canthopexy & Upper/Lower Blepharoplasty"
 tags:
   - fprs
   - blepharoplasty

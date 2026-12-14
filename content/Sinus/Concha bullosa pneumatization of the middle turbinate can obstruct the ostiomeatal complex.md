@@ -1,6 +1,5 @@
 ---
 title: "Concha bullosa pneumatization of the middle turbinate can obstruct the ostiomeatal complex"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - concha-bullosa

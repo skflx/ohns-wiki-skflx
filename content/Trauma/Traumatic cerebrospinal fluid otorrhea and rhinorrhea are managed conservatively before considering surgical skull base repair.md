@@ -1,6 +1,5 @@
 ---
 title: "Traumatic cerebrospinal fluid otorrhea and rhinorrhea are managed conservatively before considering surgical skull base repair"
-tier: "Tier V: Frontal Sinus & Skull Base"
 tags:
   - trauma
   - csf-leak

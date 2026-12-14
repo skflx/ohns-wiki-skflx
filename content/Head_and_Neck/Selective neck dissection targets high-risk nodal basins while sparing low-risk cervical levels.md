@@ -1,6 +1,5 @@
 ---
 title: "Selective neck dissection targets high-risk nodal basins while sparing low-risk cervical levels"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - neck-dissection

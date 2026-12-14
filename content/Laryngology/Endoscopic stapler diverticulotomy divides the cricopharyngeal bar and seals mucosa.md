@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic stapler diverticulotomy divides the cricopharyngeal bar and seals mucosa"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

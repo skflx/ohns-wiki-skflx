@@ -1,6 +1,5 @@
 ---
 title: "Soft tissue resuspension to facial bone plates prevents post-traumatic facial drooping and lower eyelid ectropion"
-tier: "Tier VI: Complex Sequencing & Panfacial Trauma"
 tags:
   - trauma
   - panfacial

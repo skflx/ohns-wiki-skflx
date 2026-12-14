@@ -1,6 +1,5 @@
 ---
 title: "Controlled middle meatal antrostomy enlargement preserves the anterior inferior fontanelle"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - maxillary-antrostomy

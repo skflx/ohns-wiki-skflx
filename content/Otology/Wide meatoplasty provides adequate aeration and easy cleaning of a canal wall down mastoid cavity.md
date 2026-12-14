@@ -1,6 +1,5 @@
 ---
 title: "Wide meatoplasty provides adequate aeration and easy cleaning of a canal wall down mastoid cavity"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - mastoidectomy

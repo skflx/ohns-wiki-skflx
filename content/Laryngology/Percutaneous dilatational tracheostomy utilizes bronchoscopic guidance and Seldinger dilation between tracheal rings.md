@@ -1,6 +1,5 @@
 ---
 title: "Percutaneous dilatational tracheostomy utilizes bronchoscopic guidance and Seldinger dilation between tracheal rings"
-tier: "Tier VI: Complex Cricotracheal Reconstruction & Revision Laryngology"
 tags:
   - laryngology
   - percutaneous-tracheostomy

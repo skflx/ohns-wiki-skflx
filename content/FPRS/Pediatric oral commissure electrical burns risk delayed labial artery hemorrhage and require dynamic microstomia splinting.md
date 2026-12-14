@@ -1,6 +1,5 @@
 ---
 title: "Pediatric oral commissure electrical burns risk delayed labial artery hemorrhage and require dynamic microstomia splinting"
-tier: "Tier II: Core Procedures"
 tags:
   - fprs
   - burns

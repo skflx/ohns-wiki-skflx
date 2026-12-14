@@ -1,6 +1,5 @@
 ---
 title: "Katz extractor and balloon catheter extraction technique removes smooth spherical nasal foreign bodies atraumatically"
-tier: "Tier III: Pediatric Airway & Foreign Body Retrieval"
 tags:
   - pediatrics
   - nasal-foreign-body

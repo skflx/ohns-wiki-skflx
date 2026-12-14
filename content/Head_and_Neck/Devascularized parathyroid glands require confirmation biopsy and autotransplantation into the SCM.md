@@ -1,6 +1,5 @@
 ---
 title: "Devascularized parathyroid glands require confirmation biopsy and autotransplantation into the SCM"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - parathyroid

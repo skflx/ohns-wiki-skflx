@@ -1,6 +1,5 @@
 ---
 title: "Draf IIa frontal sinusotomy resects the sinus floor between middle turbinate and lamina"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - fess

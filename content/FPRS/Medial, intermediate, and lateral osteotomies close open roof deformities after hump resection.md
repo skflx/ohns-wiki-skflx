@@ -1,6 +1,5 @@
 ---
 title: "Medial, intermediate, and lateral osteotomies close open roof deformities after hump resection"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

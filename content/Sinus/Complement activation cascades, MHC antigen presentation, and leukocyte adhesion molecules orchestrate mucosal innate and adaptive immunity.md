@@ -1,6 +1,5 @@
 ---
 title: "Complement activation cascades, MHC antigen presentation, and leukocyte adhesion molecules orchestrate mucosal innate and adaptive immunity"
-tier: "Tier V: Medical Rhinology, Immunotherapy, Systemic Vasculitides & Orbital Pathologies"
 tags:
   - rhinology
   - immunology

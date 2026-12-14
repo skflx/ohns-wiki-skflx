@@ -1,6 +1,5 @@
 ---
 title: "Pediatric acute mastoiditis with subperiosteal abscess requires intravenous ceftriaxone, myringotomy tube placement, and cortical mastoidectomy"
-tier: "Tier III: Pediatric Airway & Foreign Body Retrieval"
 tags:
   - pediatrics
   - acute-mastoiditis

@@ -1,6 +1,5 @@
 ---
 title: "Gradenigo triad of otorrhea, retroorbital pain, and abducens nerve palsy indicates suppurative petrous apicitis"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - petrous-apicitis

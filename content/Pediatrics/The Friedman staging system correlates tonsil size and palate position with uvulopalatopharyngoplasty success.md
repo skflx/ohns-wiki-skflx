@@ -1,6 +1,5 @@
 ---
 title: "The Friedman staging system correlates tonsil size and palate position with uvulopalatopharyngoplasty success"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-surgery

@@ -1,6 +1,5 @@
 ---
 title: "Auditory Brainstem Implantation ABI bypasses the cochlea and cochlear nerve to stimulate the cochlear nucleus in NF2"
-tier: "Tier IV: Otosclerosis & Cochlear Implantation"
 tags:
   - otology
   - abi

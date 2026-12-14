@@ -1,6 +1,5 @@
 ---
 title: "Craniofacial fibrous dysplasia and cherubism manifest as benign fibro-osseous jaw lesions managed with surgical contouring"
-tier: "Tier II: Mandibular, Maxillofacial & Odontogenic Pathology"
 tags:
   - head-and-neck
   - pathology

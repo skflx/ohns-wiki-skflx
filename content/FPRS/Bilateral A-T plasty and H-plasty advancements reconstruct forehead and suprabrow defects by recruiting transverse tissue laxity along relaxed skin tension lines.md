@@ -1,6 +1,5 @@
 ---
 title: "Bilateral A-T plasty and H-plasty advancements reconstruct forehead and suprabrow defects by recruiting transverse tissue laxity along relaxed skin tension lines"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - forehead-reconstruction

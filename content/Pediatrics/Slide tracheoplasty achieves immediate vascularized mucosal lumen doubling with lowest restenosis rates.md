@@ -1,6 +1,5 @@
 ---
 title: "Slide tracheoplasty achieves immediate vascularized mucosal lumen doubling with lowest restenosis rates"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

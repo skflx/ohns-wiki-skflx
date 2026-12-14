@@ -1,6 +1,5 @@
 ---
 title: "Postoperative diabetes insipidus and SIADH require strict fluid balance and desmopressin titration"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

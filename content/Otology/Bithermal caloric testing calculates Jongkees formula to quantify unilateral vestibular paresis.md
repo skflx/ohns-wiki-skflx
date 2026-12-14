@@ -1,6 +1,5 @@
 ---
 title: "Bithermal caloric testing calculates Jongkees formula to quantify unilateral vestibular paresis"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - vestibular

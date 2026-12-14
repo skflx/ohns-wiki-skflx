@@ -1,6 +1,5 @@
 ---
 title: "Nasal steroid sprays and montelukast provide medical therapy for mild pediatric sleep-disordered breathing"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - sleep-medicine

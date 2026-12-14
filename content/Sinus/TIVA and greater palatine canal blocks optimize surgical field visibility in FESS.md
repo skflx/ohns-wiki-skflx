@@ -1,6 +1,5 @@
 ---
 title: "TIVA and greater palatine canal blocks optimize surgical field visibility in FESS"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

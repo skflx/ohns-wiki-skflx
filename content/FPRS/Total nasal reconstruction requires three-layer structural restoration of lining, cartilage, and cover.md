@@ -1,6 +1,5 @@
 ---
 title: "Total nasal reconstruction requires three-layer structural restoration of lining, cartilage, and cover"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - nasal-reconstruction

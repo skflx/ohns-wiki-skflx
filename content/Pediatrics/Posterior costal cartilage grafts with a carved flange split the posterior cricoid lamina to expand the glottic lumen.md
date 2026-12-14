@@ -1,6 +1,5 @@
 ---
 title: "Posterior costal cartilage grafts with a carved flange split the posterior cricoid lamina to expand the glottic lumen"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

@@ -1,6 +1,5 @@
 ---
 title: "The guardian chin-to-chest suture prevents cervical hyperextension and anastomotic dehiscence"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-reconstruction

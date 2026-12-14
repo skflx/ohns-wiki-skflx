@@ -1,6 +1,5 @@
 ---
 title: "Sentinel lymph node biopsy accurately stages the clinically negative neck in early oral squamous cell carcinoma while reducing shoulder morbidity"
-tier: "Tier III: Cervical Lymphadenectomy & Sentinel Node Biopsy"
 tags:
   - head-and-neck
   - surgical-oncology

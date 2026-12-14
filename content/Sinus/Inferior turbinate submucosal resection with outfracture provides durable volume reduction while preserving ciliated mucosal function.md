@@ -1,6 +1,5 @@
 ---
 title: "Inferior turbinate submucosal resection with outfracture provides durable volume reduction while preserving ciliated mucosal function"
-tier: "Tier V: Rhinology, Nasal Airway & Turbinate Surgery"
 tags:
   - rhinology
   - inferior-turbinate

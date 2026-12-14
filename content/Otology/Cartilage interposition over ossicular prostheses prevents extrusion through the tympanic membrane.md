@@ -1,6 +1,5 @@
 ---
 title: "Cartilage interposition over ossicular prostheses prevents extrusion through the tympanic membrane"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - ossiculoplasty

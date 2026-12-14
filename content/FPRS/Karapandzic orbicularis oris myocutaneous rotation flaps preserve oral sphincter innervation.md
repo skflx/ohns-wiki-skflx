@@ -1,6 +1,5 @@
 ---
 title: "Karapandzic orbicularis oris myocutaneous rotation flaps preserve oral sphincter innervation"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - lip-reconstruction

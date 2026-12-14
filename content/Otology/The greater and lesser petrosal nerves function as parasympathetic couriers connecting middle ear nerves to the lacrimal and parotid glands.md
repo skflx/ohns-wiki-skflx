@@ -1,6 +1,5 @@
 ---
 title: "The greater and lesser petrosal nerves function as parasympathetic couriers connecting middle ear nerves to the lacrimal and parotid glands"
-tier: "Tier I: Bedrock Foundations — Temporal Bone Anatomy, Physiology & Biophysics"
 tags:
   - otology
   - cranial-nerves

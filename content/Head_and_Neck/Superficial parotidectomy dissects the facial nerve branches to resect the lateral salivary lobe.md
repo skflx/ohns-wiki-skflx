@@ -1,6 +1,5 @@
 ---
 title: "Superficial parotidectomy dissects the facial nerve branches to resect the lateral salivary lobe"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

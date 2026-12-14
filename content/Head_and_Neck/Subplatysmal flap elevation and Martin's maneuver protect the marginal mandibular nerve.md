@@ -1,6 +1,5 @@
 ---
 title: "Subplatysmal flap elevation and Martin's maneuver protect the marginal mandibular nerve"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - surgical-craft

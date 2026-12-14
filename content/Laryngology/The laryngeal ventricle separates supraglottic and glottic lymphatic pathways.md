@@ -1,6 +1,5 @@
 ---
 title: "The laryngeal ventricle separates supraglottic and glottic lymphatic pathways"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - oncology

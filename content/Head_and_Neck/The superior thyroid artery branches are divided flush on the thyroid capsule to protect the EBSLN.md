@@ -1,6 +1,5 @@
 ---
 title: "The superior thyroid artery branches are divided flush on the thyroid capsule to protect the EBSLN"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - thyroid

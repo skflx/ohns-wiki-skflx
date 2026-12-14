@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic transpterygoid repair of lateral sphenoid recess encephaloceles accesses Sternberg's canal by drilling the pterygoid base lateral to the vidian nerve"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - sternbergs-canal

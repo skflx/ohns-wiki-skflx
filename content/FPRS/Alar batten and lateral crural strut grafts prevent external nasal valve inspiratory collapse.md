@@ -1,6 +1,5 @@
 ---
 title: "Alar batten and lateral crural strut grafts prevent external nasal valve inspiratory collapse"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

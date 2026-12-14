@@ -1,6 +1,5 @@
 ---
 title: "Autoimmune inner ear disease causes rapidly progressive bilateral sensorineural loss responsive to corticosteroids"
-tier: "Tier S: Clinical Audiology, Tinnitus & Hearing Rehabilitation"
 tags:
   - otology
   - autoimmune

@@ -1,6 +1,5 @@
 ---
 title: "Static fascia lata slings suspend the modiolus and nasal valve in non-innervation candidates"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - facial-reanimation

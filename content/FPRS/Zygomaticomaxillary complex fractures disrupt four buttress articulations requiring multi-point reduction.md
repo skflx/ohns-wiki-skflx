@@ -1,6 +1,5 @@
 ---
 title: "Zygomaticomaxillary complex fractures disrupt four buttress articulations requiring multi-point reduction"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

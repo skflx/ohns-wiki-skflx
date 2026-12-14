@@ -1,6 +1,5 @@
 ---
 title: "Nasal bone fractures are reduced within seven to fourteen days using closed reduction under local or general anesthesia"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

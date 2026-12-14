@@ -1,6 +1,5 @@
 ---
 title: "Platinum and aminoglycoside ototoxicity mandates baseline and serial high-frequency audiometric monitoring"
-tier: "Tier S: Clinical Audiology, Tinnitus & Hearing Rehabilitation"
 tags:
   - otology
   - audiology

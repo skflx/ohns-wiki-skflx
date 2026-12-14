@@ -1,6 +1,5 @@
 ---
 title: "Neck dissection incision design balances surgical exposure against carotid coverage and vascular compromise in irradiated tissue"
-tier: "Tier II: Cervical Lymphadenectomy, Neck Dissection Anatomy & Vascular Complications"
 tags:
   - head-and-neck
   - neck-dissection

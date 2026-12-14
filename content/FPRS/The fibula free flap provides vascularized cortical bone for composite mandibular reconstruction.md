@@ -1,6 +1,5 @@
 ---
 title: "The fibula free flap provides vascularized cortical bone for composite mandibular reconstruction"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - free-flaps

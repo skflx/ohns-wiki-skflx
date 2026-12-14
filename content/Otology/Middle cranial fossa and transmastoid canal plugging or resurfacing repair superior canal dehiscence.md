@@ -1,6 +1,5 @@
 ---
 title: "Middle cranial fossa and transmastoid canal plugging or resurfacing repair superior canal dehiscence"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

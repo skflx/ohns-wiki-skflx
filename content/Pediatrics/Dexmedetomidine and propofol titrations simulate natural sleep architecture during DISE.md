@@ -1,6 +1,5 @@
 ---
 title: "Dexmedetomidine and propofol titrations simulate natural sleep architecture during DISE"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - sleep-medicine

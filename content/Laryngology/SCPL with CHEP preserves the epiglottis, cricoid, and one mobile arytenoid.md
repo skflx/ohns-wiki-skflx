@@ -1,6 +1,5 @@
 ---
 title: "SCPL with CHEP preserves the epiglottis, cricoid, and one mobile arytenoid"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - oncology

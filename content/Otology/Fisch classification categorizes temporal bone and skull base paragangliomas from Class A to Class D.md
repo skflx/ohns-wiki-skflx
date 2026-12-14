@@ -1,6 +1,5 @@
 ---
 title: "Fisch classification categorizes temporal bone and skull base paragangliomas from Class A to Class D"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

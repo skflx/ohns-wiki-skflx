@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic endonasal anterior ethmoidal artery ligation requires skull base skeletonization to prevent orbital fat prolapse and vessel retraction"
-tier: "Tier V: Rhinology, Skull Base Surgery & Endoscopic Vascular Control"
 tags:
   - rhinology
   - endoscopic-aea-ligation

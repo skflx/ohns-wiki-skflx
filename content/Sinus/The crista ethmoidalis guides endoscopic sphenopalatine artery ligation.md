@@ -1,6 +1,5 @@
 ---
 title: "The crista ethmoidalis guides endoscopic sphenopalatine artery ligation"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - epistaxis

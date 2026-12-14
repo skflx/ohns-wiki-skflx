@@ -1,6 +1,5 @@
 ---
 title: "Deep neck fascial spaces cross-sectional CT compartmentalization organizes suprahyoid and infrahyoid head and neck pathology"
-tier: "Tier II: Deep Neck Spaces & Cervical Fascia"
 tags:
   - head-and-neck
   - deep-neck-spaces

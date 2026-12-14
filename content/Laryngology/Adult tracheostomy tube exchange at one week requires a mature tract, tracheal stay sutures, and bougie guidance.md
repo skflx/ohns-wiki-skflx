@@ -1,6 +1,5 @@
 ---
 title: "Adult tracheostomy tube exchange at one week requires a mature tract, tracheal stay sutures, and bougie guidance"
-tier: "Tier II: Complex Surgical Airway & Reconstructive Interventions"
 tags:
   - laryngology
   - tracheostomy

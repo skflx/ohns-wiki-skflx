@@ -1,6 +1,5 @@
 ---
 title: "The Austin-Kartush classification categorizes ossicular chain defects based on the presence of the malleus handle and stapes arch"
-tier: "Tier II: Middle Ear & Mastoid Surgery — Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - ossiculoplasty

@@ -1,6 +1,5 @@
 ---
 title: "Temporoparietal fascia free and pedicled flaps provide vascularized tissue when nasoseptal flaps fail"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - skull-base-reconstruction

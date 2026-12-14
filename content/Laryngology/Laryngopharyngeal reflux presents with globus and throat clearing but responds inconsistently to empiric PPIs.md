@@ -1,6 +1,5 @@
 ---
 title: "Laryngopharyngeal reflux presents with globus and throat clearing but responds inconsistently to empiric PPIs"
-tier: "Tier S: Laryngeal Hypersensitivity, Functional Voice & Reflux"
 tags:
   - laryngology
   - reflux

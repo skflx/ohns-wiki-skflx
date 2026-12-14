@@ -1,6 +1,5 @@
 ---
 title: "Type I thyroplasty medializes the vocal fold with conscious voice tuning"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - framework-surgery

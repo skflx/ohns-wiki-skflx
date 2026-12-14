@@ -1,6 +1,5 @@
 ---
 title: "Killian-Jamieson space is an anterolateral muscular gap traversed by the RLN"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

@@ -1,6 +1,5 @@
 ---
 title: "Silent sinus syndrome presents with spontaneous enophthalmos and maxillary sinus atelectasis"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - silent-sinus-syndrome

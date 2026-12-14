@@ -1,6 +1,5 @@
 ---
 title: "Total laryngectomy achieves en bloc laryngeal resection with permanent end-stoma"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - oncology

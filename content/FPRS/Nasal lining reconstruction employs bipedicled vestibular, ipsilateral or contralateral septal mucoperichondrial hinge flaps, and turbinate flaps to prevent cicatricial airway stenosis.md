@@ -1,6 +1,5 @@
 ---
 title: "Nasal lining reconstruction employs bipedicled vestibular, ipsilateral or contralateral septal mucoperichondrial hinge flaps, and turbinate flaps to prevent cicatricial airway stenosis"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - nasal-reconstruction

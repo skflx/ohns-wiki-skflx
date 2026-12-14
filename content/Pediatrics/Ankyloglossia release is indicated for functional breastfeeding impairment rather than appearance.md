@@ -1,6 +1,5 @@
 ---
 title: "Ankyloglossia release is indicated for functional breastfeeding impairment rather than appearance"
-tier: "Tier S: Function & Development"
 tags:
   - pediatrics
   - ankyloglossia

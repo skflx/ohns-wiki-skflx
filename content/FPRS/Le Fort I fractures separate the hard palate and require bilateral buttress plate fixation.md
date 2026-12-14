@@ -1,6 +1,5 @@
 ---
 title: "Le Fort I fractures separate the hard palate and require bilateral buttress plate fixation"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - facial-trauma

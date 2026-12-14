@@ -1,6 +1,5 @@
 ---
 title: "Intratympanic dexamethasone injection delivers high local cochlear drug concentrations for sudden sensorineural hearing loss salvage"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - ssnhl

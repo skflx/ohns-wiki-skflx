@@ -1,6 +1,5 @@
 ---
 title: "Intensity-modulated radiation therapy and cisplatin radiosensitization form the standard definitive chemoradiation regimen"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - radiation-oncology

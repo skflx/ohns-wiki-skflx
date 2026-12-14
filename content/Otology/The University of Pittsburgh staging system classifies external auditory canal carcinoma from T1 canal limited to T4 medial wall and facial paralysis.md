@@ -1,6 +1,5 @@
 ---
 title: "The University of Pittsburgh staging system classifies external auditory canal carcinoma from T1 canal limited to T4 medial wall and facial paralysis"
-tier: "Tier VII: Lateral Skull Base Surgery, Vestibular Schwannoma & Paraganglioma"
 tags:
   - otology
   - head-and-neck-oncology

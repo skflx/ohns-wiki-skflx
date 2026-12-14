@@ -1,6 +1,5 @@
 ---
 title: "Dentigerous cysts arise from the follicular epithelium surrounding the crown of an unerupted third molar"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - odontogenic-cysts

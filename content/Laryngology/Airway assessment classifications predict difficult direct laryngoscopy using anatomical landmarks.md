@@ -1,6 +1,5 @@
 ---
 title: "Airway assessment classifications predict difficult direct laryngoscopy using anatomical landmarks"
-tier: "Tier I: Bedrock Foundations — Laryngeal Anatomy, Vocal Fold Microstructure & Laser Biophysics"
 tags:
   - laryngology
   - head-and-neck

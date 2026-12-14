@@ -1,6 +1,5 @@
 ---
 title: "Step-cut chevron mandibulotomy maximizes bone surface contact and rotational stability"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - mandibulotomy

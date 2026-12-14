@@ -1,6 +1,5 @@
 ---
 title: "Endolymphatic sac decompression and shunt surgery alleviate hydrops while preserving auditory function"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

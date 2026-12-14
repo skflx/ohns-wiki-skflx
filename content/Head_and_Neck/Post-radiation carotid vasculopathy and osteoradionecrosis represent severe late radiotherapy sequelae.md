@@ -1,6 +1,5 @@
 ---
 title: "Post-radiation carotid vasculopathy and osteoradionecrosis represent severe late radiotherapy sequelae"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - complications

@@ -1,6 +1,5 @@
 ---
 title: "Empiric antimicrobial therapy for deep neck space infections targets polymicrobial oral flora and MRSA"
-tier: "Tier II: Deep Neck Space Infections, Salivary Gland Disease & Cervical Lymphadenopathy"
 tags:
   - head-and-neck
   - deep-neck-infection

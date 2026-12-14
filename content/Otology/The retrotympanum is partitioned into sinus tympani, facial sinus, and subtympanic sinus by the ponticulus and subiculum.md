@@ -1,6 +1,5 @@
 ---
 title: "The retrotympanum is partitioned into sinus tympani, facial sinus, and subtympanic sinus by the ponticulus and subiculum"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - middle-ear-anatomy

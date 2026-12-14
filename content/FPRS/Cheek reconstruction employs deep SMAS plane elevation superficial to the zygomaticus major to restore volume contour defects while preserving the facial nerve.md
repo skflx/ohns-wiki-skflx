@@ -1,6 +1,5 @@
 ---
 title: "Cheek reconstruction employs deep SMAS plane elevation superficial to the zygomaticus major to restore volume contour defects while preserving the facial nerve"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - cheek-reconstruction

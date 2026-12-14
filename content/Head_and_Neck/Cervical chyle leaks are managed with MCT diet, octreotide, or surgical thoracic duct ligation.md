@@ -1,6 +1,5 @@
 ---
 title: "Cervical chyle leaks are managed with MCT diet, octreotide, or surgical thoracic duct ligation"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - complications

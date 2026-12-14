@@ -1,6 +1,5 @@
 ---
 title: "Parapharyngeal space fat and styloid process displacement vectors localize deep neck masses and differentiate parotid, neurogenic, and mucosal lesions"
-tier: "Tier II: Deep Neck Spaces & Cervical Fascia"
 tags:
   - head-and-neck
   - parapharyngeal-space

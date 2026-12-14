@@ -1,6 +1,5 @@
 ---
 title: "Revision endoscopic sinus surgery systematically corrects recurrent middle turbinate lateralization, retained uncinate fragments, and persistent frontal recess cells to restore ostial patency"
-tier: "Tier II: Ostiomeatal Complex & Primary FESS"
 tags:
   - rhinology
   - revision-fess

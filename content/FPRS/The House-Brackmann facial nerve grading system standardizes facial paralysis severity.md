@@ -1,6 +1,5 @@
 ---
 title: "The House-Brackmann facial nerve grading system standardizes facial paralysis severity"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - otology

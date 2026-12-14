@@ -1,6 +1,5 @@
 ---
 title: "Isolated anterior table frontal sinus fractures require open reduction and microplate fixation for contour restoration"
-tier: "Tier V: Frontal Sinus & Skull Base"
 tags:
   - trauma
   - fprs

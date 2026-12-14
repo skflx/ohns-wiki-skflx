@@ -1,6 +1,5 @@
 ---
 title: "Merkel cell carcinoma is an aggressive neuroendocrine cutaneous malignancy staged by SLNB and managed with wide excision and adjuvant radiotherapy"
-tier: "Tier VI: Advanced Head & Neck Oncology, Reconstructive Microvascular Craft & Landmark Clinical Trials"
 tags:
   - head-and-neck
   - oncology

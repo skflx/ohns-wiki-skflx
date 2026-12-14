@@ -1,6 +1,5 @@
 ---
 title: "Double-stage LTR maintains a tracheostomy and utilizes an endolaryngeal LT-Mold or Montgomery T-tube stent"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

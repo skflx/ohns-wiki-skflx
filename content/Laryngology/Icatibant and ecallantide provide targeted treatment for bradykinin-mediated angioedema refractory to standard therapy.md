@@ -1,6 +1,5 @@
 ---
 title: "Icatibant and ecallantide provide targeted treatment for bradykinin-mediated angioedema refractory to standard therapy"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - airway-emergencies

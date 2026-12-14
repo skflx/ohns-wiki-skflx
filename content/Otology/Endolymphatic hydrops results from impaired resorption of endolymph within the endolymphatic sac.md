@@ -1,6 +1,5 @@
 ---
 title: "Endolymphatic hydrops results from impaired resorption of endolymph within the endolymphatic sac"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

@@ -1,6 +1,5 @@
 ---
 title: "Elective neck dissection is indicated for oral cavity squamous cell carcinoma with depth of invasion exceeding four millimeters"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

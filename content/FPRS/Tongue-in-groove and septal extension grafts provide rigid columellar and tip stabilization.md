@@ -1,6 +1,5 @@
 ---
 title: "Tongue-in-groove and septal extension grafts provide rigid columellar and tip stabilization"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

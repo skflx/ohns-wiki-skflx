@@ -1,6 +1,5 @@
 ---
 title: "Waardenburg syndrome causes sensorineural hearing loss with pigmentary abnormalities and dystopia canthorum"
-tier: "Tier I: Bedrock Foundations — Cochlear Mechanics, Acoustic Transduction & Audiological Metrics"
 tags:
   - otology
   - pediatrics

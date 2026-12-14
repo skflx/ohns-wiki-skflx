@@ -1,6 +1,5 @@
 ---
 title: "Cross-facial nerve grafting combined with free gracilis muscle transfer restores spontaneous emotional smile excursion in established facial paralysis"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - facial-reanimation

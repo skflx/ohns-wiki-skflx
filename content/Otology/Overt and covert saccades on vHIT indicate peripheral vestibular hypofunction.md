@@ -1,6 +1,5 @@
 ---
 title: "Overt and covert saccades on vHIT indicate peripheral vestibular hypofunction"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - vestibular

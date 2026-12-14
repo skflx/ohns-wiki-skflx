@@ -1,6 +1,5 @@
 ---
 title: "Vidian canal identification at the junction of the sphenoid floor and pterygoid base differentiates the Vidian nerve from the inferomedial palatovaginal canal"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

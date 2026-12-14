@@ -1,6 +1,5 @@
 ---
 title: "Acute Bell's palsy presents with unilateral lower motor neuron facial paralysis treated with early oral steroids"
-tier: "Tier II: Otologic Infectious Emergencies & Mastercraft"
 tags:
   - otology
   - facial-nerve

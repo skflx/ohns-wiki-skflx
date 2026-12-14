@@ -1,6 +1,5 @@
 ---
 title: "The 2025 ATA guidelines establish active surveillance criteria and lobectomy preference for low-risk differentiated thyroid cancer"
-tier: "Tier IV: Thyroid, Parathyroid & Endocrine Head & Neck Surgery"
 tags:
   - head-and-neck
   - thyroid-cancer

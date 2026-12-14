@@ -1,6 +1,5 @@
 ---
 title: "Hypopharyngeal piriform sinus carcinoma requires partial or total laryngopharyngectomy"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - hypopharynx

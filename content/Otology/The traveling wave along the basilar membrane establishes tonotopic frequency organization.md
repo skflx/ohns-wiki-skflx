@@ -1,6 +1,5 @@
 ---
 title: "The traveling wave along the basilar membrane establishes tonotopic frequency organization"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - cochlea

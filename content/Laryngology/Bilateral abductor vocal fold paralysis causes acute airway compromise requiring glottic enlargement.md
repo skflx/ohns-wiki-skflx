@@ -1,6 +1,5 @@
 ---
 title: "Bilateral abductor vocal fold paralysis causes acute airway compromise requiring glottic enlargement"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - neurolaryngology

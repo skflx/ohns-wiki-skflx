@@ -1,6 +1,5 @@
 ---
 title: "Scalp laceration repair requires layered subgaleal and galeal closure with galeatomy to achieve tension-free closure"
-tier: "Tier II: Comprehensive Facial Rejuvenation & Periorbital Craft"
 tags:
   - fprs
   - scalp-lacerations

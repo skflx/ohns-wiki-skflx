@@ -1,6 +1,5 @@
 ---
 title: "Pulsatile tinnitus is differentiated into arterial and venous etiologies by auscultation, jugular compression, and targeted vascular imaging"
-tier: "Tier IV: Clinical Audiology, Tinnitus & Hearing Rehabilitation"
 tags:
   - otology
   - tinnitus

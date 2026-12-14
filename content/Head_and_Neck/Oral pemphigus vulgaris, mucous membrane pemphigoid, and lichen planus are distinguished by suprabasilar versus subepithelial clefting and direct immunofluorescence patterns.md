@@ -1,6 +1,5 @@
 ---
 title: "Oral pemphigus vulgaris, mucous membrane pemphigoid, and lichen planus are distinguished by suprabasilar versus subepithelial clefting and direct immunofluorescence patterns"
-tier: "Tier II: Oral Cavity & Oropharyngeal Oncology"
 tags:
   - head-and-neck
   - oral-cavity

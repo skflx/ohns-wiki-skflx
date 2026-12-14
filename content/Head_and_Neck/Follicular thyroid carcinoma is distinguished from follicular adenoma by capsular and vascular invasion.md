@@ -1,6 +1,5 @@
 ---
 title: "Follicular thyroid carcinoma is distinguished from follicular adenoma by capsular and vascular invasion"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - thyroid

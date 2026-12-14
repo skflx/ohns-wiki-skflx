@@ -1,6 +1,5 @@
 ---
 title: "Kiesselbach plexus anterior epistaxis is managed with cautery and anterior nasal packing"
-tier: "Tier I: Bedrock Foundations & Clinical Rhinology"
 tags:
   - sinus
   - rhinology

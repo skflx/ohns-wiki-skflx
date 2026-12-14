@@ -1,6 +1,5 @@
 ---
 title: "Esthesioneuroblastoma Kadish and Hyams staging determines craniofacial resection and adjuvant therapy"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - oncology

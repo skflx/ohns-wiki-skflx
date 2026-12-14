@@ -1,6 +1,5 @@
 ---
 title: "The Otolaryngology Knowledge Graph provides a unified multi-subspecialty curriculum"
-tier: "Grand Master Map of Content (MOC)"
 tags:
   - otolaryngology
   - master-curriculum

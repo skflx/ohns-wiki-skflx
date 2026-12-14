@@ -1,6 +1,5 @@
 ---
 title: "Draf IIb frontal sinusotomy extends from lamina papyracea to the nasal septum"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - fess

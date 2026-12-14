@@ -1,6 +1,5 @@
 ---
 title: "Preserving the recurrent laryngeal nerves at the cricothyroid articulation is essential during cricotracheal resection"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

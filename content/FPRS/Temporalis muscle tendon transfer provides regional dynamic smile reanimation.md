@@ -1,6 +1,5 @@
 ---
 title: "Temporalis muscle tendon transfer provides regional dynamic smile reanimation"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - facial-reanimation

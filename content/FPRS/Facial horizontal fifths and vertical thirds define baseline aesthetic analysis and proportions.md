@@ -1,6 +1,5 @@
 ---
 title: "Facial horizontal fifths and vertical thirds define baseline aesthetic analysis and proportions"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - facial-analysis

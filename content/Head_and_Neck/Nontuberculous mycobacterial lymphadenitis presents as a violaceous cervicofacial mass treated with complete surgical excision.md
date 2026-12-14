@@ -1,6 +1,5 @@
 ---
 title: "Nontuberculous mycobacterial lymphadenitis presents as a violaceous cervicofacial mass treated with complete surgical excision"
-tier: "Tier II: Cervical Lymphadenopathy, Deep Neck Infections & Inflammatory Neck Masses"
 tags:
   - head-and-neck
   - pediatrics

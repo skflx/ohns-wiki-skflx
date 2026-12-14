@@ -1,6 +1,5 @@
 ---
 title: "FEES assesses pharyngeal secretions and aspiration under direct vision"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - deglutition

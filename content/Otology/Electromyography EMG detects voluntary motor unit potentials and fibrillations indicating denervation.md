@@ -1,6 +1,5 @@
 ---
 title: "Electromyography EMG detects voluntary motor unit potentials and fibrillations indicating denervation"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

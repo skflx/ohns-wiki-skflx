@@ -1,6 +1,5 @@
 ---
 title: "Deep neck space infections spread along cervical fascial planes between the pharynx, mediastinum, and skull base"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - deep-neck-spaces

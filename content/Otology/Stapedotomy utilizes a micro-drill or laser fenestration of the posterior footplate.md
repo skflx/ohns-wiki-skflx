@@ -1,6 +1,5 @@
 ---
 title: "Stapedotomy utilizes a micro-drill or laser fenestration of the posterior footplate"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - stapes-surgery

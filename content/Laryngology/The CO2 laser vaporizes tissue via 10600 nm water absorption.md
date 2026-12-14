@@ -1,6 +1,5 @@
 ---
 title: "The CO2 laser vaporizes tissue via 10600 nm water absorption"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - lasers

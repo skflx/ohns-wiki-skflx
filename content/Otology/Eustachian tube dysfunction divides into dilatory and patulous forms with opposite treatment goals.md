@@ -1,6 +1,5 @@
 ---
 title: "Eustachian tube dysfunction divides into dilatory and patulous forms with opposite treatment goals"
-tier: "Tier S: Otologic Emergencies & Complications of Otitis Media"
 tags:
   - otology
   - eustachian-tube

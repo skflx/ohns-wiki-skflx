@@ -1,6 +1,5 @@
 ---
 title: "Phonomicrosurgery requires suspension laryngoscopy and stereoscopic magnification"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - phonomicrosurgery

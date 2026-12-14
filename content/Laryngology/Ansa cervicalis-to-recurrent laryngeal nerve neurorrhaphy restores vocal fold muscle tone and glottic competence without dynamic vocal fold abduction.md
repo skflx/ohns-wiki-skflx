@@ -1,6 +1,5 @@
 ---
 title: "Ansa cervicalis-to-recurrent laryngeal nerve neurorrhaphy restores vocal fold muscle tone and glottic competence without dynamic vocal fold abduction"
-tier: "Tier II: Standard Clinical Practice — Laryngeal Framework & Reinnervation Surgery"
 tags:
   - laryngology
   - vocal-fold-paralysis

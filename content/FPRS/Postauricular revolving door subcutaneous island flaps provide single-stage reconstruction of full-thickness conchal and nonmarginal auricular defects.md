@@ -1,6 +1,5 @@
 ---
 title: "Postauricular revolving door subcutaneous island flaps provide single-stage reconstruction of full-thickness conchal and nonmarginal auricular defects"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - auricular-reconstruction

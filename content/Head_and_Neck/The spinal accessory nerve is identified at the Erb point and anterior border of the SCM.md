@@ -1,6 +1,5 @@
 ---
 title: "The spinal accessory nerve is identified at the Erb point and anterior border of the SCM"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - anatomy

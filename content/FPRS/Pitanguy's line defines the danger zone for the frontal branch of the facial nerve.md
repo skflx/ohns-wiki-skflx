@@ -1,6 +1,5 @@
 ---
 title: "Pitanguy's line defines the danger zone for the frontal branch of the facial nerve"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - facial-nerve

@@ -1,6 +1,5 @@
 ---
 title: "Floating footplate complication during stapedectomy is managed with small inferior fenestration or vein graft"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - complications

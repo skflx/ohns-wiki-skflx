@@ -1,6 +1,5 @@
 ---
 title: "Gustatory sensation is transmitted via the chorda tympani, greater superficial petrosal, glossopharyngeal, and superior laryngeal nerves"
-tier: "Tier I: Applied Sinonasal Anatomy, Olfaction & Mucociliary Clearance"
 tags:
   - sinus
   - taste-and-smell

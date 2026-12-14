@@ -1,6 +1,5 @@
 ---
 title: "Implantable Doppler probes provide continuous real-time monitoring of microvascular free flap pedicles"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - microvascular

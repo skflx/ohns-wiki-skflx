@@ -1,6 +1,5 @@
 ---
 title: "Rhinogenic contact point headache arises from mucosal contact between the nasal septum and turbinates"
-tier: "Tier I: Applied Surgical Anatomy, Endoscopic Landmarks & 3D Radiologic Correlates"
 tags:
   - sinus
   - rhinology

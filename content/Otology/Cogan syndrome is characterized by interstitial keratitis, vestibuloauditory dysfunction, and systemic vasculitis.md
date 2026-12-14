@@ -1,6 +1,5 @@
 ---
 title: "Cogan syndrome is characterized by interstitial keratitis, vestibuloauditory dysfunction, and systemic vasculitis"
-tier: "Tier II: Surgical Anatomy & Corridor Topography"
 tags:
   - otology
   - vestibular

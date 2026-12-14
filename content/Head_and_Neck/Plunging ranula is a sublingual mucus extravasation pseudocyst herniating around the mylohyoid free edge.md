@@ -1,6 +1,5 @@
 ---
 title: "Plunging ranula is a sublingual mucus extravasation pseudocyst herniating around the mylohyoid free edge"
-tier: "Tier S: Salivary & Systemic Clinic"
 tags:
   - head-and-neck
   - salivary

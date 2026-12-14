@@ -1,6 +1,5 @@
 ---
 title: "Mandibular reconstruction plates require rigid bicortical screw fixation to withstand masticatory load"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - mandibular-fixation

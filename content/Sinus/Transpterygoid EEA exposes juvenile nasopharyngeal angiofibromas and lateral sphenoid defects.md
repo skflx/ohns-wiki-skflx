@@ -1,6 +1,5 @@
 ---
 title: "Transpterygoid EEA exposes juvenile nasopharyngeal angiofibromas and lateral sphenoid defects"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

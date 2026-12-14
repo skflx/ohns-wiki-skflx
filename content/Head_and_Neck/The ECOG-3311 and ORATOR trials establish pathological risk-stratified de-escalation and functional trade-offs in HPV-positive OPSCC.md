@@ -1,6 +1,5 @@
 ---
 title: "The ECOG-3311 and ORATOR trials establish pathological risk-stratified de-escalation and functional trade-offs in HPV-positive OPSCC"
-tier: "Tier S: Thyroid Oncology Completion"
 tags:
   - head-and-neck
   - landmark-trials

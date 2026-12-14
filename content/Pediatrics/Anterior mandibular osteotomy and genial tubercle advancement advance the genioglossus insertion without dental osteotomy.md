@@ -1,6 +1,5 @@
 ---
 title: "Anterior mandibular osteotomy and genial tubercle advancement advance the genioglossus insertion without dental osteotomy"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

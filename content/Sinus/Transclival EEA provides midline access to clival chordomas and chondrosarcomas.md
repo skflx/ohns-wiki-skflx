@@ -1,6 +1,5 @@
 ---
 title: "Transclival EEA provides midline access to clival chordomas and chondrosarcomas"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

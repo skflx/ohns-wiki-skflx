@@ -1,6 +1,5 @@
 ---
 title: "Nasopharyngeal carcinoma is an EBV-driven malignancy treated primarily with radiation and concurrent chemotherapy"
-tier: "Tier S: Second-Echelon Oncology Heads"
 tags:
   - head-and-neck
   - nasopharynx

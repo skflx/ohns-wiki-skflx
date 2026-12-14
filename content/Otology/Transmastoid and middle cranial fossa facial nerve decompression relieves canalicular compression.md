@@ -1,6 +1,5 @@
 ---
 title: "Transmastoid and middle cranial fossa facial nerve decompression relieves canalicular compression"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

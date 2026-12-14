@@ -1,6 +1,5 @@
 ---
 title: "Postoperative chin-to-chest flexion stitch prevents catastrophic neck extension and tracheal anastomotic dehiscence"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-surgery

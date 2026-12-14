@@ -1,6 +1,5 @@
 ---
 title: "Haemophilus influenzae type b vaccination dramatically reduced pediatric epiglottitis incidence"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - pediatrics

@@ -1,6 +1,5 @@
 ---
 title: "Nasal beak drill-out and mucosal grafting prevent neo-ostium restenosis in Draf III"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - fess

@@ -1,6 +1,5 @@
 ---
 title: "Locking internal fixator plates preserve periosteal microvascular perfusion without frictional bone compression"
-tier: "Tier II: Biomechanics & Rigid Fixation"
 tags:
   - trauma
   - internal-fixation

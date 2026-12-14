@@ -1,6 +1,5 @@
 ---
 title: "Iatrogenic skull base cribriform leaks require immediate intraoperative multi-layer graft repair"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - complications

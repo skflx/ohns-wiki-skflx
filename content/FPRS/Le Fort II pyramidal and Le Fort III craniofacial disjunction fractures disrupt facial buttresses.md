@@ -1,6 +1,5 @@
 ---
 title: "Le Fort II pyramidal and Le Fort III craniofacial disjunction fractures disrupt facial buttresses"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - facial-trauma

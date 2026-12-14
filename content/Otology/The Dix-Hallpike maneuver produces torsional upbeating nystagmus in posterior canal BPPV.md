@@ -1,6 +1,5 @@
 ---
 title: "The Dix-Hallpike maneuver produces torsional upbeating nystagmus in posterior canal BPPV"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

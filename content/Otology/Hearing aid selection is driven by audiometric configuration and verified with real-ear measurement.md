@@ -1,6 +1,5 @@
 ---
 title: "Hearing aid selection is driven by audiometric configuration and verified with real-ear measurement"
-tier: "Tier S: Clinical Audiology, Tinnitus & Hearing Rehabilitation"
 tags:
   - otology
   - audiology

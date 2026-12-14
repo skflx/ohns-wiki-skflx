@@ -1,6 +1,5 @@
 ---
 title: "Laser tissue interactions are dictated by wavelength, tissue chromophore absorption, and thermal relaxation time"
-tier: "Tier I: Bedrock Foundations — Laryngeal Anatomy, Vocal Fold Microstructure & Laser Biophysics"
 tags:
   - laryngology
   - fprs

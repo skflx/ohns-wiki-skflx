@@ -1,6 +1,5 @@
 ---
 title: "Congenital pyriform aperture stenosis causes neonatal nasal obstruction and presents with a solitary central incisor"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - pyriform-aperture

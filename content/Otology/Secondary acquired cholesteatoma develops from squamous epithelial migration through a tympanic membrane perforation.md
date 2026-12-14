@@ -1,6 +1,5 @@
 ---
 title: "Secondary acquired cholesteatoma develops from squamous epithelial migration through a tympanic membrane perforation"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - cholesteatoma

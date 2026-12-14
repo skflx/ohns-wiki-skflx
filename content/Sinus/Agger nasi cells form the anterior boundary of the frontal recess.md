@@ -1,6 +1,5 @@
 ---
 title: "Agger nasi cells form the anterior boundary of the frontal recess"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - anatomy

@@ -1,6 +1,5 @@
 ---
 title: "Postoperative free flap anticoagulation and antiplatelet protocols balance thrombosis against hematoma"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - microvascular

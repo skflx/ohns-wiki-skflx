@@ -1,6 +1,5 @@
 ---
 title: "Unilateral and bilateral cleft lip and palate result from failure of fusion of the maxillary and medial nasal prominences"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - cleft-lip-palate

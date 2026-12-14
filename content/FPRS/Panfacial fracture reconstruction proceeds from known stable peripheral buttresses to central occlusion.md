@@ -1,6 +1,5 @@
 ---
 title: "Panfacial fracture reconstruction proceeds from known stable peripheral buttresses to central occlusion"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

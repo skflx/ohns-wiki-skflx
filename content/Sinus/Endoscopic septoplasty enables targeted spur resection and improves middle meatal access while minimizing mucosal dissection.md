@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic septoplasty enables targeted spur resection and improves middle meatal access while minimizing mucosal dissection"
-tier: "Tier V: Rhinology, Sinus Surgery & Skull Base Access"
 tags:
   - rhinology
   - endoscopic-septoplasty

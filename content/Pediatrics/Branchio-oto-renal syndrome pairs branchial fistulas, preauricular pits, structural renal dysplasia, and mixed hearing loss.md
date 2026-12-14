@@ -1,6 +1,5 @@
 ---
 title: "Branchio-oto-renal syndrome pairs branchial fistulas, preauricular pits, structural renal dysplasia, and mixed hearing loss"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - branchial-anomalies

@@ -1,6 +1,5 @@
 ---
 title: "Noise-induced hearing loss produces a four-kilohertz notch and is governed by damage-risk exchange rates"
-tier: "Tier S: Clinical Audiology, Tinnitus & Hearing Rehabilitation"
 tags:
   - otology
   - audiology

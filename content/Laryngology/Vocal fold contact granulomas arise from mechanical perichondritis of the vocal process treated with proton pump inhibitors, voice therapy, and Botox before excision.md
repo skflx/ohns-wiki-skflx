@@ -1,6 +1,5 @@
 ---
 title: "Vocal fold contact granulomas arise from mechanical perichondritis of the vocal process treated with proton pump inhibitors, voice therapy, and Botox before excision"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - contact-granuloma

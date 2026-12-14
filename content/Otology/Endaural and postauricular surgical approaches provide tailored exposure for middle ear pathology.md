@@ -1,6 +1,5 @@
 ---
 title: "Endaural and postauricular surgical approaches provide tailored exposure for middle ear pathology"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - surgical-approaches

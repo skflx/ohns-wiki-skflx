@@ -1,6 +1,5 @@
 ---
 title: "Postoperative FESS debridement timing and technique prevent crusting and synechiae formation"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - postoperative-care

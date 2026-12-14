@@ -1,6 +1,5 @@
 ---
 title: "Cosmetic botulinum toxin treats dynamic rhytids through presynaptic acetylcholine blockade"
-tier: "Tier S: Auricular & Adjunct Aesthetic Surgery"
 tags:
   - fprs
   - botulinum

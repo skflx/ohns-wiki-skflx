@@ -1,6 +1,5 @@
 ---
 title: "The Hadad-Bassagasteguy nasoseptal flap is pedicled on the posterior septal artery"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - skull-base-reconstruction

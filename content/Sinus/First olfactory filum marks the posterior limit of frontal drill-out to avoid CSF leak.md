@@ -1,6 +1,5 @@
 ---
 title: "First olfactory filum marks the posterior limit of frontal drill-out to avoid CSF leak"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - fess

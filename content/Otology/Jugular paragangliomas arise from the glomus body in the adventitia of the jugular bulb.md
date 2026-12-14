@@ -1,6 +1,5 @@
 ---
 title: "Jugular paragangliomas arise from the glomus body in the adventitia of the jugular bulb"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

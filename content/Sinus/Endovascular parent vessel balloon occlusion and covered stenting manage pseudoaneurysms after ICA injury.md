@@ -1,6 +1,5 @@
 ---
 title: "Endovascular parent vessel balloon occlusion and covered stenting manage pseudoaneurysms after ICA injury"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - interventional-neuroradiology

@@ -1,6 +1,5 @@
 ---
 title: "Complete tracheal rings present with generalized tracheal stenosis and stovepipe appearance on imaging"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - tracheal-stenosis

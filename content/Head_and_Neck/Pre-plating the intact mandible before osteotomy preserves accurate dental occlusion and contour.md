@@ -1,6 +1,5 @@
 ---
 title: "Pre-plating the intact mandible before osteotomy preserves accurate dental occlusion and contour"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - mandibulotomy

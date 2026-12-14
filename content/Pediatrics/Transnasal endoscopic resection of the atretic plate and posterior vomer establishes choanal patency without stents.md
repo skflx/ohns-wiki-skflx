@@ -1,6 +1,5 @@
 ---
 title: "Transnasal endoscopic resection of the atretic plate and posterior vomer establishes choanal patency without stents"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - choanal-atresia

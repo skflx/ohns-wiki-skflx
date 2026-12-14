@@ -1,6 +1,5 @@
 ---
 title: "Local anesthetic pharmacology and epinephrine limits govern safe office-based facial surgery"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - pharmacology

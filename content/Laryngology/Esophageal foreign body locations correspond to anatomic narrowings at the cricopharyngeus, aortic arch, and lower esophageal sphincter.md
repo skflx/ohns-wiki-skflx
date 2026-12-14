@@ -1,6 +1,5 @@
 ---
 title: "Esophageal foreign body locations correspond to anatomic narrowings at the cricopharyngeus, aortic arch, and lower esophageal sphincter"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - pediatrics

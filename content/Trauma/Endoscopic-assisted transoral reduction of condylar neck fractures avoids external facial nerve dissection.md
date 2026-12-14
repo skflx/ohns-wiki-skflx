@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic-assisted transoral reduction of condylar neck fractures avoids external facial nerve dissection"
-tier: "Tier III: Mandibular Fractures"
 tags:
   - trauma
   - condyle-fractures

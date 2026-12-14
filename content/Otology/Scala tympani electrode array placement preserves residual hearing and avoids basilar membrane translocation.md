@@ -1,6 +1,5 @@
 ---
 title: "Scala tympani electrode array placement preserves residual hearing and avoids basilar membrane translocation"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - cochlear-implantation

@@ -1,6 +1,5 @@
 ---
 title: "Tracheostomy stomal bleeding is controlled with cuff overinflation, hemostatic agents, and silver nitrate cautery"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - airway-surgery

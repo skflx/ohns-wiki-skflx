@@ -1,6 +1,5 @@
 ---
 title: "Lower blepharoplasty addresses fat herniation while preserving the inferior oblique muscle"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - blepharoplasty

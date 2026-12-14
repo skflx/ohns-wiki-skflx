@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic medial intraconal orbital tumor resection utilizes binarial four-handed dissection and dynamic medial rectus retraction below the plane of resectability"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - orbital-surgery

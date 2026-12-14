@@ -1,6 +1,5 @@
 ---
 title: "Post-tonsillectomy hemorrhage bedside management requires ice water gargling, oxymetazoline compression, and silver nitrate cautery"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - pediatrics

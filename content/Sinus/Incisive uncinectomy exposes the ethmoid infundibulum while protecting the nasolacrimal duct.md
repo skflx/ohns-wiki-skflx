@@ -1,6 +1,5 @@
 ---
 title: "Incisive uncinectomy exposes the ethmoid infundibulum while protecting the nasolacrimal duct"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

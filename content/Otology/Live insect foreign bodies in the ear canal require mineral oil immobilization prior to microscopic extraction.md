@@ -1,6 +1,5 @@
 ---
 title: "Live insect foreign bodies in the ear canal require mineral oil immobilization prior to microscopic extraction"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - foreign-body

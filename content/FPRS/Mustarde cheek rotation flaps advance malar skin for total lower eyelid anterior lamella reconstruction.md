@@ -1,6 +1,5 @@
 ---
 title: "Mustarde cheek rotation flaps advance malar skin for total lower eyelid anterior lamella reconstruction"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - eyelid-reconstruction

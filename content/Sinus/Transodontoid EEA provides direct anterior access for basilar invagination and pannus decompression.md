@@ -1,6 +1,5 @@
 ---
 title: "Transodontoid EEA provides direct anterior access for basilar invagination and pannus decompression"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

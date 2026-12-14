@@ -1,6 +1,5 @@
 ---
 title: "Nasal septal perforation repair requires bilateral mucosal advancement flaps and interposition grafts"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - septal-perforation

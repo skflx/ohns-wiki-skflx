@@ -1,6 +1,5 @@
 ---
 title: "Videostroboscopy visualizes mucosal wave dynamics and glottal closure"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - diagnostics

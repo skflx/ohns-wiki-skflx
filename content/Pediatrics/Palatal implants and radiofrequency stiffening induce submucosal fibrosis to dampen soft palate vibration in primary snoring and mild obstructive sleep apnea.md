@@ -1,6 +1,5 @@
 ---
 title: "Palatal implants and radiofrequency stiffening induce submucosal fibrosis to dampen soft palate vibration in primary snoring and mild obstructive sleep apnea"
-tier: "Tier II: Minimally Invasive Palatal Stiffening & Snoring Interventions"
 tags:
   - sleep-medicine
   - sleep-surgery

@@ -1,6 +1,5 @@
 ---
 title: "Acute epiglottitis presents with rapid-onset odynophagia, fever, and the tripod sign requiring immediate airway protection"
-tier: "Tier I: Bedrock Anatomy, Physiology, & Core Diagnostic Modalities"
 tags:
   - laryngology
   - epiglottitis

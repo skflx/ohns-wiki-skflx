@@ -1,6 +1,5 @@
 ---
 title: "Pediatric polysomnography criteria define obstructive sleep apnea with an obstructive apnea-hypopnea index exceeding one"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-medicine

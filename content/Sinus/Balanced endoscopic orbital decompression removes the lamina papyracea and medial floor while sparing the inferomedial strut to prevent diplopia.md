@@ -1,6 +1,5 @@
 ---
 title: "Balanced endoscopic orbital decompression removes the lamina papyracea and medial floor while sparing the inferomedial strut to prevent diplopia"
-tier: "Tier III: Primary & Revision FESS Craft — Uncinectomy, Antrostomy & Ethmoidectomy"
 tags:
   - rhinology
   - orbital-surgery

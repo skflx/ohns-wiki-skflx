@@ -1,6 +1,5 @@
 ---
 title: "Concentric velopharyngeal collapse on DISE is a contraindication to hypoglossal nerve stimulation"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - sleep-medicine

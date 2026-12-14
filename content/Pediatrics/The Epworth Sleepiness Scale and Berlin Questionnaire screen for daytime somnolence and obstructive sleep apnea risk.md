@@ -1,6 +1,5 @@
 ---
 title: "The Epworth Sleepiness Scale and Berlin Questionnaire screen for daytime somnolence and obstructive sleep apnea risk"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-surgery

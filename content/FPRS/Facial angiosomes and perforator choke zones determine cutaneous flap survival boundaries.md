@@ -1,6 +1,5 @@
 ---
 title: "Facial angiosomes and perforator choke zones determine cutaneous flap survival boundaries"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - angiosomes

@@ -1,6 +1,5 @@
 ---
 title: "Transplanum and transtuberculum EEA corridors expose suprasellar craniopharyngiomas"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

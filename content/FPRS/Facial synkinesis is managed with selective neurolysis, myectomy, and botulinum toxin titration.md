@@ -1,6 +1,5 @@
 ---
 title: "Facial synkinesis is managed with selective neurolysis, myectomy, and botulinum toxin titration"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - facial-nerve

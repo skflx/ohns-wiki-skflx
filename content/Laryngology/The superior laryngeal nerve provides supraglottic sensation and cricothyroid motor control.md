@@ -1,6 +1,5 @@
 ---
 title: "The superior laryngeal nerve provides supraglottic sensation and cricothyroid motor control"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - neuroanatomy

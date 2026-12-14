@@ -1,6 +1,5 @@
 ---
 title: "Biphasic sinonasal malignancies exhibit divergent epithelial, mesenchymal, and neural differentiation requiring diagnostic immunohistochemical panels"
-tier: "Tier V: Sinonasal Cavity, Anterior Skull Base & Endoscopic Approaches"
 tags:
   - head-and-neck
   - rhinology

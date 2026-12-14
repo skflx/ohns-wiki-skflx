@@ -1,6 +1,5 @@
 ---
 title: "The marginal mandibular nerve courses deep to platysma over the facial vessels"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - facial-nerve

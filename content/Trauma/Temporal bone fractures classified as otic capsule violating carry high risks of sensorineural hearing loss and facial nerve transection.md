@@ -1,6 +1,5 @@
 ---
 title: "Temporal bone fractures classified as otic capsule violating carry high risks of sensorineural hearing loss and facial nerve transection"
-tier: "Tier V: Frontal Sinus & Skull Base"
 tags:
   - trauma
   - temporal-bone

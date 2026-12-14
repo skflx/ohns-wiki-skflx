@@ -1,6 +1,5 @@
 ---
 title: "Hyaluronic acid regulates lamina propria hydration and shock absorption"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - biochemistry

@@ -1,6 +1,5 @@
 ---
 title: "Laryngotracheal reconstruction expands the airway using carved costal cartilage grafts"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-reconstruction

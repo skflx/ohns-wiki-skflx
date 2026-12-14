@@ -1,6 +1,5 @@
 ---
 title: "Transcaruncular and Lynch external approaches provide direct access to the frontoethmoidal suture line for anterior ethmoidal artery ligation in refractory epistaxis"
-tier: "Tier V: Rhinology, Epistaxis & Orbitotomy"
 tags:
   - rhinology
   - external-aea-ligation

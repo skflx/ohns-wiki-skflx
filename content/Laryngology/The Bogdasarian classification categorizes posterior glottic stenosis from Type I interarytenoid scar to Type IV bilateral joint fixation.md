@@ -1,6 +1,5 @@
 ---
 title: "The Bogdasarian classification categorizes posterior glottic stenosis from Type I interarytenoid scar to Type IV bilateral joint fixation"
-tier: "Tier VI: Complex Cricotracheal Reconstruction & Revision Laryngology"
 tags:
   - laryngology
   - posterior-glottic-stenosis

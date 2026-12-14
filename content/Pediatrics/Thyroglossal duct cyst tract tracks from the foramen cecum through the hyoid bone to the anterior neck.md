@@ -1,6 +1,5 @@
 ---
 title: "Thyroglossal duct cyst tract tracks from the foramen cecum through the hyoid bone to the anterior neck"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - thyroglossal-duct

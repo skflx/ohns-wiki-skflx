@@ -1,6 +1,5 @@
 ---
 title: "High-risk pediatric criteria mandate overnight inpatient admission following adenotonsillectomy"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - tonsillectomy

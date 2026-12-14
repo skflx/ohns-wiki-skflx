@@ -1,6 +1,5 @@
 ---
 title: "Cervical necrotizing fasciitis requires emergent surgical debridement and broad-spectrum antimicrobial coverage"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - infections

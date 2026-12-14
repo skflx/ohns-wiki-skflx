@@ -1,6 +1,5 @@
 ---
 title: "Rhombic and Limberg flaps transpose tissue into sixty-degree and one-hundred-twenty-degree defects"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - local-flaps

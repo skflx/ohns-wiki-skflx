@@ -1,6 +1,5 @@
 ---
 title: "The Craniomaxillofacial Trauma Knowledge Graph provides a structured mastery curriculum"
-tier: "Subspecialty Master Map of Content (MOC) & Residency Curriculum"
 tags:
   - trauma
   - craniomaxillofacial
@@ -27,7 +26,7 @@ aliases:
 
 # The Craniomaxillofacial Trauma Knowledge Graph provides a structured mastery curriculum
 
-Welcome to the **Comprehensive Craniomaxillofacial Trauma & Orthognathic Surgery Knowledge Graph** (`Trauma/`), the 7th subspecialty vault of `sk.oto`. Based on the gold-standard AO Foundation corpus (*Principles of Internal Fixation of the Craniomaxillofacial Skeleton — Trauma and Orthognathic Surgery*, Ehrenfeld, Manson, Prein / AOCMF 2012), this interconnected knowledge graph unifies bedrock bone biology, rigid internal fixation biomechanics, mandibular, midfacial, frontal sinus, calvarial, panfacial, pediatric, and orthognathic surgery into an interconnected 7-tier mastery curriculum.
+Welcome to the **Comprehensive Craniomaxillofacial Trauma & Orthognathic Surgery Knowledge Graph** (`Trauma/`), the 7th subspecialty vault of `sk.oto`. Based on the gold-standard AO Foundation corpus (*Principles of Internal Fixation of the Craniomaxillofacial Skeleton — Trauma and Orthognathic Surgery*, Ehrenfeld, Manson, Prein / AOCMF 2012), this interconnected knowledge graph unifies bedrock bone biology, rigid internal fixation biomechanics, mandibular, midfacial, frontal sinus, calvarial, panfacial, pediatric, and orthognathic surgery into an interconnected mastery curriculum.
 
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
@@ -38,39 +37,19 @@ Welcome to the **Comprehensive Craniomaxillofacial Trauma & Orthognathic Surgery
 > | **Illustrated Cards** | **39 notes (41 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **233 links** | Bidirectional knowledge graph traversal web |
-> | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
-
-```mermaid
-%% Trauma Surgery Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
-flowchart TD
-  T1["Tier I: Bedrock Biology & Buttress Anatomy"]
-  T1 --> T2["Tier II: Biomaterials & AO Rigid Fixation Principles"]
-  T2 --> T3["Tier III: Mandibular Fractures & Surgical Craft"]
-  T3 --> T4["Tier IV: Midfacial & Orbital Fractures"]
-  T4 --> T5["Tier V: Frontal Sinus, Skull Base & Calvarium"]
-  T5 --> T6["Tier VI: Complex Sequencing & Panfacial Trauma"]
-  T6 --> T7["Tier VII: Pediatric Trauma & Orthognathic Surgery"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class T1,T2 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class T3,T4,T5 green
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class T6,T7 purple
-```
-*Figure: Tiers I to VII build from foundations to advanced surgery. Source: this note.*
 
 ---
 
-## Tier I: Bedrock Biology & Buttress Anatomy
+## Bedrock Biology & Buttress Anatomy
 
-### 🗂️ Tier I Atomic Knowledge Directory
+### 🗂️ Atomic Knowledge Directory
 - **Primary Bone Healing**: [[Primary contact bone healing requires absolute stability with interfragmentary strain under two percent|Primary contact bone healing]]
 - **Secondary Bone Healing**: [[Secondary indirect bone healing proceeds through an enchondral cartilaginous callus under relative stability|Secondary indirect callus healing]]
 - **Perren Strain Mechanics**: [[Perren strain theory dictates tissue differentiation and mechanical thresholds for osteogenesis|Perren strain theory and thresholds]]
 - **Cortical Blood Perfusion**: [[Centripetal periosteal and centrifugal endosteal blood supplies preserve cortical bone viability|Centripetal and centrifugal perfusion]]
 - **Facial Buttress Network**: [[The facial skeleton absorbs impact forces through vertical and horizontal structural buttresses|Facial vertical and horizontal buttresses]]
 
-### 📖 Tier I Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 ### Core Mechanistic Modules
 1. **Bone Biology & Healing Modes**:
    - [[Primary contact bone healing requires absolute stability with interfragmentary strain under two percent|Primary contact bone healing]] occurs under absolute stability with interfragmentary strain $< 2\%$, eliminating callus formation through direct Haversian remodeling.
@@ -86,9 +65,9 @@ flowchart TD
 
 ---
 
-## Tier II: Biomaterials & AO Rigid Fixation Principles
+## Biomaterials & AO Rigid Fixation Principles
 
-### 🗂️ Tier II Atomic Knowledge Directory
+### 🗂️ Atomic Knowledge Directory
 - **Titanium Biocompatibility**: [[Commercially pure titanium forms a passivated titanium dioxide layer ensuring biocompatibility|Titanium dioxide passivation layer]]
 - **Resorbable Hardware**: [[Biodegradable copolymer osteosynthesis undergoes random hydrolytic scission eliminating hardware removal|Biodegradable copolymer osteosynthesis]]
 - **Locking Fixator Mechanics**: [[Locking internal fixator plates preserve periosteal microvascular perfusion without frictional bone compression|Locking internal fixator technology]]
@@ -100,9 +79,9 @@ flowchart TD
 
 ---
 
-## Tier III: Mandibular Fractures & Surgical Craft
+## Mandibular Fractures & Surgical Craft
 
-### 🗂️ Tier III Atomic Knowledge Directory
+### 🗂️ Atomic Knowledge Directory
 - **Symphyseal Dual-Plating**: [[Mandibular symphyseal and parasymphyseal fractures require dual-plate fixation to neutralize torsional rotational vectors|Symphyseal and parasymphyseal dual-plating]]
 - **Champy External Oblique Plating**: [[Mandible fractures require anatomical reduction and load-sharing miniplate fixation along Champy lines of ideal osteosynthesis|Champy lines of ideal osteosynthesis]]
 - **Comminuted Angle Plating**: [[Mandibular angle fractures with comminution or bone defects mandate load-bearing reconstruction plates|Comminuted angle reconstruction plating]]
@@ -112,7 +91,7 @@ flowchart TD
 - **Atrophic Mandible Fixation**: [[Severely atrophic edentulous mandible fractures classified by Luhr mandate load-bearing reconstruction plate fixation|Luhr atrophic edentulous mandible plating]]
 - **Teeth in Fracture Line**: [[Teeth in the mandibular fracture line are extracted if roots are fractured or loose but preserved if structurally intact|Tooth retention versus extraction criteria]]
 
-### 📖 Tier III Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 ### Operative Decision Architecture
 1. **Symphysis & Parasymphysis**:
    - [[Mandibular symphyseal and parasymphyseal fractures require dual-plate fixation to neutralize torsional rotational vectors|Symphyseal dual-plating]] neutralizes complex 3D torsional vectors using a subapical tension band miniplate and an inferior basilar border plate.
@@ -128,9 +107,9 @@ flowchart TD
 
 ---
 
-## Tier IV: Midfacial & Orbital Fractures
+## Midfacial & Orbital Fractures
 
-### 🗂️ Tier IV Atomic Knowledge Directory
+### 🗂️ Atomic Knowledge Directory
 - **Le Fort I Fixation**: [[Le Fort I fractures separate the hard palate and require bilateral buttress plate fixation|Le Fort I maxillary buttress fixation]]
 - **Sagittal Palatal Split**: [[Sagittal palatal split fractures require transpalatal reduction prior to mandibulomaxillary fixation to prevent arch widening|Palatal split transverse reduction]]
 - **Le Fort II & III Disjunction**: [[Le Fort II pyramidal and Le Fort III craniofacial disjunction fractures disrupt facial buttresses|Le Fort II pyramidal and Le Fort III craniofacial disjunction]]
@@ -143,7 +122,7 @@ flowchart TD
 - **Type III NOE Canthopexy**: [[Type III nasoorbitoethmoidal fractures require transnasal canthopexy directed posterior and superior to the lacrimal crest|Type III NOE transnasal canthopexy]]
 - **Nasal Bone Fractures**: [[Nasal bone fractures are reduced within seven to fourteen days using closed reduction under local or general anesthesia|Nasal bone closed reduction timing]]
 
-### 📖 Tier IV Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 ### Architectural Buttress Restoration
 1. **Buttress System**:
    - [[The facial skeleton absorbs impact forces through vertical and horizontal structural buttresses|The facial buttress framework]] absorbs impact forces through the paired medial (nasomaxillary), lateral (zygomaticomaxillary), and posterior (pterygomaxillary) vertical buttresses and transverse horizontal beams.
@@ -158,9 +137,9 @@ flowchart TD
 
 ---
 
-## Tier V: Frontal Sinus, Skull Base & Calvarium
+## Frontal Sinus, Skull Base & Calvarium
 
-### 🗂️ Tier V Atomic Knowledge Directory
+### 🗂️ Atomic Knowledge Directory
 - **Anterior Table Reconstruction**: [[Isolated anterior table frontal sinus fractures require open reduction and microplate fixation for contour restoration|Anterior table frontal sinus contour restoration]]
 - **NFOT Sinus Obliteration**: [[Nasofrontal outflow tract injury with persistent obstruction mandates meticulous frontal sinus obliteration with autologous fat|Frontal sinus obliteration with autologous fat]]
 - **Posterior Table Cranialization**: [[Comminuted posterior table frontal sinus fractures with dural lacerations mandate frontal sinus cranialization|Posterior table frontal sinus cranialization]]
@@ -169,7 +148,7 @@ flowchart TD
 - **Traumatic CSF Fistulas**: [[Traumatic cerebrospinal fluid otorrhea and rhinorrhea are managed conservatively before considering surgical skull base repair|Conservative vs surgical post-traumatic CSF leak repair]]
 - **Depressed Calvarial Fractures**: [[Depressed cranial vault fractures exceeding full cortical bone thickness mandate surgical elevation and rigid microplate fixation|Depressed cranial vault elevation and microplating]]
 
-### 📖 Tier V Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 ### Outflow, Dura & Cranial Vault
 1. **Frontal Sinus Outflow & Tables**:
    - [[Isolated anterior table frontal sinus fractures require open reduction and microplate fixation for contour restoration|Anterior table frontal sinus fractures]] are reconstructed with low-profile 1.0 mm to 1.3 mm microplates for aesthetic contour.
@@ -184,14 +163,14 @@ flowchart TD
 
 ---
 
-## Tier VI: Complex Sequencing & Panfacial Trauma
+## Complex Sequencing & Panfacial Trauma
 
-### 🗂️ Tier VI Atomic Knowledge Directory
+### 🗂️ Atomic Knowledge Directory
 - **Manson Panfacial Sequencing**: [[Panfacial fracture reconstruction proceeds from known stable peripheral buttresses to central occlusion|Manson systematic panfacial reconstruction sequencing]]
 - **Zygomatic Arch Width**: [[Anatomical reduction of the zygomatic arch restores lateral facial width and anteroposterior malar projection in panfacial trauma|Zygomatic arch width and malar projection]]
 - **Soft Tissue Resuspension**: [[Soft tissue resuspension to facial bone plates prevents post-traumatic facial drooping and lower eyelid ectropion|Soft tissue and periosteal resuspension]]
 
-### 📖 Tier VI Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 ### Advanced Reconstruction & Orthognathic Craft
 1. **Panfacial Sequencing**:
    - [[Anatomical reduction of the zygomatic arch restores lateral facial width and anteroposterior malar projection in panfacial trauma|Zygomatic arch reconstruction]] restores lateral facial width and anteroposterior malar projection.
@@ -210,9 +189,9 @@ flowchart TD
 
 ---
 
-## Tier VII: Pediatric Trauma & Orthognathic Surgery
+## Pediatric Trauma & Orthognathic Surgery
 
-### 🗂️ Tier VII Atomic Knowledge Directory
+### 🗂️ Atomic Knowledge Directory
 - **Pediatric Craniofacial Elasticity**: [[Pediatric craniofacial fractures demonstrate high elasticity and greenstick patterns governed by thick osteogenic periosteum|Pediatric greenstick elasticity and thick periosteum]]
 - **Tooth Bud Preservation**: [[Fixation of pediatric mandibular fractures requires monocortical plates along the inferior basilar border to preserve developing tooth buds|Pediatric basilar border monocortical plating]]
 - **Pediatric Condylar Remodeling**: [[Pediatric mandibular condyle fractures are managed with short-term functional mobilization to exploit biological remodeling and prevent ankylosis|Pediatric condyle functional mobilization]]

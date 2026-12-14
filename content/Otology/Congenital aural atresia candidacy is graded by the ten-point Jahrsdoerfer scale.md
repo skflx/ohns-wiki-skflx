@@ -1,6 +1,5 @@
 ---
 title: "Congenital aural atresia candidacy is graded by the ten-point Jahrsdoerfer scale"
-tier: "Tier S: Otologic Emergencies & Complications of Otitis Media"
 tags:
   - otology
   - congenital

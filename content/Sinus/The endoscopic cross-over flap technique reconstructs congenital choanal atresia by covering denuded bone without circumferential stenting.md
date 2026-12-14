@@ -1,6 +1,5 @@
 ---
 title: "The endoscopic cross-over flap technique reconstructs congenital choanal atresia by covering denuded bone without circumferential stenting"
-tier: "Tier V: Pediatric Otolaryngology & Endoscopic Skull Base Reconstruction"
 tags:
   - pediatrics
   - choanal-atresia

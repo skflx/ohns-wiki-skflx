@@ -1,6 +1,5 @@
 ---
 title: "Audiometric masking with the plateau method prevents shadow responses from the non-test ear"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - audiology

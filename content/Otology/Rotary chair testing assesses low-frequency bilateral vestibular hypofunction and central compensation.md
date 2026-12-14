@@ -1,6 +1,5 @@
 ---
 title: "Rotary chair testing assesses low-frequency bilateral vestibular hypofunction and central compensation"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - vestibular

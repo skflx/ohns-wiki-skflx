@@ -1,6 +1,5 @@
 ---
 title: "Superior mediastinal level VII dissection clears paratracheal lymph nodes below the sternal notch"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - neck-dissection

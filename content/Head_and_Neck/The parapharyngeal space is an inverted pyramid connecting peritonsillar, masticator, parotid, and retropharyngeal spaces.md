@@ -1,6 +1,5 @@
 ---
 title: "The parapharyngeal space is an inverted pyramid connecting peritonsillar, masticator, parotid, and retropharyngeal spaces"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - cervical-fascia

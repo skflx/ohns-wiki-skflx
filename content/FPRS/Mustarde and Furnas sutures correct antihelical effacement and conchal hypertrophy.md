@@ -1,6 +1,5 @@
 ---
 title: "Mustarde and Furnas sutures correct antihelical effacement and conchal hypertrophy"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - otoplasty

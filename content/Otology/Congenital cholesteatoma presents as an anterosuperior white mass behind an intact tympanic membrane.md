@@ -1,6 +1,5 @@
 ---
 title: "Congenital cholesteatoma presents as an anterosuperior white mass behind an intact tympanic membrane"
-tier: "Tier S: Otologic Emergencies & Complications of Otitis Media"
 tags:
   - otology
   - cholesteatoma

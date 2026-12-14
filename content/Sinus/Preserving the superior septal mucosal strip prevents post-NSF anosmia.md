@@ -1,6 +1,5 @@
 ---
 title: "Preserving the superior septal mucosal strip prevents post-NSF anosmia"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - olfaction

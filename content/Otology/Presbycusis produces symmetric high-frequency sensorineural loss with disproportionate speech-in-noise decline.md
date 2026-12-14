@@ -1,6 +1,5 @@
 ---
 title: "Presbycusis produces symmetric high-frequency sensorineural loss with disproportionate speech-in-noise decline"
-tier: "Tier S: Clinical Audiology, Tinnitus & Hearing Rehabilitation"
 tags:
   - otology
   - audiology

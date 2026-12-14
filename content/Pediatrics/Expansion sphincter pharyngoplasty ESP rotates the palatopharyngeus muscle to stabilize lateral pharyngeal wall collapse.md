@@ -1,6 +1,5 @@
 ---
 title: "Expansion sphincter pharyngoplasty ESP rotates the palatopharyngeus muscle to stabilize lateral pharyngeal wall collapse"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

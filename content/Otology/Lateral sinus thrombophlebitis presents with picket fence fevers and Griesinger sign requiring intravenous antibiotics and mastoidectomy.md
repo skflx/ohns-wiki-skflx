@@ -1,6 +1,5 @@
 ---
 title: "Lateral sinus thrombophlebitis presents with picket fence fevers and Griesinger sign requiring intravenous antibiotics and mastoidectomy"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - lateral-sinus-thrombosis

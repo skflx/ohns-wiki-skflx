@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic dacryocystorhinostomy bypasses nasolacrimal duct obstruction via lacrimal sac marsupialization into the middle meatus"
-tier: "Tier III: Primary & Revision FESS Craft — Uncinectomy, Antrostomy & Ethmoidectomy"
 tags:
   - rhinology
   - fess

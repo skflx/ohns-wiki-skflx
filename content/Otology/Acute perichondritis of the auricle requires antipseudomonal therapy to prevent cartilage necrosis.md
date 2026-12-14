@@ -1,6 +1,5 @@
 ---
 title: "Acute perichondritis of the auricle requires antipseudomonal therapy to prevent cartilage necrosis"
-tier: "Tier I: Bedrock Foundations & Clinical Otology"
 tags:
   - otology
   - perichondritis

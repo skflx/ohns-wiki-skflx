@@ -1,6 +1,5 @@
 ---
 title: "Immediate direct epineurial end-to-end repair is the gold standard for transected facial nerve injury"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

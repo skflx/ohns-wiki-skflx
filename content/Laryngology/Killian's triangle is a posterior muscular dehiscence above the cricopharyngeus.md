@@ -1,6 +1,5 @@
 ---
 title: "Killian's triangle is a posterior muscular dehiscence above the cricopharyngeus"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

@@ -1,6 +1,5 @@
 ---
 title: "VFSS provides continuous radiographic evaluation of all deglutition phases"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - deglutition

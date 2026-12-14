@@ -1,6 +1,5 @@
 ---
 title: "Pendred syndrome causes sensorineural hearing loss and euthyroid goiter due to SLC26A4 mutations with enlarged vestibular aqueducts"
-tier: "Tier I: Bedrock Foundations — Cochlear Mechanics, Acoustic Transduction & Audiological Metrics"
 tags:
   - otology
   - pediatrics

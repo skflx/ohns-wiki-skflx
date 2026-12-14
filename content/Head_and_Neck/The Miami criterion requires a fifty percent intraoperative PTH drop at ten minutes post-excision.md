@@ -1,6 +1,5 @@
 ---
 title: "The Miami criterion requires a fifty percent intraoperative PTH drop at ten minutes post-excision"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - parathyroid

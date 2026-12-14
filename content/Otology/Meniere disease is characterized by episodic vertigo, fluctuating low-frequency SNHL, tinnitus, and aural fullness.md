@@ -1,6 +1,5 @@
 ---
 title: "Meniere disease is characterized by episodic vertigo, fluctuating low-frequency SNHL, tinnitus, and aural fullness"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

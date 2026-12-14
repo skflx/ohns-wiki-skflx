@@ -1,6 +1,5 @@
 ---
 title: "Sinonasal small round blue cell tumors are differentiated by immunohistochemistry into SNUC, olfactory neuroblastoma, melanoma, lymphoma, and rhabdomyosarcoma"
-tier: "Tier VI: Sinonasal Neoplasms, Inverted Papilloma & Anterior Skull Base Oncology"
 tags:
   - sinus
   - oncology

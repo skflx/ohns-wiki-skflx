@@ -1,6 +1,5 @@
 ---
 title: "The sphenopalatine ganglion serves as the primary parasympathetic relay for the sinonasal cavity"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - pterygopalatine-ganglion

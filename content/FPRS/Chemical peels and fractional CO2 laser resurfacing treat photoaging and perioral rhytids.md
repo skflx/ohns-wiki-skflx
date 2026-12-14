@@ -1,6 +1,5 @@
 ---
 title: "Chemical peels and fractional CO2 laser resurfacing treat photoaging and perioral rhytids"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - skin-resurfacing

@@ -1,6 +1,5 @@
 ---
 title: "Oncologic clear margins require at least five millimeters of histological normal tissue"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

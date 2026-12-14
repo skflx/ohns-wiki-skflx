@@ -1,6 +1,5 @@
 ---
 title: "Pharyngocutaneous fistula is managed with wound care, nutritional support, and surgical flap closure"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - complications

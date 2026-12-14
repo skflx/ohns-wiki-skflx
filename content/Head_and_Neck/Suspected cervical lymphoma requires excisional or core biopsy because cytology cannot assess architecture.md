@@ -1,6 +1,5 @@
 ---
 title: "Suspected cervical lymphoma requires excisional or core biopsy because cytology cannot assess architecture"
-tier: "Tier S: Vascular & Lymphoid Neck Masses"
 tags:
   - head-and-neck
   - lymphoma

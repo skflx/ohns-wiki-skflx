@@ -1,6 +1,5 @@
 ---
 title: "Distraction osteogenesis maxillary expansion DOME expands the palatal vault in adults with narrow maxillae and OSA"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

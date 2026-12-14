@@ -1,6 +1,5 @@
 ---
 title: "Sternberg's canal in the lateral sphenoid recess acts as a conduit for spontaneous CSF leaks"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - sternbergs-canal

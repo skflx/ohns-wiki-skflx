@@ -1,6 +1,5 @@
 ---
 title: "Posterior tympanotomy facial recess approach opens the corridor between CN VII and chorda tympani"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - mastoidectomy

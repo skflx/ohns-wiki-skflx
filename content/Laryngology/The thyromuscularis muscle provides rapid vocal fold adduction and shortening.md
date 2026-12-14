@@ -1,6 +1,5 @@
 ---
 title: "The thyromuscularis muscle provides rapid vocal fold adduction and shortening"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - myology

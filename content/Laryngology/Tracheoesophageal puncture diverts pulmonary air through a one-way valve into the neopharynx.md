@@ -1,6 +1,5 @@
 ---
 title: "Tracheoesophageal puncture diverts pulmonary air through a one-way valve into the neopharynx"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - head-and-neck

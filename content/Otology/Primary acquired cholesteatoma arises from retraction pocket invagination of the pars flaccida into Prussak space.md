@@ -1,6 +1,5 @@
 ---
 title: "Primary acquired cholesteatoma arises from retraction pocket invagination of the pars flaccida into Prussak space"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - cholesteatoma

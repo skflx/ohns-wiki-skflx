@@ -1,6 +1,5 @@
 ---
 title: "Sinonasal exophytic and oncocytic papillomas differ from inverting papilloma in malignant potential"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - oncology

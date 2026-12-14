@@ -1,6 +1,5 @@
 ---
 title: "Carboxymethylcellulose gel provides short-acting temporary vocal fold augmentation"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - biomaterials

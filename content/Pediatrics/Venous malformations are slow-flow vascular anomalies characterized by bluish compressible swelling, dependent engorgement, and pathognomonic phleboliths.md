@@ -1,6 +1,5 @@
 ---
 title: "Venous malformations are slow-flow vascular anomalies characterized by bluish compressible swelling, dependent engorgement, and pathognomonic phleboliths"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - vascular-anomalies

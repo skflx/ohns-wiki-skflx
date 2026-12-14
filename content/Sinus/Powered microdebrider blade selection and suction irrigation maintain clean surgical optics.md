@@ -1,6 +1,5 @@
 ---
 title: "Powered microdebrider blade selection and suction irrigation maintain clean surgical optics"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - microdebrider

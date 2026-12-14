@@ -1,6 +1,5 @@
 ---
 title: "Barrett esophagus manifests as salmon-colored columnar metaplasia of the distal esophagus requiring surveillance for adenocarcinoma"
-tier: "Tier II: Standard Clinical Practice — Esophagology, Reflux & Premalignant Lesions"
 tags:
   - laryngology
   - esophagology

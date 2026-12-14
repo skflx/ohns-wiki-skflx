@@ -1,6 +1,5 @@
 ---
 title: "Velopharyngeal insufficiency VPI causes hypernasal resonance and nasal air emission during speech"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - speech-pathology

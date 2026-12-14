@@ -1,6 +1,5 @@
 ---
 title: "NUT midline carcinoma is an aggressive poorly differentiated squamous neoplasm harboring BRD4-NUT fusions with abrupt keratinization"
-tier: "Tier V: Sinonasal Cavity, Anterior Skull Base & Endoscopic Approaches"
 tags:
   - head-and-neck
   - rhinology

@@ -1,6 +1,5 @@
 ---
 title: "Transcribriform EEA provides access to olfactory groove meningiomas and esthesioneuroblastomas"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

@@ -1,6 +1,5 @@
 ---
 title: "Total parotidectomy with facial nerve sacrifice is indicated for direct malignant nerve invasion"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

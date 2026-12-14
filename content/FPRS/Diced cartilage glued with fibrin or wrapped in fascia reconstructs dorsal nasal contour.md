@@ -1,6 +1,5 @@
 ---
 title: "Diced cartilage glued with fibrin or wrapped in fascia reconstructs dorsal nasal contour"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

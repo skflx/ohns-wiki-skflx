@@ -1,6 +1,5 @@
 ---
 title: "Jugular foramen masses differentiate into paraganglioma, schwannoma, and meningioma based on bone erosion patterns and MRI signal characteristics"
-tier: "Tier I: Skull Base & Neurotology"
 tags:
   - head-and-neck
   - skull-base

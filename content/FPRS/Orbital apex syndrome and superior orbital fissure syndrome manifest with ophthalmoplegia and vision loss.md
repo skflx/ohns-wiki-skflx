@@ -1,6 +1,5 @@
 ---
 title: "Orbital apex syndrome and superior orbital fissure syndrome manifest with ophthalmoplegia and vision loss"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

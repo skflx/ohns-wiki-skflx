@@ -1,6 +1,5 @@
 ---
 title: "Bilateral vestibulopathy causes oscillopsia and dark-dependent imbalance from bilateral hair cell loss"
-tier: "Tier S: Vestibular Medicine Completion"
 tags:
   - otology
   - vestibular

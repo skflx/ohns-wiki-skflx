@@ -1,6 +1,5 @@
 ---
 title: "Skin graft bolsters and negative pressure wound therapy optimize graft bed inosculation"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - skin-grafts

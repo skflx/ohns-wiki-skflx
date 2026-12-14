@@ -1,6 +1,5 @@
 ---
 title: "Composite chondrocutaneous auricular graft transfers reconstruct complex alar and helical defects"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - composite-grafts

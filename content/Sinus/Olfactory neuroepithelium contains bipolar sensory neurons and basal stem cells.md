@@ -1,6 +1,5 @@
 ---
 title: "Olfactory neuroepithelium contains bipolar sensory neurons and basal stem cells"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - olfaction

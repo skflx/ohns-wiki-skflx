@@ -1,6 +1,5 @@
 ---
 title: "The intermediate lamina propria provides elastic recoil via elastin fibers"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

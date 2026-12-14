@@ -1,6 +1,5 @@
 ---
 title: "Systemic corticosteroid equivalencies and anti-inflammatory potencies guide perioperative airway edema and sudden SNHL management"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Triangles, Head & Neck Anatomy & Microvascular Principles"
 tags:
   - head-and-neck
   - otology

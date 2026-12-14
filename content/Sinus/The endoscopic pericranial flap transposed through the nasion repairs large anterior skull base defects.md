@@ -1,6 +1,5 @@
 ---
 title: "The endoscopic pericranial flap transposed through the nasion repairs large anterior skull base defects"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - skull-base-reconstruction

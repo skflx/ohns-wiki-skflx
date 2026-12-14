@@ -1,6 +1,5 @@
 ---
 title: "Cochlear implant candidacy criteria include severe to profound bilateral sensorineural hearing loss"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - audiology

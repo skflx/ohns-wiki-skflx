@@ -1,6 +1,5 @@
 ---
 title: "The cochleariform process serves as the constant middle ear landmark triangulating the geniculate ganglion, tympanic CN VII, and tensor tympani tendon"
-tier: "Tier I: Bedrock Foundations — Temporal Bone Anatomy, Physiology & Biophysics"
 tags:
   - otology
   - cochleariform-process

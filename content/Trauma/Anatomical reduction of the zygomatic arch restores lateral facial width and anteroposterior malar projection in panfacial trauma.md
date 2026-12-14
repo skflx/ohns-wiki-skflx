@@ -1,6 +1,5 @@
 ---
 title: "Anatomical reduction of the zygomatic arch restores lateral facial width and anteroposterior malar projection in panfacial trauma"
-tier: "Tier VI: Complex Sequencing & Panfacial Trauma"
 tags:
   - trauma
   - panfacial

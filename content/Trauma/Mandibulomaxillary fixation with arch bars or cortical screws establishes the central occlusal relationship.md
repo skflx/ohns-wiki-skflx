@@ -1,6 +1,5 @@
 ---
 title: "Mandibulomaxillary fixation with arch bars or cortical screws establishes the central occlusal relationship"
-tier: "Tier II: Biomechanics & Rigid Fixation"
 tags:
   - trauma
   - mmf

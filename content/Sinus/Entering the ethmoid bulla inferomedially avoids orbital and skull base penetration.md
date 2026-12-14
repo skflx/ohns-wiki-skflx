@@ -1,6 +1,5 @@
 ---
 title: "Entering the ethmoid bulla inferomedially avoids orbital and skull base penetration"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

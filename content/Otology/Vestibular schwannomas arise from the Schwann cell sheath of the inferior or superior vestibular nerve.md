@@ -1,6 +1,5 @@
 ---
 title: "Vestibular schwannomas arise from the Schwann cell sheath of the inferior or superior vestibular nerve"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

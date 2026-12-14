@@ -1,6 +1,5 @@
 ---
 title: "Middle turbinate lateralization causes secondary ostiomeatal obstruction and frontal sinus stenosis"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - complications

@@ -1,6 +1,5 @@
 ---
 title: "Heerfordt syndrome uveoparotid fever manifests as a distinct acute presentation of systemic sarcoidosis"
-tier: "Tier II: Surgical Anatomy & Corridor Topography"
 tags:
   - head-and-neck
   - salivary

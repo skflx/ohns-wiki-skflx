@@ -1,6 +1,5 @@
 ---
 title: "Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - emergencies

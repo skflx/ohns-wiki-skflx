@@ -1,6 +1,5 @@
 ---
 title: "Oral tongue carcinoma spreads along intrinsic lingual musculature to bilateral cervical lymphatics"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

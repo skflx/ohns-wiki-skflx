@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic supraglottoplasty cold-steel and laser division of aryepiglottic folds relieves severe laryngomalacia"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - supraglottoplasty

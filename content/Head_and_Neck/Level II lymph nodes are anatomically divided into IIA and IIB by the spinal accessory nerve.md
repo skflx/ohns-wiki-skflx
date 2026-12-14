@@ -1,6 +1,5 @@
 ---
 title: "Level II lymph nodes are anatomically divided into IIA and IIB by the spinal accessory nerve"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - lymph-nodes

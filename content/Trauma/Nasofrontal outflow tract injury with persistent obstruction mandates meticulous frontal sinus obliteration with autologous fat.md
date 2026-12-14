@@ -1,6 +1,5 @@
 ---
 title: "Nasofrontal outflow tract injury with persistent obstruction mandates meticulous frontal sinus obliteration with autologous fat"
-tier: "Tier V: Frontal Sinus & Skull Base"
 tags:
   - trauma
   - frontal-sinus

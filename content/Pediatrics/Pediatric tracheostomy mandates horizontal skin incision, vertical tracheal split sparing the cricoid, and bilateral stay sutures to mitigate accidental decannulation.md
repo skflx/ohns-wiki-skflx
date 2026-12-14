@@ -1,6 +1,5 @@
 ---
 title: "Pediatric tracheostomy mandates horizontal skin incision, vertical tracheal split sparing the cricoid, and bilateral stay sutures to mitigate accidental decannulation"
-tier: "Tier II: Pediatric Airway Emergencies, Inflammatory Disorders & Ingestion"
 tags:
   - pediatrics
   - pediatric-airway

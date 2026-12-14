@@ -1,6 +1,5 @@
 ---
 title: "Separate inferior antrostomies cause recirculating mucus and recalcitrant sinusitis"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - complications

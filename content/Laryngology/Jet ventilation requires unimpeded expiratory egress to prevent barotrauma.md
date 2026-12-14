@@ -1,6 +1,5 @@
 ---
 title: "Jet ventilation requires unimpeded expiratory egress to prevent barotrauma"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - operative-endoscopy

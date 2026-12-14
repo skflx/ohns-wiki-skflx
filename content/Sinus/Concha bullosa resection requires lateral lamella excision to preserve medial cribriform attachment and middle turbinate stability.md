@@ -1,6 +1,5 @@
 ---
 title: "Concha bullosa resection requires lateral lamella excision to preserve medial cribriform attachment and middle turbinate stability"
-tier: "Tier V: Rhinology & Functional Endoscopic Sinus Surgery"
 tags:
   - rhinology
   - concha-bullosa

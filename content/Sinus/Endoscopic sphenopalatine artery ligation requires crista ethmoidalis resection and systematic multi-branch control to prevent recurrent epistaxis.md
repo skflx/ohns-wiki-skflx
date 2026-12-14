@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic sphenopalatine artery ligation requires crista ethmoidalis resection and systematic multi-branch control to prevent recurrent epistaxis"
-tier: "Tier V: Rhinology, Epistaxis & Endoscopic Vascular Control"
 tags:
   - rhinology
   - epistaxis

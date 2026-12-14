@@ -1,6 +1,5 @@
 ---
 title: "The superficial lamina propria acts as a pliable shearing fluid bed"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

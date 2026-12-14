@@ -1,6 +1,5 @@
 ---
 title: "Unilateral vocal fold paralysis causes glottic insufficiency, breathiness, and aspiration"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - neurolaryngology

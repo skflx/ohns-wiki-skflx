@@ -1,6 +1,5 @@
 ---
 title: "Upper eyelid platinum weights and lateral tarsal strips protect the cornea in flaccid facial paralysis"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - otology

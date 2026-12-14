@@ -1,6 +1,5 @@
 ---
 title: "Opticocarotid recesses on coronal CT demarcate the paraclinoid ICA and optic strut"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - skull-base

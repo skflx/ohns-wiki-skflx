@@ -1,6 +1,5 @@
 ---
 title: "BRAF V600E and TERT promoter mutations drive aggressive papillary thyroid carcinoma behavior"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - thyroid

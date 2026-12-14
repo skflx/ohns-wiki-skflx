@@ -1,6 +1,5 @@
 ---
 title: "Draf I frontal sinusotomy clears obstructing ethmoid cells without instrumenting the ostium"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - fess

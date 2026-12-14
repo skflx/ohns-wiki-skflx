@@ -1,6 +1,5 @@
 ---
 title: "Shiley, Bivona, and Portex tracheostomy tubes differ in cannula design, cuff profile, and airway resistance"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - airway-surgery

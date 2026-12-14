@@ -1,6 +1,5 @@
 ---
 title: "The middle ear transformer ratio provides twenty-seven decibels of acoustic impedance matching"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - middle-ear

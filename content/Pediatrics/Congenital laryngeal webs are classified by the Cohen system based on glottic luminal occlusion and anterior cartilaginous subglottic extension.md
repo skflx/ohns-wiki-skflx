@@ -1,6 +1,5 @@
 ---
 title: "Congenital laryngeal webs are classified by the Cohen system based on glottic luminal occlusion and anterior cartilaginous subglottic extension"
-tier: "Tier II: Pediatric Airway Emergencies, Inflammatory Disorders & Ingestion"
 tags:
   - pediatrics
   - laryngology

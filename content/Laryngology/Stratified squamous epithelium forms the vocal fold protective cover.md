@@ -1,6 +1,5 @@
 ---
 title: "Stratified squamous epithelium forms the vocal fold protective cover"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

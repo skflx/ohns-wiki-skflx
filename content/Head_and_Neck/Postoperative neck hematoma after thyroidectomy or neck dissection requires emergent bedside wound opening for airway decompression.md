@@ -1,6 +1,5 @@
 ---
 title: "Postoperative neck hematoma after thyroidectomy or neck dissection requires emergent bedside wound opening for airway decompression"
-tier: "Tier II: Complex Head & Neck Reconstruction & Microvascular Craft"
 tags:
   - head-and-neck
   - hematoma

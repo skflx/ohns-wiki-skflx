@@ -1,6 +1,5 @@
 ---
 title: "Management of a labyrinthine fistula requires preservation of the matrix until complete bony exposure"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - surgical-craft

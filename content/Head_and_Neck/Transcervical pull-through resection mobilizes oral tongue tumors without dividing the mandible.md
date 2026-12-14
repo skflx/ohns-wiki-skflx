@@ -1,6 +1,5 @@
 ---
 title: "Transcervical pull-through resection mobilizes oral tongue tumors without dividing the mandible"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

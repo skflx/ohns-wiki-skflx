@@ -1,6 +1,5 @@
 ---
 title: "Temporal bone longitudinal and transverse fractures cause delayed or immediate facial paralysis"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - temporal-bone-trauma

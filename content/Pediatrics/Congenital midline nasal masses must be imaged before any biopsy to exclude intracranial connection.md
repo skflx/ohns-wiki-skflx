@@ -1,6 +1,5 @@
 ---
 title: "Congenital midline nasal masses must be imaged before any biopsy to exclude intracranial connection"
-tier: "Tier S: Congenital Midline & Airway Completion"
 tags:
   - pediatrics
   - congenital

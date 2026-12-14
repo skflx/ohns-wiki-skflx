@@ -1,6 +1,5 @@
 ---
 title: "Sphenoid sinus pneumatization patterns dictate carotid and optic canal exposure"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - radiology

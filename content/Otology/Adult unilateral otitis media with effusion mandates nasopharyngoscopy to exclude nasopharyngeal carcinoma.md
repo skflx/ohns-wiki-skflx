@@ -1,6 +1,5 @@
 ---
 title: "Adult unilateral otitis media with effusion mandates nasopharyngoscopy to exclude nasopharyngeal carcinoma"
-tier: "Tier S: Otologic Emergencies & Complications of Otitis Media"
 tags:
   - otology
   - ome

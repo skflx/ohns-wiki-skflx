@@ -1,6 +1,5 @@
 ---
 title: "cVEMP evaluates the saccule and inferior vestibular nerve via uncrossed sternocleidomastoid inhibition"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - vestibular

@@ -1,6 +1,5 @@
 ---
 title: "The Dedo classification categorizes cervical aging deformities based on skin laxity, submental fat, platysma banding, and skeletal morphology"
-tier: "Tier II: Aesthetic Facial Surgery — Principles, Analysis & Surgical Craft"
 tags:
   - fprs
   - rhytidectomy

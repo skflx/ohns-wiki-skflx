@@ -1,6 +1,5 @@
 ---
 title: "Hereditary hemorrhagic telangiectasia manifests with mucosal AVMs and recurrent epistaxis"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - hht

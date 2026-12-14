@@ -1,6 +1,5 @@
 ---
 title: "Near-total lip reconstruction combines functional local muscle flaps with microvascular free flaps"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - lip-reconstruction

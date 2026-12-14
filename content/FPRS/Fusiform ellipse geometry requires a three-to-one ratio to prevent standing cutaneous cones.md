@@ -1,6 +1,5 @@
 ---
 title: "Fusiform ellipse geometry requires a three-to-one ratio to prevent standing cutaneous cones"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - cutaneous-surgery

@@ -1,6 +1,5 @@
 ---
 title: "The uncinate process superior attachment dictates the frontal sinus drainage pathway"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - anatomy

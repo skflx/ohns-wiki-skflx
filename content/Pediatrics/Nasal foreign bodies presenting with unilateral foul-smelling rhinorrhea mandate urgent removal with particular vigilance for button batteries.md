@@ -1,6 +1,5 @@
 ---
 title: "Nasal foreign bodies presenting with unilateral foul-smelling rhinorrhea mandate urgent removal with particular vigilance for button batteries"
-tier: "Tier I: Bedrock Pediatric Principles & Airway"
 tags:
   - pediatrics
   - nasal-foreign-body

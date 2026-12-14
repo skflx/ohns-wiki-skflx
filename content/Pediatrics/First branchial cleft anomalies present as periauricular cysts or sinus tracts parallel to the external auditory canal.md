@@ -1,6 +1,5 @@
 ---
 title: "First branchial cleft anomalies present as periauricular cysts or sinus tracts parallel to the external auditory canal"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - branchial-cleft

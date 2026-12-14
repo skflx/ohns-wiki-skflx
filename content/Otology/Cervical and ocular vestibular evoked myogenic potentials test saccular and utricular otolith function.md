@@ -1,6 +1,5 @@
 ---
 title: "Cervical and ocular vestibular evoked myogenic potentials test saccular and utricular otolith function"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - vestibular

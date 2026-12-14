@@ -1,6 +1,5 @@
 ---
 title: "Type I through Type IV laryngeal clefts represent congenital tracheoesophageal communication defects"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - airway

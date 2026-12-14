@@ -1,6 +1,5 @@
 ---
 title: "Differentiated thyroid carcinoma prognostic scoring systems AMES, AGES, and MACIS stratify low and high risk disease to guide the extent of thyroidectomy"
-tier: "Tier IV: Thyroid, Parathyroid & Endocrine Head & Neck Surgery"
 tags:
   - head-and-neck
   - thyroid-cancer

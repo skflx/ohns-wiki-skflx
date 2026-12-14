@@ -1,6 +1,5 @@
 ---
 title: "Suborbicularis oculi fat SOOF elevation restores malar projection and midface youthfulness"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - midface-lift

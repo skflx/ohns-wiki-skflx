@@ -1,6 +1,5 @@
 ---
 title: "Revision endoscopic sphenoethmoidectomy clears recalcitrant osteitic partitions via posterior-to-anterior skull base skeletonization and medial orbital wall navigation"
-tier: "Tier III: Primary & Revision FESS Craft — Uncinectomy, Antrostomy & Ethmoidectomy"
 tags:
   - rhinology
   - endoscopic-sinus-surgery

@@ -1,6 +1,5 @@
 ---
 title: "Modified radical neck dissection types I, II, and III preserve non-lymphatic structures"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - neck-dissection

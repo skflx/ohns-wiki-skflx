@@ -1,6 +1,5 @@
 ---
 title: "Posterior ethmoidectomy requires dissecting along the skull base from posterior to anterior"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

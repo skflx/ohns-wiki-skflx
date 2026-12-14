@@ -1,6 +1,5 @@
 ---
 title: "Two-jaw bimaxillary orthognathic sequencing utilizes intermediate and final occlusal splints to coordinate three-dimensional repositioning"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - orthognathic
   - two-jaw-surgery

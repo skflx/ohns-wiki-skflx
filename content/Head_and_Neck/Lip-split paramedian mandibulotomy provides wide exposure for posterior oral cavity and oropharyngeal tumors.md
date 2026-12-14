@@ -1,6 +1,5 @@
 ---
 title: "Lip-split paramedian mandibulotomy provides wide exposure for posterior oral cavity and oropharyngeal tumors"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - mandibulotomy

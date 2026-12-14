@@ -1,6 +1,5 @@
 ---
 title: "Biologic therapeutics in chronic rhinosinusitis target IgE, IL-4, IL-5, and IL-13 inflammatory pathways"
-tier: "Tier V: Medical Rhinology, Immunotherapy, Systemic Vasculitides & Orbital Pathologies"
 tags:
   - sinus
   - biologics

@@ -1,6 +1,5 @@
 ---
 title: "Medullary thyroid carcinoma arises from parafollicular C cells and mandates RET testing with calcitonin surveillance"
-tier: "Tier S: Thyroid Oncology Completion"
 tags:
   - head-and-neck
   - thyroid

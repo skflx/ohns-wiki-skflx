@@ -1,6 +1,5 @@
 ---
 title: "The great auricular nerve emerges at Erb's point and is vulnerable during rhytidectomy"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - great-auricular-nerve

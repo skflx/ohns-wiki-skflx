@@ -1,6 +1,5 @@
 ---
 title: "The subscapular system provides composite scapular bone and latissimus dorsi muscle flaps"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - free-flaps

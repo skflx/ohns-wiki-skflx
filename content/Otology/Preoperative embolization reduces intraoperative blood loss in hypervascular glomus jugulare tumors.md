@@ -1,6 +1,5 @@
 ---
 title: "Preoperative embolization reduces intraoperative blood loss in hypervascular glomus jugulare tumors"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

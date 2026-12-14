@@ -1,6 +1,5 @@
 ---
 title: "Sarcoidosis of the upper respiratory tract causes non-caseating granulomas and mucosal cobblestoning"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - sarcoidosis

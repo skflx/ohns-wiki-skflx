@@ -1,6 +1,5 @@
 ---
 title: "Rhinoscleroma is a chronic granulomatous Klebsiella infection characterized by Mikulicz cells and Russell bodies"
-tier: "Tier V: Medical Rhinology, Immunotherapy, Systemic Vasculitides & Orbital Pathologies"
 tags:
   - sinus
   - granulomatous-infections

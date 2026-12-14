@@ -1,6 +1,5 @@
 ---
 title: "Subglottic carcinoma spreads to level VI central compartment lymphatics and mediastinal nodes"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - larynx

@@ -1,6 +1,5 @@
 ---
 title: "Buccal mucosa carcinoma exhibits high rates of local recurrence and Stensen duct involvement"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

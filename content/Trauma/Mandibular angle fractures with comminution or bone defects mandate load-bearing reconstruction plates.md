@@ -1,6 +1,5 @@
 ---
 title: "Mandibular angle fractures with comminution or bone defects mandate load-bearing reconstruction plates"
-tier: "Tier III: Mandibular Fractures"
 tags:
   - trauma
   - mandible-fractures

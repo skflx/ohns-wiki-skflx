@@ -1,6 +1,5 @@
 ---
 title: "Glottal closure patterns identify specific laryngeal biomechanical deficits"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - diagnostics

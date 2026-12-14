@@ -1,6 +1,5 @@
 ---
 title: "The Macewen triangle and Henle spine indicate the surface projection of the mastoid antrum"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - anatomy

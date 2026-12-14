@@ -1,6 +1,5 @@
 ---
 title: "Goode's ratio and nasolabial angles define standard aesthetic nasal tip proportions"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

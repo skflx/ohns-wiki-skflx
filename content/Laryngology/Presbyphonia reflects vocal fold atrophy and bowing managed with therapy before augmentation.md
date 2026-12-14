@@ -1,6 +1,5 @@
 ---
 title: "Presbyphonia reflects vocal fold atrophy and bowing managed with therapy before augmentation"
-tier: "Tier S: Laryngeal Hypersensitivity, Functional Voice & Reflux"
 tags:
   - laryngology
   - voice

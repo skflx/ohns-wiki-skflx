@@ -1,6 +1,5 @@
 ---
 title: "Sinonasal juvenile angiofibroma staging by Radkowski and Fisch guides surgical approach"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - oncology

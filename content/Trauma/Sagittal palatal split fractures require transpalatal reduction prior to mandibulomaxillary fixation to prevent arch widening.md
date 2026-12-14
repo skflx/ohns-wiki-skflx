@@ -1,6 +1,5 @@
 ---
 title: "Sagittal palatal split fractures require transpalatal reduction prior to mandibulomaxillary fixation to prevent arch widening"
-tier: "Tier IV: Midfacial & Orbital Fractures"
 tags:
   - trauma
   - palatal-fractures

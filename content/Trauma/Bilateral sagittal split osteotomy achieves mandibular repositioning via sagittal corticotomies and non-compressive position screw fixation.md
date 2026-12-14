@@ -1,6 +1,5 @@
 ---
 title: "Bilateral sagittal split osteotomy achieves mandibular repositioning via sagittal corticotomies and non-compressive position screw fixation"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - orthognathic
   - bsso

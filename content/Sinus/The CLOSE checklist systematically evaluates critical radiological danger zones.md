@@ -1,6 +1,5 @@
 ---
 title: "The CLOSE checklist systematically evaluates critical radiological danger zones"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - radiology

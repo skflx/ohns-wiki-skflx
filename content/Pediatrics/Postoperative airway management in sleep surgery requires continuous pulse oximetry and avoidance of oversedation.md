@@ -1,6 +1,5 @@
 ---
 title: "Postoperative airway management in sleep surgery requires continuous pulse oximetry and avoidance of oversedation"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

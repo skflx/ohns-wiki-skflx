@@ -1,6 +1,5 @@
 ---
 title: "Unicystic ameloblastoma luminal and intraluminal variants permit conservative enucleation while the mural subtype mandates formal segmental resection"
-tier: "Tier II: Mandibular, Maxillofacial & Odontogenic Surgery"
 tags:
   - head-and-neck
   - oral-surgery

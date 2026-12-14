@@ -1,6 +1,5 @@
 ---
 title: "Sialendoscopy enables diagnostic visualization and stone extraction in chronic obstructive sialadenitis"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

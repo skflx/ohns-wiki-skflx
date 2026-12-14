@@ -1,6 +1,5 @@
 ---
 title: "Composite conchal cartilage grafts provide three-dimensional structural support and cutaneous coverage for auricular and facial defects"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - composite-grafts

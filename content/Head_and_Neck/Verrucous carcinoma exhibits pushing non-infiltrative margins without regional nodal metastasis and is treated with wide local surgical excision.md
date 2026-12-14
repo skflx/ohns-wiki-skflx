@@ -1,6 +1,5 @@
 ---
 title: "Verrucous carcinoma exhibits pushing non-infiltrative margins without regional nodal metastasis and is treated with wide local surgical excision"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - laryngeal-cancer

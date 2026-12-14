@@ -1,6 +1,5 @@
 ---
 title: "Hypoglossal nerve stimulation HGNS activates the medial branch of CN XII to advance the tongue during inspiration"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

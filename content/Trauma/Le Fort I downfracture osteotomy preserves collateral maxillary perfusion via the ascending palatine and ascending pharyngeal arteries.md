@@ -1,6 +1,5 @@
 ---
 title: "Le Fort I downfracture osteotomy preserves collateral maxillary perfusion via the ascending palatine and ascending pharyngeal arteries"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - orthognathic
   - le-fort-i

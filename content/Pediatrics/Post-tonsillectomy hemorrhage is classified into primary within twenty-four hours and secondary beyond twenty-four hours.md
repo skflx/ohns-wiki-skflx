@@ -1,6 +1,5 @@
 ---
 title: "Post-tonsillectomy hemorrhage is classified into primary within twenty-four hours and secondary beyond twenty-four hours"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - tonsillectomy

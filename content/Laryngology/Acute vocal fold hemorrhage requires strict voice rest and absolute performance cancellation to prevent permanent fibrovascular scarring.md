@@ -1,6 +1,5 @@
 ---
 title: "Acute vocal fold hemorrhage requires strict voice rest and absolute performance cancellation to prevent permanent fibrovascular scarring"
-tier: "Tier I: Bedrock Foundations — Vocal Fold Histology, Biomechanics, Phonation Neurophysiology & Objective Diagnostics"
 tags:
   - laryngology
   - voice-disorders

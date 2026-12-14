@@ -1,6 +1,5 @@
 ---
 title: "The facial skeleton absorbs impact forces through vertical and horizontal structural buttresses"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - trauma
   - buttress-system

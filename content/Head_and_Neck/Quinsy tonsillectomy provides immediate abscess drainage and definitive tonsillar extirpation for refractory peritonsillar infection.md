@@ -1,6 +1,5 @@
 ---
 title: "Quinsy tonsillectomy provides immediate abscess drainage and definitive tonsillar extirpation for refractory peritonsillar infection"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - head-and-neck
   - quinsy-tonsillectomy

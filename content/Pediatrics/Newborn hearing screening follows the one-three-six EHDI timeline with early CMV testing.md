@@ -1,6 +1,5 @@
 ---
 title: "Newborn hearing screening follows the one-three-six EHDI timeline with early CMV testing"
-tier: "Tier S: Function & Development"
 tags:
   - pediatrics
   - hearing-screening

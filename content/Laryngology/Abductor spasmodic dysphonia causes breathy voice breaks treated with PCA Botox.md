@@ -1,6 +1,5 @@
 ---
 title: "Abductor spasmodic dysphonia causes breathy voice breaks treated with PCA Botox"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - neurolaryngology

@@ -1,6 +1,5 @@
 ---
 title: "Costal cartilage harvest and concentric carving prevent structural graft warping in revision rhinoplasty"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

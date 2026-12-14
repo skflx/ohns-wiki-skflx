@@ -1,6 +1,5 @@
 ---
 title: "Pediatric head and neck rhabdomyosarcoma stratifies into favorable orbital and unfavorable parameningeal sites managed with multimodality chemoradiation"
-tier: "Tier IV: Advanced Head & Neck Oncology & Reconstruction"
 tags:
   - pediatrics
   - pediatric-oncology

@@ -1,6 +1,5 @@
 ---
 title: "Chronic non-invasive fungal ball presents with dense maxillary mycetoma without tissue invasion"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - fungal-ball

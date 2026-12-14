@@ -1,6 +1,5 @@
 ---
 title: "The pulsed dye laser targets vascular lesions at 585 nm"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - lasers

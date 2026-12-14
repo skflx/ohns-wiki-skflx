@@ -1,6 +1,5 @@
 ---
 title: "Hypoglossal-facial nerve transfer restores resting facial symmetry and basal muscle tone"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - otology

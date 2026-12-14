@@ -1,6 +1,5 @@
 ---
 title: "Displaced posterior table frontal sinus fractures and nasofrontal outflow injury require obliteration or cranialization"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

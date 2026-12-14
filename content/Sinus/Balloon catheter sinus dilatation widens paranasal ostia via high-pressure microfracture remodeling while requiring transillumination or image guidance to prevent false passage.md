@@ -1,6 +1,5 @@
 ---
 title: "Balloon catheter sinus dilatation widens paranasal ostia via high-pressure microfracture remodeling while requiring transillumination or image guidance to prevent false passage"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic browlift releases the conjoint tendon and arcus marginalis along the supraorbital rim"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - browlift

@@ -1,6 +1,5 @@
 ---
 title: "Emergency cricothyrotomy provides rapid airway access through the cricothyroid membrane"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - surgical-airway

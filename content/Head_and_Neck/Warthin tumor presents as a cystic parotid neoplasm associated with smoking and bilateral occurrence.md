@@ -1,6 +1,5 @@
 ---
 title: "Warthin tumor presents as a cystic parotid neoplasm associated with smoking and bilateral occurrence"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

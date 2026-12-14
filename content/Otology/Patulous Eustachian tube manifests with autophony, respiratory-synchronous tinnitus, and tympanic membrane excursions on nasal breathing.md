@@ -1,6 +1,5 @@
 ---
 title: "Patulous Eustachian tube manifests with autophony, respiratory-synchronous tinnitus, and tympanic membrane excursions on nasal breathing"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology, Phonomicrosurgery & Office Lasers"
 tags:
   - otology
   - eustachian-tube

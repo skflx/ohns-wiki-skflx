@@ -1,6 +1,5 @@
 ---
 title: "Onodi cells place the optic nerve and carotid artery at risk during posterior ethmoidectomy"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - radiology

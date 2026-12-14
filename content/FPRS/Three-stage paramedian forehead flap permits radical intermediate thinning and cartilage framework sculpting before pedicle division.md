@@ -1,6 +1,5 @@
 ---
 title: "Three-stage paramedian forehead flap permits radical intermediate thinning and cartilage framework sculpting before pedicle division"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - nasal-reconstruction

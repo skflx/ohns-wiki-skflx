@@ -1,6 +1,5 @@
 ---
 title: "Acute otitis externa is managed with topical antimicrobial-steroid drops and aural debridement"
-tier: "Tier I: Bedrock Foundations & Clinical Otology"
 tags:
   - otology
   - otitis-externa

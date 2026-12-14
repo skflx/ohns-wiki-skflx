@@ -1,6 +1,5 @@
 ---
 title: "The Laryngology Knowledge Graph provides a structured mastery curriculum"
-tier: "Subspecialty Master Map of Content (MOC) & Residency Curriculum"
 tags:
   - laryngology
   - curriculum
@@ -38,35 +37,12 @@ Welcome to the **Comprehensive Laryngology Residency Mastery Knowledge Graph**. 
 > | **Illustrated Cards** | **19 notes (23 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **1,402 links** | Bidirectional knowledge graph traversal web |
-> | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
-
-```mermaid
-%% Laryngology Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
-flowchart TD
-  T1["Tier I: Bedrock Foundations — Microanatomy, Applied Biomechanics & Diagnostic Laryngology"]
-  T1 --> T2["Tier II: Benign Vocal Fold Mucosal Pathology, Phonomicrosurgery & Office Laser Applications"]
-  T2 --> T3["Tier III: Neurolaryngology, Glottic Insufficiency & Laryngeal Framework Surgery"]
-  T3 --> T4["Tier IV: Primary Surgical Airway Management, Tracheotomy Variations & Operative Endoscopy"]
-  T4 --> T5["Tier V: Laryngotracheal Stenosis & Complex Open Airway Reconstruction"]
-  T5 --> T6["Tier VI: Deglutition, Hypopharyngeal Pathology & Benign Structural Lesions"]
-  T6 --> T7["Tier VII: Laryngeal Oncology, Conservation Surgery & Alaryngeal Voice Rehabilitation"]
-  T7 -.->|"supplement"| TS["Tier S: Laryngeal Hypersensitivity, Trauma & Motility"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class T1,T2 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class T3,T4,T5 green
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class T6,T7 purple
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class TS orange
-```
-*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
 
 ---
 
-## Tier I: Bedrock Foundations — Microanatomy, Applied Biomechanics & Diagnostic Laryngology
+## Bedrock Foundations — Microanatomy, Applied Biomechanics & Diagnostic Laryngology
 
-### 📖 Tier I Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Vocal Fold Layered Microanatomy & Microvascular Architecture**
 
@@ -126,9 +102,9 @@ Accurate functional evaluation requires systematic visual and stroboscopic docum
 >   * *Polyphasic Potentials:* Reinnervation units characterized by broadened, multi-peaked waveforms indicative of collateral axon sprouting.  
 >   * *Optimal Testing Window:* 1 to 6 months post-injury. Prior to 3–4 weeks, membrane instability is incomplete; past 6–12 months, motor endplates undergo progressive fibrotic atrophy (see [[Laryngeal electromyography differentiates vocal fold paralysis from joint fixation|LEMG Differentiation of Paralysis vs Fixation]]).
 
-### 🎯 Tier I Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier I Foundational Concepts**
+> [!NOTE] **Self-Assessment Checkpoint: Foundational Concepts**
 > 1. **Why does a complete unilateral recurrent laryngeal nerve injury produce vertical vocal fold height discrepancy?**  
 >    - *Answer / Clinical Rationale*: The recurrent laryngeal nerve supplies the LCA and TA muscles. Without the LCA/TA pull to rock the arytenoid cartilage anteromedially and glide it down along the cricoid facet, the arytenoid sags backward and tilts laterally, leaving the paralyzed fold elevated and canted relative to the intact side (see UVFP).  
 > 2. **Why does superficial lamina propria violation result in irreversible phonatory stiffness?**  
@@ -136,9 +112,9 @@ Accurate functional evaluation requires systematic visual and stroboscopic docum
 
 ---
 
-## Tier II: Benign Vocal Fold Mucosal Pathology, Phonomicrosurgery & Office Laser Applications
+## Benign Vocal Fold Mucosal Pathology, Phonomicrosurgery & Office Laser Applications
 
-### 📖 Tier II Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Pathological Phenotyping of Benign Glottic Lesions**
 
@@ -189,9 +165,9 @@ Accurate functional evaluation requires systematic visual and stroboscopic docum
 ========================================================================================
 ```
 
-### 🎯 Tier II Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier II Phonomicrosurgery**
+> [!NOTE] **Self-Assessment Checkpoint: Phonomicrosurgery**
 > 1. **What is the primary difference in tissue handling between an epidermoid cyst and a mucous retention cyst?**  
 >    - *Answer / Clinical Rationale*: An epidermoid cyst frequently displays an inflammatory capsule densely adherent to the vocal ligament, requiring sharp micro-dissection off the ligament. A mucous retention cyst typically resides free within the SLP and can be dissected atraumatically using hydrodissection and blunt micro-elevator sweeps.  
 > 2. **Why is the KTP laser uniquely suited for treating glottic dysplasia compared to the CO2 laser?**  
@@ -199,9 +175,9 @@ Accurate functional evaluation requires systematic visual and stroboscopic docum
 
 ---
 
-## Tier III: Neurolaryngology, Glottic Insufficiency & Laryngeal Framework Surgery
+## Neurolaryngology, Glottic Insufficiency & Laryngeal Framework Surgery
 
-### 📖 Tier III Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Glottic Insufficiency: Diagnostic Algorithm & Material Selection**
 
@@ -245,9 +221,9 @@ In unilateral vocal fold paralysis (UVFP), management choice depends on the reve
 >   * *[[Abductor spasmodic dysphonia causes breathy voice breaks treated with PCA Botox|Abductor Spasmodic Dysphonia (ABSD)]]:* Breathy breaks and voice dropouts during unvoiced consonants ("Harry has hot soup"). EMG-guided Botulinum Toxin A injection ($1.25\text{–}5.0\text{ units}$) into unilateral or staged bilateral Posterior Cricoarytenoid (PCA) muscles.  
 >   * *[[Essential voice tremor causes rhythmic four to eight Hertz phonatory oscillations treated with propranolol, primidone, and botulinum toxin|Essential Voice Tremor (EVT)]]:* Rhythmic $4\text{–}8\text{ Hz}$ frequency and amplitude oscillations prominent on sustained vowel phonation (`/a/`, `/i/`) persisting in connected speech; treated with oral propranolol/primidone and bilateral thyroarytenoid botulinum toxin injections.
 
-### 🎯 Tier III Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier III Laryngeal Framework Surgery**
+> [!NOTE] **Self-Assessment Checkpoint: Laryngeal Framework Surgery**
 > 1. **Why is an isolated Type I thyroplasty insufficient to resolve severe aspiration in high vagal injuries?**  
 >    - *Answer / Clinical Rationale*: High vagal paralysis denervates the LCA, TA, IA, and CT muscles, causing loss of vocal fold bulk, vertical level mismatch, and a wide posterior cartilaginous gap. A Type I medialization thyroplasty primarily addresses the anterior 2/3 (membranous vocal fold) but fails to rotate the cartilaginous posterior vocal process or correct vertical level discrepancy without an arytenoid adduction.  
 > 2. **What anatomical hazard must be avoided when dissecting the muscular process during an arytenoid adduction?**  
@@ -255,9 +231,9 @@ In unilateral vocal fold paralysis (UVFP), management choice depends on the reve
 
 ---
 
-## Tier IV: Primary Surgical Airway Management, Tracheotomy Variations & Operative Endoscopy
+## Primary Surgical Airway Management, Tracheotomy Variations & Operative Endoscopy
 
-### 📖 Tier IV Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Standard Open Tracheotomy: Surgical Nuances & Error Traps**
 
@@ -299,9 +275,9 @@ flowchart TD
 >   * High-pressure jet pulses ($20\text{–}50\text{ psi}$) delivered into an open airway system via Venturi effect.  
 >   * **SAFETY MANDATE:** Passive chest wall exhalation requires a completely patent, unoccluded glottis/subglottis. If subglottic stenosis is high-grade or instruments occlude the egress path, trapped pressure causes rapid barotrauma, pneumothorax, and pneumomediastinum.
 
-### 🎯 Tier IV Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier IV Airway Management**
+> [!NOTE] **Self-Assessment Checkpoint: Airway Management**
 > 1. **Why is an emergency cricothyrotomy preferred over an emergency tracheotomy during an acute 'cannot intubate, cannot ventilate' scenario?**  
 >    - *Answer / Clinical Rationale*: The cricothyroid membrane is subcutaneous, consistent in anatomical location, devoid of overlying major vascular structures (such as the thyroid isthmus and anterior jugular venous systems), and can be rapidly accessed via a horizontal stab incision and railroaded bougie in under 30 seconds (see [[Emergency cricothyrotomy provides rapid airway access through the cricothyroid membrane|Emergency Cricothyrotomy]]).  
 > 2. **What is the primary technical cause of immediate post-tracheotomy subcutaneous emphysema?**  
@@ -309,9 +285,9 @@ flowchart TD
 
 ---
 
-## Tier V: Laryngotracheal Stenosis & Complex Open Airway Reconstruction
+## Laryngotracheal Stenosis & Complex Open Airway Reconstruction
 
-### 📖 Tier V Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Staging Systems & Preoperative Optimization**
 
@@ -366,9 +342,9 @@ The definitive procedure for severe Grade III/IV subglottic stenosis where carti
 >   * *[[Tracheal dissection is limited to the anterior 180 degrees to preserve blood supply|Tracheal Mobilization]]:* Bluntly dissect the anterior pretracheal avascular plane into the superior mediastinum down to the carina, strictly avoiding circumferential skeletonization.  
 >   * *[[The guardian chin-to-chest suture prevents cervical hyperextension and anastomotic dehiscence|Guardian Suture]]:* Anchor chin to chest to prevent hyperextension dehiscence.
 
-### 🎯 Tier V Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier V Airway Reconstruction**
+> [!NOTE] **Self-Assessment Checkpoint: Airway Reconstruction**
 > 1. **Why is dissection strictly limited to the anterior 180° of the distal trachea during tracheal mobilization?**  
 >    - *Answer / Clinical Rationale*: The tracheal blood supply arrives laterally via segmental branches of the inferior thyroid and bronchial arteries entering within the lateral soft tissue pedicles. Circumferential skeletonization devascularizes the tracheal rings, causing ischemic anastomotic breakdown and recurrent circumferential necrosis (see Anterior 180° Tracheal Dissection).  
 > 2. **Why must the posterior cricoid plate be preserved during cricotracheal resection for pure subglottic stenosis?**  
@@ -376,9 +352,9 @@ The definitive procedure for severe Grade III/IV subglottic stenosis where carti
 
 ---
 
-## Tier VI: Deglutition, Hypopharyngeal Pathology & Benign Structural Lesions
+## Deglutition, Hypopharyngeal Pathology & Benign Structural Lesions
 
-### 📖 Tier VI Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Dynamic Diagnostics of Deglutition**
 
@@ -406,9 +382,9 @@ The definitive procedure for severe Grade III/IV subglottic stenosis where carti
 >   * *Mixed Laryngocele:* Concomitant internal and external components.  
 > * **Surgical Management & [[Adult-onset laryngoceles require ventricular biopsy to rule out occult SCC|Occult SCC Biopsy Mandate]]:** Endoscopic marsupialization or microdebrider unroofing for internal cysts. Complete transcervical resection for large external/mixed laryngoceles via superior thyroid cartilage alar window, dissecting the stalk down to its ventricular entry. **MANDATORY:** Rule out underlying occult glottic/supraglottic carcinoma obstructing the saccular orifice via deep ventricular biopsy.
 
-### 🎯 Tier VI Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier VI Deglutition & Hypopharynx**
+> [!NOTE] **Self-Assessment Checkpoint: Deglutition & Hypopharynx**
 > 1. **What defines the anatomical boundaries of Killian's Triangle versus Killian-Jamieson space?**  
 >    - *Answer / Clinical Rationale*: Killian's Triangle is posterior, located between the thyropharyngeus (inferior constrictor) and cricopharyngeus muscles. Killian-Jamieson space is anterolateral, located below the cricopharyngeus and lateral to the longitudinal tendon of the esophagus, where the recurrent laryngeal nerve enters the larynx.  
 > 2. **Why must a patient presenting with an adult-onset laryngocele undergo rigorous endoscopic biopsy of the ventricle?**  
@@ -416,9 +392,9 @@ The definitive procedure for severe Grade III/IV subglottic stenosis where carti
 
 ---
 
-## Tier VII: Laryngeal Oncology, Conservation Surgery & Alaryngeal Voice Rehabilitation
+## Laryngeal Oncology, Conservation Surgery & Alaryngeal Voice Rehabilitation
 
-### 📖 Tier VII Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Transoral Laser Microsurgery (TLM) & European Laryngological Society (ELS) Cordectomies**
 
@@ -477,9 +453,9 @@ The ELS Cordectomy Classification standardizes transoral endoscopic laser resect
 >   * *[[Pharyngoesophageal segment hypertonicity causes TEP failure treated with Botox or myotomy|PE Segment Hypertonicity / Spasm]]:* High phonatory pressure with poor sound production. Confirmed via videofluoroscopy with modified barium swallow; treated with Botox injection into the PE segment ($50\text{–}100\text{ units}$) or secondary surgical CP myotomy.  
 > * **[[Hands-free stomaplasty stabilizes the peristomal contour using fascia lata slings|Hands-Free Stomaplasty]]:** Creation of a flat, recessed peristomal perimeter to seal hands-free speech valves without adhesive breakdown. Utilizes tensor fascia lata (TFL) sling grafts harvested from the lateral thigh and dermal defatting to stabilize the stomal contour.
 
-### 🎯 Tier VII Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier VII Oncology & Alaryngeal Voice**
+> [!NOTE] **Self-Assessment Checkpoint: Oncology & Alaryngeal Voice**
 > 1. **Why is an intact, mobile arytenoid cartilage absolute mandatory for performing a supracricoid partial laryngectomy?**  
 >    - *Answer / Clinical Rationale*: SCPL removes both true and false vocal cords and the thyroid cartilage. Postoperative neoglottic competence for swallowing and phonation relies entirely on the remaining cricoid-arytenoid complex rocking anteromedially against the hyoid bone and base of tongue to prevent fatal, intractable aspiration (see SCPL-CHEP and SCPL-CHP).  
 > 2. **Differentiate the underlying pathophysiology and immediate bedside management of a transprosthetic vs periprosthetic TEP leak.**  
@@ -487,9 +463,9 @@ The ELS Cordectomy Classification standardizes transoral endoscopic laser resect
 
 ---
 
-## Tier S: Laryngeal Hypersensitivity, Trauma & Motility
+## Laryngeal Hypersensitivity, Trauma & Motility
 
-### 📖 Tier S Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 - **Laryngopharyngeal Reflux**: [[Laryngopharyngeal reflux presents with globus and throat clearing but responds inconsistently to empiric PPIs|Laryngopharyngeal Reflux (LPR)]] presents with globus, throat clearing, and posterior laryngitis, requiring pH-impedance testing.
 - **Chronic Refractory Cough**: [[Chronic refractory cough reflects laryngeal hypersensitivity treated with neuromodulators and behavioral suppression therapy|Chronic Refractory Cough]] represents central/peripheral hypersensitivity treated with gabapentin/amitriptyline and cough suppression therapy.
@@ -505,17 +481,17 @@ The ELS Cordectomy Classification standardizes transoral endoscopic laser resect
 
 ## Operative Verification & High-Stakes Complication Matrix
 
-For complete landmarking, failure modes, and systematic rescue drills across all seven tiers, refer to the master procedural safety note: High-Stakes Laryngeal Complications & Rescue Protocols Matrix.
+For complete landmarking, failure modes, and systematic rescue drills, refer to the master procedural safety note: High-Stakes Laryngeal Complications & Rescue Protocols Matrix.
 
-| Tier | Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
-| :---- | :---- | :---- | :---- | :---- |
-| **I** | Diagnostic Videostroboscopy & LEMG | Reinke's space vs Vocal ligament; CA joint facet vector | Misinterpreting cricoarytenoid joint ankylosis as true RLN nerve paralysis | Perform intraoperative manual passive palpation of arytenoid mobility under direct laryngoscopy. |
-| **II** | Phonomicrosurgical Microflap | Superficial lamina propria plane; anterior commissure tendon | Vocal ligament disruption or bilateral anterior mucosal stripping causing glottic web | Use 1:100,000 epinephrine hydrodissection; stage bilateral anterior commissure lesions 6 weeks apart. |
-| **III** | Type I Medialization Thyroplasty | $5\text{–}7\text{ mm}$ posterior to midline, $3\text{–}5\text{ mm}$ superior to inferior border | Perforation of inner perichondrium or window placed superior to vocal fold level | Elevate perichondrium under local anesthesia with active voice checking; confirm true cord level with 70° scope. |
-| **IV** | Emergent / Defatting Tracheotomy | Dermal-to-tracheal pexy; pretracheal fat debridement | Creation of pretracheal false passage and fatal loss of airway during first tube exchange | Perform full lipectomy; secure dermis to pretracheal fascia with 2-0 Vicryl; place labeled stay sutures. |
-| **V** | Cricotracheal Resection (CTR) | Subperichondrial plane at Berry's ligament; posterior cricoid plate | Bilateral RLN transection; anastomotic dehiscence from excessive tension | Stay strictly subperichondrial; perform suprahyoid release; place chin-to-chest guardian suture. |
-| **VI** | Endoscopic Zenker Diverticulotomy | Common CP septum; fundus of diverticulum | Incomplete division causing dysphagia recurrence, or deep pouch perforation causing mediastinitis | Endoscopic stapler application down to within $1\text{–}2\text{ mm}$ of pouch base; post-op water-soluble swallow study if fever develops. |
-| **VII** | Supracricoid Partial Laryngectomy | $\ge 1$ functional cricoarytenoid unit; cricoid-hyoid impaction pexis | Intractable aspiration and persistent decannulation failure | Enforce strict pulmonary candidacy ($FEV_1 > 50\%$); perform exact midline impaction; aggressive swallow therapy. |
+| Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
+| :---- | :---- | :---- | :---- |
+| Diagnostic Videostroboscopy & LEMG | Reinke's space vs Vocal ligament; CA joint facet vector | Misinterpreting cricoarytenoid joint ankylosis as true RLN nerve paralysis | Perform intraoperative manual passive palpation of arytenoid mobility under direct laryngoscopy. |
+| Phonomicrosurgical Microflap | Superficial lamina propria plane; anterior commissure tendon | Vocal ligament disruption or bilateral anterior mucosal stripping causing glottic web | Use 1:100,000 epinephrine hydrodissection; stage bilateral anterior commissure lesions 6 weeks apart. |
+| Type I Medialization Thyroplasty | $5\text{–}7\text{ mm}$ posterior to midline, $3\text{–}5\text{ mm}$ superior to inferior border | Perforation of inner perichondrium or window placed superior to vocal fold level | Elevate perichondrium under local anesthesia with active voice checking; confirm true cord level with 70° scope. |
+| Emergent / Defatting Tracheotomy | Dermal-to-tracheal pexy; pretracheal fat debridement | Creation of pretracheal false passage and fatal loss of airway during first tube exchange | Perform full lipectomy; secure dermis to pretracheal fascia with 2-0 Vicryl; place labeled stay sutures. |
+| Cricotracheal Resection (CTR) | Subperichondrial plane at Berry's ligament; posterior cricoid plate | Bilateral RLN transection; anastomotic dehiscence from excessive tension | Stay strictly subperichondrial; perform suprahyoid release; place chin-to-chest guardian suture. |
+| Endoscopic Zenker Diverticulotomy | Common CP septum; fundus of diverticulum | Incomplete division causing dysphagia recurrence, or deep pouch perforation causing mediastinitis | Endoscopic stapler application down to within $1\text{–}2\text{ mm}$ of pouch base; post-op water-soluble swallow study if fever develops. |
+| Supracricoid Partial Laryngectomy | $\ge 1$ functional cricoarytenoid unit; cricoid-hyoid impaction pexis | Intractable aspiration and persistent decannulation failure | Enforce strict pulmonary candidacy ($FEV_1 > 50\%$); perform exact midline impaction; aggressive swallow therapy. |
 
 **Key Rescue & Safety Links**: Comprehensive Multi-Tier Complication Matrix · Airway Fire Emergency Protocol · Subcutaneous Emphysema & Tension Relief · Guardian Suture · Pharyngeal Fistula Prevention
 
@@ -529,7 +505,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
 > Every section of this linear source document has been atomized into individual, hyperlinked Obsidian wiki notes. Use the links below to jump directly into specific knowledge nodes.
 
 - **Master Map of Content**: [[The Laryngology Knowledge Graph provides a structured mastery curriculum|Laryngology MOC — Full Graph Hub]]
-- **Tier I — Bedrock Foundations**:
+- **Bedrock Foundations**:
   - [[The vocal fold comprises five distinct histological layers|Vocal fold five-layer microanatomy]]
   - [[The superficial lamina propria acts as a pliable shearing fluid bed|Reinke's space (SLP)]]
   - [[The vocal ligament comprises intermediate and deep lamina propria|Vocal ligament]]
@@ -545,7 +521,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Adynamic vocal fold segments indicate mucosal stiffening, malignancy, or scar|Adynamic vocal fold segments]]
   - [[Laryngeal electromyography differentiates vocal fold paralysis from joint fixation|LEMG diagnostics]]
   - [[LEMG denervation potentials indicate axonal injury within one to six months|LEMG denervation waveforms]]
-- **Tier II — Benign Pathology & Lasers**:
+- **Benign Pathology & Lasers**:
   - [[Vocal fold nodules are bilateral mid-membranous lesions treated with voice therapy|Vocal fold nodules]]
   - [[Vocal fold polyps arise from phonotraumatic microvascular injury in Reinke's space|Vocal fold polyps]]
   - [[Epidermoid cysts adhere to the vocal ligament and require sharp dissection|Epidermoid cysts]]
@@ -560,7 +536,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[The KTP laser targets oxyhemoglobin at 532 nm for photoangiolysis|KTP laser]]
   - [[The pulsed dye laser targets vascular lesions at 585 nm|Pulsed dye laser (PDL)]]
   - [[Airway fire prevention requires FiO2 below 30 percent and laser-safe tubes|Airway fire protocol]]
-- **Tier III — Neurolaryngology & Framework Surgery**:
+- **Neurolaryngology & Framework Surgery**:
   - [[Unilateral vocal fold paralysis causes glottic insufficiency, breathiness, and aspiration|UVFP]]
   - [[Injection laryngoplasty requires precise placement into lateral thyroarytenoid muscle|Injection laryngoplasty]]
   - [[Carboxymethylcellulose gel provides short-acting temporary vocal fold augmentation|CMC gel]]
@@ -574,7 +550,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Endoscopic transverse cordotomy widens posterior airway while preserving anterior phonation|Dennis-Karlan cordotomy]]
   - [[Adductor spasmodic dysphonia causes strained voice breaks treated with thyroarytenoid Botox|Adductor spasmodic dysphonia (ADSD)]]
   - [[Abductor spasmodic dysphonia causes breathy voice breaks treated with PCA Botox|Abductor spasmodic dysphonia (ABSD)]]
-- **Tier IV — Surgical Airway Management**:
+- **Surgical Airway Management**:
   - [[Standard open tracheotomy utilizes horizontal intersinusoidal or Bjork flap entry|Standard open tracheotomy]]
   - [[The Bjork flap facilitates emergency tracheostomy recannulation|Björk flap]]
   - [[Tracheal stay sutures prevent false tract entry during accidental decannulation|Tracheal stay sutures]]
@@ -583,7 +559,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Jet ventilation requires unimpeded expiratory egress to prevent barotrauma|Jet ventilation]]
   - [[Emergency cricothyrotomy provides rapid airway access through the cricothyroid membrane|Emergency cricothyrotomy]]
   - [[Subcutaneous emphysema arises when tracheotomy incisions are closed too tightly|Subcutaneous emphysema]]
-- **Tier V — Airway Reconstruction**:
+- **Airway Reconstruction**:
   - [[The Cotton-Myer classification grades subglottic stenosis by luminal reduction|Cotton-Myer classification]]
   - [[The McCaffrey classification stages laryngotracheal stenosis by anatomical subsite|McCaffrey classification]]
   - [[Active reflux and eosinophilic esophagitis compromise airway graft survival|Reflux & EoE in airway reconstruction]]
@@ -597,7 +573,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Tracheal dissection is limited to the anterior 180 degrees to preserve blood supply|Anterior 180° tracheal mobilization]]
   - [[Suprahyoid Montgomery release mobilizes the larynx to reduce anastomotic tension|Suprahyoid Montgomery release]]
   - [[The guardian chin-to-chest suture prevents cervical hyperextension and anastomotic dehiscence|Guardian chin-to-chest suture]]
-- **Tier VI — Deglutition & Hypopharyngeal Pathology**:
+- **Deglutition & Hypopharyngeal Pathology**:
   - [[FEES assesses pharyngeal secretions and aspiration under direct vision|FEES]]
   - [[VFSS provides continuous radiographic evaluation of all deglutition phases|VFSS / MBS]]
   - [[The Rosenbek Scale standardizes the depth of airway penetration and aspiration|Rosenbek Scale]]
@@ -610,7 +586,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Internal laryngoceles present as supraglottic masses medial to thyroid cartilage|Internal laryngoceles]]
   - [[External laryngoceles herniate through the thyrohyoid membrane into the lateral neck|External laryngoceles]]
   - [[Adult-onset laryngoceles require ventricular biopsy to rule out occult SCC|Adult-onset laryngoceles & occult SCC]]
-- **Tier VII — Oncology & Alaryngeal Voice**:
+- **Oncology & Alaryngeal Voice**:
   - [[The ELS classification categorizes endoscopic cordectomies from Types I to VI|ELS cordectomies (Types I to VI)]]
   - [[The laryngeal ventricle separates supraglottic and glottic lymphatic pathways|Laryngeal ventricle boundary]]
   - [[Horizontal supraglottic laryngectomy resects supraglottic cancer while preserving vocal folds|Horizontal supraglottic laryngectomy (HSL)]]
@@ -629,7 +605,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
 
 ---
 
-## **Tier S: Laryngeal Hypersensitivity, Trauma & Motility**
+## **Laryngeal Hypersensitivity, Trauma & Motility**
 - **Laryngopharyngeal Reflux**: [[Laryngopharyngeal reflux presents with globus and throat clearing but responds inconsistently to empiric PPIs|Laryngopharyngeal Reflux (LPR)]] presents with globus, throat clearing, and posterior laryngitis, requiring pH-impedance testing.
 - **Chronic Refractory Cough**: [[Chronic refractory cough reflects laryngeal hypersensitivity treated with neuromodulators and behavioral suppression therapy|Chronic Refractory Cough]] represents central/peripheral hypersensitivity treated with gabapentin/amitriptyline and cough suppression therapy.
 - **Paradoxical Vocal Fold Motion**: [[Paradoxical vocal fold motion causes inspiratory stridor from episodic adduction relieved by rescue breathing|Paradoxical Vocal Fold Motion (PVFM/ILO)]] causes episodic inspiratory stridor relieved by pursed-lip rescue breathing and speech therapy.

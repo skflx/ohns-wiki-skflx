@@ -1,6 +1,5 @@
 ---
 title: "Transoral laser diverticulotomy divides small Zenker diverticular common bars"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

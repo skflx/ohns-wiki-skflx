@@ -1,6 +1,5 @@
 ---
 title: "Medication-related osteonecrosis of the jaw is staged by the AAOMS system to direct antiresorptive conservative and surgical therapy"
-tier: "Tier II: Mandibular, Maxillofacial & Odontogenic Pathology"
 tags:
   - head-and-neck
   - oral-surgery

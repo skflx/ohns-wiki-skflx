@@ -1,6 +1,5 @@
 ---
 title: "Bone-anchored hearing implants BAHA stimulate the cochlea directly via bone conduction pathways"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - audiology

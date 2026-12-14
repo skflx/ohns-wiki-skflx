@@ -1,6 +1,5 @@
 ---
 title: "Peritonsillar phlegmon is managed with intravenous ampicillin-sulbactam and corticosteroids without operative incisional drainage"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - head-and-neck
   - peritonsillar-cellulitis

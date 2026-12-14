@@ -1,6 +1,5 @@
 ---
 title: "Cavernous sinus thrombosis presents with chemosis, proptosis, and progressive ophthalmoplegia from CN III, IV, V1, V2, and VI involvement"
-tier: "Tier I: Bedrock Foundations — Rhinology Anatomy & Biophysics"
 tags:
   - sinus
   - otology

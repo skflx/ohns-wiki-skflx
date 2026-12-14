@@ -1,6 +1,5 @@
 ---
 title: "Coronoidectomy relieves severe trismus caused by temporalis impingement under displaced zygomatic arch"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

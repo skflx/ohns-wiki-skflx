@@ -1,6 +1,5 @@
 ---
 title: "Ear wick placement bridges severe canal edema to deliver topical antimicrobial drops to the medial external auditory canal"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - acute-otitis-externa

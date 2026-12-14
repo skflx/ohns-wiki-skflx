@@ -1,6 +1,5 @@
 ---
 title: "Vocal fold scar results from disorganized Type I collagen deposition"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - pathology

@@ -1,6 +1,5 @@
 ---
 title: "Electroneuronography showing greater than ninety percent degeneration within fourteen days indicates severe facial nerve axonal injury"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - facial-nerve

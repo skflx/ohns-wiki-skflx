@@ -1,6 +1,5 @@
 ---
 title: "Superior and inferior parathyroid glands maintain constant anatomical relationships to the RLN and ITA"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - parathyroid

@@ -1,6 +1,5 @@
 ---
 title: "Multidimensional voice assessment integrates perceptual CAPE-V and GRBAS scales with acoustic perturbation and aerodynamic measures"
-tier: "Tier II: Standard Clinical Practice — Diagnostics, Stroboscopy & Acoustic Analysis"
 tags:
   - laryngology
   - voice-evaluation

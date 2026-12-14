@@ -1,6 +1,5 @@
 ---
 title: "Broyles' ligament anchors the vocal ligament to thyroid cartilage"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - surgical-anatomy

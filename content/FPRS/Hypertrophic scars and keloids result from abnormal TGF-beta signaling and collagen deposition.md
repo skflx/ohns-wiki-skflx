@@ -1,6 +1,5 @@
 ---
 title: "Hypertrophic scars and keloids result from abnormal TGF-beta signaling and collagen deposition"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - scars

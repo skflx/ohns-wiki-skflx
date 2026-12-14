@@ -1,6 +1,5 @@
 ---
 title: "Intratympanic dexamethasone and gentamicin provide non-ablative and chemical ablative control of Meniere vertigo"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

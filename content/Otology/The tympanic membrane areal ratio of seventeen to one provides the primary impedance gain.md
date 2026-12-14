@@ -1,6 +1,5 @@
 ---
 title: "The tympanic membrane areal ratio of seventeen to one provides the primary impedance gain"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - middle-ear

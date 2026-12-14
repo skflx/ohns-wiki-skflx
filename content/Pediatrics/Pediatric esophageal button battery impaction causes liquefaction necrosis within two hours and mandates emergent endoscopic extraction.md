@@ -1,6 +1,5 @@
 ---
 title: "Pediatric esophageal button battery impaction causes liquefaction necrosis within two hours and mandates emergent endoscopic extraction"
-tier: "Tier S: Pediatric Aerodigestive Foreign Bodies, Syndromic Airway & Advanced Clinic"
 tags:
   - pediatrics
   - airway

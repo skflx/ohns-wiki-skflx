@@ -1,6 +1,5 @@
 ---
 title: "The deep lamina propria provides tensile stiffness via crosslinked collagen"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

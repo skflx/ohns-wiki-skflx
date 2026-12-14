@@ -1,6 +1,5 @@
 ---
 title: "The caudal septal extension graft controls tip projection and rotation via rigid septal overlap"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

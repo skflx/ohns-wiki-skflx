@@ -1,6 +1,5 @@
 ---
 title: "Laser stapedotomy reduces mechanical trauma and footplate mobilization compared to manual perforators"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - stapes-surgery

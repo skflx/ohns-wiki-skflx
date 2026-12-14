@@ -1,6 +1,5 @@
 ---
 title: "Maxillomandibular fixation MMF using arch bars, hybrid systems, and IMF screws re-establishes occlusion"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

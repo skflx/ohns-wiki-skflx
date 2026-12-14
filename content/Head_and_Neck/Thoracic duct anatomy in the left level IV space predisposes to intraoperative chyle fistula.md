@@ -1,6 +1,5 @@
 ---
 title: "Thoracic duct anatomy in the left level IV space predisposes to intraoperative chyle fistula"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - anatomy

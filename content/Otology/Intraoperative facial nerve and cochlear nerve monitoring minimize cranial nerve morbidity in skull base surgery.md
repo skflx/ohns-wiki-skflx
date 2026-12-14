@@ -1,6 +1,5 @@
 ---
 title: "Intraoperative facial nerve and cochlear nerve monitoring minimize cranial nerve morbidity in skull base surgery"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

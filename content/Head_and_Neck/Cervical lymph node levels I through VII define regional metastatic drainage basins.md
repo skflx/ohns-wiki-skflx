@@ -1,6 +1,5 @@
 ---
 title: "Cervical lymph node levels I through VII define regional metastatic drainage basins"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - lymph-nodes

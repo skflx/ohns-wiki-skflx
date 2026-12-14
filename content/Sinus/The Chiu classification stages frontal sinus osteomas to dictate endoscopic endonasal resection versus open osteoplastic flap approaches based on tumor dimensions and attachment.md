@@ -1,6 +1,5 @@
 ---
 title: "The Chiu classification stages frontal sinus osteomas to dictate endoscopic endonasal resection versus open osteoplastic flap approaches based on tumor dimensions and attachment"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - frontal-sinus

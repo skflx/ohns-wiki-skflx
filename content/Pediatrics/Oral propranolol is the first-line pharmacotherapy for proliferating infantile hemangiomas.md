@@ -1,6 +1,5 @@
 ---
 title: "Oral propranolol is the first-line pharmacotherapy for proliferating infantile hemangiomas"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - pharmacology

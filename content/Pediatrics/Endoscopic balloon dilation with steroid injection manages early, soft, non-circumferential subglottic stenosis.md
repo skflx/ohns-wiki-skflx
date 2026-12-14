@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic balloon dilation with steroid injection manages early, soft, non-circumferential subglottic stenosis"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - airway-surgery

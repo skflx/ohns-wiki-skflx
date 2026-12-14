@@ -1,6 +1,5 @@
 ---
 title: "Nasal surgery alone improves CPAP compliance and subjective daytime somnolence without normalizing AHI"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

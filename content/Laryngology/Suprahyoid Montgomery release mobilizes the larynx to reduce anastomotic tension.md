@@ -1,6 +1,5 @@
 ---
 title: "Suprahyoid Montgomery release mobilizes the larynx to reduce anastomotic tension"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-reconstruction

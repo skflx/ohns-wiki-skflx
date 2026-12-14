@@ -1,6 +1,5 @@
 ---
 title: "The cricothyroid muscle elongates vocal folds to elevate pitch"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - myology

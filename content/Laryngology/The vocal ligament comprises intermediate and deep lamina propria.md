@@ -1,6 +1,5 @@
 ---
 title: "The vocal ligament comprises intermediate and deep lamina propria"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

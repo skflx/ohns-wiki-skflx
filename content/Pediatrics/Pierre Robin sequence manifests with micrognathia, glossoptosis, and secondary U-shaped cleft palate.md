@@ -1,6 +1,5 @@
 ---
 title: "Pierre Robin sequence manifests with micrognathia, glossoptosis, and secondary U-shaped cleft palate"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - airway

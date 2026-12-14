@@ -1,6 +1,5 @@
 ---
 title: "Drug-induced sleep endoscopy DISE evaluates dynamic multi-level upper airway collapse under sedation"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - sleep-medicine

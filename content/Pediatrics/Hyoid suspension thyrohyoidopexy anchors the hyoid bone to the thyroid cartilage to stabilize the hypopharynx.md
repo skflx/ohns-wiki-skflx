@@ -1,6 +1,5 @@
 ---
 title: "Hyoid suspension thyrohyoidopexy anchors the hyoid bone to the thyroid cartilage to stabilize the hypopharynx"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

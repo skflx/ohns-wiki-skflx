@@ -1,6 +1,5 @@
 ---
 title: "Suprahyoid and infrahyoid laryngeal release maneuvers reduce anastomotic tension in tracheal surgery"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

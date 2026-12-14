@@ -1,6 +1,5 @@
 ---
 title: "External auditory canal foreign bodies require atraumatic extraction under microscopic guidance to protect the tympanic membrane"
-tier: "Tier I: Bedrock Foundations & Clinical Otology"
 tags:
   - otology
   - foreign-body

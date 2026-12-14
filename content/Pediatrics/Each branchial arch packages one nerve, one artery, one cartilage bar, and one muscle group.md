@@ -1,6 +1,5 @@
 ---
 title: "Each branchial arch packages one nerve, one artery, one cartilage bar, and one muscle group"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - embryology

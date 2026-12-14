@@ -1,6 +1,5 @@
 ---
 title: "Columellar strut grafts support the medial crural footplates to maintain tip projection"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

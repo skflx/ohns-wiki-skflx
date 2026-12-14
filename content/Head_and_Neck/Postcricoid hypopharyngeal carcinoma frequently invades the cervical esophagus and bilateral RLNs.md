@@ -1,6 +1,5 @@
 ---
 title: "Postcricoid hypopharyngeal carcinoma frequently invades the cervical esophagus and bilateral RLNs"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - hypopharynx

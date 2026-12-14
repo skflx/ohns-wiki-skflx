@@ -1,6 +1,5 @@
 ---
 title: "Cross-linked hyaluronic acid provides intermediate-duration vocal fold augmentation"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - biomaterials

@@ -1,6 +1,5 @@
 ---
 title: "Adult-onset laryngoceles require ventricular biopsy to rule out occult SCC"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - oncology

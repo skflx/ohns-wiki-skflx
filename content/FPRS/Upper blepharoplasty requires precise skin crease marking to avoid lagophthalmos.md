@@ -1,6 +1,5 @@
 ---
 title: "Upper blepharoplasty requires precise skin crease marking to avoid lagophthalmos"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - blepharoplasty

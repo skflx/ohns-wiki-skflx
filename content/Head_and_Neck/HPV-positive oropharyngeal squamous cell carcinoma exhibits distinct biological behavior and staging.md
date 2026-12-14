@@ -1,6 +1,5 @@
 ---
 title: "HPV-positive oropharyngeal squamous cell carcinoma exhibits distinct biological behavior and staging"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - oropharynx

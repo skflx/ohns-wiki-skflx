@@ -1,6 +1,5 @@
 ---
 title: "Paradoxical vocal fold motion causes inspiratory stridor from episodic adduction relieved by rescue breathing"
-tier: "Tier S: Laryngeal Hypersensitivity, Functional Voice & Reflux"
 tags:
   - laryngology
   - pvfm

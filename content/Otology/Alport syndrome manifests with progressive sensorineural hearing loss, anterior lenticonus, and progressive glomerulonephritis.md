@@ -1,6 +1,5 @@
 ---
 title: "Alport syndrome manifests with progressive sensorineural hearing loss, anterior lenticonus, and progressive glomerulonephritis"
-tier: "Tier I: Bedrock Foundations — Cochlear Mechanics, Acoustic Transduction & Audiological Metrics"
 tags:
   - otology
   - pediatrics

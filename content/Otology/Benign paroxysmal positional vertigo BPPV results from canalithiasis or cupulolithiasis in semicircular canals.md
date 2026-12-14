@@ -1,6 +1,5 @@
 ---
 title: "Benign paroxysmal positional vertigo BPPV results from canalithiasis or cupulolithiasis in semicircular canals"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

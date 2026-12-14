@@ -1,6 +1,5 @@
 ---
 title: "The macula flava cushions the vocal fold to cartilage transition"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

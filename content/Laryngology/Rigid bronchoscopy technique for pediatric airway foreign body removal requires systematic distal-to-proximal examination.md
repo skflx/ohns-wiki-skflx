@@ -1,6 +1,5 @@
 ---
 title: "Rigid bronchoscopy technique for pediatric airway foreign body removal requires systematic distal-to-proximal examination"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - pediatrics

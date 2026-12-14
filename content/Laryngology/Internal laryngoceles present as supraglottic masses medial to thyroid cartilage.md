@@ -1,6 +1,5 @@
 ---
 title: "Internal laryngoceles present as supraglottic masses medial to thyroid cartilage"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

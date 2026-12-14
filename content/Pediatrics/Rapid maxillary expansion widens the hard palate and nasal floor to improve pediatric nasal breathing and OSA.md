@@ -1,6 +1,5 @@
 ---
 title: "Rapid maxillary expansion widens the hard palate and nasal floor to improve pediatric nasal breathing and OSA"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - orthodontics

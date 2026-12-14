@@ -1,6 +1,5 @@
 ---
 title: "Chronic subjective tinnitus is managed with cognitive behavioral and sound-based therapy rather than cure"
-tier: "Tier S: Clinical Audiology, Tinnitus & Hearing Rehabilitation"
 tags:
   - otology
   - tinnitus

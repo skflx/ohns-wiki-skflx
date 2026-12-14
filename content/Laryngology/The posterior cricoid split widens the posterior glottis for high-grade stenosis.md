@@ -1,6 +1,5 @@
 ---
 title: "The posterior cricoid split widens the posterior glottis for high-grade stenosis"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-reconstruction

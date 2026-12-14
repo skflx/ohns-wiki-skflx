@@ -1,6 +1,5 @@
 ---
 title: "The fibula osteocutaneous free flap provides up to twenty-five centimeters of vascularized bone for mandible reconstruction"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - reconstruction

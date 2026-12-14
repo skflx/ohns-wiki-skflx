@@ -1,6 +1,5 @@
 ---
 title: "Lagophthalmos in facial nerve paralysis requires aggressive corneal lubrication, moisture chambers, and eyelid taping"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - facial-paralysis

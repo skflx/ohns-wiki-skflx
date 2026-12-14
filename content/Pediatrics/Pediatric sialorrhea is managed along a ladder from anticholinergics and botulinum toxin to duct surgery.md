@@ -1,6 +1,5 @@
 ---
 title: "Pediatric sialorrhea is managed along a ladder from anticholinergics and botulinum toxin to duct surgery"
-tier: "Tier S: Function & Development"
 tags:
   - pediatrics
   - sialorrhea

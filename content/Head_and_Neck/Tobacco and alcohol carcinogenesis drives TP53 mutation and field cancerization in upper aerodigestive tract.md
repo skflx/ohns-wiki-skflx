@@ -1,6 +1,5 @@
 ---
 title: "Tobacco and alcohol carcinogenesis drives TP53 mutation and field cancerization in upper aerodigestive tract"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - oncology

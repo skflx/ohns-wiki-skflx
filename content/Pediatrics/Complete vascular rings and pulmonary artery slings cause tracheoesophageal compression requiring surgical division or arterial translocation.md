@@ -1,6 +1,5 @@
 ---
 title: "Complete vascular rings and pulmonary artery slings cause tracheoesophageal compression requiring surgical division or arterial translocation"
-tier: "Tier II: Core Procedures"
 tags:
   - pediatrics
   - airway

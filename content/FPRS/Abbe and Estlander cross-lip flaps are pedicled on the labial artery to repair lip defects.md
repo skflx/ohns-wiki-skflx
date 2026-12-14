@@ -1,6 +1,5 @@
 ---
 title: "Abbe and Estlander cross-lip flaps are pedicled on the labial artery to repair lip defects"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - lip-reconstruction

@@ -1,6 +1,5 @@
 ---
 title: "Partial ossicular replacement prosthesis PORP requires an intact and mobile stapes superstructure"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - ossiculoplasty

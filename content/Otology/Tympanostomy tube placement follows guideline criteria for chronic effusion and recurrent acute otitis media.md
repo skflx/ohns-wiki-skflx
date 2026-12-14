@@ -1,6 +1,5 @@
 ---
 title: "Tympanostomy tube placement follows guideline criteria for chronic effusion and recurrent acute otitis media"
-tier: "Tier S: Otologic Emergencies & Complications of Otitis Media"
 tags:
   - otology
   - pediatric

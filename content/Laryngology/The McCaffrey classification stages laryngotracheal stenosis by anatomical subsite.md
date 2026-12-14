@@ -1,6 +1,5 @@
 ---
 title: "The McCaffrey classification stages laryngotracheal stenosis by anatomical subsite"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-stenosis

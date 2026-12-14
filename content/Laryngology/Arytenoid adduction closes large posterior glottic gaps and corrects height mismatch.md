@@ -1,6 +1,5 @@
 ---
 title: "Arytenoid adduction closes large posterior glottic gaps and corrects height mismatch"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - framework-surgery

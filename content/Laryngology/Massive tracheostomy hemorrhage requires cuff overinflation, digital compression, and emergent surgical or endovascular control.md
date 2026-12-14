@@ -1,6 +1,5 @@
 ---
 title: "Massive tracheostomy hemorrhage requires cuff overinflation, digital compression, and emergent surgical or endovascular control"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - airway-emergencies

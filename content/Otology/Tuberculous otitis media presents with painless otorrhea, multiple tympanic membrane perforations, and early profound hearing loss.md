@@ -1,6 +1,5 @@
 ---
 title: "Tuberculous otitis media presents with painless otorrhea, multiple tympanic membrane perforations, and early profound hearing loss"
-tier: "Tier II: Middle Ear & Mastoid Surgery — Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - infections

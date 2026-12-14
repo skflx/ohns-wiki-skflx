@@ -1,6 +1,5 @@
 ---
 title: "Preserving the distal five centimeters of the fibula prevents ankle instability and talar tilt"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - free-flaps

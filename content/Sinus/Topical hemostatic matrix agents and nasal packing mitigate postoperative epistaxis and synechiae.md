@@ -1,6 +1,5 @@
 ---
 title: "Topical hemostatic matrix agents and nasal packing mitigate postoperative epistaxis and synechiae"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - hemostasis

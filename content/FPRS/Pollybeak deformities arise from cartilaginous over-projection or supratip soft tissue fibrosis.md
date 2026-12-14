@@ -1,6 +1,5 @@
 ---
 title: "Pollybeak deformities arise from cartilaginous over-projection or supratip soft tissue fibrosis"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

@@ -1,6 +1,5 @@
 ---
 title: "Third mobile window pathophysiology causes hyperacusis to bone-conducted sounds and acoustic energy dissipation"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

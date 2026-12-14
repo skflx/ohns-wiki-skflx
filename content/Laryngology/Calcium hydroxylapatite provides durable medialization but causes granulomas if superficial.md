@@ -1,6 +1,5 @@
 ---
 title: "Calcium hydroxylapatite provides durable medialization but causes granulomas if superficial"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - biomaterials

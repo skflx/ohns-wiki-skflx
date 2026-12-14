@@ -1,6 +1,5 @@
 ---
 title: "Primary hyperparathyroidism is caused by single adenomas, multigland hyperplasia, or parathyroid carcinoma"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - parathyroid

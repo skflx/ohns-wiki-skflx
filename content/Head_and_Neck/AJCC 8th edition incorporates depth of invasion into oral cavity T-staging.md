@@ -1,6 +1,5 @@
 ---
 title: "AJCC 8th edition incorporates depth of invasion into oral cavity T-staging"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - oral-cavity

@@ -1,6 +1,5 @@
 ---
 title: "Hereditary angioedema types I through III exhibit distinct C1 esterase inhibitor and C4 complement patterns"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - airway-emergencies

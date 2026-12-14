@@ -1,6 +1,5 @@
 ---
 title: "Aortopexy suspends the aorta to the sternum to relieve anterior vascular tracheal compression"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-surgery

@@ -1,6 +1,5 @@
 ---
 title: "Surgically assisted rapid palatal expansion combines subtotal Le Fort I osteotomies with midpalatal distraction for transverse maxillary deficiency"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - orthognathic
   - sarpe

@@ -1,6 +1,5 @@
 ---
 title: "Single-stage and double-stage laryngotracheal reconstruction LTR repair mature high-grade subglottic stenosis"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

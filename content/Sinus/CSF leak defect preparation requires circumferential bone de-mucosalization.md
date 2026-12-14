@@ -1,6 +1,5 @@
 ---
 title: "CSF leak defect preparation requires circumferential bone de-mucosalization"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - csf-leak

@@ -1,6 +1,5 @@
 ---
 title: "Cephalic trim of lower lateral cartilages must preserve at least six millimeters of lateral crus"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

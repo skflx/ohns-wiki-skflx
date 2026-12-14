@@ -1,6 +1,5 @@
 ---
 title: "The nasal cycle provides alternating autonomic mucosal congestion and decongestion"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - physiology

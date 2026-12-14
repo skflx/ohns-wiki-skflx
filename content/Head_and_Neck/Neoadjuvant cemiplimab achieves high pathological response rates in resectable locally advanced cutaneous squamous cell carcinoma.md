@@ -1,6 +1,5 @@
 ---
 title: "Neoadjuvant cemiplimab achieves high pathological response rates in resectable locally advanced cutaneous squamous cell carcinoma"
-tier: "Tier S: Thyroid Oncology Completion"
 tags:
   - head-and-neck
   - landmark-trials

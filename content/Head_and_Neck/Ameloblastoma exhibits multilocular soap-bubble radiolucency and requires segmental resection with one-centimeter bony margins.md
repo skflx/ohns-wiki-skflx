@@ -1,6 +1,5 @@
 ---
 title: "Ameloblastoma exhibits multilocular soap-bubble radiolucency and requires segmental resection with one-centimeter bony margins"
-tier: "Tier II: Mandibular, Maxillofacial & Odontogenic Pathology"
 tags:
   - head-and-neck
   - pathology

@@ -1,6 +1,5 @@
 ---
 title: "Systemic autoimmune diseases manifest in the larynx with subglottic stenosis, rheumatoid bamboo nodes, and granulomatous infiltration"
-tier: "Tier II: Standard Clinical Practice — Inflammatory & Autoimmune Laryngology"
 tags:
   - laryngology
   - autoimmune

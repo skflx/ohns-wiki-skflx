@@ -1,6 +1,5 @@
 ---
 title: "Eosinophilic granulomatosis with polyangiitis causes asthma, peripheral eosinophilia, and necrotizing vasculitis"
-tier: "Tier V: Medical Rhinology, Immunotherapy, Systemic Vasculitides & Orbital Pathologies"
 tags:
   - sinus
   - vasculitis

@@ -1,6 +1,5 @@
 ---
 title: "Microvascular venous couplers achieve rapid and reliable end-to-end and end-to-side anastomoses"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - microsurgery

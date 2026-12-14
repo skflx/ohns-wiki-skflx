@@ -1,6 +1,5 @@
 ---
 title: "Auditory brainstem response waves I through V identify retrocochlear and brainstem pathology"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - audiology

@@ -1,6 +1,5 @@
 ---
 title: "Ewald's laws and Alexander's law govern the directional dynamics and intensity of vestibular nystagmus"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - vestibular

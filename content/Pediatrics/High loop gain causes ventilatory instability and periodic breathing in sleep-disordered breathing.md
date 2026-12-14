@@ -1,6 +1,5 @@
 ---
 title: "High loop gain causes ventilatory instability and periodic breathing in sleep-disordered breathing"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-medicine

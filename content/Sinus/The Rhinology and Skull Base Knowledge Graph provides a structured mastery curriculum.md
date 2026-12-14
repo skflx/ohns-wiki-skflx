@@ -1,6 +1,5 @@
 ---
 title: "The Rhinology and Skull Base Knowledge Graph provides a structured mastery curriculum"
-tier: "Subspecialty Master Map of Content (MOC) & Residency Curriculum"
 tags:
   - rhinology
   - skull-base
@@ -39,32 +38,12 @@ Welcome to the **Comprehensive Rhinology, Endoscopic Sinus & Anterior Skull Base
 > | **Illustrated Cards** | **52 notes (82 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **1,283 links** | Bidirectional knowledge graph traversal web |
-> | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
-
-```mermaid
-%% Rhinology & Skull Base Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
-flowchart TD
-  T1["Tier I: Bedrock Foundations — Mucociliary Clearance, Autonomics & Lateral Nasal Wall Anatomy"]
-  T1 --> T2["Tier II: High-Resolution CT Sinus Mapping, Spatial Variations & The CLOSE Checkpoints"]
-  T2 --> T3["Tier III: Primary Functional Endoscopic Sinus Surgery (FESS) Step-by-Step Execution"]
-  T3 --> T4["Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I–III Procedures"]
-  T4 --> T5["Tier V: CRS Endotypes, Biologics, Epistaxis (SPA/AEA) & Inverting Papilloma"]
-  T5 --> T6["Tier VI: Endoscopic CSF Leak Repair, Meningoencephaloceles & Vascularized Flaps"]
-  T6 --> T7["Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & Internal Carotid Artery (ICA) Crisis Management"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class T1,T2 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class T3,T4,T5 green
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class T6,T7 purple
-```
-*Figure: Tiers I to VII build from foundations to advanced surgery. Source: this note.*
 
 ---
 
-## Tier I: Bedrock Foundations — Mucociliary Clearance, Autonomics & Lateral Nasal Wall Anatomy
+## Bedrock Foundations — Mucociliary Clearance, Autonomics & Lateral Nasal Wall Anatomy
 
-### 📖 Tier I Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Mucociliary Transit Pathways & Messerklinger Principles**
 
@@ -92,9 +71,9 @@ flowchart TD
 >   2. *Deep Petrosal Nerve (Sympathetic):* Postganglionic fibers from superior cervical ganglion traveling around internal carotid artery  $\r\r\rightarrow$ pass through PPG without synapsing  $\r\r\rightarrow$ induce vasoconstriction and decongestion.  
 > * **[[Transnasal endoscopic vidian neurectomy treats refractory non-allergic cholinergic rhinitis|Vidian Neurectomy]]:** Performed via transantral or transnasal endoscopic approach (drilling floor of sphenoid sinus lateral to vomer attachment) for intractable non-allergic [[Transnasal endoscopic vidian neurectomy treats refractory non-allergic cholinergic rhinitis|vasomotor rhinitis]].
 
-### 🎯 Tier I Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier I Foundations**
+> [!NOTE] **Self-Assessment Checkpoint: Foundations**
 > 1. **Why does creating an isolated inferior meatal antrostomy fail to resolve chronic maxillary sinusitis?**  
 >    - *Answer / Clinical Rationale*: Ciliary motility in the maxillary sinus is genetically hardwired to transport secretions toward the primary natural ostium in the ethmoid infundibulum. An un-integrated [[Separate inferior antrostomies cause recirculating mucus and recalcitrant sinusitis|inferior antrostomy]] does not intercept the mucociliary transit pathway, leading to the [[Separate inferior antrostomies cause recirculating mucus and recalcitrant sinusitis|mucus recirculation phenomenon]], persistent stasis, and ongoing bacterial bioburden.  
 > 2. **How does the superior attachment of the uncinate process determine the drainage pathway of the frontal sinus?**  
@@ -102,9 +81,9 @@ flowchart TD
 
 ---
 
-## Tier II: High-Resolution CT Sinus Mapping, Spatial Variations & The CLOSE Checkpoints
+## High-Resolution CT Sinus Mapping, Spatial Variations & The CLOSE Checkpoints
 
-### 📖 Tier II Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. The Systematic CLOSE Radiological Checklist**
 
@@ -130,9 +109,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 >   * *Type 4:* Isolated frontal cell residing entirely within the frontal sinus cavity without contact with the [[Agger nasi cells form the anterior boundary of the frontal recess|agger nasi cell]].  
 > * **[[Supraorbital ethmoid cells suspend the anterior ethmoidal artery below the skull base|Supraorbital Ethmoid Cell (SOEC)]]:** Ethmoid cell pneumatizing laterally over the orbital roof posterior to the frontal sinus; drains into the posterior aspect of the frontal recess. Frequently associated with a "hanging" AEA mesentery.
 
-### 🎯 Tier II Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier II CT Mapping**
+> [!NOTE] **Self-Assessment Checkpoint: CT Mapping**
 > 1. **What anatomical variant places the Anterior Ethmoidal Artery (AEA) on a free mesentery suspended below the ethmoid roof?**  
 >    - *Answer / Clinical Rationale*: The presence of **[[Supraorbital ethmoid cells suspend the anterior ethmoidal artery below the skull base|supraorbital ethmoid cells (SOEC)]]** or extensive ethmoid roof pneumatization. In a flat skull base without supraorbital cells, the AEA runs flush within the bony ethmoid roof; when supraorbital cells expand above it, the canal drops into an open bony or soft-tissue mesentery below the skull base.  
 > 2. **Why is an [[Intersphenoid sinus septations frequently insert directly onto the internal carotid canal|intersphenoid septum]] terminating on the lateral sphenoid wall dangerous during sphenoidotomy?**  
@@ -140,9 +119,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 
 ---
 
-## Tier III: Primary Functional Endoscopic Sinus Surgery (FESS) Step-by-Step Execution
+## Primary Functional Endoscopic Sinus Surgery (FESS) Step-by-Step Execution
 
-### 📖 Tier III Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Operative Preparation & Hemostasis Optimization**
 
@@ -171,9 +150,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 >    * Locate the sphenoid ostium in the sphenoethmoidal recess $1.5\text{ cm}$ superior to the posterior choanal arch, medial to the superior turbinate.  
 >    * Resect the inferior 1/3 of the superior turbinate for direct visualization; enlarge the ostium inferiorly and medially (avoiding lateral enlargement where the carotid artery and optic nerve reside).
 
-### 🎯 Tier III Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier III FESS Dissection**
+> [!NOTE] **Self-Assessment Checkpoint: FESS Dissection**
 > 1. **Why is entering the [[Entering the ethmoid bulla inferomedially avoids orbital and skull base penetration|ethmoid bulla]] on its inferomedial aspect the safest initial approach?**  
 >    - *Answer / Clinical Rationale*: The lateral wall of the [[Entering the ethmoid bulla inferomedially avoids orbital and skull base penetration|ethmoid bulla]] is the [[Lamina papyracea dehiscence predisposes to orbital fat herniation and medial rectus injury|lamina papyracea]], and the superior wall may form part of the anterior skull base. Penetrating the bulla inferomedially directs the surgical force safely away from both the orbit and the cribriform plate into the hollow center of the bulla cavity (see [[Entering the ethmoid bulla inferomedially avoids orbital and skull base penetration|Inferomedial Bulla Entry]]).  
 > 2. **What is the immediate bedside rescue protocol for an acute retrobulbar hematoma recognized during or after FESS?**  
@@ -181,9 +160,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 
 ---
 
-## Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I–III Procedures
+## Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I–III Procedures
 
-### 📖 Tier IV Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Complex 3D Boundaries of the Frontal Recess**
 
@@ -220,9 +199,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 ========================================================================================
 ```
 
-### 🎯 Tier IV Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier IV Frontal Sinus**
+> [!NOTE] **Self-Assessment Checkpoint: Frontal Sinus**
 > 1. **What posterior landmark defines the absolute posterior limit of drilling during a [[Draf III modified Lothrop unites both frontal sinuses into a common cavity|Draf III]] procedure to avoid intracranial entry?**  
 >    - *Answer / Clinical Rationale*: The **[[First olfactory filum marks the posterior limit of frontal drill-out to avoid CSF leak|first olfactory neuron filum]]** and the posterior wall of the frontal sinus. Drilling must stay strictly anterior to the coronal plane of the anterior attachment of the middle turbinate and cribriform plate to prevent fracturing the thin cribriform and lacerating the olfactory dura.  
 > 2. **Why is [[Nasal beak drill-out and mucosal grafting prevent neo-ostium restenosis in Draf III|mucosal grafting]] over exposed bone recommended following extensive [[Draf III modified Lothrop unites both frontal sinuses into a common cavity|Draf III]] drill-outs?**  
@@ -230,9 +209,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 
 ---
 
-## Tier V: CRS Endotypes, Biologics, Epistaxis (SPA/AEA) & Inverting Papilloma
+## CRS Endotypes, Biologics, Epistaxis (SPA/AEA) & Inverting Papilloma
 
-### 📖 Tier V Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Molecular Endotypes of Chronic Rhinosinusitis (CRS)**
 
@@ -261,9 +240,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 >   2. Subperiosteal resective margin of normal surrounding mucosa.  
 >   3. **Drill-out of underlying hyperostotic cortical bone** using a diamond burr to eradicate microscopic tumor nests entrapped within the bony canaliculi.
 
-### 🎯 Tier V Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier V Endotypes & Epistaxis**
+> [!NOTE] **Self-Assessment Checkpoint: Endotypes & Epistaxis**
 > 1. **What is the anatomical '24-12-6 Rule' in medial orbital wall dissection for AEA ligation?**  
 >    - *Answer / Clinical Rationale*: From the anterior [[Incisive uncinectomy exposes the ethmoid infundibulum while protecting the nasolacrimal duct|lacrimal crest]], moving posteriorly along the frontoethmoidal suture line: the **anterior ethmoidal foramen** is $24\text{ mm}$ away; the **posterior ethmoidal foramen** is an additional $12\text{ mm}$ posterior; and the **optic canal** lies another $6\text{ mm}$ posterior to the PEA (see [[The 24-12-6 rule governs anterior and posterior ethmoidal artery surgical localization|The 24-12-6 Rule]]). Never dissect deeper than the PEA without identifying the optic nerve.  
 > 2. **Why is the crista ethmoidalis the single most reliable surgical landmark during endoscopic SPA ligation?**  
@@ -271,9 +250,9 @@ Prior to any endoscopic instrumentation, every CT scan must be systematically ev
 
 ---
 
-## Tier VI: Endoscopic CSF Leak Repair, Meningoencephaloceles & Vascularized Flaps
+## Endoscopic CSF Leak Repair, Meningoencephaloceles & Vascularized Flaps
 
-### 📖 Tier VI Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Diagnostic Verification & Defect Preparation**
 
@@ -301,9 +280,9 @@ The **[[Multi-layer skull base reconstruction combines underlay, inlay, and over
 >    * *Anterior Vertical Incision:* Connecting the superior and inferior incisions at the caudal septum.  
 > 3. **Pedicle Release & Tucking:** Elevate the mucoperichondrial and mucoperiosteal flap from anterior to posterior. Release the pedicle widely around the sphenoid ostium; tuck the flap safely into the nasopharynx or maxillary antrum until skull base resection is completed.
 
-### 🎯 Tier VI Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier VI CSF Leak & Reconstruction**
+> [!NOTE] **Self-Assessment Checkpoint: CSF Leak & Reconstruction**
 > 1. **Why must mucosa be completely stripped from the bony skull base surrounding a CSF leak defect before laying an overlay graft or flap?**  
 >    - *Answer / Clinical Rationale*: Grafts and vascularized flaps will not adhere or revascularize over [[Respiratory epithelium drives mucociliary clearance toward natural ostia|respiratory epithelium]]. Placing a flap over intact mucosa creates a mucous-secreting epithelial interface, preventing seal formation and inducing iatrogenic mucocele or persistent fistula formation (see [[CSF leak defect preparation requires circumferential bone de-mucosalization|De-Mucosalization Protocol]]).  
 > 2. **Why is the superior incision of the [[Temporoparietal fascia free and pedicled flaps provide vascularized tissue when nasoseptal flaps fail|Hadad-Bassagasteguy]] nasoseptal flap placed at least 1.0 to 1.5 cm below the superior septal roof?**  
@@ -311,9 +290,9 @@ The **[[Multi-layer skull base reconstruction combines underlay, inlay, and over
 
 ---
 
-## Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & Internal Carotid Artery (ICA) Crisis Management
+## Expanded Endoscopic Skull Base Surgery (EEA) & Internal Carotid Artery (ICA) Crisis Management
 
-### 📖 Tier VII Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Expanded Endoscopic Approaches (EEA Corridors)**
 
@@ -354,9 +333,9 @@ The **[[Intraoperative ICA injury requires two-surgeon suction and crushed muscl
 ========================================================================================
 ```
 
-### 🎯 Tier VII Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier VII Skull Base Surgery**
+> [!NOTE] **Self-Assessment Checkpoint: Skull Base Surgery**
 > 1. **What are the anatomical boundaries of the Transclival corridor between the internal carotid arteries?**  
 >    - *Answer / Clinical Rationale*: The paraclival internal carotid arteries form the lateral borders. The superior border is the floor of the sella and dorsum sellae/posterior clinoid processes; the inferior border is the foramen magnum and basion (see [[Transclival EEA provides midline access to clival chordomas and chondrosarcomas|Transclival EEA]]). Dissection in this corridor requires continuous micro-Doppler tracking of both paraclival ICAs.  
 > 2. **Why is the [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|crushed muscle patch]] biologically superior to synthetic hemostatics during a catastrophic ICA laceration?**  
@@ -366,17 +345,17 @@ The **[[Intraoperative ICA injury requires two-surgeon suction and crushed muscl
 
 ## Operative Verification & High-Stakes Sinonasal Complication Matrix
 
-For complete landmarking, failure modes, and systematic rescue drills across all seven tiers, refer to the master procedural safety note: **[[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Sinonasal Complications & Rescue Protocols Matrix]]**.
+For complete landmarking, failure modes, and systematic rescue drills, refer to the master procedural safety note: **[[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes Sinonasal Complications & Rescue Protocols Matrix]]**.
 
-| Tier | Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
-| :---- | :---- | :---- | :---- | :---- |
-| **I** | Uncinectomy & Maxillary Antrostomy | Lacrimal bone; natural ostium in infundibulum | Nasolacrimal duct transection or creation of separated accessory window causing recirculation | Keep antrostomy posterior to the lacrimal line; always connect accessory antrostomy into the primary natural ostium. |
-| **II** | CT Checkpoint Evaluation | Keros Type III; Onodi cell; dehiscent carotid canal | Optic nerve transection within Onodi cell mistaken for sphenoid | Identify sphenoid natural ostium medially first; review coronal CT for horizontal Onodi dividing septations. |
-| **III** | Ethmoidectomy | Lamina papyracea; Lateral lamella of cribriform | Orbital fat entry with medial rectus injury or lateral lamella CSF fistula | Palpate orbit to check for transmitted globe pulsations; maintain instruments pointing parallel to skull base. |
-| **IV** | Draf III Drill-Out | Nasal beak; first olfactory filum; interfrontal septum | Intracranial entry anterior to olfactory fossa or circumferential neo-ostium restenosis | Drill strictly anterior to anterior middle turbinate plane; place mucosal free grafts over bare bone. |
-| **V** | SPA / AEA Ligation & Inverting Papilloma | Crista ethmoidalis; 24-12-6 orbit rule; hyperostotic bone bed | Persistent posterior bleeding from missed septal branch or tumor recurrence from incomplete drill-out | Cauterize both lateral nasal and septal SPA branches; diamond burr drilling of hyperostotic attachment site. |
-| **VI** | Skull Base Reconstruction | Posterior septal artery pedicle; de-mucosalized bone margin | Flap necrosis from pedicle torsion or graft failure from leaving mucosal bed intact | Orient flap with mucosal side outward into nasal lumen; de-mucosalize bone $4\text{–}5\text{ mm}$ around defect. |
-| **VII** | Expanded Skull Base / ICA Management | Paraclival ICA; Sella; Clivus; Circle of Willis | Exsanguinating carotid laceration and fatal hypovolemic/ischemic stroke | Two-surgeon 4-hands technique; immediate continuous direct pressure; crushed muscle patch application; urgent angiography. |
+| Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
+| :---- | :---- | :---- | :---- |
+| Uncinectomy & Maxillary Antrostomy | Lacrimal bone; natural ostium in infundibulum | Nasolacrimal duct transection or creation of separated accessory window causing recirculation | Keep antrostomy posterior to the lacrimal line; always connect accessory antrostomy into the primary natural ostium. |
+| CT Checkpoint Evaluation | Keros Type III; Onodi cell; dehiscent carotid canal | Optic nerve transection within Onodi cell mistaken for sphenoid | Identify sphenoid natural ostium medially first; review coronal CT for horizontal Onodi dividing septations. |
+| Ethmoidectomy | Lamina papyracea; Lateral lamella of cribriform | Orbital fat entry with medial rectus injury or lateral lamella CSF fistula | Palpate orbit to check for transmitted globe pulsations; maintain instruments pointing parallel to skull base. |
+| Draf III Drill-Out | Nasal beak; first olfactory filum; interfrontal septum | Intracranial entry anterior to olfactory fossa or circumferential neo-ostium restenosis | Drill strictly anterior to anterior middle turbinate plane; place mucosal free grafts over bare bone. |
+| SPA / AEA Ligation & Inverting Papilloma | Crista ethmoidalis; 24-12-6 orbit rule; hyperostotic bone bed | Persistent posterior bleeding from missed septal branch or tumor recurrence from incomplete drill-out | Cauterize both lateral nasal and septal SPA branches; diamond burr drilling of hyperostotic attachment site. |
+| Skull Base Reconstruction | Posterior septal artery pedicle; de-mucosalized bone margin | Flap necrosis from pedicle torsion or graft failure from leaving mucosal bed intact | Orient flap with mucosal side outward into nasal lumen; de-mucosalize bone $4\text{–}5\text{ mm}$ around defect. |
+| Expanded Skull Base / ICA Management | Paraclival ICA; Sella; Clivus; Circle of Willis | Exsanguinating carotid laceration and fatal hypovolemic/ischemic stroke | Two-surgeon 4-hands technique; immediate continuous direct pressure; crushed muscle patch application; urgent angiography. |
 
 **Key Rescue & Safety Links**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Comprehensive Sinonasal Complication Matrix]] · [[Retrobulbar hematoma requires emergent bedside lateral canthotomy and cantholysis|Retrobulbar Hematoma Rescue]] · [[Multi-layer skull base reconstruction combines underlay, inlay, and overlay barriers|Skull Base Reconstruction]] · [[Intraoperative ICA injury requires two-surgeon suction and crushed muscle patch hemostasis|ICA Crisis Management]]
 
@@ -390,7 +369,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
 > Every section of this linear source document has been atomized into individual, hyperlinked Obsidian wiki notes. Use the links below to jump directly into specific knowledge nodes.
 
 - **Master Map of Content**: [[The Rhinology and Skull Base Knowledge Graph provides a structured mastery curriculum|Rhinology & Skull Base MOC]]
-- **Tier I — Bedrock Foundations**:
+- **Bedrock Foundations**:
   - [[Respiratory epithelium drives mucociliary clearance toward natural ostia|Mucociliary clearance physiology]]
   - [[Separate inferior antrostomies cause recirculating mucus and recalcitrant sinusitis|Mucus recirculation phenomenon]]
   - [[The uncinate process superior attachment dictates the frontal sinus drainage pathway|Uncinate process attachments]]
@@ -398,7 +377,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[The basal lamella of the middle turbinate divides anterior from posterior ethmoid cells|Basal lamella of middle turbinate]]
   - [[The hiatus semilunaris and infundibulum form the primary drainage channel of the ostiomeatal complex|Hiatus semilunaris & infundibulum]]
   - [[The Vidian nerve carries parasympathetic secretomotor and sympathetic vasomotor fibers|Vidian nerve & autonomics]]
-- **Tier II — CT Sinus Mapping & CLOSE Checkpoints**:
+- **CT Sinus Mapping & CLOSE Checkpoints**:
   - [[The CLOSE checklist systematically evaluates critical radiological danger zones|The CLOSE checklist]]
   - [[The Keros classification stages olfactory fossa depth and lateral lamella vulnerability|Keros classification]]
   - [[Lamina papyracea dehiscence predisposes to orbital fat herniation and medial rectus injury|Lamina papyracea & silent sinus]]
@@ -408,7 +387,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[The Kuhn classification stages frontal recess and frontal sinus air cells|Kuhn classification]]
   - [[Agger nasi cells form the anterior boundary of the frontal recess|Agger nasi cells]]
   - [[Infraorbital Haller cells narrow the ethmoid infundibulum and maxillary ostium|Infraorbital Haller cells]]
-- **Tier III — Primary FESS Step-by-Step Execution**:
+- **Primary FESS Step-by-Step Execution**:
   - [[TIVA and greater palatine canal blocks optimize surgical field visibility in FESS|TIVA & GPC block]]
   - [[Incisive uncinectomy exposes the ethmoid infundibulum while protecting the nasolacrimal duct|Incisive uncinectomy]]
   - [[Maxillary antrostomy requires incorporating accessory fontanelle ostia to prevent recirculation|Maxillary antrostomy]]
@@ -417,7 +396,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Posterior ethmoidectomy requires dissecting along the skull base from posterior to anterior|Posterior ethmoidectomy]]
   - [[The sphenoid sinus ostium lies medial to the superior turbinate above the choana|Sphenoidotomy]]
   - [[Retrobulbar hematoma requires emergent bedside lateral canthotomy and cantholysis|Retrobulbar hematoma & lateral canthotomy]]
-- **Tier IV — Frontal Sinus Outflow Tract & Draf I–III**: 
+- **Frontal Sinus Outflow Tract & Draf I–III**: 
   - [[The frontal recess is bounded by the agger nasi, middle turbinate, and skull base|Frontal recess boundaries]]
   - [[Draf I frontal sinusotomy clears obstructing ethmoid cells without instrumenting the ostium|Draf I]]
   - [[Draf IIa frontal sinusotomy resects the sinus floor between middle turbinate and lamina|Draf IIa]]
@@ -425,7 +404,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Draf III modified Lothrop unites both frontal sinuses into a common cavity|Draf III modified Lothrop]]
   - [[Nasal beak drill-out and mucosal grafting prevent neo-ostium restenosis in Draf III|Nasal beak drill-out & mucosal grafting]]
   - [[First olfactory filum marks the posterior limit of frontal drill-out to avoid CSF leak|First olfactory filum safety limit]]
-- **Tier V — CRS Endotypes, Epistaxis & Inverting Papilloma**: 
+- **CRS Endotypes, Epistaxis & Inverting Papilloma**: 
   - [[Type 2 CRS exhibits eosinophilic inflammation responsive to targeted biologics|Type 2 CRS & biologics]]
   - [[AERD manifests with asthma, nasal polyps, and severe aspirin-induced respiratory reactions|AERD / Samter's triad]]
   - [[Allergic fungal rhinosinusitis presents with eosinophilic mucin and Charcot-Leyden crystals|Allergic fungal rhinosinusitis (AFRS)]]
@@ -433,14 +412,14 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[The crista ethmoidalis guides endoscopic sphenopalatine artery ligation|SPA ligation & crista ethmoidalis]]
   - [[The 24-12-6 rule governs anterior and posterior ethmoidal artery surgical localization|The 24-12-6 rule for AEA/PEA]]
   - [[Sinonasal inverting papilloma requires subperiosteal excision and hyperostotic bone drill-out|Inverting papilloma & bone drill-out]]
-- **Tier VI — Endoscopic CSF Leak Repair & Vascularized Flaps**:
+- **Endoscopic CSF Leak Repair & Vascularized Flaps**:
   - [[Beta-2 transferrin and high-resolution CT localize sinonasal CSF fistulas|Beta-2 transferrin & CT localization]]
   - [[CSF leak defect preparation requires circumferential bone de-mucosalization|De-mucosalization of defect bed]]
   - [[Multi-layer skull base reconstruction combines underlay, inlay, and overlay barriers|Multi-layer reconstruction hierarchy]]
   - [[The Hadad-Bassagasteguy nasoseptal flap is pedicled on the posterior septal artery|Hadad-Bassagasteguy nasoseptal flap]]
   - [[Preserving the superior septal mucosal strip prevents post-NSF anosmia|Olfactory strip preservation]]
   - [[Intrathecal fluorescein enables visual localization of occult dural defects|Intrathecal fluorescein protocol]]
-- **Tier VII — Expanded Endoscopic Skull Base & ICA Crisis**:
+- **Expanded Endoscopic Skull Base & ICA Crisis**:
   - [[Transcribriform EEA provides access to olfactory groove meningiomas and esthesioneuroblastomas|Transcribriform EEA]]
   - [[Transplanum and transtuberculum EEA corridors expose suprasellar craniopharyngiomas|Transplanum & transtuberculum EEA]]
   - [[Transsellar EEA provides direct access to pituitary adenomas and Rathke cleft cysts|Transsellar EEA]]

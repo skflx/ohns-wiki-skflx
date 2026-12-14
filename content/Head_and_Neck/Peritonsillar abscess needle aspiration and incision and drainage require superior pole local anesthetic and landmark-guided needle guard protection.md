@@ -1,6 +1,5 @@
 ---
 title: "Peritonsillar abscess needle aspiration and incision and drainage require superior pole local anesthetic and landmark-guided needle guard protection"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - head-and-neck
   - peritonsillar-abscess

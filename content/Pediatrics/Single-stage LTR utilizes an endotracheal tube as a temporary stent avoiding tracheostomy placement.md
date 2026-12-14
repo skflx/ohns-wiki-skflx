@@ -1,6 +1,5 @@
 ---
 title: "Single-stage LTR utilizes an endotracheal tube as a temporary stent avoiding tracheostomy placement"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

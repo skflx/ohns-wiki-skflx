@@ -1,6 +1,5 @@
 ---
 title: "The thyrovocalis muscle provides isometric pitch and tension control"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - myology

@@ -1,6 +1,5 @@
 ---
 title: "Maxillomandibular advancement achieves the highest surgical cure rate among all non-CPAP sleep apnea interventions"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

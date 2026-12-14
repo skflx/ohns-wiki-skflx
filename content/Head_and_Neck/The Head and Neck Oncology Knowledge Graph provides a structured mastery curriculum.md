@@ -1,6 +1,5 @@
 ---
 title: "The Head and Neck Oncology Knowledge Graph provides a structured mastery curriculum"
-tier: "Subspecialty Master Map of Content (MOC) & Residency Curriculum"
 tags:
   - head-and-neck
   - knowledge-graph
@@ -27,28 +26,6 @@ aliases:
 
 # The Head and Neck Oncology Knowledge Graph provides a structured mastery curriculum
 
-```mermaid
-%% Head & Neck Oncology & Endocrine Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
-flowchart TD
-  T1["Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"]
-  T1 --> T2["Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"]
-  T2 --> T3["Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"]
-  T3 --> T4["Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"]
-  T4 --> T5["Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"]
-  T5 --> T6["Tier VI: Major Salivary Gland Oncology, Parotidectomy & Submandibular Excision"]
-  T6 --> T7["Tier VII: Microvascular Free Tissue Transfer & Advanced Defect Reconstruction"]
-  T7 -.->|"supplement"| TS["Tier S: Second-Echelon Oncology, Thyroid & Salivary Clinic"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class T1,T2 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class T3,T4,T5 green
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class T6,T7 purple
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class TS orange
-```
-*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
-
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
 > | :--- | :--- | :--- |
@@ -58,13 +35,12 @@ flowchart TD
 > | **Illustrated Cards** | **51 notes (81 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **1,325 links** | Bidirectional knowledge graph traversal web |
-> | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ---
 
-## Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging
+## Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging
 
-### 📖 Tier I Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Cervical Fascial Layers & Deep Neck Spaces**
 
@@ -106,7 +82,7 @@ flowchart TD
   * *Cervical Plexus (C2–C3):* Pinna, lobule, mastoid skin (cervical spine degenerative disease and myofascial spasm).  
   * *Universal Cancer Screen:* Unilateral otalgia with a completely normal otoscopic exam warrants immediate in-office flexible laryngoscopy to rule out occult mucosal malignancy of the tongue base, tonsil, piriform sinus, or larynx.
 
-Self-Assessment Checkpoint: Tier I Foundations (Click to Expand)
+Self-Assessment Checkpoint: Foundations (Click to Expand)
 
 **Q1: Why does a 1.8-cm [[Oral tongue carcinoma spreads along intrinsic lingual musculature to bilateral cervical lymphatics|oral tongue SCC]] with a Depth of Invasion (DOI) of 11 mm stage as T3 in AJCC 8th Edition?**  
 *A:* AJCC 8th Edition integrates depth of invasion into T-staging. Even though the surface diameter is under 2 cm, any tumor with a $\text{DOI} > 10\text{ mm}$ penetrates deeply into the intrinsic tongue musculature with a high rate of [[Elective neck dissection is indicated for oral cavity squamous cell carcinoma with depth of invasion exceeding four millimeters|occult nodal metastasis]] and is classified as T3.  
@@ -115,9 +91,9 @@ Self-Assessment Checkpoint: Tier I Foundations (Click to Expand)
 
 ---
 
-## Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)
+## Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)
 
-### 📖 Tier II Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Neck Dissection Classification (Robbins / Medina)**
 
@@ -147,7 +123,7 @@ Self-Assessment Checkpoint: Tier I Foundations (Click to Expand)
   * *Postoperative Conservative Protocol ($<500\text{ mL/day}$):* Low-fat, Medium-Chain Triglyceride (MCT) diet (MCTs absorb directly into portal vein bypassing lymphatics) or total parenteral nutrition (TPN); Octreotide / Somatostatin subcutaneous infusion; compression dressing.  
   * *Surgical Exploration Criteria:* **Drain output $>1,000\text{ mL/day}$ for $>48\text{–}72\text{ hours}$** or persistent leak $>14\text{ days}$ unresponsive to conservative therapy. Re-explore left neck or perform thoracoscopic [[Cervical chyle leaks are managed with MCT diet, octreotide, or surgical thoracic duct ligation|thoracic duct ligation]] above the diaphragm.
 
-Self-Assessment Checkpoint: Tier II Neck Dissection (Click to Expand)
+Self-Assessment Checkpoint: Neck Dissection (Click to Expand)
 
 **Q1: What defines the anatomical boundaries between Level IIA and Level IIB lymph nodes?**  
 *A:* The **spinal accessory nerve (CN XI)**. Level IIA nodes lie anteromedial to the vertical course of CN XI, while Level IIB (the [[Level II lymph nodes are anatomically divided into IIA and IIB by the spinal accessory nerve|submuscular recess]]) lies posterolateral to CN XI beneath the superior attachment of the SCM up to the skull base.  
@@ -156,9 +132,9 @@ Self-Assessment Checkpoint: Tier II Neck Dissection (Click to Expand)
 
 ---
 
-## Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy
+## Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy
 
-### 📖 Tier III Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Oncologic Margin Standards**
 
@@ -182,7 +158,7 @@ Self-Assessment Checkpoint: Tier II Neck Dissection (Click to Expand)
 > * **[[Segmental mandibulectomy resects full-thickness bone for medullary invasion and irradiated bone recurrence|Segmental Mandibulectomy]]:** Full-thickness resection of a complete segment of the mandibular bone (cortex \+ marrow).  
   * *Indication:* Gross cortical invasion, medullary space marrow invasion, tumor fixed to the inferior alveolar nerve canal, or tumor recurrence in an irradiated field. Requires reconstruction with vascularized bone (Fibula or Scapula free flap).
 
-Self-Assessment Checkpoint: Tier III Oral Cavity (Click to Expand)
+Self-Assessment Checkpoint: Oral Cavity (Click to Expand)
 
 **Q1: Why is a step-cut (chevron) mandibulotomy preferred over a straight vertical osteotomy?**  
 *A:* A step-cut osteotomy provides rotational stability and increased bone-to-bone surface contact area along the osteotomy line, preventing torsional displacement during mastication and reducing non-union and plate extrusion rates.  
@@ -191,9 +167,9 @@ Self-Assessment Checkpoint: Tier III Oral Cavity (Click to Expand)
 
 ---
 
-## Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology
+## Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology
 
-### 📖 Tier IV Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Transoral Robotic Surgery (TORS) for Oropharyngeal Carcinoma**
 
@@ -210,7 +186,7 @@ Self-Assessment Checkpoint: Tier III Oral Cavity (Click to Expand)
 | **Piriform Sinus Carcinoma with Laryngeal Invasion** | **Total Laryngopharyngectomy:** Total laryngectomy \+ Partial or near-total pharyngectomy preserving posterior mucosal strip. | Patch reconstructive graft with Anterolateral Thigh (ALT) free flap or Radial Forearm Free Flap (RFFF). |
 | **Circumferential Hypopharyngeal / Cervical Esophagus** | **Circumferential Total Laryngopharyngectomy:** Complete removal of larynx and complete $360^\circ$ pharyngeal/esophageal cylinder. | **Tubed Free Flap Reconstruction:** Tubed ALT flap, Tubed RFFF, or Free Jejunal Autograft. |
 
-Self-Assessment Checkpoint: Tier IV TORS & Larynx (Click to Expand)
+Self-Assessment Checkpoint: TORS & Larynx (Click to Expand)
 
 **Q1: Why is prophylactic transcervical ligation of the lingual artery / facial artery performed during TORS base of tongue resection?**  
 *A:* Secondary oropharyngeal hemorrhage following TORS occurs in 3% to 8% of cases around postoperative day 5–10 when mucosal sloughing occurs. Because transoral control of an arterial base of tongue bleed in an awake, swollen patient can be fatal, elective proximal ligation in the neck reduces high-flow arterial perfusion pressure.  
@@ -219,9 +195,9 @@ Self-Assessment Checkpoint: Tier IV TORS & Larynx (Click to Expand)
 
 ---
 
-## Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria
+## Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria
 
-### 📖 Tier V Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Bethesda System, 2025 ATA Guidelines & Molecular Profiling**
 
@@ -266,7 +242,7 @@ Self-Assessment Checkpoint: Tier IV TORS & Larynx (Click to Expand)
   * *PTH $<10\text{ pg/mL}$:* Parathyroid stun; admit; high-dose calcium ($900\text{ mg}$ elemental TID) + **Calcitriol $0.5\text{ mcg}$ BID**; check magnesium and serial calcium q6h.  
   * *Severe Tetany/Stridor:* IV Calcium Gluconate (1–2 g in D5W over 10–20 min) under cardiac telemetry (peripheral line OK; **Calcium chloride central line only**). Always correct **hypomagnesemia** ($<1.8\text{ mg/dL}$) to restore parathyroid sensitivity.
 
-Self-Assessment Checkpoint: Tier V Thyroid & Parathyroid (Click to Expand)
+Self-Assessment Checkpoint: Thyroid & Parathyroid (Click to Expand)
 
 **Q1: What is the Cernea Type 2b classification of the External Branch of the Superior Laryngeal Nerve (EBSLN)?**  
 *A:* The EBSLN crosses the superior thyroid vessels **$<1.0\text{ cm}$ below the upper border of the thyroid superior pole**. This variant places the nerve at extreme risk of thermal injury or mass ligation during superior pole mobilization unless branches are divided individually on the capsule.  
@@ -275,9 +251,9 @@ Self-Assessment Checkpoint: Tier V Thyroid & Parathyroid (Click to Expand)
 
 ---
 
-## Tier VI: Major Salivary Gland Oncology, Parotidectomy & Submandibular Excision
+## Major Salivary Gland Oncology, Parotidectomy & Submandibular Excision
 
-### 📖 Tier VI Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. The Five Infallible Landmarks for the Facial Nerve Main Trunk**
 
@@ -297,7 +273,7 @@ During [[Superficial parotidectomy dissects the facial nerve branches to resect 
 | **Mucoepidermoid Carcinoma (MEC)** | Mixture of mucin-secreting, intermediate, and squamous cells. Graded (AFIP/Brandwein) low, intermediate, high. Most common salivary malignancy. | Low-grade: indolent, rare nodal spread. High-grade: aggressive, mimics SCC, high nodal and distant metastasis rates. Driven by $t(11;19)$ *CRTC1-MAML2* translocation. | Low-grade: Parotidectomy with clear margins. High-grade: Total parotidectomy \+ Neck dissection \+ Adjuvant RT. |
 | **Adenoid Cystic Carcinoma (ACC)** | Cribriform ("Swiss cheese"), tubular, or solid patterns. Myoepithelial/ductal proliferation with baseline *MYB-NFIB* fusion. | **Remarkable Perineural Invasion (PNI)** extending along CN VII/CN V tracks; relentless late hematogenous metastasis (lung/bone) even 10–20 years post-resection. | Radical excision with frozen section of nerve margins; sacrifice nerve if grossly involved; Postoperative Adjuvant Radiation (Neutron/Proton Beam). |
 
-Self-Assessment Checkpoint: Tier VI Salivary Oncology (Click to Expand)
+Self-Assessment Checkpoint: Salivary Oncology (Click to Expand)
 
 **Q1: Why is simple 'lumpectomy' / enucleation of a benign [[Pleomorphic adenoma requires superficial parotidectomy with a cuff of normal tissue to prevent pseudopod recurrence|Pleomorphic Adenoma]] contraindicated?**  
 *A:* Pleomorphic adenomas possess delicate, incomplete fibrous capsules with microscopic finger-like projections (pseudopodia) that extend beyond the main mass into adjacent normal parotid parenchyma. Enucleating directly along the capsule severs these pseudopodia, seeding the wound with multiple microscopic tumor nests and leading to multifocal recurrence.  
@@ -306,9 +282,9 @@ Self-Assessment Checkpoint: Tier VI Salivary Oncology (Click to Expand)
 
 ---
 
-## Tier VII: Microvascular Free Tissue Transfer & Advanced Defect Reconstruction
+## Microvascular Free Tissue Transfer & Advanced Defect Reconstruction
 
-### 📖 Tier VII Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Microvascular Flap Selection & Virtual Surgical Planning (VSP)**
 
@@ -341,7 +317,7 @@ Self-Assessment Checkpoint: Tier VI Salivary Oncology (Click to Expand)
    - Redo anastomosis (using interposition saphenous vein graft if damaged).  
 \========================================================================================
 
-Self-Assessment Checkpoint: Tier VII Microvascular Surgery (Click to Expand)
+Self-Assessment Checkpoint: Microvascular Surgery (Click to Expand)
 
 **Q1: Why is an intramuscular perforator dissection technically required during an Anterolateral Thigh (ALT) flap harvest?**  
 *A:* In approximately 80% of patients, the cutaneous perforators supplying the overlying skin paddle do not travel through the intermuscular septum (septocutaneous) but instead plunge directly through the muscle fibers of the vastus lateralis (musculocutaneous). The surgeon must dissect the perforator through the muscle belly down to the descending branch of the lateral circumflex femoral artery, unroofing side branches with micro-bipolar cautery to preserve pedicle length.  
@@ -350,9 +326,9 @@ Self-Assessment Checkpoint: Tier VII Microvascular Surgery (Click to Expand)
 
 ---
 
-## Tier S: Second-Echelon Oncology, Thyroid & Salivary Clinic
+## Second-Echelon Oncology, Thyroid & Salivary Clinic
 
-### 📖 Tier S Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 - **KEYNOTE-689 Perioperative Immunotherapy**: [[KEYNOTE-689 establishes neoadjuvant and adjuvant pembrolizumab as standard for locally advanced head and neck squamous cell carcinoma|KEYNOTE-689 Trial in HNSCC]]
 - **Neoadjuvant Cemiplimab in cSCC**: [[Neoadjuvant cemiplimab achieves high pathological response rates in resectable locally advanced cutaneous squamous cell carcinoma|Neoadjuvant Cemiplimab in cSCC]]
@@ -380,19 +356,19 @@ Self-Assessment Checkpoint: Tier VII Microvascular Surgery (Click to Expand)
 
 ## Operative Verification & Complication Matrix
 
-| Tier | Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver   |
-| :---- | :---- | :---- | :---- | :---- |
-| **I** | Staging & Deep Space Assessment | Oral cavity DOI; Alar fascia; ENE status | Under-staging deeply invasive oral tongue tumor and omitting elective neck dissection | Elective SND (Levels I–III) is mandatory for any oral cavity SCC with $\text{DOI} > 4\text{ mm}$ even if clinically $N0$. |
-| **II** | MRND Dissection & Chyle Control | CN XI at SCM; Erb's point; Left Level IV venous angle | CN XI traction neuropraxia (shoulder drop) or massive unrecognized thoracic duct chyle leak | Avoid aggressive nerve stretching; perform Valsalva maneuver before closure; suture-ligate duct with 3-0 Silk. |
-| **III** | Oral Resection & Mandibulotomy | $1\text{-cm}$ gross mucosal margin; mental nerve; step-cut osteotomy | Positive deep muscular margin or osteotomy non-union/plate extrusion | Orient frozen sections with surgeon mapping; perform pre-plating of mandible prior to osteotomy. |
-| **IV** | TORS Radical Tonsillectomy | Internal carotid artery ($1.5\text{ cm}$ posterolateral); Lingual artery | Fatal delayed postoperative arterial hemorrhage into airway | Perform prophylactic neck ligation of external carotid/lingual artery; clip all pharyngeal branches during robotic resection. |
-| **V** | Total Thyroidectomy | Simon's triangle; Berry's ligament; Superior/inferior parathyroids | Permanent bilateral RLN paralysis or permanent severe hypocalcemia | Identify RLN along entire cervical course; keep dissection on thyroid capsule; autotransplant ischemic parathyroids. |
-| **VI** | Superficial Parotidectomy | Tragal pointer; Tympanomastoid suture; Digastric ridge | Facial nerve trunk transection or capsule rupture of pleomorphic adenoma | Triangulate main trunk using tympanomastoid suture; elevate cuff of normal parotid tissue around tumor. |
-| **VII** | Microvascular Free Flap | Peroneal/Radial pedicle; Recipient vessels; Distal $5\text{ cm}$ fibula | Venous thrombosis leading to irreversible flap ischemia and total loss | Hourly clinical/Doppler monitoring; emergent OR re-exploration within 2 hours of sign of compromise. |
+| Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver   |
+| :---- | :---- | :---- | :---- |
+| Staging & Deep Space Assessment | Oral cavity DOI; Alar fascia; ENE status | Under-staging deeply invasive oral tongue tumor and omitting elective neck dissection | Elective SND (Levels I–III) is mandatory for any oral cavity SCC with $\text{DOI} > 4\text{ mm}$ even if clinically $N0$. |
+| MRND Dissection & Chyle Control | CN XI at SCM; Erb's point; Left Level IV venous angle | CN XI traction neuropraxia (shoulder drop) or massive unrecognized thoracic duct chyle leak | Avoid aggressive nerve stretching; perform Valsalva maneuver before closure; suture-ligate duct with 3-0 Silk. |
+| Oral Resection & Mandibulotomy | $1\text{-cm}$ gross mucosal margin; mental nerve; step-cut osteotomy | Positive deep muscular margin or osteotomy non-union/plate extrusion | Orient frozen sections with surgeon mapping; perform pre-plating of mandible prior to osteotomy. |
+| TORS Radical Tonsillectomy | Internal carotid artery ($1.5\text{ cm}$ posterolateral); Lingual artery | Fatal delayed postoperative arterial hemorrhage into airway | Perform prophylactic neck ligation of external carotid/lingual artery; clip all pharyngeal branches during robotic resection. |
+| Total Thyroidectomy | Simon's triangle; Berry's ligament; Superior/inferior parathyroids | Permanent bilateral RLN paralysis or permanent severe hypocalcemia | Identify RLN along entire cervical course; keep dissection on thyroid capsule; autotransplant ischemic parathyroids. |
+| Superficial Parotidectomy | Tragal pointer; Tympanomastoid suture; Digastric ridge | Facial nerve trunk transection or capsule rupture of pleomorphic adenoma | Triangulate main trunk using tympanomastoid suture; elevate cuff of normal parotid tissue around tumor. |
+| Microvascular Free Flap | Peroneal/Radial pedicle; Recipient vessels; Distal $5\text{ cm}$ fibula | Venous thrombosis leading to irreversible flap ischemia and total loss | Hourly clinical/Doppler monitoring; emergent OR re-exploration within 2 hours of sign of compromise. |
 
 ---
 
-## **Tier S: Second-Echelon Oncology, Thyroid & Salivary Clinic**
+## **Second-Echelon Oncology, Thyroid & Salivary Clinic**
 - **KEYNOTE-689 Perioperative Immunotherapy**: [[KEYNOTE-689 establishes neoadjuvant and adjuvant pembrolizumab as standard for locally advanced head and neck squamous cell carcinoma|KEYNOTE-689 Trial in HNSCC]]
 - **Neoadjuvant Cemiplimab in cSCC**: [[Neoadjuvant cemiplimab achieves high pathological response rates in resectable locally advanced cutaneous squamous cell carcinoma|Neoadjuvant Cemiplimab in cSCC]]
 - **ECOG-3311 & ORATOR Trials**: [[The ECOG-3311 and ORATOR trials establish pathological risk-stratified de-escalation and functional trade-offs in HPV-positive OPSCC|ECOG-3311 & ORATOR De-escalation Trials]]

@@ -1,6 +1,5 @@
 ---
 title: "The HINTS examination separates vestibular neuritis from posterior circulation stroke in acute vestibular syndrome"
-tier: "Tier S: Vestibular Medicine Completion"
 tags:
   - otology
   - vestibular

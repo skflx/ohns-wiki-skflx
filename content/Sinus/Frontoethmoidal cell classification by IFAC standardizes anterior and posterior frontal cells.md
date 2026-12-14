@@ -1,6 +1,5 @@
 ---
 title: "Frontoethmoidal cell classification by IFAC standardizes anterior and posterior frontal cells"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - ifac-classification

@@ -1,6 +1,5 @@
 ---
 title: "Centripetal periosteal and centrifugal endosteal blood supplies preserve cortical bone viability"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - trauma
   - vascularity

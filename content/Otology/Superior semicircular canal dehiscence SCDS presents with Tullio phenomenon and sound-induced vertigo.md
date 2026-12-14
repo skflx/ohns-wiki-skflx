@@ -1,6 +1,5 @@
 ---
 title: "Superior semicircular canal dehiscence SCDS presents with Tullio phenomenon and sound-induced vertigo"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

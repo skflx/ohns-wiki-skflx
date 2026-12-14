@@ -1,6 +1,5 @@
 ---
 title: "Total laryngectomy stomas and tracheostomies require distinct emergency airway resuscitation algorithms"
-tier: "Tier VII: Advanced Open Airway & Complex Laryngeal Framework Reconstruction"
 tags:
   - laryngology
   - airway-emergencies

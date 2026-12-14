@@ -1,6 +1,5 @@
 ---
 title: "External laryngeal trauma is staged by the Schaefer classification directing tracheostomy and open repair"
-tier: "Tier S: Laryngeal Trauma, Caustic & Foreign Body Emergencies"
 tags:
   - laryngology
   - trauma

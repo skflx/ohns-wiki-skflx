@@ -1,6 +1,5 @@
 ---
 title: "Intraoperative neural response telemetry NRT confirms auditory nerve fiber stimulation"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - cochlear-implantation

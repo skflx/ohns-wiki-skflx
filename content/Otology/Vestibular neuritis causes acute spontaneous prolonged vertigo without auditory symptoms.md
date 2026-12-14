@@ -1,6 +1,5 @@
 ---
 title: "Vestibular neuritis causes acute spontaneous prolonged vertigo without auditory symptoms"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

@@ -1,6 +1,5 @@
 ---
 title: "Granulomatosis with polyangiitis presents with necrotizing sinonasal granulomas and saddle nose"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - vasculitis

@@ -1,6 +1,5 @@
 ---
 title: "Fisch infratemporal fossa approach Type A mobilizes the facial nerve and exposes the jugular foramen"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

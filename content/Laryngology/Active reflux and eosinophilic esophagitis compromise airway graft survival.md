@@ -1,6 +1,5 @@
 ---
 title: "Active reflux and eosinophilic esophagitis compromise airway graft survival"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-stenosis

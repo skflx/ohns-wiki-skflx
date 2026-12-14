@@ -1,6 +1,5 @@
 ---
 title: "Mandibular condyle fractures managed via open versus closed reduction depend on displacement and occlusion"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

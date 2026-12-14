@@ -1,6 +1,5 @@
 ---
 title: "Gonzalez-Ulloa facial aesthetic subunits guide complete subunit reconstruction"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - facial-anatomy

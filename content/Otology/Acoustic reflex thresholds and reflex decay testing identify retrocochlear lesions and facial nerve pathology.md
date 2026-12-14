@@ -1,6 +1,5 @@
 ---
 title: "Acoustic reflex thresholds and reflex decay testing identify retrocochlear lesions and facial nerve pathology"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - audiology

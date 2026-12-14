@@ -1,6 +1,5 @@
 ---
 title: "Type III nasoorbitoethmoidal fractures require transnasal canthopexy directed posterior and superior to the lacrimal crest"
-tier: "Tier IV: Midfacial & Orbital Fractures"
 tags:
   - trauma
   - noe-fractures

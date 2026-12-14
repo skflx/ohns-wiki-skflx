@@ -1,6 +1,5 @@
 ---
 title: "Posterior epistaxis from sphenopalatine artery arborization requires endoscopic ligation or embolization"
-tier: "Tier I: Bedrock Foundations & Clinical Rhinology"
 tags:
   - sinus
   - rhinology

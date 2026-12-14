@@ -1,6 +1,5 @@
 ---
 title: "Paradoxical middle turbinate curvature alters middle meatal airflow and surgical access"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - middle-turbinate

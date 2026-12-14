@@ -1,6 +1,5 @@
 ---
 title: "Positional obstructive sleep apnea is treated with sleep position trainers and positional avoidance devices"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-medicine

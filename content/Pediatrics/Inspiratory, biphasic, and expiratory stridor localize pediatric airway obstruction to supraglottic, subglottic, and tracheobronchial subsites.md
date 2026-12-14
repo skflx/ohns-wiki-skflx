@@ -1,6 +1,5 @@
 ---
 title: "Inspiratory, biphasic, and expiratory stridor localize pediatric airway obstruction to supraglottic, subglottic, and tracheobronchial subsites"
-tier: "Tier III: Pediatric Airway & Foreign Body Retrieval"
 tags:
   - pediatrics
   - airway-obstruction

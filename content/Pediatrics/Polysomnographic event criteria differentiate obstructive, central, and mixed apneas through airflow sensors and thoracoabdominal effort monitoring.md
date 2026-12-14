@@ -1,6 +1,5 @@
 ---
 title: "Polysomnographic event criteria differentiate obstructive, central, and mixed apneas through airflow sensors and thoracoabdominal effort monitoring"
-tier: "Tier I: Bedrock Foundations — Diagnostic Neurophysiology & Polysomnography"
 tags:
   - sleep-medicine
   - polysomnography

@@ -1,6 +1,5 @@
 ---
 title: "Virtual surgical planning and 3D cutting guides optimize fibula contouring and dental implant rehabilitation"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - reconstruction

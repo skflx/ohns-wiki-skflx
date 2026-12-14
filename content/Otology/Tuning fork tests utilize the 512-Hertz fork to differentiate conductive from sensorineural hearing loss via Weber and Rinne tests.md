@@ -1,6 +1,5 @@
 ---
 title: "Tuning fork tests utilize the 512-Hertz fork to differentiate conductive from sensorineural hearing loss via Weber and Rinne tests"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - audiology

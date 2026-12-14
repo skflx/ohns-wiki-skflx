@@ -1,6 +1,5 @@
 ---
 title: "Z-palatoplasty expands the anteroposterior velopharyngeal dimensions through geometric transposition"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

@@ -1,6 +1,5 @@
 ---
 title: "Lamina papyracea dehiscence predisposes to orbital fat herniation and medial rectus injury"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - radiology

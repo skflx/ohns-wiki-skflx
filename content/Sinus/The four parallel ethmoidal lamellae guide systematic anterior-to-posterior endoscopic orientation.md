@@ -1,6 +1,5 @@
 ---
 title: "The four parallel ethmoidal lamellae guide systematic anterior-to-posterior endoscopic orientation"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - sinus
   - surgical-anatomy

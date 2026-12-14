@@ -1,6 +1,5 @@
 ---
 title: "Vocal fold polyps arise from phonotraumatic microvascular injury in Reinke's space"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - pathology

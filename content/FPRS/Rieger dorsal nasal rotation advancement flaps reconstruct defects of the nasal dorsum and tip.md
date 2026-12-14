@@ -1,6 +1,5 @@
 ---
 title: "Rieger dorsal nasal rotation advancement flaps reconstruct defects of the nasal dorsum and tip"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - nasal-reconstruction

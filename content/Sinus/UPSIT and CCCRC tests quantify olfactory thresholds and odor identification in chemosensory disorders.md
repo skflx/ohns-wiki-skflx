@@ -1,6 +1,5 @@
 ---
 title: "UPSIT and CCCRC tests quantify olfactory thresholds and odor identification in chemosensory disorders"
-tier: "Tier I: Applied Sinonasal Anatomy, Olfaction & Mucociliary Clearance"
 tags:
   - sinus
   - rhinology

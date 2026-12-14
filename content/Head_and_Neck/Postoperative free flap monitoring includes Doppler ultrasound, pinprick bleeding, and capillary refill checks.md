@@ -1,6 +1,5 @@
 ---
 title: "Postoperative free flap monitoring includes Doppler ultrasound, pinprick bleeding, and capillary refill checks"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - microsurgery

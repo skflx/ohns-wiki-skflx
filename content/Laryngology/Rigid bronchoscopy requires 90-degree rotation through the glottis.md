@@ -1,6 +1,5 @@
 ---
 title: "Rigid bronchoscopy requires 90-degree rotation through the glottis"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - operative-endoscopy

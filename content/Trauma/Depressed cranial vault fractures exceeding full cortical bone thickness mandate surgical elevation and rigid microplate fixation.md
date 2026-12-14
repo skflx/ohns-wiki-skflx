@@ -1,6 +1,5 @@
 ---
 title: "Depressed cranial vault fractures exceeding full cortical bone thickness mandate surgical elevation and rigid microplate fixation"
-tier: "Tier V: Frontal Sinus & Skull Base"
 tags:
   - trauma
   - calvarium

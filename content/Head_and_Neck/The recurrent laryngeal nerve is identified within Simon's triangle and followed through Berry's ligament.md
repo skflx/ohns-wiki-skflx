@@ -1,6 +1,5 @@
 ---
 title: "The recurrent laryngeal nerve is identified within Simon's triangle and followed through Berry's ligament"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - thyroid

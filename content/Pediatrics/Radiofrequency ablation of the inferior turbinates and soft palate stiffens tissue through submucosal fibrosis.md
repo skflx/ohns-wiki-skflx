@@ -1,6 +1,5 @@
 ---
 title: "Radiofrequency ablation of the inferior turbinates and soft palate stiffens tissue through submucosal fibrosis"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

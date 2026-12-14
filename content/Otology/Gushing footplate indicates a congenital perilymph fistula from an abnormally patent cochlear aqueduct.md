@@ -1,6 +1,5 @@
 ---
 title: "Gushing footplate indicates a congenital perilymph fistula from an abnormally patent cochlear aqueduct"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - complications

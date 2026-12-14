@@ -1,6 +1,5 @@
 ---
 title: "Maxillary antrostomy requires incorporating accessory fontanelle ostia to prevent recirculation"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

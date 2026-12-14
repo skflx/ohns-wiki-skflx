@@ -1,6 +1,5 @@
 ---
 title: "Oculopalatopharyngeal myoclonus causes continuous one to three Hertz branchial contractions persisting in sleep due to Guillain-Mollaret triangle disruption"
-tier: "Tier II: Standard Clinical Practice — Neurologic Laryngology & Movement Disorders"
 tags:
   - laryngology
   - neuro-laryngology

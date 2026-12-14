@@ -1,6 +1,5 @@
 ---
 title: "Canal wall up mastoidectomy preserves the posterior bony external auditory canal wall"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - mastoidectomy

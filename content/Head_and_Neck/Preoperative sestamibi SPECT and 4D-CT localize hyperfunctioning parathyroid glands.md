@@ -1,6 +1,5 @@
 ---
 title: "Preoperative sestamibi SPECT and 4D-CT localize hyperfunctioning parathyroid glands"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - parathyroid

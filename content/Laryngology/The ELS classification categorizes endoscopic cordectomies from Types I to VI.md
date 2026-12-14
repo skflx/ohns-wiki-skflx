@@ -1,6 +1,5 @@
 ---
 title: "The ELS classification categorizes endoscopic cordectomies from Types I to VI"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - oncology

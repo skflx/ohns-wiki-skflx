@@ -1,6 +1,5 @@
 ---
 title: "Targeted reversal of direct oral anticoagulants and antiplatelet agents is required for emergent head and neck surgery"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Triangles, Head & Neck Anatomy & Microvascular Principles"
 tags:
   - head-and-neck
   - hematology

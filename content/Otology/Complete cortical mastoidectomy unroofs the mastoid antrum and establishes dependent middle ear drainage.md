@@ -1,6 +1,5 @@
 ---
 title: "Complete cortical mastoidectomy unroofs the mastoid antrum and establishes dependent middle ear drainage"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - mastoidectomy

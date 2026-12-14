@@ -1,6 +1,5 @@
 ---
 title: "Carcinoma ex pleomorphic adenoma arises from longstanding benign mixed tumors and is stratified by capsular invasion into noninvasive, minimally invasive, and widely invasive subtypes"
-tier: "Tier IV: Salivary Gland Oncology & Facial Nerve Preservation"
 tags:
   - head-and-neck
   - salivary-gland

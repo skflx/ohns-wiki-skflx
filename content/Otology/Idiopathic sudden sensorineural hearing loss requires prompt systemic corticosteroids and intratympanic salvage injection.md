@@ -1,6 +1,5 @@
 ---
 title: "Idiopathic sudden sensorineural hearing loss requires prompt systemic corticosteroids and intratympanic salvage injection"
-tier: "Tier II: Otologic Infectious Emergencies & Mastercraft"
 tags:
   - otology
   - ssnhl

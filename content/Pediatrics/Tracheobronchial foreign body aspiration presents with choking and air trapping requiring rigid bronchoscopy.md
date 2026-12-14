@@ -1,6 +1,5 @@
 ---
 title: "Tracheobronchial foreign body aspiration presents with choking and air trapping requiring rigid bronchoscopy"
-tier: "Tier II: Complex Pediatric Airway & Otolaryngology"
 tags:
   - pediatrics
   - airway

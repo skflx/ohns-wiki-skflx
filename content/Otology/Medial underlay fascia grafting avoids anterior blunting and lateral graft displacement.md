@@ -1,6 +1,5 @@
 ---
 title: "Medial underlay fascia grafting avoids anterior blunting and lateral graft displacement"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - tympanoplasty

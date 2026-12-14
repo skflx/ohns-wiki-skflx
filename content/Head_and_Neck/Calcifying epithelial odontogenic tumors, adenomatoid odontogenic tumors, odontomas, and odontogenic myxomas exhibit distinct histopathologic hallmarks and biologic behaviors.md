@@ -1,6 +1,5 @@
 ---
 title: "Calcifying epithelial odontogenic tumors, adenomatoid odontogenic tumors, odontomas, and odontogenic myxomas exhibit distinct histopathologic hallmarks and biologic behaviors"
-tier: "Tier II: Oral Cavity, Jaw & Odontogenic Surgery"
 tags:
   - head-and-neck
   - oral-surgery

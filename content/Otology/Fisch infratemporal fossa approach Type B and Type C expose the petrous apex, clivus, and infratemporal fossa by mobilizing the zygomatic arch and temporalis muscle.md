@@ -1,6 +1,5 @@
 ---
 title: "Fisch infratemporal fossa approach Type B and Type C expose the petrous apex, clivus, and infratemporal fossa by mobilizing the zygomatic arch and temporalis muscle"
-tier: "Tier IV: Complex Lateral Skull Base Surgery & Petrosectomy"
 tags:
   - neurotology
   - lateral-skull-base

@@ -1,6 +1,5 @@
 ---
 title: "The Millard rotation-advancement and Fisher anatomical subunit repairs correct unilateral cleft lip deformities"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - cleft-lip

@@ -1,6 +1,5 @@
 ---
 title: "Adynamic vocal fold segments indicate mucosal stiffening, malignancy, or scar"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - videostroboscopy

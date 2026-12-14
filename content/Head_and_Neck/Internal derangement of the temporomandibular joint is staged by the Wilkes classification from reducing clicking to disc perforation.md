@@ -1,6 +1,5 @@
 ---
 title: "Internal derangement of the temporomandibular joint is staged by the Wilkes classification from reducing clicking to disc perforation"
-tier: "Tier II: Mandibular, Maxillofacial & Odontogenic Pathology"
 tags:
   - head-and-neck
   - oral-surgery

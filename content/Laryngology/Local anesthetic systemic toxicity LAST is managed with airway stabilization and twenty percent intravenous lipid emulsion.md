@@ -1,6 +1,5 @@
 ---
 title: "Local anesthetic systemic toxicity LAST is managed with airway stabilization and twenty percent intravenous lipid emulsion"
-tier: "Tier I: Bedrock Foundations — Laryngeal Anatomy, Vocal Fold Microstructure & Laser Biophysics"
 tags:
   - laryngology
   - head-and-neck

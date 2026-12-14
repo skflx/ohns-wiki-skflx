@@ -1,6 +1,5 @@
 ---
 title: "Microtia autologous costal cartilage framework stages balance four-stage Brent and two-stage Nagata reconstruction protocols"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - microtia

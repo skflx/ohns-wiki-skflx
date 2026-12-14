@@ -1,6 +1,5 @@
 ---
 title: "Jervell and Lange-Nielsen syndrome combines congenital profound sensorineural hearing loss with a prolonged QT interval"
-tier: "Tier I: Bedrock Foundations — Cochlear Mechanics, Acoustic Transduction & Audiological Metrics"
 tags:
   - otology
   - pediatrics

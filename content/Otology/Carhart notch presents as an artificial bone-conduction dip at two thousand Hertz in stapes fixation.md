@@ -1,6 +1,5 @@
 ---
 title: "Carhart notch presents as an artificial bone-conduction dip at two thousand Hertz in stapes fixation"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - audiology

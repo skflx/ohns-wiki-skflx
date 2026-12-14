@@ -1,6 +1,5 @@
 ---
 title: "AERD manifests with asthma, nasal polyps, and severe aspirin-induced respiratory reactions"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - aerd

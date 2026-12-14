@@ -1,6 +1,5 @@
 ---
 title: "Adult obstructive sleep apnea surgical staging synthesizes anatomical Fujita levels of collapse with the Friedman clinical staging system to predict surgical response"
-tier: "Tier II: Core Sleep Surgery Staging & Anatomical Stratification"
 tags:
   - sleep-medicine
   - sleep-surgery

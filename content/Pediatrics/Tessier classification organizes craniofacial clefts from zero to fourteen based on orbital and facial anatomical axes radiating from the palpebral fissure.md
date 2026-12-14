@@ -1,6 +1,5 @@
 ---
 title: "Tessier classification organizes craniofacial clefts from zero to fourteen based on orbital and facial anatomical axes radiating from the palpebral fissure"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - craniofacial

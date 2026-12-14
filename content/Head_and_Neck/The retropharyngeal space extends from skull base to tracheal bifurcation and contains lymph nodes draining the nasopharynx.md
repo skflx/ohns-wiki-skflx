@@ -1,6 +1,5 @@
 ---
 title: "The retropharyngeal space extends from skull base to tracheal bifurcation and contains lymph nodes draining the nasopharynx"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - cervical-fascia

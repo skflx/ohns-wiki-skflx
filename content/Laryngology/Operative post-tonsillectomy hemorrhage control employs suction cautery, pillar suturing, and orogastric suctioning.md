@@ -1,6 +1,5 @@
 ---
 title: "Operative post-tonsillectomy hemorrhage control employs suction cautery, pillar suturing, and orogastric suctioning"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - pediatrics

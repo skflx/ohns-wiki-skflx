@@ -1,6 +1,5 @@
 ---
 title: "Post-tonsillectomy secondary hemorrhage occurs seven to ten days postoperatively from eschar sloughing requiring urgent airway control"
-tier: "Tier II: Complex Surgical Airway & Reconstructive Interventions"
 tags:
   - laryngology
   - pediatrics

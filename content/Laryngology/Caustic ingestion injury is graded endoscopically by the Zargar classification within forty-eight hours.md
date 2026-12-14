@@ -1,6 +1,5 @@
 ---
 title: "Caustic ingestion injury is graded endoscopically by the Zargar classification within forty-eight hours"
-tier: "Tier S: Laryngeal Trauma, Caustic & Foreign Body Emergencies"
 tags:
   - laryngology
   - esophagus

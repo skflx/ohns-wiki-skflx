@@ -1,6 +1,5 @@
 ---
 title: "Interpolated melolabial flaps reconstruct nasal alar defects by bridging the alar crease to prevent blunting and trapdoor deformity"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - nasal-reconstruction

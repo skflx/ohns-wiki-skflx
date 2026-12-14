@@ -1,6 +1,5 @@
 ---
 title: "Geniohyoid and genioglossus muscles are primary upper airway dilators maintaining pharyngeal patency"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-medicine

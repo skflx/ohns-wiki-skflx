@@ -1,6 +1,5 @@
 ---
 title: "The thyroarytenoid muscle modulates glottal stiffness and adduction"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - myology

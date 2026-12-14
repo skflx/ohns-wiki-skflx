@@ -1,6 +1,5 @@
 ---
 title: "Perren strain theory dictates tissue differentiation and mechanical thresholds for osteogenesis"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - trauma
   - biomechanics

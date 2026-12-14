@@ -1,6 +1,5 @@
 ---
 title: "Otosclerosis is characterized by abnormal bone remodeling of the otic capsule causing stapes fixation"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - otosclerosis

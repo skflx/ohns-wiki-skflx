@@ -1,6 +1,5 @@
 ---
 title: "Vocal fold nodules are bilateral mid-membranous lesions treated with voice therapy"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - pathology

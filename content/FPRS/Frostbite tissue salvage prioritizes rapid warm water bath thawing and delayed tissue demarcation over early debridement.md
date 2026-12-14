@@ -1,6 +1,5 @@
 ---
 title: "Frostbite tissue salvage prioritizes rapid warm water bath thawing and delayed tissue demarcation over early debridement"
-tier: "Tier II: Core Procedures"
 tags:
   - fprs
   - frostbite

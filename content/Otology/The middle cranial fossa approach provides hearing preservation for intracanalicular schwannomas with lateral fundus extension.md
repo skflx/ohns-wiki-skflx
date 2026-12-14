@@ -1,6 +1,5 @@
 ---
 title: "The middle cranial fossa approach provides hearing preservation for intracanalicular schwannomas with lateral fundus extension"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

@@ -1,6 +1,5 @@
 ---
 title: "Carotid blowout syndrome management includes throat packing, endovascular embolization, and carotid stenting"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - vascular-emergencies

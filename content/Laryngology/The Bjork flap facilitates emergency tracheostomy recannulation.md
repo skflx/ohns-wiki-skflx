@@ -1,6 +1,5 @@
 ---
 title: "The Bjork flap facilitates emergency tracheostomy recannulation"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - surgical-airway

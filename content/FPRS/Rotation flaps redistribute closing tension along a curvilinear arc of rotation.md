@@ -1,6 +1,5 @@
 ---
 title: "Rotation flaps redistribute closing tension along a curvilinear arc of rotation"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - local-flaps

@@ -1,6 +1,5 @@
 ---
 title: "High-stakes lateral skull base neurotologic complications require rapid multimodal emergency salvage"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

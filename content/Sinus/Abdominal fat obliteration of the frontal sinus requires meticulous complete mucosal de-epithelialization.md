@@ -1,6 +1,5 @@
 ---
 title: "Abdominal fat obliteration of the frontal sinus requires meticulous complete mucosal de-epithelialization"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - frontal-sinus

@@ -1,6 +1,5 @@
 ---
 title: "Scalp reconstruction requires galeal score incisions and large rotational pinwheel flaps"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - scalp-reconstruction

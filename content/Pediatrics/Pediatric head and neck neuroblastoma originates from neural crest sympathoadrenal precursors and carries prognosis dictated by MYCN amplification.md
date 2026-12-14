@@ -1,6 +1,5 @@
 ---
 title: "Pediatric head and neck neuroblastoma originates from neural crest sympathoadrenal precursors and carries prognosis dictated by MYCN amplification"
-tier: "Tier IV: Advanced Head & Neck Oncology & Reconstruction"
 tags:
   - pediatrics
   - pediatric-oncology

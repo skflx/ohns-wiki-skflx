@@ -1,6 +1,5 @@
 ---
 title: "The Rule of Tens establishes pediatric surgical safety thresholds for elective cleft lip repair"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - cleft-lip

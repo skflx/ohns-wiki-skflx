@@ -1,6 +1,5 @@
 ---
 title: "Parotid duct laceration requires primary microsurgical repair over a silastic stent to prevent sialocele and salivary fistula"
-tier: "Tier II: Core Procedures"
 tags:
   - fprs
   - parotid-trauma

@@ -1,6 +1,5 @@
 ---
 title: "Secondary indirect bone healing proceeds through an enchondral cartilaginous callus under relative stability"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - trauma
   - bone-healing

@@ -1,6 +1,5 @@
 ---
 title: "Regional sensory nerve blocks of the nose and paranasal sinuses target branches of V1 and V2"
-tier: "Tier I: Bedrock Foundations — Rhinology Anatomy & Biophysics"
 tags:
   - sinus
   - fprs

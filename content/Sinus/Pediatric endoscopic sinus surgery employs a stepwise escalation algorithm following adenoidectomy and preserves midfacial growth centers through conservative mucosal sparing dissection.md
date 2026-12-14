@@ -1,6 +1,5 @@
 ---
 title: "Pediatric endoscopic sinus surgery employs a stepwise escalation algorithm following adenoidectomy and preserves midfacial growth centers through conservative mucosal sparing dissection"
-tier: "Tier II: Ostiomeatal Complex & Primary FESS"
 tags:
   - rhinology
   - pediatric-otolaryngology

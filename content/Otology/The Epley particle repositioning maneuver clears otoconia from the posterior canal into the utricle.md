@@ -1,6 +1,5 @@
 ---
 title: "The Epley particle repositioning maneuver clears otoconia from the posterior canal into the utricle"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

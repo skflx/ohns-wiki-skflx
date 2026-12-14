@@ -1,6 +1,5 @@
 ---
 title: "The subscapular system provides chimeric bone and soft tissue flaps based on the circumflex scapular artery"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - reconstruction

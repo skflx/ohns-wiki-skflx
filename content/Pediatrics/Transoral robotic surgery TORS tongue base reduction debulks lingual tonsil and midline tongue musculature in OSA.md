@@ -1,6 +1,5 @@
 ---
 title: "Transoral robotic surgery TORS tongue base reduction debulks lingual tonsil and midline tongue musculature in OSA"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

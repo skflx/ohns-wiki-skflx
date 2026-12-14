@@ -1,6 +1,5 @@
 ---
 title: "Subperiosteal mastoid abscesses are categorized into postauricular, Bezold, Citelli, and zygomatic abscesses based on anatomical planes of pus tracking"
-tier: "Tier II: Middle Ear & Mastoid Surgery — Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - mastoiditis

@@ -1,6 +1,5 @@
 ---
 title: "The facial artery and facial vein provide the primary vascular supply to the anterior face"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - vascular-anatomy

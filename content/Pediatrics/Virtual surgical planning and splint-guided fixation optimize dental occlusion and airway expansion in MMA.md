@@ -1,6 +1,5 @@
 ---
 title: "Virtual surgical planning and splint-guided fixation optimize dental occlusion and airway expansion in MMA"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

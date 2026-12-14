@@ -1,6 +1,5 @@
 ---
 title: "Draf III modified Lothrop unites both frontal sinuses into a common cavity"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - fess

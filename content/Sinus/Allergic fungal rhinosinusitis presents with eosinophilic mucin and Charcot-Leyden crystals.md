@@ -1,6 +1,5 @@
 ---
 title: "Allergic fungal rhinosinusitis presents with eosinophilic mucin and Charcot-Leyden crystals"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - afrs

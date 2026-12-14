@@ -1,6 +1,5 @@
 ---
 title: "Hard palate and upper alveolar carcinoma require partial or total maxillectomy"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

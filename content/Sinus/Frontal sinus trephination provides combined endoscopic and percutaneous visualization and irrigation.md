@@ -1,6 +1,5 @@
 ---
 title: "Frontal sinus trephination provides combined endoscopic and percutaneous visualization and irrigation"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - frontal-trephination

@@ -1,6 +1,5 @@
 ---
 title: "Orbital complications of acute sinusitis staged by the Chandler classification dictate medical versus surgical drainage"
-tier: "Tier I: Bedrock Foundations & Clinical Rhinology"
 tags:
   - sinus
   - rhinology

@@ -1,6 +1,5 @@
 ---
 title: "The otic capsule is an immutable endochondral bone that provides fixed surgical reference landmarks"
-tier: "Tier I: Bedrock Foundations — Temporal Bone Anatomy, Physiology & Biophysics"
 tags:
   - otology
   - otic-capsule

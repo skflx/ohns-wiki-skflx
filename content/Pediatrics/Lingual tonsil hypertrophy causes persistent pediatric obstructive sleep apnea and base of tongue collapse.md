@@ -1,6 +1,5 @@
 ---
 title: "Lingual tonsil hypertrophy causes persistent pediatric obstructive sleep apnea and base of tongue collapse"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - sleep-medicine

@@ -1,6 +1,5 @@
 ---
 title: "Pituitary apoplexy causes acute chiasmatic compression and life-threatening panhypopituitarism"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

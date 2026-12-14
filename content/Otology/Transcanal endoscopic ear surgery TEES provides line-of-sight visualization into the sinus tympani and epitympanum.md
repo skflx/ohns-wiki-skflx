@@ -1,6 +1,5 @@
 ---
 title: "Transcanal endoscopic ear surgery TEES provides line-of-sight visualization into the sinus tympani and epitympanum"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - endoscopic-ear-surgery

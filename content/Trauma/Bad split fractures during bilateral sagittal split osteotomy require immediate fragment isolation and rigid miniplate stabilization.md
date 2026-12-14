@@ -1,6 +1,5 @@
 ---
 title: "Bad split fractures during bilateral sagittal split osteotomy require immediate fragment isolation and rigid miniplate stabilization"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - orthognathic
   - bsso

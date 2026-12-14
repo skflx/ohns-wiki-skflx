@@ -1,6 +1,5 @@
 ---
 title: "The Cotton-Myer classification grades subglottic stenosis by luminal reduction"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-stenosis

@@ -1,6 +1,5 @@
 ---
 title: "Relaxed skin tension lines minimize scar hypertrophy along perpendicular muscular vectors"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - biomechanics

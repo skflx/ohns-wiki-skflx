@@ -1,6 +1,5 @@
 ---
 title: "Mast cell-mediated histaminergic angioedema responds rapidly to epinephrine, antihistamines, and corticosteroids"
-tier: "Tier I: Bedrock Foundations of Laryngeal Anatomy, Physiology & Airway Evaluation"
 tags:
   - laryngology
   - airway

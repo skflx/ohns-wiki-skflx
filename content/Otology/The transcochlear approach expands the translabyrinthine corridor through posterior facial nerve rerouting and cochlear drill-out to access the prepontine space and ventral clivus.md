@@ -1,6 +1,5 @@
 ---
 title: "The transcochlear approach expands the translabyrinthine corridor through posterior facial nerve rerouting and cochlear drill-out to access the prepontine space and ventral clivus"
-tier: "Tier IV: Complex Lateral Skull Base Surgery & Petrosectomy"
 tags:
   - neurotology
   - lateral-skull-base

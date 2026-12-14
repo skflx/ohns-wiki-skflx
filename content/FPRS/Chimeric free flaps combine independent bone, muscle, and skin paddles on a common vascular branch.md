@@ -1,6 +1,5 @@
 ---
 title: "Chimeric free flaps combine independent bone, muscle, and skin paddles on a common vascular branch"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - microvascular

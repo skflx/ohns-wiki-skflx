@@ -1,6 +1,5 @@
 ---
 title: "Hyaluronic acid filler vascular occlusion requires immediate high-dose pulsed hyaluronidase to prevent skin necrosis and blindness"
-tier: "Tier IV: Functional & Aesthetic Blepharoplasty, Brow Ptosis & Periorbital Rejuvenation"
 tags:
   - fprs
   - injectables

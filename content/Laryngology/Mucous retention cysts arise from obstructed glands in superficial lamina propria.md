@@ -1,6 +1,5 @@
 ---
 title: "Mucous retention cysts arise from obstructed glands in superficial lamina propria"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - pathology

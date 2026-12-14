@@ -1,6 +1,5 @@
 ---
 title: "Otogenic intracranial complications escalate from meningitis to sigmoid sinus thrombosis and brain abscess"
-tier: "Tier S: Otologic Emergencies & Complications of Otitis Media"
 tags:
   - otology
   - otitis-media

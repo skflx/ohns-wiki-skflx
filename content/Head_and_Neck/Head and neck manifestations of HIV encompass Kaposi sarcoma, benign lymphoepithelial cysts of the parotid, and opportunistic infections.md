@@ -1,6 +1,5 @@
 ---
 title: "Head and neck manifestations of HIV encompass Kaposi sarcoma, benign lymphoepithelial cysts of the parotid, and opportunistic infections"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Triangles, Head & Neck Anatomy & Microvascular Principles"
 tags:
   - head-and-neck
   - infectious-disease

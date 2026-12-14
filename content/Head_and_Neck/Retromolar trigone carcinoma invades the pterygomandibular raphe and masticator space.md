@@ -1,6 +1,5 @@
 ---
 title: "Retromolar trigone carcinoma invades the pterygomandibular raphe and masticator space"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

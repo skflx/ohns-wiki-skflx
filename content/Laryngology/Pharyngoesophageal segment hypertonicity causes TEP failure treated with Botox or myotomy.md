@@ -1,6 +1,5 @@
 ---
 title: "Pharyngoesophageal segment hypertonicity causes TEP failure treated with Botox or myotomy"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - alaryngeal-voice

@@ -1,6 +1,5 @@
 ---
 title: "Inner ear barotrauma and decompression sickness produce acute cochleovestibular dysfunction through pressure-induced membrane rupture or inert gas bubble embolization requiring hyperbaric therapy"
-tier: "Tier II: Vestibular Diagnostics & Neurotologic Conditions"
 tags:
   - otology
   - neurotology

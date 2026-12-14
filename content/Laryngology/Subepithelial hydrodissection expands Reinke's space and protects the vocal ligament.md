@@ -1,6 +1,5 @@
 ---
 title: "Subepithelial hydrodissection expands Reinke's space and protects the vocal ligament"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - phonomicrosurgery

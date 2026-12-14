@@ -1,6 +1,5 @@
 ---
 title: "Immediate complete facial nerve paralysis following temporal bone trauma warrants electroneuronography and surgical decompression"
-tier: "Tier V: Frontal Sinus & Skull Base"
 tags:
   - trauma
   - facial-nerve

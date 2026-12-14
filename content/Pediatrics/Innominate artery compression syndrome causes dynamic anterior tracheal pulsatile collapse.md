@@ -1,6 +1,5 @@
 ---
 title: "Innominate artery compression syndrome causes dynamic anterior tracheal pulsatile collapse"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - vascular-compression

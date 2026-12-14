@@ -1,6 +1,5 @@
 ---
 title: "Tegmen erosion with dural exposure increases the risk of meningoencephalocele and CSF leak"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - complications

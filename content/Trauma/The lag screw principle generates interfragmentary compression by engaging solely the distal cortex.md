@@ -1,6 +1,5 @@
 ---
 title: "The lag screw principle generates interfragmentary compression by engaging solely the distal cortex"
-tier: "Tier II: Biomechanics & Rigid Fixation"
 tags:
   - trauma
   - lag-screw

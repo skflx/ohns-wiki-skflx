@@ -1,6 +1,5 @@
 ---
 title: "Low-sodium diet, hydrochlorothiazide, and betahistine form the first-line medical therapy for Meniere disease"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

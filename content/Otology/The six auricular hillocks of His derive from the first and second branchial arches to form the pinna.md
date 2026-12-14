@@ -1,6 +1,5 @@
 ---
 title: "The six auricular hillocks of His derive from the first and second branchial arches to form the pinna"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - embryology

@@ -1,6 +1,5 @@
 ---
 title: "Laryngeal electromyography differentiates vocal fold paralysis from joint fixation"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - diagnostics

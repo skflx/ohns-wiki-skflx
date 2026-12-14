@@ -1,6 +1,5 @@
 ---
 title: "Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

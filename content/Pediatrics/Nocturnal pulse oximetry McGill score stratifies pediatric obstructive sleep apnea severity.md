@@ -1,6 +1,5 @@
 ---
 title: "Nocturnal pulse oximetry McGill score stratifies pediatric obstructive sleep apnea severity"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-medicine

@@ -1,6 +1,5 @@
 ---
 title: "Subcutaneous emphysema arises when tracheotomy incisions are closed too tightly"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - surgical-airway

@@ -1,6 +1,5 @@
 ---
 title: "The lateral cricoarytenoid is the primary membranous fold adductor"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - myology

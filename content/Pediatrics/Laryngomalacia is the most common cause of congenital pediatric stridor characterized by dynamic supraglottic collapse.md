@@ -1,6 +1,5 @@
 ---
 title: "Laryngomalacia is the most common cause of congenital pediatric stridor characterized by dynamic supraglottic collapse"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - laryngomalacia

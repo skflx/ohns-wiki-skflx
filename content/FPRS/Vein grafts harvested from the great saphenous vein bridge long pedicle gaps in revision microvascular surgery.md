@@ -1,6 +1,5 @@
 ---
 title: "Vein grafts harvested from the great saphenous vein bridge long pedicle gaps in revision microvascular surgery"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - microvascular

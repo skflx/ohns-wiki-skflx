@@ -1,6 +1,5 @@
 ---
 title: "Pediatric skull base synchondroses guide craniofacial growth and ossify in a predictable sequence from anterior to posterior"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - pediatrics
   - craniofacial

@@ -1,6 +1,5 @@
 ---
 title: "Prophylactic transcervical external carotid ligation reduces fatal secondary hemorrhage after TORS"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - tors

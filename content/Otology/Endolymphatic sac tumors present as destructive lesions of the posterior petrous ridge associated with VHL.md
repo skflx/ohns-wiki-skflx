@@ -1,6 +1,5 @@
 ---
 title: "Endolymphatic sac tumors present as destructive lesions of the posterior petrous ridge associated with VHL"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

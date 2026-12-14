@@ -1,6 +1,5 @@
 ---
 title: "Commercially pure titanium forms a passivated titanium dioxide layer ensuring biocompatibility"
-tier: "Tier II: Biomechanics & Rigid Fixation"
 tags:
   - trauma
   - biomaterials

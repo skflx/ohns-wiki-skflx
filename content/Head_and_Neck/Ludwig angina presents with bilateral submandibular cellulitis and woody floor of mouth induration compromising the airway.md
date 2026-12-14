@@ -1,6 +1,5 @@
 ---
 title: "Ludwig angina presents with bilateral submandibular cellulitis and woody floor of mouth induration compromising the airway"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - ludwig-angina

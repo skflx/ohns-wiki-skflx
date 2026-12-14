@@ -1,6 +1,5 @@
 ---
 title: "Sistrunk procedure resects the thyroglossal duct cyst with the central body of the hyoid bone and foramen cecum core"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - thyroglossal-duct

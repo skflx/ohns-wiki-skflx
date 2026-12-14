@@ -1,6 +1,5 @@
 ---
 title: "Two-stage LTR maintains a tracheostomy with prolonged endolaryngeal stenting"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-reconstruction

@@ -1,6 +1,5 @@
 ---
 title: "Non-rapid eye movement and rapid eye movement sleep architecture dictate pharyngeal muscle tone"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-medicine

@@ -1,6 +1,5 @@
 ---
 title: "Champy lines of ideal osteosynthesis dictate monocortical miniplate fixation along mandibular tension zones"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - mandible-fractures

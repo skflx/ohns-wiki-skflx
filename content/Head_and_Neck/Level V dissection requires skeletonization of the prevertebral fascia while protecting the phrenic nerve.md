@@ -1,6 +1,5 @@
 ---
 title: "Level V dissection requires skeletonization of the prevertebral fascia while protecting the phrenic nerve"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - neck-dissection

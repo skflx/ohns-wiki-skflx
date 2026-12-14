@@ -1,6 +1,5 @@
 ---
 title: "The Universal Numbering System and Palmer Notation designate primary and permanent dentition across four oral quadrants"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - oral-surgery

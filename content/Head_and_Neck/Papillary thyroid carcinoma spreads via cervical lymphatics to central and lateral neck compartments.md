@@ -1,6 +1,5 @@
 ---
 title: "Papillary thyroid carcinoma spreads via cervical lymphatics to central and lateral neck compartments"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - thyroid

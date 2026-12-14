@@ -1,6 +1,5 @@
 ---
 title: "Muscle tension dysphonia arises from supraglottic hyperfunction and responds to circumlaryngeal voice therapy"
-tier: "Tier S: Laryngeal Hypersensitivity, Functional Voice & Reflux"
 tags:
   - laryngology
   - voice

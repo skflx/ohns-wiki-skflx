@@ -1,6 +1,5 @@
 ---
 title: "Horizontal canal BPPV is diagnosed with the supine roll test and treated with the Lempert barbecue maneuver"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

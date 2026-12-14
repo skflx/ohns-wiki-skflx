@@ -1,6 +1,5 @@
 ---
 title: "Pott's puffy tumor represents subperiosteal abscess and frontal bone osteomyelitis from sinusitis"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - potts-puffy-tumor

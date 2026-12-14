@@ -1,6 +1,5 @@
 ---
 title: "Microvascular arterial thrombosis presents with a pale, flat flap and requires immediate surgical exploration"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - microsurgery

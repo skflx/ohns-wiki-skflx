@@ -1,6 +1,5 @@
 ---
 title: "The stimulation cuff is placed selectively around the medial branch of the hypoglossal nerve to exclude retractor fibers"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

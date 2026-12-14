@@ -1,6 +1,5 @@
 ---
 title: "The sphenoid sinus ostium lies medial to the superior turbinate above the choana"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

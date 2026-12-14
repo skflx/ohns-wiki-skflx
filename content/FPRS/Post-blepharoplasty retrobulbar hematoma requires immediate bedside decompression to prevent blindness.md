@@ -1,6 +1,5 @@
 ---
 title: "Post-blepharoplasty retrobulbar hematoma requires immediate bedside decompression to prevent blindness"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - blepharoplasty

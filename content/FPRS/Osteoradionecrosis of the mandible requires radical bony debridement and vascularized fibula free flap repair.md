@@ -1,6 +1,5 @@
 ---
 title: "Osteoradionecrosis of the mandible requires radical bony debridement and vascularized fibula free flap repair"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - microvascular

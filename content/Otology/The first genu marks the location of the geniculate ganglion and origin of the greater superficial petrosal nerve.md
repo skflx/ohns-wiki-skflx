@@ -1,6 +1,5 @@
 ---
 title: "The first genu marks the location of the geniculate ganglion and origin of the greater superficial petrosal nerve"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

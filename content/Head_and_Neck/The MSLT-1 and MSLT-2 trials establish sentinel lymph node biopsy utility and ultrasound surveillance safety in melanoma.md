@@ -1,6 +1,5 @@
 ---
 title: "The MSLT-1 and MSLT-2 trials establish sentinel lymph node biopsy utility and ultrasound surveillance safety in melanoma"
-tier: "Tier VI: Advanced Head & Neck Oncology, Reconstructive Microvascular Craft & Landmark Clinical Trials"
 tags:
   - head-and-neck
   - oncology

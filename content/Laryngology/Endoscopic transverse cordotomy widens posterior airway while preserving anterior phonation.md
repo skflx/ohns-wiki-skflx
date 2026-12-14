@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic transverse cordotomy widens posterior airway while preserving anterior phonation"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - framework-surgery

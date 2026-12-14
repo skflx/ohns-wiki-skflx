@@ -1,6 +1,5 @@
 ---
 title: "Petrous apex lesions are differentiated into cholesterol granuloma, cholesteatoma, and mucocele by T1, T2, and non-EPI diffusion-weighted MRI"
-tier: "Tier VII: Lateral Skull Base Surgery, Vestibular Schwannoma & Paraganglioma"
 tags:
   - otology
   - skull-base

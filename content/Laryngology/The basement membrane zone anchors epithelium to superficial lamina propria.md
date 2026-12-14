@@ -1,6 +1,5 @@
 ---
 title: "The basement membrane zone anchors epithelium to superficial lamina propria"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

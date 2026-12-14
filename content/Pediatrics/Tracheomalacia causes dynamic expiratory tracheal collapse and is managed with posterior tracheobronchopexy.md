@@ -1,6 +1,5 @@
 ---
 title: "Tracheomalacia causes dynamic expiratory tracheal collapse and is managed with posterior tracheobronchopexy"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - tracheomalacia

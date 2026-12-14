@@ -1,6 +1,5 @@
 ---
 title: "Non-echo-planar diffusion-weighted MRI detects recurrent and residual cholesteatoma as small as two millimeters"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - imaging

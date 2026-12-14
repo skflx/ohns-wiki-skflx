@@ -1,6 +1,5 @@
 ---
 title: "Periprosthetic TEP leaks occur around the shaft due to tissue atrophy or dilation"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - alaryngeal-voice

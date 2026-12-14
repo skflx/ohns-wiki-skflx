@@ -1,6 +1,5 @@
 ---
 title: "Microvascular venous thrombosis presents with violaceous congestion and rapid dark bleeding on pinprick"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - microsurgery

@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic optic nerve decompression achieves 180-degree intracanalicular bony release with superomedial sheath incision to avoid ophthalmic artery injury"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

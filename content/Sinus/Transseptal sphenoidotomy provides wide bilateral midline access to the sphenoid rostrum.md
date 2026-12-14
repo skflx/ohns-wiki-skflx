@@ -1,6 +1,5 @@
 ---
 title: "Transseptal sphenoidotomy provides wide bilateral midline access to the sphenoid rostrum"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - sphenoidotomy

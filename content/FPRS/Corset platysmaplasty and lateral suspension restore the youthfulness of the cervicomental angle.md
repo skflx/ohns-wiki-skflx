@@ -1,6 +1,5 @@
 ---
 title: "Corset platysmaplasty and lateral suspension restore the youthfulness of the cervicomental angle"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - neck-rejuvenation

@@ -1,6 +1,5 @@
 ---
 title: "Carotid body paragangliomas splay the bifurcation and are graded by the Shamblin classification"
-tier: "Tier S: Vascular & Lymphoid Neck Masses"
 tags:
   - head-and-neck
   - paraganglioma

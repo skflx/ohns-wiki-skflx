@@ -1,6 +1,5 @@
 ---
 title: "The Lund-Kennedy endoscopic staging system tracks mucosal edema, polyps, and discharge"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - endoscopy

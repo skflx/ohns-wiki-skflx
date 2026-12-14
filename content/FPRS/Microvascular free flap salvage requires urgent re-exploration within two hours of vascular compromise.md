@@ -1,6 +1,5 @@
 ---
 title: "Microvascular free flap salvage requires urgent re-exploration within two hours of vascular compromise"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - free-flaps

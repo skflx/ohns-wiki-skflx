@@ -1,6 +1,5 @@
 ---
 title: "Nebulized racemic epinephrine and oral dexamethasone provide rapid treatment for acute croup"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - pharmacology

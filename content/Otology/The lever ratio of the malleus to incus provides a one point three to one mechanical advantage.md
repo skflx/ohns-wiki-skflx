@@ -1,6 +1,5 @@
 ---
 title: "The lever ratio of the malleus to incus provides a one point three to one mechanical advantage"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - middle-ear

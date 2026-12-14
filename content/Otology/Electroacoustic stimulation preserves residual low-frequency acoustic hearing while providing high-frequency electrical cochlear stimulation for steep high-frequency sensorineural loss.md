@@ -1,6 +1,5 @@
 ---
 title: "Electroacoustic stimulation preserves residual low-frequency acoustic hearing while providing high-frequency electrical cochlear stimulation for steep high-frequency sensorineural loss"
-tier: "Tier III: Specialized Otologic Surgery & Auditory Implantation"
 tags:
   - otology
   - neurotology

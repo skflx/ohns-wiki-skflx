@@ -1,6 +1,5 @@
 ---
 title: "Lemierre syndrome involves Fusobacterium necrophorum internal jugular thrombophlebitis and septic emboli"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - infections

@@ -1,6 +1,5 @@
 ---
 title: "Malignant hyperthermia is triggered by volatile anesthetics and succinylcholine and treated with immediate intravenous dantrolene"
-tier: "Tier I: Bedrock Foundations — Laryngeal Anatomy, Vocal Fold Microstructure & Laser Biophysics"
 tags:
   - laryngology
   - head-and-neck

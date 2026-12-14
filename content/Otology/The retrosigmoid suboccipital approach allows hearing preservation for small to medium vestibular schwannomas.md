@@ -1,6 +1,5 @@
 ---
 title: "The retrosigmoid suboccipital approach allows hearing preservation for small to medium vestibular schwannomas"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

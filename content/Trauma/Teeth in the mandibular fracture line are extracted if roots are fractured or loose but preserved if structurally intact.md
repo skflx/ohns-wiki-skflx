@@ -1,6 +1,5 @@
 ---
 title: "Teeth in the mandibular fracture line are extracted if roots are fractured or loose but preserved if structurally intact"
-tier: "Tier III: Mandibular Fractures"
 tags:
   - trauma
   - mandible-fractures

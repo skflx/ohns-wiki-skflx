@@ -1,6 +1,5 @@
 ---
 title: "Goldenhar syndrome exhibits hemifacial microsomia, epibulbar dermoids, preauricular appendages, and vertebral anomalies"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - craniofacial

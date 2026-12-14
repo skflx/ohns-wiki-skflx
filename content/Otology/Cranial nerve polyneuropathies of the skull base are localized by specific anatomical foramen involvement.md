@@ -1,6 +1,5 @@
 ---
 title: "Cranial nerve polyneuropathies of the skull base are localized by specific anatomical foramen involvement"
-tier: "Tier II: Surgical Anatomy & Corridor Topography"
 tags:
   - otology
   - skull-base

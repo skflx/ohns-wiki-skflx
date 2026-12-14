@@ -1,6 +1,5 @@
 ---
 title: "Lateral crural steal and overlay maneuvers dynamically modify tip rotation and projection"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

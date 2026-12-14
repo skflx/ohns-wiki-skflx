@@ -1,6 +1,5 @@
 ---
 title: "Primary pharyngeal closure after total laryngectomy utilizes an inverting Connell technique"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - laryngology

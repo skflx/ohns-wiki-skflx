@@ -1,6 +1,5 @@
 ---
 title: "Keratosis obturans and external auditory canal cholesteatoma differ in clinical presentation, bone erosion patterns, and systemic associations"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - external-auditory-canal

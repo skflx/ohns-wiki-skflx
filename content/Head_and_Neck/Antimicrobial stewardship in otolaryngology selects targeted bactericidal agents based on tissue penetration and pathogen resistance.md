@@ -1,6 +1,5 @@
 ---
 title: "Antimicrobial stewardship in otolaryngology selects targeted bactericidal agents based on tissue penetration and pathogen resistance"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Triangles, Head & Neck Anatomy & Microvascular Principles"
 tags:
   - head-and-neck
   - otology

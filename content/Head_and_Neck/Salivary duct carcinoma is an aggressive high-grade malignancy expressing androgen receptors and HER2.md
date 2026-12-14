@@ -1,6 +1,5 @@
 ---
 title: "Salivary duct carcinoma is an aggressive high-grade malignancy expressing androgen receptors and HER2"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

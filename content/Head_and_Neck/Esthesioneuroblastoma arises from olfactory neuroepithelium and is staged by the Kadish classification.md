@@ -1,6 +1,5 @@
 ---
 title: "Esthesioneuroblastoma arises from olfactory neuroepithelium and is staged by the Kadish classification"
-tier: "Tier S: Second-Echelon Oncology Heads"
 tags:
   - head-and-neck
   - sinonasal

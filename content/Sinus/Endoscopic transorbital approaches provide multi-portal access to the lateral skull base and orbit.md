@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic transorbital approaches provide multi-portal access to the lateral skull base and orbit"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

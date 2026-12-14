@@ -1,6 +1,5 @@
 ---
 title: "High-stakes pediatric and adult sleep airway complications require rapid structured algorithmic emergency rescue"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - emergencies

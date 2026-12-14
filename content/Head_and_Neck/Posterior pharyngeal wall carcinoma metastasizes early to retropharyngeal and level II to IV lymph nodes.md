@@ -1,6 +1,5 @@
 ---
 title: "Posterior pharyngeal wall carcinoma metastasizes early to retropharyngeal and level II to IV lymph nodes"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - hypopharynx

@@ -1,6 +1,5 @@
 ---
 title: "Critical closing pressure Pcrit stratifies upper airway collapsibility from snorers to severe obstructive sleep apnea"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-medicine

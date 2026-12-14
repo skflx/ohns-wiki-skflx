@@ -1,6 +1,5 @@
 ---
 title: "Underlay and overlay tympanoplasty techniques have distinct advantages and complication profiles"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - tympanoplasty

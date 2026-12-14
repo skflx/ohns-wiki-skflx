@@ -1,6 +1,5 @@
 ---
 title: "High-risk cutaneous squamous cell carcinoma drains first to parotid and perifacial nodal basins"
-tier: "Tier S: Second-Echelon Oncology Heads"
 tags:
   - head-and-neck
   - cutaneous-scc

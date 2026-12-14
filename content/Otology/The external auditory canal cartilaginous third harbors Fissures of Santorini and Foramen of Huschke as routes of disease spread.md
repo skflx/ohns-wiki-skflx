@@ -1,6 +1,5 @@
 ---
 title: "The external auditory canal cartilaginous third harbors Fissures of Santorini and Foramen of Huschke as routes of disease spread"
-tier: "Tier I: Bedrock Foundations — Temporal Bone Anatomy"
 tags:
   - otology
   - ear-canal-anatomy

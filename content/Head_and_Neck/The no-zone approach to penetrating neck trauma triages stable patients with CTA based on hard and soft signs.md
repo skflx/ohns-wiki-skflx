@@ -1,6 +1,5 @@
 ---
 title: "The no-zone approach to penetrating neck trauma triages stable patients with CTA based on hard and soft signs"
-tier: "Tier VI: Head and Neck Trauma, Airway Emergencies & Critical Care"
 tags:
   - head-and-neck
   - trauma

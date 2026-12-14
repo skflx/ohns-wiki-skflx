@@ -1,6 +1,5 @@
 ---
 title: "Cutaneous head and neck melanoma is staged by Breslow depth and sentinel lymph node biopsy"
-tier: "Tier S: Second-Echelon Oncology Heads"
 tags:
   - head-and-neck
   - melanoma

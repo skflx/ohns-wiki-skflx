@@ -1,6 +1,5 @@
 ---
 title: "Tracheal dissection is limited to the anterior 180 degrees to preserve blood supply"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-reconstruction

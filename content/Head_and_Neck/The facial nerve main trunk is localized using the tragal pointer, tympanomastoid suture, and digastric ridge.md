@@ -1,6 +1,5 @@
 ---
 title: "The facial nerve main trunk is localized using the tragal pointer, tympanomastoid suture, and digastric ridge"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

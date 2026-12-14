@@ -1,6 +1,5 @@
 ---
 title: "High-resolution manometry classifies achalasia and esophageal motility disorders by the Chicago criteria"
-tier: "Tier S: Esophagology & Motility"
 tags:
   - laryngology
   - esophagus

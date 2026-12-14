@@ -1,6 +1,5 @@
 ---
 title: "Adenotonsillectomy is the first-line surgical treatment for pediatric obstructive sleep apnea"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - tonsillectomy

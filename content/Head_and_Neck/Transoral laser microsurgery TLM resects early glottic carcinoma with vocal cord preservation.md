@@ -1,6 +1,5 @@
 ---
 title: "Transoral laser microsurgery TLM resects early glottic carcinoma with vocal cord preservation"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - larynx

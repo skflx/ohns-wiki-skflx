@@ -1,6 +1,5 @@
 ---
 title: "Usher syndrome combines congenital sensorineural hearing loss with progressive retinitis pigmentosa and vestibular dysfunction"
-tier: "Tier I: Bedrock Foundations — Cochlear Mechanics, Acoustic Transduction & Audiological Metrics"
 tags:
   - otology
   - pediatrics

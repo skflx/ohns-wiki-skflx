@@ -1,6 +1,5 @@
 ---
 title: "The Vidian nerve carries parasympathetic secretomotor and sympathetic vasomotor fibers"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - autonomics

@@ -1,6 +1,5 @@
 ---
 title: "Auricular conchal cartilage grafts provide curved structural support for the alar and nasal valves"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

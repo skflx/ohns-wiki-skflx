@@ -1,6 +1,5 @@
 ---
 title: "Gilles fan flaps and Webster-Bernard cheek advancements reconstruct large lower lip defects"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - lip-reconstruction

@@ -1,6 +1,5 @@
 ---
 title: "The frontal recess is bounded by the agger nasi, middle turbinate, and skull base"
-tier: "Tier IV: Frontal Sinus Outflow Tract (FSOT) Anatomy & Draf I-III Procedures"
 tags:
   - rhinology
   - anatomy

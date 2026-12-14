@@ -1,6 +1,5 @@
 ---
 title: "SCPL with CHP resects the epiglottis and vocal folds for supraglottic cancer"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - oncology

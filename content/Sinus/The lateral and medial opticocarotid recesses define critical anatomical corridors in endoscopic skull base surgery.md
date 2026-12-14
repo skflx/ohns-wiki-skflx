@@ -1,6 +1,5 @@
 ---
 title: "The lateral and medial opticocarotid recesses define critical anatomical corridors in endoscopic skull base surgery"
-tier: "Tier VI: Advanced Sinus, Rhinoplasty, & Craniomaxillofacial Trauma"
 tags:
   - sinus
   - skull-base

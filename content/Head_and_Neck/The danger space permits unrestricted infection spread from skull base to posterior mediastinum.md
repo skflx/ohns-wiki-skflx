@@ -1,6 +1,5 @@
 ---
 title: "The danger space permits unrestricted infection spread from skull base to posterior mediastinum"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - cervical-fascia

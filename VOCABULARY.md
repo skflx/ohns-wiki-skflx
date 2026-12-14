@@ -73,10 +73,6 @@ On an atlas `src.` entry only: the source exists as cited. It does not mean the 
 **Status**:
 How complete a vault note is (`stub`, `in-progress`, `complete`). It says nothing about vetting.
 
-**Tier**:
-In the vault, a level of the 7-tier mastery pyramid (Tier I–VII).
-_Avoid_: tier for atlas learner level
-
 **Depth**:
 Atlas learner level: 1 junior, 2 senior/boards, 3 fellow. The atlas JSON field is still called `tier`.
 

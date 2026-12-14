@@ -1,6 +1,5 @@
 ---
 title: "The video head impulse test vHIT identifies high-frequency angular vestibulo-ocular reflex deficits"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - vestibular

@@ -1,6 +1,5 @@
 ---
 title: "The Zitelli bilobed flap restricts rotation to ninety degrees to prevent pincushioning"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - local-flaps

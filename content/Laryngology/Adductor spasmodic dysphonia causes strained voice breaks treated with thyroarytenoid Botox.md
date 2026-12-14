@@ -1,6 +1,5 @@
 ---
 title: "Adductor spasmodic dysphonia causes strained voice breaks treated with thyroarytenoid Botox"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - neurolaryngology

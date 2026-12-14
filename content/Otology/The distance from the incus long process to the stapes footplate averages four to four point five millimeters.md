@@ -1,6 +1,5 @@
 ---
 title: "The distance from the incus long process to the stapes footplate averages four to four point five millimeters"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - stapes-surgery

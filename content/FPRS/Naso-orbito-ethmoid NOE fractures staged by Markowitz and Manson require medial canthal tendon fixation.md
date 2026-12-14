@@ -1,6 +1,5 @@
 ---
 title: "Naso-orbito-ethmoid NOE fractures staged by Markowitz and Manson require medial canthal tendon fixation"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

@@ -1,6 +1,5 @@
 ---
 title: "Recurrent respiratory papillomatosis is caused by HPV and managed with serial debulking"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - pathology

@@ -1,6 +1,5 @@
 ---
 title: "Fixation of pediatric mandibular fractures requires monocortical plates along the inferior basilar border to preserve developing tooth buds"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - trauma
   - pediatric

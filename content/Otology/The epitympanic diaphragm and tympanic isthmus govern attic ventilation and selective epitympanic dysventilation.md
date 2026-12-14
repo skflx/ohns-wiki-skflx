@@ -1,6 +1,5 @@
 ---
 title: "The epitympanic diaphragm and tympanic isthmus govern attic ventilation and selective epitympanic dysventilation"
-tier: "Tier II: Middle Ear & Mastoid Surgery, Tympanoplasty & Cholesteatoma Mastercraft"
 tags:
   - otology
   - epitympanum

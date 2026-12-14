@@ -1,6 +1,5 @@
 ---
 title: "The sentinel vein marks the trajectory of the frontal branch of the facial nerve"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - browlift

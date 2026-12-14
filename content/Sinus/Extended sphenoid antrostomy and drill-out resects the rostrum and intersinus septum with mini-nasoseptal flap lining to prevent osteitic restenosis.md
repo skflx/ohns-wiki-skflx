@@ -1,6 +1,5 @@
 ---
 title: "Extended sphenoid antrostomy and drill-out resects the rostrum and intersinus septum with mini-nasoseptal flap lining to prevent osteitic restenosis"
-tier: "Tier III: Primary & Revision FESS Craft — Uncinectomy, Antrostomy & Ethmoidectomy"
 tags:
   - rhinology
   - sphenoid-sinus

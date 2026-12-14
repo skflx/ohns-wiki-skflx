@@ -1,6 +1,5 @@
 ---
 title: "Submucosal lingualplasty and median labiomandibular glossotomy provide alternative access for tongue base reduction"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - sleep-surgery

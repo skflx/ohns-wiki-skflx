@@ -1,6 +1,5 @@
 ---
 title: "Caudal septoplasty corrects caudal subluxation and external valve collapse through swinging-door relocation and L-strut preservation"
-tier: "Tier V: Rhinology, Sinus Surgery & Rhinoplasty"
 tags:
   - rhinology
   - septoplasty

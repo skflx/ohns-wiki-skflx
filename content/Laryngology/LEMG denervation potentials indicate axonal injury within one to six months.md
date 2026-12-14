@@ -1,6 +1,5 @@
 ---
 title: "LEMG denervation potentials indicate axonal injury within one to six months"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - diagnostics

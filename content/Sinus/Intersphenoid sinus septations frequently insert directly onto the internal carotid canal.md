@@ -1,6 +1,5 @@
 ---
 title: "Intersphenoid sinus septations frequently insert directly onto the internal carotid canal"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - sphenoid-anatomy

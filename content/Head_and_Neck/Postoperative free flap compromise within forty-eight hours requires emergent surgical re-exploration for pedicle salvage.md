@@ -1,6 +1,5 @@
 ---
 title: "Postoperative free flap compromise within forty-eight hours requires emergent surgical re-exploration for pedicle salvage"
-tier: "Tier II: Complex Head & Neck Reconstruction & Microvascular Craft"
 tags:
   - head-and-neck
   - free-flap

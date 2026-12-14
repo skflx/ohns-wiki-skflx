@@ -1,6 +1,5 @@
 ---
 title: "Fibromatosis coli presents as a benign neonatal sternocleidomastoid mass causing congenital muscular torticollis"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - neonatal-masses

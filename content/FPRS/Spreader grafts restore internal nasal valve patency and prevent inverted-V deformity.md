@@ -1,6 +1,5 @@
 ---
 title: "Spreader grafts restore internal nasal valve patency and prevent inverted-V deformity"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

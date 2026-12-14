@@ -1,6 +1,5 @@
 ---
 title: "Acute coalescent mastoiditis causes trabecular osteoclasis and subperiosteal abscess formation"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - mastoiditis

@@ -1,6 +1,5 @@
 ---
 title: "KEYNOTE-689 establishes neoadjuvant and adjuvant pembrolizumab as standard for locally advanced head and neck squamous cell carcinoma"
-tier: "Tier S: Thyroid Oncology Completion"
 tags:
   - head-and-neck
   - landmark-trials

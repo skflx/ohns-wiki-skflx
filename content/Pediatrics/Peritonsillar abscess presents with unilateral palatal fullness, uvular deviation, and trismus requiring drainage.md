@@ -1,6 +1,5 @@
 ---
 title: "Peritonsillar abscess presents with unilateral palatal fullness, uvular deviation, and trismus requiring drainage"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - tonsillitis-complications

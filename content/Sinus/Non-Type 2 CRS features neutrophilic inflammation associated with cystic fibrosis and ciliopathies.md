@@ -1,6 +1,5 @@
 ---
 title: "Non-Type 2 CRS features neutrophilic inflammation associated with cystic fibrosis and ciliopathies"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - non-type-2-crs

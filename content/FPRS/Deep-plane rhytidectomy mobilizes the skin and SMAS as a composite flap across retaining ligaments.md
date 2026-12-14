@@ -1,6 +1,5 @@
 ---
 title: "Deep-plane rhytidectomy mobilizes the skin and SMAS as a composite flap across retaining ligaments"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - rhytidectomy

@@ -1,6 +1,5 @@
 ---
 title: "The recurrent laryngeal nerve innervates all intrinsic muscles except cricothyroid"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - neuroanatomy

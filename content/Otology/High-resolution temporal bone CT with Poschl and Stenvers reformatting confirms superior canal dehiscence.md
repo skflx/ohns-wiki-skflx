@@ -1,6 +1,5 @@
 ---
 title: "High-resolution temporal bone CT with Poschl and Stenvers reformatting confirms superior canal dehiscence"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - imaging

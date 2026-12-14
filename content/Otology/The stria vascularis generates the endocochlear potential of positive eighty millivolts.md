@@ -1,6 +1,5 @@
 ---
 title: "The stria vascularis generates the endocochlear potential of positive eighty millivolts"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - cochlea

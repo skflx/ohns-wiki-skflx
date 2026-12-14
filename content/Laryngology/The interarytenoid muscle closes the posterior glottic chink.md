@@ -1,6 +1,5 @@
 ---
 title: "The interarytenoid muscle closes the posterior glottic chink"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - myology

@@ -1,6 +1,5 @@
 ---
 title: "Allergen immunotherapy induces regulatory T cells and IgG4 blocking antibodies to modulate allergic rhinitis and prevent asthma progression"
-tier: "Tier V: Medical Rhinology, Immunotherapy, Systemic Vasculitides & Orbital Pathologies"
 tags:
   - rhinology
   - allergy

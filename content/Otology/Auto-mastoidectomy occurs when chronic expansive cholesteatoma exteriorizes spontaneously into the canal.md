@@ -1,6 +1,5 @@
 ---
 title: "Auto-mastoidectomy occurs when chronic expansive cholesteatoma exteriorizes spontaneously into the canal"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - cholesteatoma

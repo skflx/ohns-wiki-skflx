@@ -1,6 +1,5 @@
 ---
 title: "The Pediatric Otolaryngology and Sleep Surgery Knowledge Graph provides a structured mastery curriculum"
-tier: "Subspecialty Master Map of Content (MOC) & Residency Curriculum"
 tags:
   - pediatric-otolaryngology
   - sleep-surgery
@@ -25,28 +24,6 @@ aliases:
 
 # The Pediatric Otolaryngology and Sleep Surgery Knowledge Graph provides a structured mastery curriculum
 
-```mermaid
-%% Pediatric Otolaryngology & Sleep Surgery Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
-flowchart TD
-  T1["Tier I: Bedrock Foundations — Airway Embryology, Starling Resistor & Sleep Metrics"]
-  T1 --> T2["Tier II: Tonsils, Adenoids, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"]
-  T2 --> T3["Tier III: Congenital & Inflammatory Pediatric Airway Pathology"]
-  T3 --> T4["Tier IV: Pediatric Open Airway Reconstruction & Congenital Neck Masses"]
-  T4 --> T5["Tier V: Cleft Lip/Palate, Velopharyngeal Insufficiency (VPI) & Choanal Atresia"]
-  T5 --> T6["Tier VI: Surgical Palatopharyngoplasty (UPPP, ESP), Tongue Base & Epiglottopexy"]
-  T6 --> T7["Tier VII: Advanced Multilevel Sleep Surgery: Hypoglossal Nerve Stimulation & Skeletal MMA"]
-  T7 -.->|"supplement"| TS["Tier S: Congenital Midline, Airway & Development Completion"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class T1,T2 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class T3,T4,T5 green
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class T6,T7 purple
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class TS orange
-```
-*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
-
 > [!NOTE] **Subspecialty Knowledge Cards Census & Curriculum Architecture**
 > | Metric | Value | Details |
 > | :--- | :--- | :--- |
@@ -56,13 +33,12 @@ flowchart TD
 > | **Illustrated Cards** | **40 notes (59 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **844 links** | Bidirectional knowledge graph traversal web |
-> | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
 
 ---
 
-## Tier I: Bedrock Foundations — Airway Embryology, Starling Resistor & Sleep Metrics
+## Bedrock Foundations — Airway Embryology, Starling Resistor & Sleep Metrics
 
-### 📖 Tier I Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Branchial Apparatus Embryology & Airway Development**
 
@@ -94,7 +70,7 @@ During sleep, muscle atonia reduces pharyngeal dilator muscle tone (genioglossus
 | **Moderate OSA Severity** | **AHI 5.0 to 9.9 events/hr** | **AHI 15.0 to 29.9 events/hr** |
 | **Severe OSA Severity** | **AHI $\ge 10.0\text{ events/hr}$** (or $O_2\text{ nadir } < 80\\%$). | **AHI $\ge 30.0\text{ events/hr}$** |
 
-Self-Assessment Checkpoint: Tier I Foundations (Click to Expand)
+Self-Assessment Checkpoint: Foundations (Click to Expand)
 
 **Q1: Why is an AHI of 2.5 events/hr considered abnormal in a 4-year-old child but normal in a 40-year-old adult?**  
 *A:* Healthy pediatric patients possess high baseline metabolic oxygen demand, low functional residual capacity, and very high neuromuscular airway tone during sleep; normal pediatric physiology exhibits $AHI < 1.0\text{ event/hr}$. Any repetitive collapse ($AHI > 1$) causes nocturnal hypoxemia, sleep fragmentation, neurocognitive impairment, and failure to thrive.  
@@ -103,9 +79,9 @@ Self-Assessment Checkpoint: Tier I Foundations (Click to Expand)
 
 ---
 
-## Tier II: Tonsils, Adenoids, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)
+## Tonsils, Adenoids, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)
 
-### 📖 Tier II Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Clinical Staging & Indications for Adenotonsillectomy (T\&A)**
 
@@ -134,7 +110,7 @@ Self-Assessment Checkpoint: Tier I Foundations (Click to Expand)
 | **T: Tongue Base** | Anteroposterior tongue base prolapse into hypopharyngeal airway. | 0: None 1: Partial 2: Complete | Indication for Hypoglossal Nerve Stimulation (HGNS), TORS Lingual Tonsillectomy, or Maxillomandibular Advancement (MMA). |
 | **E: Epiglottis** | • AP (trapdoor posterior collapse) • Lateral (omega curl) | 0: None 1: Partial 2: Complete | Trapdoor AP collapse worsens with CPAP (air pushes epiglottis closed). Indication for **Epiglottopexy** or partial epiglottectomy. |
 
-Self-Assessment Checkpoint: Tier II T\&A and DISE (Click to Expand)
+Self-Assessment Checkpoint: T\&A and DISE (Click to Expand)
 
 **Q1: Why is [[Concentric velopharyngeal collapse on DISE is a contraindication to hypoglossal nerve stimulation|Complete Concentric Collapse]] (CCC) at the level of the velum on DISE a contraindication for Hypoglossal Nerve Stimulation (HGNS)?**  
 *A:* HGNS acts by protruding the tongue base forward (via the genioglossus), pulling the palate forward secondarily through the palatoglossus muscle. In CCC, the circular sphincter of the velum and lateral pharyngeal walls collapses simultaneously; forward tongue displacement cannot open the circumferential lateral sphincter, leading to HGNS treatment failure.  
@@ -143,9 +119,9 @@ Self-Assessment Checkpoint: Tier II T\&A and DISE (Click to Expand)
 
 ---
 
-## Tier III: Congenital & Inflammatory Pediatric Airway Pathology
+## Congenital & Inflammatory Pediatric Airway Pathology
 
-### 📖 Tier III Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Laryngomalacia & Supraglottoplasty Protocol**
 
@@ -173,7 +149,7 @@ Self-Assessment Checkpoint: Tier II T\&A and DISE (Click to Expand)
 | **Bacterial Tracheitis** | *Staphylococcus aureus*, *S. pneumoniae*. Age: 3 to 8 years. | Ragged, irregular tracheal air column with subglottic narrowing. | Emergent operative rigid bronchoscopy with thick pseudomembrane/mucopus debridement; endotracheal intubation, IV Vancomycin \+ Ceftriaxone. |
 | **Acute Epiglottitis** | *Haemophilus influenzae* type B, Group A Strep. Age: 2 to 7 years. | **Thumbprint Sign** (swollen, rounded epiglottis on lateral neck X-ray). | Do NOT agitate child. Immediate transport to OR for inhalational gas induction, awake fiberoptic/rigid intubation with ENT surgeon prepared for surgical airway. IV Ceftriaxone. |
 
-Self-Assessment Checkpoint: Tier III Pediatric Airway (Click to Expand)
+Self-Assessment Checkpoint: Pediatric Airway (Click to Expand)
 
 **Q1: Why is excising interarytenoid mucosa strictly prohibited during a supraglottoplasty?**  
 *A:* The interarytenoid space is lined by fragile respiratory epithelium. Denuding both opposing arytenoid margins allows raw surfaces to adhere during healing, creating a dense, cicatrized **posterior glottic web/stenosis** that requires open airway reconstruction.  
@@ -182,9 +158,9 @@ Self-Assessment Checkpoint: Tier III Pediatric Airway (Click to Expand)
 
 ---
 
-## Tier IV: Pediatric Open Airway Reconstruction & Congenital Neck Masses
+## Pediatric Open Airway Reconstruction & Congenital Neck Masses
 
-### 📖 Tier IV Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Pediatric Laryngotracheal Reconstruction (LTR) Protocols**
 
@@ -201,7 +177,7 @@ Self-Assessment Checkpoint: Tier III Pediatric Airway (Click to Expand)
 | **1st Branchial Cleft Anomaly (Work Type I / II)** | • **Type I:** Ectodermal only; duplicates external auditory canal (runs medial/parallel to EAC, lateral to CN VII). • **Type II:** Ectoderm \+ mesoderm; tract runs from submandibular angle through parotid gland into bony-cartilaginous EAC junction (variable relation to CN VII). | Superficial parotidectomy with full identification and continuous monitoring of the main trunk and branches of the facial nerve (CN VII); complete excision of tract with ellipse of EAC cartilage. |
 | **2nd Branchial Cleft Anomaly (95% of all branchial clefts)** | Tract ascends anterior border of SCM, passes between internal and external carotid arteries, crosses over CN IX and CN XII, and opens into the **palatine tonsillar fossa** (Bailey Types I–IV). | Step-ladder transcervical incisions; complete dissection of tract between carotid bifurcation into the tonsillar fossa with ipsilateral tonsillectomy. |
 
-Self-Assessment Checkpoint: Tier IV Open Airway & Neck Masses (Click to Expand)
+Self-Assessment Checkpoint: Open Airway & Neck Masses (Click to Expand)
 
 **Q1: Why is simple enucleation of a [[Thyroglossal duct cyst tract tracks from the foramen cecum through the hyoid bone to the anterior neck|thyroglossal duct cyst]] associated with a >50% recurrence rate?**  
 *A:* The descending thyroglossal duct forms microscopic branching canaliculi that pass through the central periosteum and ossification centers of the hyoid body. Leaving the central hyoid bone intact leaves these microscopic epithelial rests behind, driving cyst recurrence.  
@@ -210,9 +186,9 @@ Self-Assessment Checkpoint: Tier IV Open Airway & Neck Masses (Click to Expand)
 
 ---
 
-## Tier V: Cleft Lip/Palate, Velopharyngeal Insufficiency (VPI) & Choanal Atresia
+## Cleft Lip/Palate, Velopharyngeal Insufficiency (VPI) & Choanal Atresia
 
-### 📖 Tier V Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Cleft Lip & Palate Primary Repair Protocols**
 
@@ -235,7 +211,7 @@ Self-Assessment Checkpoint: Tier IV Open Airway & Neck Masses (Click to Expand)
 > * **Pathology:** Failure of the buccopharyngeal membrane to rupture (70% mixed bony-membranous, 30% pure bone). Bilateral presents as acute neonatal respiratory distress (infants are obligate nasal breathers) relieved by crying (McGovern nipple airway). Associated with **CHARGE Syndrome** ($Coloboma, Heart defects, Atresia choanae, Retarded growth, Genital anomalies, Ear anomalies$).  
 > * **Endoscopic Transnasal Repair:** Puncture membranous atresia; use a $70^\circ$ diamond burr to drill the dense bony atresia plate, resecting the posterior vomer and medial pterygoid plate to create a single large unified neo-choana. Stenting is optional; mucosal flap coverage prevents restenosis.
 
-Self-Assessment Checkpoint: Tier V Cleft & VPI (Click to Expand)
+Self-Assessment Checkpoint: Cleft & VPI (Click to Expand)
 
 **Q1: What is the classic Calnan triad of physical exam findings in a Submucous Cleft Palate?**  
 *A:* (1) Bifid uvula, (2) Hard palate bony notch (loss of posterior nasal spine), and (3) Midline muscular diastasis of the soft palate with translucent central zone (zona pellucida).  
@@ -244,9 +220,9 @@ Self-Assessment Checkpoint: Tier V Cleft & VPI (Click to Expand)
 
 ---
 
-## Tier VI: Surgical Palatopharyngoplasty (UPPP, ESP), Tongue Base & Epiglottopexy
+## Surgical Palatopharyngoplasty (UPPP, ESP), Tongue Base & Epiglottopexy
 
-### 📖 Tier VI Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Friedman Staging & Selection in Adult OSA**
 
@@ -272,7 +248,7 @@ Self-Assessment Checkpoint: Tier V Cleft & VPI (Click to Expand)
 > * **Transoral Robotic Surgery (TORS) Lingual Tonsillectomy:** Robotic-assisted midline debulking of hypertrophic lingual tonsils and deep posterior tongue base musculature. *Critical landmark:* Track lingual arteries $1.5\text{–}2.0\text{ cm}$ lateral to midline using intraoperative micro-Doppler to prevent catastrophic intraoral bleeding.  
 > * **Epiglottopexy:** Indicated for adult floppy epiglottis / dynamic retroflexion during sleep. Resect a diamond of lingual epiglottic vallecular mucosa down to cartilage; anchor lingual face of epiglottis to base of tongue with nonabsorbable horizontal mattress sutures.
 
-Self-Assessment Checkpoint: Tier VI Sleep Surgery (Click to Expand)
+Self-Assessment Checkpoint: Sleep Surgery (Click to Expand)
 
 **Q1: Why does an Expansion Sphincter Pharyngoplasty (ESP) yield higher surgical success than traditional UPPP in patients with lateral wall collapse on DISE?**  
 *A:* Traditional UPPP only resects redundant anterior/posterior mucosa and uvula, addressing anterior-posterior collapse. ESP isolates, transects, and rotates the palatopharyngeus muscle laterally and superiorly, creating an active lateral tension vector that physically resists medial lateral pharyngeal wall collapse.  
@@ -281,9 +257,9 @@ Self-Assessment Checkpoint: Tier VI Sleep Surgery (Click to Expand)
 
 ---
 
-## Tier VII: Advanced Multilevel Sleep Surgery: Hypoglossal Nerve Stimulation & Skeletal MMA
+## Advanced Multilevel Sleep Surgery: Hypoglossal Nerve Stimulation & Skeletal MMA
 
-### 📖 Tier VII Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1\. Hypoglossal Nerve Stimulation (HGNS / Inspire System)**
 
@@ -321,7 +297,7 @@ HGNS delivers synchronized inspiratory electrical stimulation to the protrusor b
   2. *Bilateral Sagittal Split Osteotomy (BSSO):* Osteotomy through the mandibular ramus and body; mobilization of the distal tooth-bearing mandible $10\text{–}12\text{ mm}$ anteriorly; fix with bicortical positional screws or reconstruction mini-plates.  
   3. Restores functional class I occlusion via intermaxillary splints.
 
-Self-Assessment Checkpoint: Tier VII HGNS & MMA (Click to Expand)
+Self-Assessment Checkpoint: HGNS & MMA (Click to Expand)
 
 **Q1: What happens intraoperatively if the hyoglossus branch of CN XII is accidentally included inside the Inspire stimulation cuff?**  
 *A:* Stimulation triggers simultaneous contraction of the hyoglossus (a powerful tongue retractor) along with the genioglossus. The retractive vector pulls the tongue backward into the pharynx, worsening upper airway obstruction during sleep rather than resolving it.  
@@ -330,9 +306,9 @@ Self-Assessment Checkpoint: Tier VII HGNS & MMA (Click to Expand)
 
 ---
 
-## Tier S: Congenital Midline, Airway & Development Completion
+## Congenital Midline, Airway & Development Completion
 
-### 📖 Tier S Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 - **Midline Nasal Masses**: [[Congenital midline nasal masses must be imaged before any biopsy to exclude intracranial connection|Congenital Midline Nasal Masses]] (dermoids, encephaloceles, gliomas) mandate pre-biopsy MRI/CT to evaluate for anterior skull base defect (foramen cecum) before instrumentation.
 - **Laryngeal Cleft**: [[Type I through Type IV laryngeal clefts represent congenital tracheoesophageal communication defects|Laryngeal Cleft (Benjamin-Inglis)]] stages defects from Type I (interarytenoid) to Type IV (intrathoracic).
@@ -346,19 +322,19 @@ Self-Assessment Checkpoint: Tier VII HGNS & MMA (Click to Expand)
 
 ## Operative Verification & Complication Matrix
 
-| Tier | Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver   |
-| :---- | :---- | :---- | :---- | :---- |
-| **I** | Diagnostic Pediatric Airway Assessment | Cricoid cartilage; $P_{\text{crit}}$; PSG metrics | Undiagnosed severe pediatric OSA leading to fatal postoperative respiratory arrest | Mandate overnight inpatient admission and continuous pulse oximetry for children with $AHI \ge 10$ or age $<3$. |
-| **II** | DISE Endoscopy & T\&A | Velum CCC; tonsillar pillars; lingual face of epiglottis | Post-obstructive pulmonary edema (POPE) upon extubation | Immediate positive pressure ventilation (CPAP/PEEP), gentle suction, $O_2$ support. |
-| **III** | Supraglottoplasty | Aryepiglottic folds; Interarytenoid notch | Iatrogenic posterior glottic web and bilateral vocal fold fixation | Never incise or cauterize the interarytenoid mucosa; dissect strictly lateral on the AE folds. |
-| **IV** | Sistrunk & LTR Reconstruction | Central hyoid bone; boat-shaped costal flanges | TGDC recurrence or internal dislocation of cartilage graft into the tracheal lumen | Resect central $1.5\text{ cm}$ of hyoid and muscle core; carve lateral graft stabilizing flanges. |
-| **V** | VPI Pharyngeal Flap / Sphincter | Levator sling; posterior constrictor; lateral ICA course | Severe obstructive sleep apnea or catastrophic ICA laceration in 22q11 deletion | Tailor port size using 14-Fr catheters; obtain preoperative CTA of neck in all syndromic patients. |
-| **VI** | Expansion Sphincter Pharyngoplasty | Palatopharyngeus muscle; Pterygomandibular raphe | Nasopharyngeal stenosis or muscle flap dehiscence | Anchor palatopharyngeus tension-free using nonabsorbable 3-0 sutures into dense fibrous raphe. |
-| **VII** | Hypoglossal Nerve Stimulation (Inspire) | Medial protrusor vs Lateral retractor branch of CN XII | Paradoxical tongue retraction and treatment failure | Isolate and exclude the hyoglossus/styloglossus motor branches prior to cuff closure; confirm intraoperative protrusion. |
+| Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver   |
+| :---- | :---- | :---- | :---- |
+| Diagnostic Pediatric Airway Assessment | Cricoid cartilage; $P_{\text{crit}}$; PSG metrics | Undiagnosed severe pediatric OSA leading to fatal postoperative respiratory arrest | Mandate overnight inpatient admission and continuous pulse oximetry for children with $AHI \ge 10$ or age $<3$. |
+| DISE Endoscopy & T\&A | Velum CCC; tonsillar pillars; lingual face of epiglottis | Post-obstructive pulmonary edema (POPE) upon extubation | Immediate positive pressure ventilation (CPAP/PEEP), gentle suction, $O_2$ support. |
+| Supraglottoplasty | Aryepiglottic folds; Interarytenoid notch | Iatrogenic posterior glottic web and bilateral vocal fold fixation | Never incise or cauterize the interarytenoid mucosa; dissect strictly lateral on the AE folds. |
+| Sistrunk & LTR Reconstruction | Central hyoid bone; boat-shaped costal flanges | TGDC recurrence or internal dislocation of cartilage graft into the tracheal lumen | Resect central $1.5\text{ cm}$ of hyoid and muscle core; carve lateral graft stabilizing flanges. |
+| VPI Pharyngeal Flap / Sphincter | Levator sling; posterior constrictor; lateral ICA course | Severe obstructive sleep apnea or catastrophic ICA laceration in 22q11 deletion | Tailor port size using 14-Fr catheters; obtain preoperative CTA of neck in all syndromic patients. |
+| Expansion Sphincter Pharyngoplasty | Palatopharyngeus muscle; Pterygomandibular raphe | Nasopharyngeal stenosis or muscle flap dehiscence | Anchor palatopharyngeus tension-free using nonabsorbable 3-0 sutures into dense fibrous raphe. |
+| Hypoglossal Nerve Stimulation (Inspire) | Medial protrusor vs Lateral retractor branch of CN XII | Paradoxical tongue retraction and treatment failure | Isolate and exclude the hyoglossus/styloglossus motor branches prior to cuff closure; confirm intraoperative protrusion. |
 
 ---
 
-## **Tier S: Congenital Midline, Airway & Development Completion**
+## **Congenital Midline, Airway & Development Completion**
 - **Midline Nasal Masses**: [[Congenital midline nasal masses must be imaged before any biopsy to exclude intracranial connection|Congenital Midline Nasal Masses]] (dermoids, encephaloceles, gliomas) mandate pre-biopsy MRI/CT to evaluate for anterior skull base defect (foramen cecum) before instrumentation.
 - **Laryngeal Cleft**: [[Type I through Type IV laryngeal clefts represent congenital tracheoesophageal communication defects|Laryngeal Cleft (Benjamin-Inglis)]] stages defects from Type I (interarytenoid) to Type IV (intrathoracic).
 - **Airway Foreign Body**: [[Tracheobronchial foreign body aspiration presents with choking and air trapping requiring rigid bronchoscopy|Airway Foreign Body Aspiration]] requires rigid endoscopy on clinical suspicion regardless of normal initial films.

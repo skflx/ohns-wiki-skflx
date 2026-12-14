@@ -1,6 +1,5 @@
 ---
 title: "Epineural neurorrhaphy and cable nerve grafting restore facial continuity within twelve months"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - facial-reanimation

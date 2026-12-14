@@ -1,6 +1,5 @@
 ---
 title: "Sulcus vocalis manifests as mucosal furrowing staged by the Ford classification"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - pathology

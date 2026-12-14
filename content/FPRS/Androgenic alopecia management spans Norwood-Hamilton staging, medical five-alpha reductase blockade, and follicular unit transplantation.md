@@ -1,6 +1,5 @@
 ---
 title: "Androgenic alopecia management spans Norwood-Hamilton staging, medical five-alpha reductase blockade, and follicular unit transplantation"
-tier: "Tier II: Core Procedures"
 tags:
   - fprs
   - hair-restoration

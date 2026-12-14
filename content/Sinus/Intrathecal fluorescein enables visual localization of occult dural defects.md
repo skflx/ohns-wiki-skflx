@@ -1,6 +1,5 @@
 ---
 title: "Intrathecal fluorescein enables visual localization of occult dural defects"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - csf-leak

@@ -1,6 +1,5 @@
 ---
 title: "Pediatric head and neck lymphomas present as painless cervical lymphadenopathy staged by Ann Arbor and St Jude systems"
-tier: "Tier IV: Advanced Head & Neck Oncology & Reconstruction"
 tags:
   - pediatrics
   - pediatric-oncology

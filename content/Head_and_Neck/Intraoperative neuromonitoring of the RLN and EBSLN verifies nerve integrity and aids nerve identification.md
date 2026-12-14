@@ -1,6 +1,5 @@
 ---
 title: "Intraoperative neuromonitoring of the RLN and EBSLN verifies nerve integrity and aids nerve identification"
-tier: "Tier V: Thyroid & Parathyroid Surgery: RLN/EBSLN Craft & Miami Criteria"
 tags:
   - head-and-neck
   - thyroid

@@ -1,6 +1,5 @@
 ---
 title: "Thyroplasty cartilage window dimensions differ between males and females"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - framework-surgery

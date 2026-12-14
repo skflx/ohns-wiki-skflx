@@ -1,6 +1,5 @@
 ---
 title: "Immediate facial nerve grafting with the great auricular or sural nerve restores facial reanimation"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - facial-nerve

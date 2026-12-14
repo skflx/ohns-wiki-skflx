@@ -1,6 +1,5 @@
 ---
 title: "Steroid-eluting sinus implants deliver localized anti-inflammatory therapy to prevent restenosis"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - steroid-implants

@@ -1,6 +1,5 @@
 ---
 title: "Bacterial tracheitis presents with toxic croup-like stridor, high fever, and thick subglottic mucopurulent pseudomembranes requiring urgent airway debridement"
-tier: "Tier II: Pediatric Airway Emergencies, Inflammatory Disorders & Ingestion"
 tags:
   - pediatrics
   - pediatric-airway

@@ -1,6 +1,5 @@
 ---
 title: "Excluding the branch to the hyoglossus and styloglossus prevents tongue retraction during hypoglossal nerve stimulation"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

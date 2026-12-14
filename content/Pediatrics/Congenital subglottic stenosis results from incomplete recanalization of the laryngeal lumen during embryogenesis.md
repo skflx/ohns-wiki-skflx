@@ -1,6 +1,5 @@
 ---
 title: "Congenital subglottic stenosis results from incomplete recanalization of the laryngeal lumen during embryogenesis"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - subglottic-stenosis

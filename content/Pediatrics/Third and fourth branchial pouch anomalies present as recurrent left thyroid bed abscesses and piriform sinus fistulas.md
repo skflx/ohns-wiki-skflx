@@ -1,6 +1,5 @@
 ---
 title: "Third and fourth branchial pouch anomalies present as recurrent left thyroid bed abscesses and piriform sinus fistulas"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - branchial-pouch

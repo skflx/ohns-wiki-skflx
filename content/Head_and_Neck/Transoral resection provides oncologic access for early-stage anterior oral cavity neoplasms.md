@@ -1,6 +1,5 @@
 ---
 title: "Transoral resection provides oncologic access for early-stage anterior oral cavity neoplasms"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

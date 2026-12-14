@@ -1,6 +1,5 @@
 ---
 title: "Lymphatic malformations are slow-flow vascular anomalies classified into macrocystic and microcystic lesions"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - vascular-malformations

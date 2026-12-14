@@ -1,6 +1,5 @@
 ---
 title: "Autologous fat grafting restores volume loss across facial aesthetic fat compartments"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - fat-grafting

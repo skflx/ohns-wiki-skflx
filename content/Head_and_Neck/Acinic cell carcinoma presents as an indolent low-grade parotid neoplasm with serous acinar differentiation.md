@@ -1,6 +1,5 @@
 ---
 title: "Acinic cell carcinoma presents as an indolent low-grade parotid neoplasm with serous acinar differentiation"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

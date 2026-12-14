@@ -1,6 +1,5 @@
 ---
 title: "Severely atrophic edentulous mandible fractures classified by Luhr mandate load-bearing reconstruction plate fixation"
-tier: "Tier III: Mandibular Fractures"
 tags:
   - trauma
   - mandible-fractures

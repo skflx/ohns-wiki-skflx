@@ -1,6 +1,5 @@
 ---
 title: "Congenital bilateral choanal atresia causes cyclical cyanosis relieved by crying and requires urgent oral airway placement"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - choanal-atresia

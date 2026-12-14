@@ -1,6 +1,5 @@
 ---
 title: "Retrobulbar hematoma requires emergent bedside lateral canthotomy and cantholysis"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - emergencies

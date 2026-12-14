@@ -1,6 +1,5 @@
 ---
 title: "The carotid sheath is composed of all three layers of deep cervical fascia and forms a vertical neurovascular conduit"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - cervical-fascia

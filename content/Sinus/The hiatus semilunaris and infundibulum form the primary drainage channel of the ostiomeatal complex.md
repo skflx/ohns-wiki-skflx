@@ -1,6 +1,5 @@
 ---
 title: "The hiatus semilunaris and infundibulum form the primary drainage channel of the ostiomeatal complex"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - anatomy

@@ -1,6 +1,5 @@
 ---
 title: "Viral laryngotracheobronchitis croup presents with a barking cough and subglottic steeple sign on radiography"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - airway-infections

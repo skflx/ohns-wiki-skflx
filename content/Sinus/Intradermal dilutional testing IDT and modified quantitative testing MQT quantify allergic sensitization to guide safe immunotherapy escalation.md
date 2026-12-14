@@ -1,6 +1,5 @@
 ---
 title: "Intradermal dilutional testing IDT and modified quantitative testing MQT quantify allergic sensitization to guide safe immunotherapy escalation"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Benign/Malignant Neoplasms"
 tags:
   - rhinology
   - allergy

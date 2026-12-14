@@ -1,6 +1,5 @@
 ---
 title: "Curved diamond and cutting burrs with continuous irrigation prevent frontal beak thermal osteonecrosis"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - frontal-drill-out

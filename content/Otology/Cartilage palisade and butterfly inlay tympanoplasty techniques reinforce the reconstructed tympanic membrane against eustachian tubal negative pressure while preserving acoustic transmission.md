@@ -1,6 +1,5 @@
 ---
 title: "Cartilage palisade and butterfly inlay tympanoplasty techniques reinforce the reconstructed tympanic membrane against eustachian tubal negative pressure while preserving acoustic transmission"
-tier: "Tier III: Specialized Otologic Surgery & Auditory Implantation"
 tags:
   - otology
   - tympanoplasty

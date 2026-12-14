@@ -1,6 +1,5 @@
 ---
 title: "Facial nerve schwannomas present with slow progressive paralysis or facial twitching along the Fallopian canal"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

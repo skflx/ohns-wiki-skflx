@@ -1,6 +1,5 @@
 ---
 title: "The superficial musculoaponeurotic system divides facial fat into distinct surgical planes"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - anatomy

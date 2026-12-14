@@ -1,6 +1,5 @@
 ---
 title: "Supraorbital ethmoid cells suspend the anterior ethmoidal artery below the skull base"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - radiology

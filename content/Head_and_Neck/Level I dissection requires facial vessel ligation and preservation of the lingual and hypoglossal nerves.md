@@ -1,6 +1,5 @@
 ---
 title: "Level I dissection requires facial vessel ligation and preservation of the lingual and hypoglossal nerves"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - neck-dissection

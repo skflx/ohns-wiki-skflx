@@ -1,6 +1,5 @@
 ---
 title: "Coronal and pretrichial open browlifts address severe brow ptosis with high versus low hairlines"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - browlift

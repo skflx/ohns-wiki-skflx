@@ -1,6 +1,5 @@
 ---
 title: "Floor of mouth carcinoma requires sublingual gland excision and Wharton duct relocation"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - oral-cavity

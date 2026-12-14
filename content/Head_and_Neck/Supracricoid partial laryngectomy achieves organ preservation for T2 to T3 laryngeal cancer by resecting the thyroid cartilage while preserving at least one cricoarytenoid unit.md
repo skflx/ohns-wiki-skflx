@@ -1,6 +1,5 @@
 ---
 title: "Supracricoid partial laryngectomy achieves organ preservation for T2 to T3 laryngeal cancer by resecting the thyroid cartilage while preserving at least one cricoarytenoid unit"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - laryngeal-cancer

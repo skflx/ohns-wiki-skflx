@@ -1,6 +1,5 @@
 ---
 title: "Persistent postural-perceptual dizziness is a chronic functional vestibular disorder treated with rehabilitation and SSRIs"
-tier: "Tier S: Vestibular Medicine Completion"
 tags:
   - otology
   - vestibular

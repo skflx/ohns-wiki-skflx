@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic repair of cerebrospinal fluid rhinorrhea employs systematic biochemical confirmation, intrathecal fluorescein localization, and multilayer underlay dural reconstruction to achieve primary closure"
-tier: "Tier VI: Endoscopic Skull Base Reconstruction & CSF Leak Closure"
 tags:
   - rhinology
   - csf-rhinorrhea

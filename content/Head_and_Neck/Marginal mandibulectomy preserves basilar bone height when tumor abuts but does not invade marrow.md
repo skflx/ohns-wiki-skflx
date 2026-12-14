@@ -1,6 +1,5 @@
 ---
 title: "Marginal mandibulectomy preserves basilar bone height when tumor abuts but does not invade marrow"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - mandibulectomy

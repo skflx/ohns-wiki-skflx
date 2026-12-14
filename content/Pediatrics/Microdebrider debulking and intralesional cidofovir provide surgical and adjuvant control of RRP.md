@@ -1,6 +1,5 @@
 ---
 title: "Microdebrider debulking and intralesional cidofovir provide surgical and adjuvant control of RRP"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - rrp

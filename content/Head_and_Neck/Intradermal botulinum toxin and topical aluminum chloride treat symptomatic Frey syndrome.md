@@ -1,6 +1,5 @@
 ---
 title: "Intradermal botulinum toxin and topical aluminum chloride treat symptomatic Frey syndrome"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

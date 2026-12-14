@@ -1,6 +1,5 @@
 ---
 title: "Rhinitis subtypes are differentiated into allergic, vasomotor, gustatory, and rhinitis medicamentosa"
-tier: "Tier V: Medical Rhinology, Immunotherapy, Systemic Vasculitides & Orbital Pathologies"
 tags:
   - sinus
   - rhinitis

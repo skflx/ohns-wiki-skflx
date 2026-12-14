@@ -1,6 +1,5 @@
 ---
 title: "Melkersson-Rosenthal syndrome is characterized by the classic triad of recurrent facial palsy, plicated tongue, and orofacial edema"
-tier: "Tier VI: Facial Nerve Disorders & Reanimation"
 tags:
   - otology
   - facial-nerve

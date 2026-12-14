@@ -1,6 +1,5 @@
 ---
 title: "Erb's point and the cervical plexus provide somatic sensory innervation to the head and neck"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - neuroanatomy

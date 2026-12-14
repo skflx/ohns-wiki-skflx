@@ -1,6 +1,5 @@
 ---
 title: "The Lund-Mackay CT scoring system quantifies sinonasal opacification and ostiomeatal occlusion"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - ct-imaging

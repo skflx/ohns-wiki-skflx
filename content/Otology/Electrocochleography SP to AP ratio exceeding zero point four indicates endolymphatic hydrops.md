@@ -1,6 +1,5 @@
 ---
 title: "Electrocochleography SP to AP ratio exceeding zero point four indicates endolymphatic hydrops"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - audiology

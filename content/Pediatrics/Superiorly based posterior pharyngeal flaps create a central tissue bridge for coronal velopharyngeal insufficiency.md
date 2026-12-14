@@ -1,6 +1,5 @@
 ---
 title: "Superiorly based posterior pharyngeal flaps create a central tissue bridge for coronal velopharyngeal insufficiency"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - vpi-surgery

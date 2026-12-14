@@ -1,6 +1,5 @@
 ---
 title: "Image-guided surgery registration and real-time tracking enhance navigation in distorted anatomy"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - igs

@@ -1,6 +1,5 @@
 ---
 title: "Scar revision employs Z-plasty W-plasty and geometric broken line closure along relaxed skin tension lines"
-tier: "Tier S: Auricular & Adjunct Aesthetic Surgery"
 tags:
   - fprs
   - scar-revision

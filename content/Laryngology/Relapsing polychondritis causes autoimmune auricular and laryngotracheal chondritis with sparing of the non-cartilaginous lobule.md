@@ -1,6 +1,5 @@
 ---
 title: "Relapsing polychondritis causes autoimmune auricular and laryngotracheal chondritis with sparing of the non-cartilaginous lobule"
-tier: "Tier I: Vocal Fold Microarchitecture & Phonosurgical Principles"
 tags:
   - laryngology
   - autoimmune

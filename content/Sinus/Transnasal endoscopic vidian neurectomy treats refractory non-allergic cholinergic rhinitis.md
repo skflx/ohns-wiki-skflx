@@ -1,6 +1,5 @@
 ---
 title: "Transnasal endoscopic vidian neurectomy treats refractory non-allergic cholinergic rhinitis"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - vidian-neurectomy

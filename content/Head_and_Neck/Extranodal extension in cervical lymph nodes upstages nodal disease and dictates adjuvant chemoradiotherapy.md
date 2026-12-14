@@ -1,6 +1,5 @@
 ---
 title: "Extranodal extension in cervical lymph nodes upstages nodal disease and dictates adjuvant chemoradiotherapy"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - lymph-nodes

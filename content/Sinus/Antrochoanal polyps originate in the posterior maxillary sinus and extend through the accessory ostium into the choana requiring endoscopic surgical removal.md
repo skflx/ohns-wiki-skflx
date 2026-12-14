@@ -1,6 +1,5 @@
 ---
 title: "Antrochoanal polyps originate in the posterior maxillary sinus and extend through the accessory ostium into the choana requiring endoscopic surgical removal"
-tier: "Tier III: Maxillary Sinus, Ostiomeatal Complex & Orbital Wall Anatomy"
 tags:
   - rhinology
   - nasal-polyp

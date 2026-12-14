@@ -1,6 +1,5 @@
 ---
 title: "Congenital aural atresiaplasty utilizes an anterior surgical approach along the glenoid fossa with split-thickness skin grafting to reconstruct the external auditory canal"
-tier: "Tier IV: Pediatric Syndromes, Craniofacial Anomalies & Genetic SNHL"
 tags:
   - otology
   - pediatrics

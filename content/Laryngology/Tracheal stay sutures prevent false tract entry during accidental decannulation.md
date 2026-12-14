@@ -1,6 +1,5 @@
 ---
 title: "Tracheal stay sutures prevent false tract entry during accidental decannulation"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - surgical-airway

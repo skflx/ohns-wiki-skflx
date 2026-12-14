@@ -1,6 +1,5 @@
 ---
 title: "Traumatic tympanic membrane perforations heal spontaneously in the majority of cases without early surgery"
-tier: "Tier I: Bedrock Foundations & Clinical Otology"
 tags:
   - otology
   - trauma

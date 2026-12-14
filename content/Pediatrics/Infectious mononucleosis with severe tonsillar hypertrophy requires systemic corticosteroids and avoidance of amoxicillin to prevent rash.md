@@ -1,6 +1,5 @@
 ---
 title: "Infectious mononucleosis with severe tonsillar hypertrophy requires systemic corticosteroids and avoidance of amoxicillin to prevent rash"
-tier: "Tier III: Pediatric Airway & Foreign Body Retrieval"
 tags:
   - pediatrics
   - infectious-mononucleosis

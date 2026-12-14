@@ -1,6 +1,5 @@
 ---
 title: "Congenital bilateral vocal fold paralysis presents with severe inspiratory stridor requiring airway protection"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - vocal-fold-paralysis

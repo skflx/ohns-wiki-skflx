@@ -1,6 +1,5 @@
 ---
 title: "The pre-epiglottic space enables rapid supraglottic cancer spread"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - surgical-anatomy

@@ -1,6 +1,5 @@
 ---
 title: "The Seddon and Sunderland classifications grade peripheral nerve injury from Class I neuropraxia to Class V neurotmesis"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

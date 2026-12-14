@@ -1,6 +1,5 @@
 ---
 title: "The anterolateral thigh free flap provides versatile soft tissue volume based on the LCFA"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - free-flaps

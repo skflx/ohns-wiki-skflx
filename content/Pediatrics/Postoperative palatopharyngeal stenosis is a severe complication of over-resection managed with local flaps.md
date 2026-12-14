@@ -1,6 +1,5 @@
 ---
 title: "Postoperative palatopharyngeal stenosis is a severe complication of over-resection managed with local flaps"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - complications

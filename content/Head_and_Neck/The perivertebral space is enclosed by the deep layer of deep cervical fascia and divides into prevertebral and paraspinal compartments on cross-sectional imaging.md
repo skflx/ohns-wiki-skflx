@@ -1,6 +1,5 @@
 ---
 title: "The perivertebral space is enclosed by the deep layer of deep cervical fascia and divides into prevertebral and paraspinal compartments on cross-sectional imaging"
-tier: "Tier II: Deep Neck Spaces & Cervical Fascia"
 tags:
   - head-and-neck
   - perivertebral-space

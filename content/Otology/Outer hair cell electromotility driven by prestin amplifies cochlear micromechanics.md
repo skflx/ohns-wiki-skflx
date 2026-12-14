@@ -1,6 +1,5 @@
 ---
 title: "Outer hair cell electromotility driven by prestin amplifies cochlear micromechanics"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - cochlea

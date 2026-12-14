@@ -1,6 +1,5 @@
 ---
 title: "Flow-volume loops differentiate fixed, variable extrathoracic, and variable intrathoracic upper airway obstruction"
-tier: "Tier I: Bedrock Foundations — Laryngeal Anatomy & Physiology"
 tags:
   - laryngology
   - pulmonary-physiology

@@ -1,6 +1,5 @@
 ---
 title: "Eagle syndrome causes recurrent cervicopharyngeal pain and foreign body sensation from an elongated styloid process"
-tier: "Tier II: Surgical Anatomy & Corridor Topography"
 tags:
   - otology
   - head-and-neck

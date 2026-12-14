@@ -1,6 +1,5 @@
 ---
 title: "Levels II through IV internal jugular chain dissection mobilizes the carotid sheath packet"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - neck-dissection

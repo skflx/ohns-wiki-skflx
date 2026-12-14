@@ -1,6 +1,5 @@
 ---
 title: "The ethmoid bulla serves as the principal anatomical anchor for anterior ethmoidectomy"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - anatomy

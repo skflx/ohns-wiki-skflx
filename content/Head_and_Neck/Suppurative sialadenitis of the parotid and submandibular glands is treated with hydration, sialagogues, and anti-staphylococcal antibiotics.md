@@ -1,6 +1,5 @@
 ---
 title: "Suppurative sialadenitis of the parotid and submandibular glands is treated with hydration, sialagogues, and anti-staphylococcal antibiotics"
-tier: "Tier I: Bedrock Foundations & Clinical Head & Neck"
 tags:
   - head-and-neck
   - salivary

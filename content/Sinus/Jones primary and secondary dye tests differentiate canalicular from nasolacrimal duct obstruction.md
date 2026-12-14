@@ -1,6 +1,5 @@
 ---
 title: "Jones primary and secondary dye tests differentiate canalicular from nasolacrimal duct obstruction"
-tier: "Tier I: Bedrock Foundations — Mucociliary Transit, Autonomics & Lateral Wall"
 tags:
   - rhinology
   - lacrimal

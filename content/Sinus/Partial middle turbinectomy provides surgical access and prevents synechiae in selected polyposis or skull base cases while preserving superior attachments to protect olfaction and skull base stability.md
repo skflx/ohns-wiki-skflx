@@ -1,6 +1,5 @@
 ---
 title: "Partial middle turbinectomy provides surgical access and prevents synechiae in selected polyposis or skull base cases while preserving superior attachments to protect olfaction and skull base stability"
-tier: "Tier II: Ostiomeatal Complex & Primary FESS"
 tags:
   - rhinology
   - middle-turbinate

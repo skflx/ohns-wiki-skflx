@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic airway dilation combines radial incisions with balloon bronchoplasty"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-stenosis

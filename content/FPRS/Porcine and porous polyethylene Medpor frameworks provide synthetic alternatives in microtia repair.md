@@ -1,6 +1,5 @@
 ---
 title: "Porcine and porous polyethylene Medpor frameworks provide synthetic alternatives in microtia repair"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - microtia

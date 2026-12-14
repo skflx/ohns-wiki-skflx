@@ -1,6 +1,5 @@
 ---
 title: "Type 2 CRS exhibits eosinophilic inflammation responsive to targeted biologics"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - crs-endotypes

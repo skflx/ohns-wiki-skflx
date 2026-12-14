@@ -1,6 +1,5 @@
 ---
 title: "Canal wall down mastoidectomy lowers the facial ridge and exteriorizes the mastoid into the ear canal"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - mastoidectomy

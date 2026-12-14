@@ -1,6 +1,5 @@
 ---
 title: "The anterolateral thigh flap provides versatile volume and can be harvested as a chimeric flap"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - reconstruction

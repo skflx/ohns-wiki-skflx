@@ -1,6 +1,5 @@
 ---
 title: "Injection laryngoplasty requires precise placement into lateral thyroarytenoid muscle"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - injection-laryngoplasty

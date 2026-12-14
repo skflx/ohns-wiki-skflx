@@ -1,6 +1,5 @@
 ---
 title: "Congenital cytomegalovirus infection is the most common non-genetic cause of pediatric sensorineural hearing loss"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - pediatrics
   - otology

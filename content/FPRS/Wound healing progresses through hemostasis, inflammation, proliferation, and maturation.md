@@ -1,6 +1,5 @@
 ---
 title: "Wound healing progresses through hemostasis, inflammation, proliferation, and maturation"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - wound-healing

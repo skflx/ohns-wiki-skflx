@@ -1,6 +1,5 @@
 ---
 title: "Pediatric acute bacterial tonsillitis is differentiated from viral pharyngitis using modified Centor criteria"
-tier: "Tier I: Bedrock Pediatric Principles & Airway"
 tags:
   - pediatrics
   - tonsillitis

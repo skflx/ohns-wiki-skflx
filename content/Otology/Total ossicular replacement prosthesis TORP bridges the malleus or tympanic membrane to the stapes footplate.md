@@ -1,6 +1,5 @@
 ---
 title: "Total ossicular replacement prosthesis TORP bridges the malleus or tympanic membrane to the stapes footplate"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - ossiculoplasty

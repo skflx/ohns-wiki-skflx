@@ -1,6 +1,5 @@
 ---
 title: "Intraoral vertical ramus osteotomy corrects mandibular prognathism without internal fixation to eliminate condylar torquing"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - orthognathic
   - ivro

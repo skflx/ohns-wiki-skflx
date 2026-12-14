@@ -1,6 +1,5 @@
 ---
 title: "Osteoplastic flap with frontal sinus obliteration manages lateral frontal disease and osteomyelitis"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - frontal-sinus

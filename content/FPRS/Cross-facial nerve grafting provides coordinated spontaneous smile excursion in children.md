@@ -1,6 +1,5 @@
 ---
 title: "Cross-facial nerve grafting provides coordinated spontaneous smile excursion in children"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - facial-reanimation

@@ -1,6 +1,5 @@
 ---
 title: "Pediatric craniofacial fractures demonstrate high elasticity and greenstick patterns governed by thick osteogenic periosteum"
-tier: "Tier VII: Pediatric Trauma & Orthognathic Surgery"
 tags:
   - trauma
   - pediatric

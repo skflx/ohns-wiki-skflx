@@ -1,6 +1,5 @@
 ---
 title: "Canalith repositioning maneuvers for atypical and refractory BPPV employ the Semont, Gufoni, and Yacovino maneuvers to clear debris from horizontal and vertical semicircular canals"
-tier: "Tier II: Vestibular Diagnostics & Neurotologic Conditions"
 tags:
   - otology
   - neurotology

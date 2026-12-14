@@ -1,6 +1,5 @@
 ---
 title: "Advancement flaps recruit adjacent tissue laxity along a linear vector without rotation"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - local-flaps

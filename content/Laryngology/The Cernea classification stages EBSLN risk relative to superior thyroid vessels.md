@@ -1,6 +1,5 @@
 ---
 title: "The Cernea classification stages EBSLN risk relative to superior thyroid vessels"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - thyroid-surgery

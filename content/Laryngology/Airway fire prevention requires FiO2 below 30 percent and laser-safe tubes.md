@@ -1,6 +1,5 @@
 ---
 title: "Airway fire prevention requires FiO2 below 30 percent and laser-safe tubes"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - patient-safety

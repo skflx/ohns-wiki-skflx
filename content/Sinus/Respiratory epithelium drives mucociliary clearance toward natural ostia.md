@@ -1,6 +1,5 @@
 ---
 title: "Respiratory epithelium drives mucociliary clearance toward natural ostia"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - physiology

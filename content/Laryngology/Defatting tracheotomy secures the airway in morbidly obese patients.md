@@ -1,6 +1,5 @@
 ---
 title: "Defatting tracheotomy secures the airway in morbidly obese patients"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - surgical-airway

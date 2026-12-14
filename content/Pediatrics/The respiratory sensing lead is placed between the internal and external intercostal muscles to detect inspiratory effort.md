@@ -1,6 +1,5 @@
 ---
 title: "The respiratory sensing lead is placed between the internal and external intercostal muscles to detect inspiratory effort"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

@@ -1,6 +1,5 @@
 ---
 title: "The labyrinthine segment is the narrowest portion of the Fallopian canal and most vulnerable to edema"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

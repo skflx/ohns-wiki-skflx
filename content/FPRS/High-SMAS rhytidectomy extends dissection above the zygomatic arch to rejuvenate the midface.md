@@ -1,6 +1,5 @@
 ---
 title: "High-SMAS rhytidectomy extends dissection above the zygomatic arch to rejuvenate the midface"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - rhytidectomy

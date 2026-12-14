@@ -1,6 +1,5 @@
 ---
 title: "Free gracilis muscle transfer provides dynamic smile restoration in chronic facial paralysis"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - facial-reanimation

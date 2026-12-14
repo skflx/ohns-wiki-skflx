@@ -1,6 +1,5 @@
 ---
 title: "The facial nerve traverses six distinct anatomical segments from the pons to the parotid gland"
-tier: "Tier VI: Facial Nerve Disorders, Decompression, Neuroma & Reanimation"
 tags:
   - otology
   - facial-nerve

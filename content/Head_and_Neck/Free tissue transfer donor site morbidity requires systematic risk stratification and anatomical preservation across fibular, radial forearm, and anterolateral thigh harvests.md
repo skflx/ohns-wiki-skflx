@@ -1,6 +1,5 @@
 ---
 title: "Free tissue transfer donor site morbidity requires systematic risk stratification and anatomical preservation across fibular, radial forearm, and anterolateral thigh harvests"
-tier: "Tier VI: Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - head-and-neck
   - reconstructive-surgery

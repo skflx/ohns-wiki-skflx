@@ -1,6 +1,5 @@
 ---
 title: "Topical mitomycin-C inhibits fibroblast proliferation and collagen deposition"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - pharmacology

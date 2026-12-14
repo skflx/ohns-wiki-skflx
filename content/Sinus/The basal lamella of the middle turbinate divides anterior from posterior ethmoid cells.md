@@ -1,6 +1,5 @@
 ---
 title: "The basal lamella of the middle turbinate divides anterior from posterior ethmoid cells"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - anatomy

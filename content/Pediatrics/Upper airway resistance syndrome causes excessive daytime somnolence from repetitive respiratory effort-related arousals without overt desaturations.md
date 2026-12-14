@@ -1,6 +1,5 @@
 ---
 title: "Upper airway resistance syndrome causes excessive daytime somnolence from repetitive respiratory effort-related arousals without overt desaturations"
-tier: "Tier I: Bedrock Foundations — Sleep Pathophysiology & Respiratory Effort Syndromes"
 tags:
   - sleep-medicine
   - uars

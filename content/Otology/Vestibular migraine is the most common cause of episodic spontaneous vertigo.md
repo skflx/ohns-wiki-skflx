@@ -1,6 +1,5 @@
 ---
 title: "Vestibular migraine is the most common cause of episodic spontaneous vertigo"
-tier: "Tier S: Vestibular Medicine Completion"
 tags:
   - otology
   - vestibular

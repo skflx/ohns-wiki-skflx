@@ -1,6 +1,5 @@
 ---
 title: "HPV-positive carcinoma of unknown primary is localized by palatine tonsillectomy and TORS lingual mucosectomy"
-tier: "Tier S: Second-Echelon Oncology Heads"
 tags:
   - head-and-neck
   - unknown-primary

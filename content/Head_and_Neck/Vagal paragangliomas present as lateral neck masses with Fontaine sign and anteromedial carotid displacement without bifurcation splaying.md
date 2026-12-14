@@ -1,6 +1,5 @@
 ---
 title: "Vagal paragangliomas present as lateral neck masses with Fontaine sign and anteromedial carotid displacement without bifurcation splaying"
-tier: "Tier IV: Thyroid, Parathyroid & Endocrine Head & Neck Surgery"
 tags:
   - head-and-neck
   - paraganglioma

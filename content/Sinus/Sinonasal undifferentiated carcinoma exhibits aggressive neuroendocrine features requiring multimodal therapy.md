@@ -1,6 +1,5 @@
 ---
 title: "Sinonasal undifferentiated carcinoma exhibits aggressive neuroendocrine features requiring multimodal therapy"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - oncology

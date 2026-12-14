@@ -1,6 +1,5 @@
 ---
 title: "Descending necrotizing mediastinitis from deep neck infections mandates urgent surgical drainage and broad-spectrum antimicrobial escalation"
-tier: "Tier II: Deep Neck Space Infections, Salivary Gland Disease & Cervical Lymphadenopathy"
 tags:
   - head-and-neck
   - deep-neck-infection

@@ -1,6 +1,5 @@
 ---
 title: "Mandibular symphyseal and parasymphyseal fractures require dual-plate fixation to neutralize torsional rotational vectors"
-tier: "Tier III: Mandibular Fractures"
 tags:
   - trauma
   - mandible-fractures

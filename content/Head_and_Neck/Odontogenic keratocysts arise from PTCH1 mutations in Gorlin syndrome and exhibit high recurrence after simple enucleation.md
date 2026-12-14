@@ -1,6 +1,5 @@
 ---
 title: "Odontogenic keratocysts arise from PTCH1 mutations in Gorlin syndrome and exhibit high recurrence after simple enucleation"
-tier: "Tier II: Mandibular, Maxillofacial & Odontogenic Pathology"
 tags:
   - head-and-neck
   - pathology

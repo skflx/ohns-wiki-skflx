@@ -1,6 +1,5 @@
 ---
 title: "Ohngren line divides the maxillary sinus into anteroinferior and posterosuperior prognostic compartments"
-tier: "Tier IV: Head & Neck Surgical Oncology, Endocrine Surgery, & Reconstruction"
 tags:
   - sinus
   - head-and-neck

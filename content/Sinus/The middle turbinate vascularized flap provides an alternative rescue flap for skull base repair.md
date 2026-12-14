@@ -1,6 +1,5 @@
 ---
 title: "The middle turbinate vascularized flap provides an alternative rescue flap for skull base repair"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - skull-base-reconstruction

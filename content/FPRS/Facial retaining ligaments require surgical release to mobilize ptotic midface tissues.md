@@ -1,6 +1,5 @@
 ---
 title: "Facial retaining ligaments require surgical release to mobilize ptotic midface tissues"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - anatomy

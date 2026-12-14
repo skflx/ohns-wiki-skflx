@@ -1,6 +1,5 @@
 ---
 title: "Head and neck arteriovenous malformations are staged by the Schobinger classification to guide embolization and complete surgical nidus resection"
-tier: "Tier II: Mandibular, Maxillofacial & Odontogenic Pathology"
 tags:
   - head-and-neck
   - vascular-anomalies

@@ -1,6 +1,5 @@
 ---
 title: "MRI T1, T2, and contrast protocols differentiate sinonasal neoplasms from inspissated secretions"
-tier: "Tier II: High-Resolution CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - mri-imaging

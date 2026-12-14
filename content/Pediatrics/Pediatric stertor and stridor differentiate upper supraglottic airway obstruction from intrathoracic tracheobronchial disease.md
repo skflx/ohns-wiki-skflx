@@ -1,6 +1,5 @@
 ---
 title: "Pediatric stertor and stridor differentiate upper supraglottic airway obstruction from intrathoracic tracheobronchial disease"
-tier: "Tier I: Bedrock Pediatric Principles & Airway"
 tags:
   - pediatrics
   - airway

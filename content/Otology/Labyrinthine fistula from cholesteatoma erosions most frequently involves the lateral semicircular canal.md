@@ -1,6 +1,5 @@
 ---
 title: "Labyrinthine fistula from cholesteatoma erosions most frequently involves the lateral semicircular canal"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - cholesteatoma

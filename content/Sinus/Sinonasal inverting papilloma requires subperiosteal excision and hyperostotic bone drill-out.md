@@ -1,6 +1,5 @@
 ---
 title: "Sinonasal inverting papilloma requires subperiosteal excision and hyperostotic bone drill-out"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - oncology

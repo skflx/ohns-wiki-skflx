@@ -1,6 +1,5 @@
 ---
 title: "Perforating the basal lamella inferomedially provides safe entry to posterior ethmoids"
-tier: "Tier III: Primary FESS Step-by-Step Execution"
 tags:
   - rhinology
   - fess

@@ -1,6 +1,5 @@
 ---
 title: "Epidermoid cysts adhere to the vocal ligament and require sharp dissection"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - pathology

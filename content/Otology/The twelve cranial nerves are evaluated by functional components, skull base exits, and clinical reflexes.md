@@ -1,6 +1,5 @@
 ---
 title: "The twelve cranial nerves are evaluated by functional components, skull base exits, and clinical reflexes"
-tier: "Tier I: Bedrock Foundations — Temporal Bone Anatomy & Lateral Skull Base Osteology"
 tags:
   - otology
   - skull-base

@@ -1,6 +1,5 @@
 ---
 title: "Second branchial cleft anomalies represent the most common branchial anomaly situated anterior to the sternocleidomastoid"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - branchial-cleft

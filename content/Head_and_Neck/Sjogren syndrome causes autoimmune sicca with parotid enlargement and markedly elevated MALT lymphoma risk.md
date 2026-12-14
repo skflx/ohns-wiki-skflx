@@ -1,6 +1,5 @@
 ---
 title: "Sjogren syndrome causes autoimmune sicca with parotid enlargement and markedly elevated MALT lymphoma risk"
-tier: "Tier S: Salivary & Systemic Clinic"
 tags:
   - head-and-neck
   - salivary

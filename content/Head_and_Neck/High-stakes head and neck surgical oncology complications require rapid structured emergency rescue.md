@@ -1,6 +1,5 @@
 ---
 title: "High-stakes head and neck surgical oncology complications require rapid structured emergency rescue"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - emergencies

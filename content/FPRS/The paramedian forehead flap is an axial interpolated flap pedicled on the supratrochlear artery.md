@@ -1,6 +1,5 @@
 ---
 title: "The paramedian forehead flap is an axial interpolated flap pedicled on the supratrochlear artery"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - interpolated-flaps

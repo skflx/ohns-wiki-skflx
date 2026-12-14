@@ -1,6 +1,5 @@
 ---
 title: "Frey syndrome results from aberrant auriculotemporal reinnervation of sweat glands after parotidectomy"
-tier: "Tier S: Salivary & Systemic Clinic"
 tags:
   - head-and-neck
   - parotid

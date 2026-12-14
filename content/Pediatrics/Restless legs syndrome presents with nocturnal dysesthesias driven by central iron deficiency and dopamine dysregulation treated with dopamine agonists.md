@@ -1,6 +1,5 @@
 ---
 title: "Restless legs syndrome presents with nocturnal dysesthesias driven by central iron deficiency and dopamine dysregulation treated with dopamine agonists"
-tier: "Tier I: Bedrock Foundations — Sleep Neurobiology & Movement Disorders"
 tags:
   - sleep-medicine
   - restless-legs-syndrome

@@ -1,6 +1,5 @@
 ---
 title: "Mastoid obliteration with local muscle flaps or bioactive glass reduces cavity volume and discharge"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - mastoid-obliteration

@@ -1,6 +1,5 @@
 ---
 title: "Hands-free stomaplasty stabilizes the peristomal contour using fascia lata slings"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - alaryngeal-voice

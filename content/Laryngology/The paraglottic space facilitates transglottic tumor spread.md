@@ -1,6 +1,5 @@
 ---
 title: "The paraglottic space facilitates transglottic tumor spread"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - surgical-anatomy

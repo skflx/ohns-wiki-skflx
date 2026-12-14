@@ -1,6 +1,5 @@
 ---
 title: "External laryngoceles herniate through the thyrohyoid membrane into the lateral neck"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

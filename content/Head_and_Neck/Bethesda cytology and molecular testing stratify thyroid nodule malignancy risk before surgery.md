@@ -1,6 +1,5 @@
 ---
 title: "Bethesda cytology and molecular testing stratify thyroid nodule malignancy risk before surgery"
-tier: "Tier S: Thyroid Oncology Completion"
 tags:
   - head-and-neck
   - thyroid

@@ -1,6 +1,5 @@
 ---
 title: "The KTP laser targets oxyhemoglobin at 532 nm for photoangiolysis"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - lasers

@@ -1,6 +1,5 @@
 ---
 title: "Salivary gland sialolithiasis management ranges from manual massage to sialendoscopy based on stone size and location"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - salivary-gland

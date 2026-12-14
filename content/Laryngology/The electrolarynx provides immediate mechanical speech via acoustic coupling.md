@@ -1,6 +1,5 @@
 ---
 title: "The electrolarynx provides immediate mechanical speech via acoustic coupling"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - alaryngeal-voice

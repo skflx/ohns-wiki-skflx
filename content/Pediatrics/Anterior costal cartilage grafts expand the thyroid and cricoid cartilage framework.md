@@ -1,6 +1,5 @@
 ---
 title: "Anterior costal cartilage grafts expand the thyroid and cricoid cartilage framework"
-tier: "Tier IV: Advanced Open Airway Reconstruction — LTR, CTR & Slide Tracheoplasty"
 tags:
   - pediatrics
   - airway-reconstruction

@@ -1,6 +1,5 @@
 ---
 title: "Odontogenic sinusitis arises from periapical maxillary dental pathology and oroantral fistulas"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - odontogenic-sinusitis

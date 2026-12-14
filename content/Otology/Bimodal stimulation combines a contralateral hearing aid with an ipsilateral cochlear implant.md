@@ -1,6 +1,5 @@
 ---
 title: "Bimodal stimulation combines a contralateral hearing aid with an ipsilateral cochlear implant"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - audiology

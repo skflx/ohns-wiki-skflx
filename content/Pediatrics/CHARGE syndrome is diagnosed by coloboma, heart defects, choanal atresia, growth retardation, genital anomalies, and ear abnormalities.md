@@ -1,6 +1,5 @@
 ---
 title: "CHARGE syndrome is diagnosed by coloboma, heart defects, choanal atresia, growth retardation, genital anomalies, and ear abnormalities"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - syndromes

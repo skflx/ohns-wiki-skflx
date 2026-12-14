@@ -1,6 +1,5 @@
 ---
 title: "Segmental mandibulectomy resects full-thickness bone for medullary invasion and irradiated bone recurrence"
-tier: "Tier III: Oral Cavity Carcinoma, Resection Margins, Pull-Through & Mandibulotomy"
 tags:
   - head-and-neck
   - mandibulectomy

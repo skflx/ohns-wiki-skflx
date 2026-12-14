@@ -1,6 +1,5 @@
 ---
 title: "Alar rim retraction requires non-anatomical contour grafts, batten grafts, or composite chondrocutaneous grafting based on the Gorney classification"
-tier: "Tier IV: Primary Structural Septorhinoplasty & Dynamic Tip Mechanics"
 tags:
   - fprs
   - rhinoplasty

@@ -1,6 +1,5 @@
 ---
 title: "Perineural tumor spread along cranial nerves V2, V3, and VII follows retrograde skull base pathways through the pterygopalatine fossa, foramen ovale, and stylomastoid foramen"
-tier: "Tier I: Skull Base & Neurotology"
 tags:
   - head-and-neck
   - skull-base

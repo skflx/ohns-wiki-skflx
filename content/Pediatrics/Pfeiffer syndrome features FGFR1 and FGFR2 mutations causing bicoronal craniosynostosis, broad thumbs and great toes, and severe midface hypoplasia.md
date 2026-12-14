@@ -1,6 +1,5 @@
 ---
 title: "Pfeiffer syndrome features FGFR1 and FGFR2 mutations causing bicoronal craniosynostosis, broad thumbs and great toes, and severe midface hypoplasia"
-tier: "Tier IV: Pediatric Syndromes, Craniofacial Anomalies & Genetic SNHL"
 tags:
   - pediatrics
   - craniofacial

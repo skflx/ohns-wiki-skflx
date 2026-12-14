@@ -1,6 +1,5 @@
 ---
 title: "Spontaneous CSF leaks are strongly associated with idiopathic intracranial hypertension and elevated BMI"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - csf-leak

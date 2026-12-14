@@ -1,6 +1,5 @@
 ---
 title: "Leech therapy with Hirudo medicinalis decompresses venous congested flaps with ciprofloxacin prophylaxis for Aeromonas hydrophila"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - head-and-neck
   - medicinal-leeches

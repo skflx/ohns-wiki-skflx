@@ -1,6 +1,5 @@
 ---
 title: "Tracheostomy provides immediate definitive relief for severe life-threatening refractory obstructive sleep apnea"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

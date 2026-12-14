@@ -1,6 +1,5 @@
 ---
 title: "Horizontal supraglottic laryngectomy resects supraglottic cancer while preserving vocal folds"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - oncology

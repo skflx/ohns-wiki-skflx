@@ -1,6 +1,5 @@
 ---
 title: "The mucosal wave travels as a fluid mechanical displacement"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - mucosal-wave

@@ -1,6 +1,5 @@
 ---
 title: "Lumbar drain placement and ICP management lower the risk of postoperative CSF fistula recurrence"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - lumbar-drain

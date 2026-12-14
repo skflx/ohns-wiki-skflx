@@ -1,6 +1,5 @@
 ---
 title: "Load-sharing fixation relies on anatomically interlocked bone fragments to share compressive masticatory forces"
-tier: "Tier II: Biomechanics & Rigid Fixation"
 tags:
   - trauma
   - load-sharing

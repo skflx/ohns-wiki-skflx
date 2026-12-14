@@ -1,6 +1,5 @@
 ---
 title: "oVEMP evaluates the utricle and superior vestibular nerve via crossed inferior oblique excitation"
-tier: "Tier I: Bedrock Foundations — Cochlear Micromechanics, Auditory Electrophysiology & Vestibular Testing"
 tags:
   - otology
   - vestibular

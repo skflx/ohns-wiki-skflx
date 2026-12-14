@@ -1,6 +1,5 @@
 ---
 title: "Autologous fat augmentation requires overcorrection for resorption"
-tier: "Tier III: Neurolaryngology & Framework Surgery"
 tags:
   - laryngology
   - biomaterials

@@ -1,6 +1,5 @@
 ---
 title: "Comminuted posterior table frontal sinus fractures with dural lacerations mandate frontal sinus cranialization"
-tier: "Tier V: Frontal Sinus & Skull Base"
 tags:
   - trauma
   - frontal-sinus

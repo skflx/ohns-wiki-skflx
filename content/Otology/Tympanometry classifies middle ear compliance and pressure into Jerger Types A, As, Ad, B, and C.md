@@ -1,6 +1,5 @@
 ---
 title: "Tympanometry classifies middle ear compliance and pressure into Jerger Types A, As, Ad, B, and C"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - otology
   - audiology

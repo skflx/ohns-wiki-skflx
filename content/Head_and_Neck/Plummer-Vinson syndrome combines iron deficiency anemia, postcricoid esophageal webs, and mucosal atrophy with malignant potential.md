@@ -1,6 +1,5 @@
 ---
 title: "Plummer-Vinson syndrome combines iron deficiency anemia, postcricoid esophageal webs, and mucosal atrophy with malignant potential"
-tier: "Tier IV: Head & Neck Surgical Oncology, Endocrine Surgery, & Reconstruction"
 tags:
   - head-and-neck
   - esophageal-disorders

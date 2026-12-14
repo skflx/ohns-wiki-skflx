@@ -1,6 +1,5 @@
 ---
 title: "The lateral neck thumb sign and steeple sign differentiate epiglottitis from croup on plain radiography"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - pediatrics

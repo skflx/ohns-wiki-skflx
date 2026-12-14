@@ -1,6 +1,5 @@
 ---
 title: "Active middle ear implants drive ossicular vibration via floating mass transducers to rehabilitate sensorineural and mixed hearing loss without external canal occlusion"
-tier: "Tier III: Specialized Otologic Surgery & Auditory Implantation"
 tags:
   - otology
   - neurotology

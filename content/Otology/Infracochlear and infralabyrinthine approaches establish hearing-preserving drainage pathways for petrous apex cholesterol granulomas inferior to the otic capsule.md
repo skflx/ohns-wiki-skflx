@@ -1,6 +1,5 @@
 ---
 title: "Infracochlear and infralabyrinthine approaches establish hearing-preserving drainage pathways for petrous apex cholesterol granulomas inferior to the otic capsule"
-tier: "Tier IV: Complex Lateral Skull Base Surgery & Petrosectomy"
 tags:
   - neurotology
   - lateral-skull-base

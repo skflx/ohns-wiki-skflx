@@ -1,6 +1,5 @@
 ---
 title: "Acoustic rhinometry and rhinomanometry evaluate internal nasal valve geometry and dynamic airflow resistance through cross-sectional area and transnasal pressure measurements"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - nasal-valve

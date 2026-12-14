@@ -1,6 +1,5 @@
 ---
 title: "Monofilament versus braided absorbable and non-absorbable sutures have distinct tissue reactivity"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - fprs
   - biomaterials

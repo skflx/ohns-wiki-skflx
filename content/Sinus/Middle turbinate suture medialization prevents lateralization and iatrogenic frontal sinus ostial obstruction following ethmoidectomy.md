@@ -1,6 +1,5 @@
 ---
 title: "Middle turbinate suture medialization prevents lateralization and iatrogenic frontal sinus ostial obstruction following ethmoidectomy"
-tier: "Tier V: Rhinology & Functional Endoscopic Sinus Surgery"
 tags:
   - rhinology
   - middle-turbinate

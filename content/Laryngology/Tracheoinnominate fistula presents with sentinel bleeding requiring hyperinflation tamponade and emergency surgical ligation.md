@@ -1,6 +1,5 @@
 ---
 title: "Tracheoinnominate fistula presents with sentinel bleeding requiring hyperinflation tamponade and emergency surgical ligation"
-tier: "Tier VII: Advanced Open Airway & Complex Laryngeal Framework Reconstruction"
 tags:
   - laryngology
   - tracheostomy-complications

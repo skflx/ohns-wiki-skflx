@@ -1,6 +1,5 @@
 ---
 title: "Acute invasive fungal rhinosinusitis requires emergent surgical debridement and systemic amphotericin B"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - emergencies

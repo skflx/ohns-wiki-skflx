@@ -1,6 +1,5 @@
 ---
 title: "Epithelial tight junctions and antimicrobial peptides form the primary sinonasal mucosal barrier"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - epithelial-barrier

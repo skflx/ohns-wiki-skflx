@@ -1,6 +1,5 @@
 ---
 title: "Transprosthetic TEP leaks occur through the valve due to Candida biofilm or wear"
-tier: "Tier VII: Laryngeal Oncology & Conservation Surgery"
 tags:
   - laryngology
   - alaryngeal-voice

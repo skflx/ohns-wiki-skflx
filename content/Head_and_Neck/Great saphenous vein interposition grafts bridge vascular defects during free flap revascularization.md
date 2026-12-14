@@ -1,6 +1,5 @@
 ---
 title: "Great saphenous vein interposition grafts bridge vascular defects during free flap revascularization"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - microsurgery

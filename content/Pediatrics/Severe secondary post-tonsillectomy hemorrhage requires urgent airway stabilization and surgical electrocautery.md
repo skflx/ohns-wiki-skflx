@@ -1,6 +1,5 @@
 ---
 title: "Severe secondary post-tonsillectomy hemorrhage requires urgent airway stabilization and surgical electrocautery"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - emergencies

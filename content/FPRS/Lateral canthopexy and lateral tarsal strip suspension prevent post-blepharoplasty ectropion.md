@@ -1,6 +1,5 @@
 ---
 title: "Lateral canthopexy and lateral tarsal strip suspension prevent post-blepharoplasty ectropion"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - blepharoplasty

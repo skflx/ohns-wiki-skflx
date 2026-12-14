@@ -1,6 +1,5 @@
 ---
 title: "The coagulation cascade is organized into extrinsic, intrinsic, and common pathways evaluated by PT and aPTT"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Triangles, Head & Neck Anatomy & Microvascular Principles"
 tags:
   - head-and-neck
   - hematology

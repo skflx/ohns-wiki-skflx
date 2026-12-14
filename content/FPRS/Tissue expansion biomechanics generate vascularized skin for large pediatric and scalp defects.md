@@ -1,6 +1,5 @@
 ---
 title: "Tissue expansion biomechanics generate vascularized skin for large pediatric and scalp defects"
-tier: "Tier II: Cutaneous Reconstruction, Local & Regional Flaps, Skin Grafts"
 tags:
   - fprs
   - tissue-expansion

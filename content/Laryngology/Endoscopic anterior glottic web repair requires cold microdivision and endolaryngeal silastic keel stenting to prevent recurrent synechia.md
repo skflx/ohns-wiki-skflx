@@ -1,6 +1,5 @@
 ---
 title: "Endoscopic anterior glottic web repair requires cold microdivision and endolaryngeal silastic keel stenting to prevent recurrent synechia"
-tier: "Tier VI: Complex Cricotracheal Reconstruction & Revision Laryngology"
 tags:
   - laryngology
   - glottic-web

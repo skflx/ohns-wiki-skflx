@@ -1,6 +1,5 @@
 ---
 title: "The posterior cricoarytenoid is the sole vocal fold abductor"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - myology

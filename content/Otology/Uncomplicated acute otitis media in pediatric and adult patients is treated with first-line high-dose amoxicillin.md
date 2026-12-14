@@ -1,6 +1,5 @@
 ---
 title: "Uncomplicated acute otitis media in pediatric and adult patients is treated with first-line high-dose amoxicillin"
-tier: "Tier I: Bedrock Foundations & Clinical Otology"
 tags:
   - otology
   - otitis-media

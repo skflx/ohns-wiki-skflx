@@ -1,6 +1,5 @@
 ---
 title: "The translabyrinthine approach provides direct exposure of the internal auditory canal with complete hearing sacrifice"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

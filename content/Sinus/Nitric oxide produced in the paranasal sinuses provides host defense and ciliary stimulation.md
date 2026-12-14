@@ -1,6 +1,5 @@
 ---
 title: "Nitric oxide produced in the paranasal sinuses provides host defense and ciliary stimulation"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - rhinology
   - nitric-oxide

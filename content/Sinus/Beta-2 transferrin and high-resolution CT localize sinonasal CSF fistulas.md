@@ -1,6 +1,5 @@
 ---
 title: "Beta-2 transferrin and high-resolution CT localize sinonasal CSF fistulas"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - csf-leak

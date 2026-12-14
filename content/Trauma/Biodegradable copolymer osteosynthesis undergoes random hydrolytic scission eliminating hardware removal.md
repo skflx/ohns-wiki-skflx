@@ -1,6 +1,5 @@
 ---
 title: "Biodegradable copolymer osteosynthesis undergoes random hydrolytic scission eliminating hardware removal"
-tier: "Tier II: Biomechanics & Rigid Fixation"
 tags:
   - trauma
   - biomaterials

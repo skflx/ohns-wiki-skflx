@@ -1,6 +1,5 @@
 ---
 title: "Stenstrom and Chongchet cartilage scoring utilizes Gibson's principle to fold the antihelix"
-tier: "Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"
 tags:
   - fprs
   - otoplasty

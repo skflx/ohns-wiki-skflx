@@ -1,6 +1,5 @@
 ---
 title: "The FPRS Knowledge Graph provides a structured mastery curriculum"
-tier: "Subspecialty Master Map of Content (MOC) & Residency Curriculum"
 tags:
   - fprs
   - facial-plastics
@@ -40,35 +39,12 @@ Welcome to the **Comprehensive Facial Plastic & Reconstructive Surgery (FPRS) Kn
 > | **Illustrated Cards** | **52 notes (104 figs)** | High-yield operative line drawings and anatomical diagrams |
 > | **Personal Notes Guard** | **100% verified** | Cryptographically guarded resident notes region |
 > | **Active Wiki-Links** | **929 links** | Bidirectional knowledge graph traversal web |
-> | **Mastery Pyramid** | **7 Progressive Tiers** | From Bedrock Foundations to High-Stakes Complication Rescue |
-
-```mermaid
-%% FPRS Surgery Mastery Progression | mode: flowchart | why: the seven tiers build in order and the supplementary tier sits alongside
-flowchart TD
-  T1["Tier I: Bedrock Foundations — Angiosomes, Biomechanics, SMAS & Facial Nerve Planes"]
-  T1 --> T2["Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"]
-  T2 --> T3["Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"]
-  T3 --> T4["Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"]
-  T4 --> T5["Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation"]
-  T5 --> T6["Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"]
-  T6 --> T7["Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"]
-  T7 -.->|"supplement"| TS["Tier S: Auricular & Adjunct Aesthetic Surgery Completion"]
-  classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-  class T1,T2 blue
-  classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
-  class T3,T4,T5 green
-  classDef purple fill:#f3e8ff,stroke:#9333ea,color:#581c87
-  class T6,T7 purple
-  classDef orange fill:#ffedd5,stroke:#ea580c,color:#7c2d12
-  class TS orange
-```
-*Figure: Tiers I to VII build from foundations to advanced surgery; Tier S collects supplementary topics. Source: this note.*
 
 ---
 
-## Tier I: Bedrock Foundations — Angiosomes, Biomechanics, SMAS & Facial Nerve Planes
+## Bedrock Foundations — Angiosomes, Biomechanics, SMAS & Facial Nerve Planes
 
-### 📖 Tier I Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Facial Topographic Subunits & Relaxed Skin Tension Lines (RSTLs)**
 
@@ -104,9 +80,9 @@ The **[[The superficial musculoaponeurotic system divides facial fat into distin
 >   * Runs deep to the platysma and investing cervical fascia; safely preserved during submandibular dissection by staying strictly in the subplatysmal plane or ligating and elevating the anterior facial vein superiorly (Martin’s maneuver).  
 > * **[[The great auricular nerve emerges at Erb's point and is vulnerable during rhytidectomy|Great Auricular Nerve (GAN)]]:** Emerges at Erb’s point ($6.5\text{ cm}$ inferior to the external auditory canal on the mid-belly of the SCM). Deep to [[MACS lift and SMAS plication provide vertical vector elevation via suspension purse-string sutures|SMAS]]/platysma; superficial to deep investing fascia. Sensation to lower 2/3 of auricle. Most commonly injured nerve in facelift surgery.
 
-### 🎯 Tier I Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier I Foundations**
+> [!NOTE] **Self-Assessment Checkpoint: Foundations**
 > 1. **Why does elevating a temple flap directly on the deep temporal fascia protect the [[Pitanguy's line defines the danger zone for the frontal branch of the facial nerve|frontal branch of the facial nerve]]?**  
 >    - *Answer / Clinical Rationale*: The frontal branch travels within the sub-temporoparietal fascia (sub-TPF) / innominate fascia. The deep temporal fascia (DTF) lies deep to the loose areolar "innominate" tissue plane. Dissecting directly against the glistening white DTF ensures the nerve remains safely elevated within the superiorly reflected superficial flap (see [[Pitanguy's line defines the danger zone for the frontal branch of the facial nerve|Pitanguy's Line & Temporal Planes]]).  
 > 2. **Why must the zygocutaneous and masseteric retaining ligaments be released in [[Deep-plane rhytidectomy mobilizes the skin and SMAS as a composite flap across retaining ligaments|deep-plane rhytidectomy]]?**  
@@ -114,9 +90,9 @@ The **[[The superficial musculoaponeurotic system divides facial fat into distin
 
 ---
 
-## Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts
+## Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts
 
-### 📖 Tier II Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Primary Defect Closure & Dog-Ear Management**
 
@@ -153,9 +129,9 @@ The **[[The superficial musculoaponeurotic system divides facial fat into distin
 >   * *[[Full-thickness and split-thickness skin grafts differ in primary contraction and vascular take|Full-Thickness Skin Graft]] (FTSG):* Contains epidermis and entire dermis with adnexal structures. High primary contraction (due to elastin recoil), minimal secondary contraction; excellent color and texture match (preauricular, postauricular, supraclavicular). Higher metabolic requirement; lower graft "take" on marginal beds.  
 >   * *[[Full-thickness and split-thickness skin grafts differ in primary contraction and vascular take|Split-Thickness Skin Graft]] (STSG):* Contains epidermis and variable portion of dermis ($0.012\text{–}0.018\text{ inches}$). Low primary contraction, high secondary contracture; poor texture/pigmentation match. High take rate on compromised beds.
 
-### 🎯 Tier II Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier II Cutaneous Reconstruction**
+> [!NOTE] **Self-Assessment Checkpoint: Cutaneous Reconstruction**
 > 1. **Why did Zitelli modify the classic Esser bilobed flap from a 180° total arc of rotation to an arc ≤90°?**  
 >    - *Answer / Clinical Rationale*: The original 180° arc generated severe standing cutaneous cones, extreme closing tension vectors, and a high rate of flap "pincushioning" (trap-door deformity) and alar rim distortion. Restricting the total arc to $\le 90^\circ$ ($45^\circ$ between primary and secondary lobes) distributes tension smoothly into the lax upper dorsum without elevating the alar margin (see [[The Zitelli bilobed flap restricts rotation to ninety degrees to prevent pincushioning|Zitelli Bilobed Flap]]).  
 > 2. **Where does the labial artery run in relation to the vermilion border, and why is this critical when carving an [[Abbe and Estlander cross-lip flaps are pedicled on the labial artery to repair lip defects|Abbe flap]]?**  
@@ -163,9 +139,9 @@ The **[[The superficial musculoaponeurotic system divides facial fat into distin
 
 ---
 
-## Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting
+## Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting
 
-### 📖 Tier III Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Aesthetic Proportions & Nasal Analysis**
 
@@ -214,9 +190,9 @@ flowchart TD
 >   * *[[Pollybeak deformities arise from cartilaginous over-projection or supratip soft tissue fibrosis|Cartilaginous Pollybeak]]:* Inadequate resection of the anterior septal angle or excessive reduction of the bony dorsum relative to cartilaginous vault. Solution: Revision excision of dorsal septum.  
 >   * *[[Pollybeak deformities arise from cartilaginous over-projection or supratip soft tissue fibrosis|Soft Tissue Pollybeak]]:* Thick sebaceous skin failure to redrape over supratip dead space, forming fibrotic scar. Solution: Triamcinolone acetonide ($10\text{–}40\text{ mg/mL}$) injection, taped pressure dressing, surgical defatting.
 
-### 🎯 Tier III Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier III Rhinoplasty**
+> [!NOTE] **Self-Assessment Checkpoint: Rhinoplasty**
 > 1. **How does a spreader graft prevent an [[Spreader grafts restore internal nasal valve patency and prevent inverted-V deformity|inverted-V deformity]] post-rhinoplasty?**  
 >    - *Answer / Clinical Rationale*: Resection of a cartilaginous dorsal hump severs the T-shaped horizontal fusion between the upper lateral cartilages and the dorsal septum. [[Spreader grafts restore internal nasal valve patency and prevent inverted-V deformity|Spreader grafts]] restore the natural stenting separation between the septum and ULCs, preventing inferomedial collapse of the ULCs and the resulting visible skeletonization of the caudal nasal bone edges (see [[Spreader grafts restore internal nasal valve patency and prevent inverted-V deformity|Spreader Grafts]]).  
 > 2. **Differentiate a Lateral Crural Steal from a [[Lateral crural steal and overlay maneuvers dynamically modify tip rotation and projection|Lateral Crural Overlay]].**  
@@ -224,9 +200,9 @@ flowchart TD
 
 ---
 
-## Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift
+## Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift
 
-### 📖 Tier IV Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Rhytidectomy Planes & Deep-Plane Dissection**
 
@@ -249,9 +225,9 @@ flowchart TD
 > * **[[Endoscopic browlift releases the conjoint tendon and arcus marginalis along the supraorbital rim|Endoscopic Browlift Technique]]:** Five small radial incisions ($1\text{–}2\text{ cm}$) behind hairline. Dissection: Subperiosteal across the central forehead down to the supraorbital rim; subgaleal/sub-TPF in the temporal zones directly over the deep temporal fascia proper.  
 > * **Landmarks & Releases:** Release the conjoint tendon and arcus marginalis along the supraorbital rim. Identify and preserve the supraorbital and supratrochlear neurovascular bundles. Cauterize the **[[The sentinel vein marks the trajectory of the frontal branch of the facial nerve|sentinel vein]]** (branch of internal maxillary/ophthalmic system). Resect or avulse the [[Endoscopic browlift releases the conjoint tendon and arcus marginalis along the supraorbital rim|corrugator supercilii]] and procerus muscles to soften vertical/horizontal glabellar furrows. Fixation via Endotine, cortical bone tunnels, or mini-screws.
 
-### 🎯 Tier IV Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier IV Facial Rejuvenation**
+> [!NOTE] **Self-Assessment Checkpoint: Facial Rejuvenation**
 > 1. **What muscle separates the medial and central fat compartments of the lower eyelid?**  
 >    - *Answer / Clinical Rationale*: The **[[Lower blepharoplasty addresses fat herniation while preserving the inferior oblique muscle|inferior oblique muscle]]**. During transconjunctival or transcutaneous [[Lower blepharoplasty addresses fat herniation while preserving the inferior oblique muscle|fat transposition]]/reduction, this muscle must be visualized and carefully preserved to prevent diplopia secondary to muscle injury or scarring.  
 > 2. **What is the significance of the sentinel vein during an [[Endoscopic browlift releases the conjoint tendon and arcus marginalis along the supraorbital rim|endoscopic browlift]]?**  
@@ -259,9 +235,9 @@ flowchart TD
 
 ---
 
-## Tier V: Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation
+## Otoplasty, Auricular Frameworks & Comprehensive Facial Reanimation
 
-### 📖 Tier V Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Otoplasty & Auricular Deformities**
 
@@ -285,9 +261,9 @@ flowchart TD
 
 **Key Reanimation Links**: [[Epineural neurorrhaphy and cable nerve grafting restore facial continuity within twelve months|Direct Nerve Repair & Cable Grafts]] · [[The masseteric nerve provides a dense motor donor for single-stage facial reanimation|Masseteric Nerve Transfer]] · [[Free gracilis muscle transfer provides dynamic smile restoration in chronic facial paralysis|Free Gracilis Muscle Transfer]] · [[Upper eyelid platinum weights and lateral tarsal strips protect the cornea in flaccid facial paralysis|Platinum Weights & Static Eye Protection]]
 
-### 🎯 Tier V Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier V [[Mustarde and Furnas sutures correct antihelical effacement and conchal hypertrophy|Otoplasty]] & Reanimation**
+> [!NOTE] **Self-Assessment Checkpoint: [[Mustarde and Furnas sutures correct antihelical effacement and conchal hypertrophy|Otoplasty]] & Reanimation**
 > 1. **Why is the masseteric nerve (CN V3 branch) preferred over the classic [[Cross-facial nerve grafting provides coordinated spontaneous smile excursion in children|cross-facial nerve graft]] ([[Cross-facial nerve grafting provides coordinated spontaneous smile excursion in children|CFNG]]) as a single-stage motor donor for gracilis free transfer in adults?**  
 >    - *Answer / Clinical Rationale*: The masseteric nerve provides a dense source of pure motor axons in close proximity to the recipient site, generating powerful, predictable commissural excursion (often $>1\text{ cm}$) and rapid reinnervation (within 3–6 months), whereas single-stage [[Cross-facial nerve grafting provides coordinated spontaneous smile excursion in children|CFNG]] exhibits prolonged axonal transit time across the face and lower ultimate axonal volume in adult patients (see [[The masseteric nerve provides a dense motor donor for single-stage facial reanimation|Masseteric Nerve Transfer]]).  
 > 2. **What is Gibson’s principle of cartilage warping, and how does it dictate Stenstrom’s [[Mustarde and Furnas sutures correct antihelical effacement and conchal hypertrophy|otoplasty]] technique?**  
@@ -295,9 +271,9 @@ flowchart TD
 
 ---
 
-## Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)
+## Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)
 
-### 📖 Tier VI Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Mandibular Biomechanics & Champy’s Ideal Lines of Osteosynthesis**
 
@@ -321,9 +297,9 @@ flowchart TD
 > * **[[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|Retrobulbar Hematoma Emergency]]:** Sudden proptosis, severe pain, decreased visual acuity, afferent pupillary defect (Marcus Gunn pupil), and elevated intraocular pressure ($IOP > 40\text{ mmHg}$).  
 >   * **Immediate Bedside Intervention:** *Emergent [[Post-blepharoplasty retrobulbar hematoma requires immediate bedside decompression to prevent blindness|Lateral Canthotomy]] and [[Post-blepharoplasty retrobulbar hematoma requires immediate bedside decompression to prevent blindness|Inferior Cantholysis]]*. Do NOT delay for CT scan. Administer IV Mannitol, high-dose Dexamethasone, and topical Timolol/Acetazolamide drops.
 
-### 🎯 Tier VI Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier VI Maxillofacial Trauma**
+> [!NOTE] **Self-Assessment Checkpoint: Maxillofacial Trauma**
 > 1. **Why is a pediatric "white-eyed" blowout fracture considered a true surgical emergency compared to a comminuted adult blowout fracture?**  
 >    - *Answer / Clinical Rationale*: In children, elastic greenstick bone fractures can immediately spring back (trapdoor mechanism), incarcerating the inferior rectus muscle and surrounding fibrofatty tissue. This induces acute muscle ischemia, rapid necrosis, and permanent fibrotic restriction within 24–48 hours, alongside potentially severe vagal bradycardia via the [[Pediatric white-eyed blowout fractures cause muscle entrapment requiring emergent surgical release|oculocardiac reflex]] (see [[Pediatric white-eyed blowout fractures cause muscle entrapment requiring emergent surgical release|Pediatric Trapdoor Fracture]]).  
 > 2. **What is the sequence of steps for performing an emergent [[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|lateral canthotomy]] and [[Post-blepharoplasty retrobulbar hematoma requires immediate bedside decompression to prevent blindness|inferior cantholysis]]?**  
@@ -331,9 +307,9 @@ flowchart TD
 
 ---
 
-## Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction
+## Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction
 
-### 📖 Tier VII Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 ### **1. Free Flap Selection Matrix in Head & Neck FPRS**
 
@@ -370,9 +346,9 @@ The **[[Microvascular free flap salvage requires urgent re-exploration within tw
 ========================================================================================
 ```
 
-### 🎯 Tier VII Self-Assessment Checkpoint
+### 🎯 Self-Assessment Checkpoint
 
-> [!NOTE] **Self-Assessment Checkpoint: Tier VII Microvascular Surgery**
+> [!NOTE] **Self-Assessment Checkpoint: Microvascular Surgery**
 > 1. **Why is preserving the distal 5 cm of the fibular bone mandatory during [[Osteoradionecrosis of the mandible requires radical bony debridement and vascularized fibula free flap repair|fibula free flap]] harvest?**  
 >    - *Answer / Clinical Rationale*: The distal $5\text{ cm}$ of the fibula stabilizes the lateral malleolus and provides insertion for the anterior and posterior talofibular and calcaneofibular ligaments. Harvesting bone within this distal zone disrupts the mortise joint, leading to severe [[Preserving the distal five centimeters of the fibula prevents ankle instability and talar tilt|ankle instability]] and permanent valgus talar tilt (see [[Preserving the distal five centimeters of the fibula prevents ankle instability and talar tilt|Distal Fibula Preservation]]).  
 > 2. **Why is antibiotic prophylaxis with Ciprofloxacin mandatory when applying medicinal leeches to a congested flap?**  
@@ -380,9 +356,9 @@ The **[[Microvascular free flap salvage requires urgent re-exploration within tw
 
 ---
 
-## Tier S: Auricular & Adjunct Aesthetic Surgery Completion
+## Auricular & Adjunct Aesthetic Surgery Completion
 
-### 📖 Tier S Clinical Foundations & Craft Nuances
+### 📖 Clinical Foundations & Craft Nuances
 
 - **Microtia Reconstruction**: [[Microtia autologous costal cartilage framework stages balance four-stage Brent and two-stage Nagata reconstruction protocols|Microtia Reconstruction (Brent/Nagata/Medpor)]]
 - **Keloids & Hypertrophic Scars**: [[Hypertrophic scars and keloids result from abnormal TGF-beta signaling and collagen deposition|Keloid Multimodal Management]]
@@ -393,17 +369,17 @@ The **[[Microvascular free flap salvage requires urgent re-exploration within tw
 
 ## Operative Verification & High-Stakes FPRS Complication Matrix
 
-For complete landmarking, failure modes, and systematic rescue drills across all seven tiers, refer to the master procedural safety note: **[[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes FPRS Complications & Rescue Protocols Matrix]]**.
+For complete landmarking, failure modes, and systematic rescue drills, refer to the master procedural safety note: **[[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|High-Stakes FPRS Complications & Rescue Protocols Matrix]]**.
 
-| Tier | Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
-| :---- | :---- | :---- | :---- | :---- |
-| **I** | SMAS Dissection & Nerve Sparing | Pitanguy's line; Deep temporal fascia; Subplatysmal plane | Frontal branch transection during temporal flap elevation | Stay strictly on the glistening white deep temporal fascia; never enter the sub-TPF innominate fat layer. |
-| **II** | Paramedian Forehead Flap (PFF) | Supratrochlear artery pedicle ($1.7\text{–}2.2\text{ cm}$ from midline) | Flap necrosis from over-narrowing the base or transecting the pedicle near orbital rim | Preserve at least a $1.2\text{–}1.5\text{ cm}$ pedicle width; dissect subperiosteally in the lowest $1\text{ cm}$ above orbital rim. |
-| **III** | Structural Septorhinoplasty | Internal nasal valve; dorsal septum; lateral crural integrity | Inverted-V deformity and internal valve collapse following dorsal hump reduction | Place bilateral autologous cartilaginous spreader grafts or turn-in spreader flaps. |
-| **IV** | Lower Blepharoplasty | Middle lamella; Arcus marginalis; Inferior oblique muscle | Cicatricial ectropion and lower eyelid retraction / scleral show | Perform lateral canthopexy or lateral tarsal strip suspension; avoid excessive anterior skin-muscle resection. |
-| **V** | Dynamic Facial Reanimation | Masseteric nerve (CN V3); Modiolus anchoring vectors | Incorrect vector of smile pulling commissure horizontally rather than superolaterally | Anchor gracilis tendon along vector matching the contralateral zygomaticus major muscle toward the zygomatic arch. |
-| **VI** | Maxillofacial Trauma Fixation | Champy's tension band; Le Fort vertical and horizontal buttresses | Post-reduction malocclusion or retrobulbar hemorrhage during orbital floor exploration | Verify reproducible dental occlusion in MMF prior to plating; immediate lateral canthotomy/cantholysis for retrobulbar hematoma. |
-| **VII** | Microvascular Mandibular Reconstruction | Peroneal pedicle; distal $5\text{ cm}$ fibula; Microvascular anastomoses | Venous thrombosis resulting in total free flap congestion and loss | Perform immediate re-exploration in OR within 2 hours; thrombectomy, vein graft revision, and systemic heparinization. |
+| Procedural Milestone | Key Anatomical / Technical Landmark | Failure Mode to Anticipate | Rescue / Prevention Maneuver |
+| :---- | :---- | :---- | :---- |
+| SMAS Dissection & Nerve Sparing | Pitanguy's line; Deep temporal fascia; Subplatysmal plane | Frontal branch transection during temporal flap elevation | Stay strictly on the glistening white deep temporal fascia; never enter the sub-TPF innominate fat layer. |
+| Paramedian Forehead Flap (PFF) | Supratrochlear artery pedicle ($1.7\text{–}2.2\text{ cm}$ from midline) | Flap necrosis from over-narrowing the base or transecting the pedicle near orbital rim | Preserve at least a $1.2\text{–}1.5\text{ cm}$ pedicle width; dissect subperiosteally in the lowest $1\text{ cm}$ above orbital rim. |
+| Structural Septorhinoplasty | Internal nasal valve; dorsal septum; lateral crural integrity | Inverted-V deformity and internal valve collapse following dorsal hump reduction | Place bilateral autologous cartilaginous spreader grafts or turn-in spreader flaps. |
+| Lower Blepharoplasty | Middle lamella; Arcus marginalis; Inferior oblique muscle | Cicatricial ectropion and lower eyelid retraction / scleral show | Perform lateral canthopexy or lateral tarsal strip suspension; avoid excessive anterior skin-muscle resection. |
+| Dynamic Facial Reanimation | Masseteric nerve (CN V3); Modiolus anchoring vectors | Incorrect vector of smile pulling commissure horizontally rather than superolaterally | Anchor gracilis tendon along vector matching the contralateral zygomaticus major muscle toward the zygomatic arch. |
+| Maxillofacial Trauma Fixation | Champy's tension band; Le Fort vertical and horizontal buttresses | Post-reduction malocclusion or retrobulbar hemorrhage during orbital floor exploration | Verify reproducible dental occlusion in MMF prior to plating; immediate lateral canthotomy/cantholysis for retrobulbar hematoma. |
+| Microvascular Mandibular Reconstruction | Peroneal pedicle; distal $5\text{ cm}$ fibula; Microvascular anastomoses | Venous thrombosis resulting in total free flap congestion and loss | Perform immediate re-exploration in OR within 2 hours; thrombectomy, vein graft revision, and systemic heparinization. |
 
 **Key Rescue & Safety Links**: [[High-stakes OHNS surgical complications require proactive landmarking and specialty-specific emergency rescue protocols|Comprehensive FPRS Complication Matrix]] · [[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|Retrobulbar Hematoma Rescue]] · [[Lateral canthopexy and lateral tarsal strip suspension prevent post-blepharoplasty ectropion|Ectropion Rescue]] · [[Microvascular free flap salvage requires urgent re-exploration within two hours of vascular compromise|Free Flap Salvage]]
 
@@ -417,7 +393,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
 > Every section of this linear source document has been atomized into individual, hyperlinked Obsidian wiki notes. Use the links below to jump directly into specific knowledge nodes.
 
 - **Master Map of Content**: [[The FPRS Knowledge Graph provides a structured mastery curriculum|FPRS MOC]]
-- **Tier I — Bedrock Foundations**:
+- **Bedrock Foundations**:
   - [[Gonzalez-Ulloa facial aesthetic subunits guide complete subunit reconstruction|Gonzalez-Ulloa aesthetic subunits]]
   - [[Relaxed skin tension lines minimize scar hypertrophy along perpendicular muscular vectors|Relaxed skin tension lines (RSTLs)]]
   - [[The superficial musculoaponeurotic system divides facial fat into distinct surgical planes|SMAS & facial fat planes]]
@@ -425,7 +401,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Pitanguy's line defines the danger zone for the frontal branch of the facial nerve|Pitanguy's line & frontal branch]]
   - [[The marginal mandibular nerve courses deep to platysma over the facial vessels|Marginal mandibular nerve]]
   - [[The great auricular nerve emerges at Erb's point and is vulnerable during rhytidectomy|Great auricular nerve at Erb's point]]
-- **Tier II — Cutaneous Reconstruction, Local Flaps & Skin Grafts**:
+- **Cutaneous Reconstruction, Local Flaps & Skin Grafts**:
   - [[Fusiform ellipse geometry requires a three-to-one ratio to prevent standing cutaneous cones|Fusiform ellipse & dog-ear management]]
   - [[Advancement flaps recruit adjacent tissue laxity along a linear vector without rotation|Advancement flaps & V-Y]]
   - [[Rotation flaps redistribute closing tension along a curvilinear arc of rotation|Rotation flaps & Mustarde cheek flap]]
@@ -434,7 +410,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[The paramedian forehead flap is an axial interpolated flap pedicled on the supratrochlear artery|Paramedian forehead flap (PFF)]]
   - [[Abbe and Estlander cross-lip flaps are pedicled on the labial artery to repair lip defects|Abbe & Estlander cross-lip flaps]]
   - [[Full-thickness and split-thickness skin grafts differ in primary contraction and vascular take|FTSG vs STSG physiology]]
-- **Tier III — Functional & Aesthetic Rhinoplasty**:
+- **Functional & Aesthetic Rhinoplasty**:
   - [[Goode's ratio and nasolabial angles define standard aesthetic nasal tip proportions|Goode's ratio & nasal angles]]
   - [[Spreader grafts restore internal nasal valve patency and prevent inverted-V deformity|Spreader grafts & internal valve]]
   - [[Alar batten and lateral crural strut grafts prevent external nasal valve inspiratory collapse|Alar batten & lateral crural struts]]
@@ -443,7 +419,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Tongue-in-groove and septal extension grafts provide rigid columellar and tip stabilization|Tongue-in-groove & septal extension grafts]]
   - [[Medial, intermediate, and lateral osteotomies close open roof deformities after hump resection|Nasal osteotomies & open roof]]
   - [[Pollybeak deformities arise from cartilaginous over-projection or supratip soft tissue fibrosis|Pollybeak deformities]]
-- **Tier IV — Aesthetic Facial Surgery**:
+- **Aesthetic Facial Surgery**:
   - [[Deep-plane rhytidectomy mobilizes the skin and SMAS as a composite flap across retaining ligaments|Deep-plane rhytidectomy]]
   - [[Corset platysmaplasty and lateral suspension restore the youthfulness of the cervicomental angle|Corset platysmaplasty]]
   - [[Upper blepharoplasty requires precise skin crease marking to avoid lagophthalmos|Upper blepharoplasty]]
@@ -451,7 +427,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Lateral canthopexy and lateral tarsal strip suspension prevent post-blepharoplasty ectropion|Lateral canthopexy & tarsal strip]]
   - [[Endoscopic browlift releases the conjoint tendon and arcus marginalis along the supraorbital rim|Endoscopic browlift]]
   - [[The sentinel vein marks the trajectory of the frontal branch of the facial nerve|Sentinel vein landmark]]
-- **Tier V — Otoplasty & Facial Reanimation**: 
+- **Otoplasty & Facial Reanimation**: 
   - [[Mustarde and Furnas sutures correct antihelical effacement and conchal hypertrophy|Mustarde & Furnas sutures]]
   - [[Stenstrom and Chongchet cartilage scoring utilizes Gibson's principle to fold the antihelix|Gibson's principle scoring]]
   - [[Microtia autologous costal cartilage framework stages balance four-stage Brent and two-stage Nagata reconstruction protocols|Brent & Nagata microtia techniques]]
@@ -459,7 +435,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[The masseteric nerve provides a dense motor donor for single-stage facial reanimation|Masseteric nerve transfer]]
   - [[Free gracilis muscle transfer provides dynamic smile restoration in chronic facial paralysis|Free gracilis muscle transfer]]
   - [[Upper eyelid platinum weights and lateral tarsal strips protect the cornea in flaccid facial paralysis|Platinum weights & corneal protection]]
-- **Tier VI — Craniomaxillofacial Trauma (AO Principles)**:
+- **Craniomaxillofacial Trauma (AO Principles)**:
   - [[Champy lines of ideal osteosynthesis dictate monocortical miniplate fixation along mandibular tension zones|Champy's principle & mandible fractures]]
   - [[Le Fort I fractures separate the hard palate and require bilateral buttress plate fixation|Le Fort I maxillary fractures]]
   - [[Le Fort II pyramidal and Le Fort III craniofacial disjunction fractures disrupt facial buttresses|Le Fort II & III panfacial fractures]]
@@ -467,7 +443,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
   - [[Pediatric white-eyed blowout fractures cause muscle entrapment requiring emergent surgical release|Pediatric white-eyed blowout fractures]]
   - [[Orbital floor blowout fractures with muscle entrapment or significant enophthalmos mandate reconstruction|Orbital floor reconstruction]]
   - [[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|Retrobulbar hematoma & lateral canthotomy]]
-- **Tier VII — Complex Microvascular Free Flaps**:
+- **Complex Microvascular Free Flaps**:
   - [[The radial forearm free flap provides thin, pliable fasciocutaneous tissue for oral and pharyngeal defects|Radial forearm free flap (RFFF)]]
   - [[The anterolateral thigh free flap provides versatile soft tissue volume based on the LCFA|Anterolateral thigh (ALT) flap]]
   - [[The fibula free flap provides vascularized cortical bone for composite mandibular reconstruction|Fibula free flap (FFF)]]
@@ -478,7 +454,7 @@ For complete landmarking, failure modes, and systematic rescue drills across all
 
 ---
 
-## **Tier S: Auricular & Adjunct Aesthetic Surgery Completion**
+## **Auricular & Adjunct Aesthetic Surgery Completion**
 - **Microtia Reconstruction**: [[Microtia autologous costal cartilage framework stages balance four-stage Brent and two-stage Nagata reconstruction protocols|Microtia Reconstruction (Brent/Nagata/Medpor)]]
 - **Keloids & Hypertrophic Scars**: [[Hypertrophic scars and keloids result from abnormal TGF-beta signaling and collagen deposition|Keloid Multimodal Management]]
 - **Scar Revision Craft**: [[Scar revision employs Z-plasty W-plasty and geometric broken line closure along relaxed skin tension lines|Scar Revision (Z/W-plasty & GBLC)]]

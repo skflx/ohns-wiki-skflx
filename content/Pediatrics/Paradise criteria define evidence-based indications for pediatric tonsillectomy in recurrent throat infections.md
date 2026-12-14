@@ -1,6 +1,5 @@
 ---
 title: "Paradise criteria define evidence-based indications for pediatric tonsillectomy in recurrent throat infections"
-tier: "Tier II: Adenotonsillar Disease, Pediatric OSA & Drug-Induced Sleep Endoscopy (DISE)"
 tags:
   - pediatrics
   - tonsillectomy

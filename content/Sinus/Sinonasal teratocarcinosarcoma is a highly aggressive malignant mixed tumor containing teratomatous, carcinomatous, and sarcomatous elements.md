@@ -1,6 +1,5 @@
 ---
 title: "Sinonasal teratocarcinosarcoma is a highly aggressive malignant mixed tumor containing teratomatous, carcinomatous, and sarcomatous elements"
-tier: "Tier VI: Sinonasal Neoplasms, Inverted Papilloma & Anterior Skull Base Oncology"
 tags:
   - sinus
   - oncology

@@ -1,6 +1,5 @@
 ---
 title: "Two-flap palatoplasty and Furlow double-reversing Z-plasty reconstruct the hard and soft palate musculature"
-tier: "Tier V: Pediatric Head & Neck Lesions, Vascular Anomalies & Cleft Lip/Palate"
 tags:
   - pediatrics
   - cleft-palate

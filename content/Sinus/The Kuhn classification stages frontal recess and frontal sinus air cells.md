@@ -1,6 +1,5 @@
 ---
 title: "The Kuhn classification stages frontal recess and frontal sinus air cells"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - radiology

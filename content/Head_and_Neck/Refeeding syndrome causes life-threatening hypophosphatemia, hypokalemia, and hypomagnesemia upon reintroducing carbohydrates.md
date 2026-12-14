@@ -1,6 +1,5 @@
 ---
 title: "Refeeding syndrome causes life-threatening hypophosphatemia, hypokalemia, and hypomagnesemia upon reintroducing carbohydrates"
-tier: "Tier I: Bedrock Foundations — Head & Neck Microvascular Principles"
 tags:
   - head-and-neck
   - nutrition

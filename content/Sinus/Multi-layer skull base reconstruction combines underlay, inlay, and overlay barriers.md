@@ -1,6 +1,5 @@
 ---
 title: "Multi-layer skull base reconstruction combines underlay, inlay, and overlay barriers"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - skull-base-reconstruction

@@ -1,6 +1,5 @@
 ---
 title: "The cricoarytenoid joint moves via coupled rocking and sliding"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - joint-kinetics

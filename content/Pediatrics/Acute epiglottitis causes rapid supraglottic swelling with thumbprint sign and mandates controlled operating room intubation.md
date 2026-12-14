@@ -1,6 +1,5 @@
 ---
 title: "Acute epiglottitis causes rapid supraglottic swelling with thumbprint sign and mandates controlled operating room intubation"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - emergencies

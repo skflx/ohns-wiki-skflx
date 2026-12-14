@@ -1,6 +1,5 @@
 ---
 title: "Transsellar EEA provides direct access to pituitary adenomas and Rathke cleft cysts"
-tier: "Tier VII: Expanded Endoscopic Skull Base Surgery (EEA) & ICA Crisis"
 tags:
   - rhinology
   - skull-base

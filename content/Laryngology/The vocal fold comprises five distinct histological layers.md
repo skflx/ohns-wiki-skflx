@@ -1,6 +1,5 @@
 ---
 title: "The vocal fold comprises five distinct histological layers"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - histology

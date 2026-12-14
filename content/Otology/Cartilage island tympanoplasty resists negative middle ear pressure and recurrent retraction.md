@@ -1,6 +1,5 @@
 ---
 title: "Cartilage island tympanoplasty resists negative middle ear pressure and recurrent retraction"
-tier: "Tier II: Middle Ear & Mastoid Surgery: Tympanoplasty, Ossiculoplasty & Mastoidectomy"
 tags:
   - otology
   - tympanoplasty

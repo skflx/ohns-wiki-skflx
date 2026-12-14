@@ -1,6 +1,5 @@
 ---
 title: "The latissimus dorsi myocutaneous free flap covers massive soft tissue and skull base defects"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - reconstruction

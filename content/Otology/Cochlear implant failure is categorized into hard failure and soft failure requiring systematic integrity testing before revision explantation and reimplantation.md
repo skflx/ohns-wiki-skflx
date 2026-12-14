@@ -1,6 +1,5 @@
 ---
 title: "Cochlear implant failure is categorized into hard failure and soft failure requiring systematic integrity testing before revision explantation and reimplantation"
-tier: "Tier III: Specialized Otologic Surgery & Auditory Implantation"
 tags:
   - otology
   - neurotology

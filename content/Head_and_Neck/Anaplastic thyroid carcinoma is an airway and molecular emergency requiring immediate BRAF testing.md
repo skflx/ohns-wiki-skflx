@@ -1,6 +1,5 @@
 ---
 title: "Anaplastic thyroid carcinoma is an airway and molecular emergency requiring immediate BRAF testing"
-tier: "Tier S: Thyroid Oncology Completion"
 tags:
   - head-and-neck
   - thyroid

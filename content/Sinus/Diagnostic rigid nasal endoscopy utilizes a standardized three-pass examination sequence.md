@@ -1,6 +1,5 @@
 ---
 title: "Diagnostic rigid nasal endoscopy utilizes a standardized three-pass examination sequence"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - sinus
   - diagnostic-endoscopy

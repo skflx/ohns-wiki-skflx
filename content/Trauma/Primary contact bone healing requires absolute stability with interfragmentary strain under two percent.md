@@ -1,6 +1,5 @@
 ---
 title: "Primary contact bone healing requires absolute stability with interfragmentary strain under two percent"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - trauma
   - bone-healing

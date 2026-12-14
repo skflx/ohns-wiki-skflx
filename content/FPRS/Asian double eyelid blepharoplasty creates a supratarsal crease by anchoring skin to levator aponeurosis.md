@@ -1,6 +1,5 @@
 ---
 title: "Asian double eyelid blepharoplasty creates a supratarsal crease by anchoring skin to levator aponeurosis"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - asian-blepharoplasty

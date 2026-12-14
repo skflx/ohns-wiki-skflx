@@ -1,6 +1,5 @@
 ---
 title: "Velopharyngeal incompetence following sleep surgery causes transient or permanent hypernasality and nasal regurgitation"
-tier: "Tier VI: Adult Sleep Apnea, Positional Therapy, Oral Appliances & Soft Tissue Sleep Surgery"
 tags:
   - pediatrics
   - complications

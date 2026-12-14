@@ -1,6 +1,5 @@
 ---
 title: "Penetrating neck trauma anatomical zones I, II, and III dictate surgical exposure corridors"
-tier: "Tier VI: Head and Neck Trauma, Airway Emergencies & Critical Care"
 tags:
   - head-and-neck
   - trauma

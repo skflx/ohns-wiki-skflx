@@ -1,6 +1,5 @@
 ---
 title: "Maxillomandibular advancement MMA advances the skeletal framework by ten to twelve millimeters to expand the upper airway"
-tier: "Tier VII: Advanced Skeletal & Neuromodulatory Sleep Surgery — HGNS & Maxillomandibular Advancement"
 tags:
   - pediatrics
   - sleep-surgery

@@ -1,6 +1,5 @@
 ---
 title: "Standard open tracheotomy utilizes horizontal intersinusoidal or Bjork flap entry"
-tier: "Tier IV: Primary Surgical Airway Management"
 tags:
   - laryngology
   - surgical-airway

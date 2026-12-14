@@ -1,6 +1,5 @@
 ---
 title: "The sphenozygomatic suture along the lateral orbital wall serves as the primary key for three-dimensional ZMC reduction"
-tier: "Tier IV: Midfacial & Orbital Fractures"
 tags:
   - trauma
   - zmc-fractures

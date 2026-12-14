@@ -1,6 +1,5 @@
 ---
 title: "Lowering the facial ridge flush with the facial nerve is essential to prevent dependent cavity pooling"
-tier: "Tier III: Cholesteatoma Mastercraft, Canal Wall Up vs Down & Epitympanic Surgery"
 tags:
   - otology
   - mastoidectomy

@@ -1,6 +1,5 @@
 ---
 title: "Submandibular gland excision requires preservation of the marginal mandibular, lingual, and hypoglossal nerves"
-tier: "Tier VI: Major Salivary Gland Oncology, Parotidectomy (CN VII) & Submandibular Excision"
 tags:
   - head-and-neck
   - salivary-gland

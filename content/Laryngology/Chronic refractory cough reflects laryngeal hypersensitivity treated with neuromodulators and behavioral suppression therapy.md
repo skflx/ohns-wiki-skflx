@@ -1,6 +1,5 @@
 ---
 title: "Chronic refractory cough reflects laryngeal hypersensitivity treated with neuromodulators and behavioral suppression therapy"
-tier: "Tier S: Laryngeal Hypersensitivity, Functional Voice & Reflux"
 tags:
   - laryngology
   - cough

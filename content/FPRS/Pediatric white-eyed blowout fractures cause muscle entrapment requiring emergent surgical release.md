@@ -1,6 +1,5 @@
 ---
 title: "Pediatric white-eyed blowout fractures cause muscle entrapment requiring emergent surgical release"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - orbital-trauma

@@ -1,6 +1,5 @@
 ---
 title: "The inferior turbinate flap pedicled on the inferior turbinate artery repairs anterior floor defects"
-tier: "Tier VI: Endoscopic CSF Leak Repair & Vascularized Flaps"
 tags:
   - rhinology
   - skull-base-reconstruction

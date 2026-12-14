@@ -1,6 +1,5 @@
 ---
 title: "Modified medial maxillectomy provides wide maxillary access while preserving the nasolacrimal duct and inferior turbinate head with a nasal floor mucosal flap"
-tier: "Tier III: Primary & Revision FESS Craft — Uncinectomy, Antrostomy & Ethmoidectomy"
 tags:
   - rhinology
   - maxillary-sinus

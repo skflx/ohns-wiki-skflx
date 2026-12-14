@@ -1,6 +1,5 @@
 ---
 title: "Jugular foramen schwannomas are classified by the Kaye-Pellet system into intracranial, intraforaminal, and extracranial dumbbell lesions managed with tailored skull base approaches"
-tier: "Tier IV: Complex Lateral Skull Base Surgery & Petrosectomy"
 tags:
   - neurotology
   - lateral-skull-base

@@ -1,6 +1,5 @@
 ---
 title: "Prolonged intubation beyond seven to ten days increases glottic stenosis and ventilator-associated pneumonia risk"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - airway-surgery

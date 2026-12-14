@@ -1,6 +1,5 @@
 ---
 title: "TORS radical tonsillectomy requires careful identification of the internal carotid artery posterolaterally"
-tier: "Tier IV: Oropharyngeal (TORS), Laryngeal & Hypopharyngeal Surgical Oncology"
 tags:
   - head-and-neck
   - oropharynx

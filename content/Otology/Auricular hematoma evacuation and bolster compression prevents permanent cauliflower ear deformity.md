@@ -1,6 +1,5 @@
 ---
 title: "Auricular hematoma evacuation and bolster compression prevents permanent cauliflower ear deformity"
-tier: "Tier I: Bedrock Foundations & Clinical Otology"
 tags:
   - otology
   - trauma

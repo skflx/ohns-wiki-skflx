@@ -1,6 +1,5 @@
 ---
 title: "Infraorbital Haller cells narrow the ethmoid infundibulum and maxillary ostium"
-tier: "Tier II: CT Sinus Mapping & CLOSE Checkpoints"
 tags:
   - rhinology
   - radiology

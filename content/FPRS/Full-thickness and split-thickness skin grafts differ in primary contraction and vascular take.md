@@ -1,6 +1,5 @@
 ---
 title: "Full-thickness and split-thickness skin grafts differ in primary contraction and vascular take"
-tier: "Tier II: Cutaneous Reconstruction, Local & Interpolated Facial Flaps, Skin Grafts"
 tags:
   - fprs
   - skin-grafts

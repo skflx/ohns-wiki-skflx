@@ -1,6 +1,5 @@
 ---
 title: "Technetium-99 and Gallium-67 scans differentiate osteoblastic bone involvement from active soft tissue infection in necrotizing otitis externa"
-tier: "Tier II: Common Benign & Infectious Entities"
 tags:
   - otology
   - malignant-otitis-externa

@@ -1,6 +1,5 @@
 ---
 title: "Load-bearing fixation supports one hundred percent of functional loads in comminuted or atrophic bone"
-tier: "Tier II: Biomechanics & Rigid Fixation"
 tags:
   - trauma
   - load-bearing

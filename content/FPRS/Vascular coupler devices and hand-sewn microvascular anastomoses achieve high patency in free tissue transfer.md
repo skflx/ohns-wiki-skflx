@@ -1,6 +1,5 @@
 ---
 title: "Vascular coupler devices and hand-sewn microvascular anastomoses achieve high patency in free tissue transfer"
-tier: "Tier VII: Complex Microvascular Free Tissue Transfer & Maxillofacial Reconstruction"
 tags:
   - fprs
   - microvascular

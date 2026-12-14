@@ -1,6 +1,5 @@
 ---
 title: "Labyrinthitis presents with acute prolonged vertigo combined with sudden sensorineural hearing loss"
-tier: "Tier V: Vestibular Disorders, Meniere Disease, BPPV & SCDS"
 tags:
   - otology
   - vestibular

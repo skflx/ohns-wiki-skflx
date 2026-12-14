@@ -1,6 +1,5 @@
 ---
 title: "The radial forearm free flap provides thin, pliable fasciocutaneous tissue for oral and pharyngeal defects"
-tier: "Tier VII: Microvascular Free Flaps & High-Stakes Complication Rescue"
 tags:
   - head-and-neck
   - reconstruction

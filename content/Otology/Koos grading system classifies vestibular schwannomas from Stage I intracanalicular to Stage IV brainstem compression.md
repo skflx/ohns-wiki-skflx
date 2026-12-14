@@ -1,6 +1,5 @@
 ---
 title: "Koos grading system classifies vestibular schwannomas from Stage I intracanalicular to Stage IV brainstem compression"
-tier: "Tier VII: Lateral Skull Base Surgery: Vestibular Schwannoma & Paraganglioma (Fisch)"
 tags:
   - otology
   - skull-base

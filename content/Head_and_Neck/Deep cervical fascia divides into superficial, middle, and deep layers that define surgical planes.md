@@ -1,6 +1,5 @@
 ---
 title: "Deep cervical fascia divides into superficial, middle, and deep layers that define surgical planes"
-tier: "Tier I: Bedrock Foundations — Cervical Fascia, Lymphatic Levels & AJCC-8 TNM Staging"
 tags:
   - head-and-neck
   - anatomy

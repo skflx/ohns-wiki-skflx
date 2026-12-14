@@ -1,6 +1,5 @@
 ---
 title: "Open diverticulectomy combines pouch resection with cricopharyngeal myotomy"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

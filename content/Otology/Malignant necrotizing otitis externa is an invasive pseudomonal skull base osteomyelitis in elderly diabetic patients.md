@@ -1,6 +1,5 @@
 ---
 title: "Malignant necrotizing otitis externa is an invasive pseudomonal skull base osteomyelitis in elderly diabetic patients"
-tier: "Tier III: Cholesteatoma Mastercraft & Chronic Otitis Media"
 tags:
   - otology
   - skull-base-osteomyelitis

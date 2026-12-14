@@ -1,6 +1,5 @@
 ---
 title: "Internal auditory canal lipomas demonstrate T1 hyperintensity with fat saturation signal loss and mandate conservative observation"
-tier: "Tier S: Second-Echelon Otology & Skull Base"
 tags:
   - otology
   - skull-base

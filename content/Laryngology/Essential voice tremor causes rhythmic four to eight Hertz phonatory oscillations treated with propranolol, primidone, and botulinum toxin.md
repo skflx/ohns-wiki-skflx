@@ -1,6 +1,5 @@
 ---
 title: "Essential voice tremor causes rhythmic four to eight Hertz phonatory oscillations treated with propranolol, primidone, and botulinum toxin"
-tier: "Tier IV: Neurolaryngology & Vocal Fold Paralysis"
 tags:
   - laryngology
   - neurolaryngology

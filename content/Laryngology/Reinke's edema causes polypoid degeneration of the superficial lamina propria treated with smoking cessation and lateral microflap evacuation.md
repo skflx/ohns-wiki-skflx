@@ -1,6 +1,5 @@
 ---
 title: "Reinke's edema causes polypoid degeneration of the superficial lamina propria treated with smoking cessation and lateral microflap evacuation"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - reinkes-edema

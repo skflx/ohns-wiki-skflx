@@ -1,6 +1,5 @@
 ---
 title: "Endovascular covered stenting and coil embolization provide emergent control of carotid blowout"
-tier: "Tier II: Comprehensive Cervical Lymphadenectomy (Neck Dissection Mastercraft)"
 tags:
   - head-and-neck
   - interventional-radiology

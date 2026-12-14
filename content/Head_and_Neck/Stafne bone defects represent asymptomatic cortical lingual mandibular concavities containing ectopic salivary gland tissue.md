@@ -1,6 +1,5 @@
 ---
 title: "Stafne bone defects represent asymptomatic cortical lingual mandibular concavities containing ectopic salivary gland tissue"
-tier: "Tier I: Bedrock Foundations — Surgical Anatomy, Embryology, Lymphatics & Tumor Biology"
 tags:
   - head-and-neck
   - jaw-pathology

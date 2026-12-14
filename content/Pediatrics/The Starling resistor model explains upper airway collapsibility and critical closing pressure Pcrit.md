@@ -1,6 +1,5 @@
 ---
 title: "The Starling resistor model explains upper airway collapsibility and critical closing pressure Pcrit"
-tier: "Tier I: Bedrock Foundations — Branchial Embryology, Starling Resistor & Sleep Neurobiology"
 tags:
   - pediatrics
   - sleep-medicine

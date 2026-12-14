@@ -1,6 +1,5 @@
 ---
 title: "Subglottic hemangiomas present as biphasic stridor in infants and respond to systemic oral propranolol"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - subglottic-hemangioma

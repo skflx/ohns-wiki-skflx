@@ -1,6 +1,5 @@
 ---
 title: "Schwartze sign indicates active hypervascular otospongeosis over the promontory"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - otosclerosis

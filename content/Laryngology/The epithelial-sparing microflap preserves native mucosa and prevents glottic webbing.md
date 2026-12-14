@@ -1,6 +1,5 @@
 ---
 title: "The epithelial-sparing microflap preserves native mucosa and prevents glottic webbing"
-tier: "Tier II: Benign Vocal Fold Mucosal Pathology"
 tags:
   - laryngology
   - phonomicrosurgery

@@ -1,6 +1,5 @@
 ---
 title: "Zenker's diverticulum herniates through Killian's triangle due to elevated pulsion pressure"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - hypopharynx

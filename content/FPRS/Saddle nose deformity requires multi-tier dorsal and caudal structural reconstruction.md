@@ -1,6 +1,5 @@
 ---
 title: "Saddle nose deformity requires multi-tier dorsal and caudal structural reconstruction"
-tier: "Tier III: Functional & Aesthetic Rhinoplasty: Cartilage Kinetics & Structural Grafting"
 tags:
   - fprs
   - rhinoplasty

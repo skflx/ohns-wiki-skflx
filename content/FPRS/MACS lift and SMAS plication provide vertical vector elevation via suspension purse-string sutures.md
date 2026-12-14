@@ -1,6 +1,5 @@
 ---
 title: "MACS lift and SMAS plication provide vertical vector elevation via suspension purse-string sutures"
-tier: "Tier IV: Aesthetic Facial Surgery: Deep-Plane Rhytidectomy, Blepharoplasty & Browlift"
 tags:
   - fprs
   - rhytidectomy

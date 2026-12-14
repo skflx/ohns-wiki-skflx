@@ -1,6 +1,5 @@
 ---
 title: "The Rosenbek Scale standardizes the depth of airway penetration and aspiration"
-tier: "Tier VI: Deglutition & Hypopharyngeal Pathology"
 tags:
   - laryngology
   - deglutition

@@ -1,6 +1,5 @@
 ---
 title: "The preauricular and retromandibular approaches provide surgical access to condylar fractures while protecting the facial nerve"
-tier: "Tier III: Mandibular Fractures"
 tags:
   - trauma
   - condyle-fractures

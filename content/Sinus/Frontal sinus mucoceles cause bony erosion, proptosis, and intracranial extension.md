@@ -1,6 +1,5 @@
 ---
 title: "Frontal sinus mucoceles cause bony erosion, proptosis, and intracranial extension"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - frontal-sinus

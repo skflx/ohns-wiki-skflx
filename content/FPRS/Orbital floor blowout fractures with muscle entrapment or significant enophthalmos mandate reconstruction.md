@@ -1,6 +1,5 @@
 ---
 title: "Orbital floor blowout fractures with muscle entrapment or significant enophthalmos mandate reconstruction"
-tier: "Tier VI: Craniomaxillofacial Trauma & Rigid Internal Fixation (AO Principles)"
 tags:
   - fprs
   - trauma

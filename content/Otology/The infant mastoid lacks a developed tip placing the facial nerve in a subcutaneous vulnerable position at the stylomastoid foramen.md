@@ -1,6 +1,5 @@
 ---
 title: "The infant mastoid lacks a developed tip placing the facial nerve in a subcutaneous vulnerable position at the stylomastoid foramen"
-tier: "Tier I: Bedrock Foundations — Temporal Bone Anatomy, Physiology & Biophysics"
 tags:
   - otology
   - pediatrics

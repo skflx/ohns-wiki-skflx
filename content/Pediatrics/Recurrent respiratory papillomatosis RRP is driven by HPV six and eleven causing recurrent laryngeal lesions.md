@@ -1,6 +1,5 @@
 ---
 title: "Recurrent respiratory papillomatosis RRP is driven by HPV six and eleven causing recurrent laryngeal lesions"
-tier: "Tier III: Congenital & Pediatric Airway Disorders — Stridor, Laryngomalacia & Croup"
 tags:
   - pediatrics
   - rrp

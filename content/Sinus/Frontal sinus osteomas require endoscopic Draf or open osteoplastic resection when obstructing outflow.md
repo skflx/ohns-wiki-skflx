@@ -1,6 +1,5 @@
 ---
 title: "Frontal sinus osteomas require endoscopic Draf or open osteoplastic resection when obstructing outflow"
-tier: "Tier IV: Frontal Sinus Outflow Tract & Draf I–III"
 tags:
   - rhinology
   - frontal-sinus

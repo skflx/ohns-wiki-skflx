@@ -1,6 +1,5 @@
 ---
 title: "Bradykinin-mediated angioedema from C1-INH deficiency or ACE inhibitors fails to respond to standard allergic therapies"
-tier: "Tier I: Bedrock Foundations of Laryngeal Anatomy, Physiology & Airway Evaluation"
 tags:
   - laryngology
   - airway

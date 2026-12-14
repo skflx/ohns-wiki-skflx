@@ -1,6 +1,5 @@
 ---
 title: "Awake fiberoptic intubation is the preferred airway technique for angioedema with impending obstruction"
-tier: "Tier I: Bedrock Foundations"
 tags:
   - laryngology
   - airway-emergencies

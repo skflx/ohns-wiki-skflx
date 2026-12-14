@@ -1,6 +1,5 @@
 ---
 title: "The 24-12-6 rule governs anterior and posterior ethmoidal artery surgical localization"
-tier: "Tier V: CRS Endotypes, Biologics, Epistaxis & Inverting Papilloma"
 tags:
   - rhinology
   - epistaxis

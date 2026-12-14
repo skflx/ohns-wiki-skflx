@@ -1,6 +1,5 @@
 ---
 title: "Round window and extended round window insertions minimize intracochlear acoustic trauma"
-tier: "Tier IV: Otosclerosis, Stapes Surgery, Bone Conduction & Cochlear Implantation"
 tags:
   - otology
   - cochlear-implantation

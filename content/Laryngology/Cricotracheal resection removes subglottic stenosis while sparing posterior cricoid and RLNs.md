@@ -1,6 +1,5 @@
 ---
 title: "Cricotracheal resection removes subglottic stenosis while sparing posterior cricoid and RLNs"
-tier: "Tier V: Laryngotracheal Stenosis & Airway Reconstruction"
 tags:
   - laryngology
   - airway-reconstruction
