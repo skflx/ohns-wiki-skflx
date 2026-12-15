@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Sphenoid & Skull Base Dissection"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 7"
+  - "Vula, Mastoidectomy and epitympanectomy"
 aliases:
   - "Tegmen Defect"
   - "Tegmen Erosion"
@@ -33,6 +35,7 @@ Chronic expansive [[Primary acquired cholesteatoma arises from retraction pocket
   1. **Meningoencephalocele**: Herniation of meninges and non-functional temporal lobe brain parenchyma through the bony defect into the mastoid or epitympanum.
   2. **Cerebrospinal Fluid (CSF) Otorrhea / Otorhinorrhea**.
   3. **Intracranial Complications**: Meningitis, temporal lobe brain abscess, and subdural empyema.
+- **Preoperative MRI Mandate (Vula Mastoidectomy)**: A bony defect of the tegmen tympani or the anterior wall of the epitympanum on CT should raise suspicion of an encephalocele or cholesteatoma extending into the middle cranial fossa and warrants **MRI** evaluation.
 - **Surgical Repair Principles (Multilayer Closure)**:
   - **Small Defects ($<5\text{ mm}$)**: Repaired transmastoidally using an **underlay/overlay sandwich of cartilage and temporalis fascia**.
   - **Large Defects ($>1.0\text{ cm}$) or Massive Encephaloceles**:
@@ -64,6 +67,7 @@ flowchart TD
 ```
 
 ### Surgical Technique & Critical Safety Checks
+- **Exposed Tegmen Dural Hemostasis**: Control bleeding from exposed tegmen dura with **gelatin sponge–adrenalin pledgets** and **avoid electrocautery**, which can disrupt dura and cause a CSF leak. Extensive tegmen dural exposure or erosion should be repaired (with **cartilage, bone paste, or fascia**) to reduce the risk of meningoencephalic herniation / encephalocele.
 - **Biomaterials**: Bioactive bone cements (Norian, HydroSet) provide excellent rigid extradural reconstruction.
 
 ## Connected Concepts & Graph Traversal

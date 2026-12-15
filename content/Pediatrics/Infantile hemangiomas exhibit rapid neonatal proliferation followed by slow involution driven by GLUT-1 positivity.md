@@ -12,6 +12,8 @@ sources:
   - "CummingsReview2017, Ch10, p.211"
   - "CummingsPed, Ch25, p.1, p.3, p.5"
   - "KJLee"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "AAP2019, Pediatrics 143:e20183475 (PMID 30584062)"
 aliases:
   - "Infantile Hemangioma"
   - "Strawberry Hemangioma"
@@ -39,6 +41,13 @@ aliases:
 - **The Pathognomonic Histochemical Marker: GLUT-1**:
   - **Glucose Transporter-1 (GLUT-1)** is intensely positive on immunohistochemistry at **all stages of infantile hemangiomas** (derived from placental-like microvascular endothelium).
   - *Distinction*: Congenital hemangiomas (RICH, NICH) and vascular malformations are **strictly GLUT-1 NEGATIVE**.
+- **Epidemiology, Milestones & Congenital Variants**:
+  - Occur in up to 30% of infants $<1000\text{ g}$, with 60% in the head and neck; risk factors include white race, low birth weight, prematurity, multiple gestations, placental abnormalities, and maternal amniocentesis or chorionic villus sampling (QuintanillaDieck2018).
+  - Cutaneous footprint is established by **4 months** (subsequent growth is in thickness), **80% of potential size is reached by 5 months**, and involution begins around **12 months**; GLUT-1 is positive in **97%** of IHs (QuintanillaDieck2018; CummingsPed Ch25).
+  - Rapidly involuting (RICH) and noninvoluting (NICH) congenital hemangiomas are high-flow tumors fully present at birth; medical therapy is ineffective (RICH is observed, whereas NICH may require laser or surgical excision) (CummingsPed Ch25).
+- **Multifocal & Segmental Screening**:
+  - **Five or more cutaneous infantile hemangiomas** trigger abdominal (liver) ultrasound screening for visceral hemangiomatosis (QuintanillaDieck2018; AAP2019).
+  - **Segmental facial infantile hemangiomas $>5\text{ cm}$** require evaluation for PHACE syndrome (posterior fossa anomalies, hemangiomas, arterial anomalies, cardiac/aortic coarctation, eye anomalies, and sternal clefting) via head MRI/MRA, ophthalmology, and cardiac evaluation (CummingsPed Ch25).
 
 ```mermaid
 %% Infantile Hemangioma Lifecycle and GLUT-1 Timeline | mode: timeline | why: infantile hemangioma follows a predictable postnatal age curve from precursor to proliferation and involution

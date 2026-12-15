@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "AtlasESS19, Surgical Danger Zones & Orbital Procedures"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Mandibular Condylar Fractures"
   - "Zide & Kent Indications for ORIF"
@@ -31,6 +32,21 @@ aliases:
 - **Conservative Protocol (No MMF)**: Undisplaced or minimally displaced condylar head, neck, or subcondylar fractures with normal, reproducible pre-injury dental occlusion and preserved mandibular excursion do not require MMF. They are successfully managed with a **soft/non-chewing diet for 4 to 6 weeks**, analgesia, guided physical therapy, and close weekly occlusal monitoring.
 - **Closed Reduction with MMF**: Indicated for minimally displaced fractures with mild occlusal discrepancy, managed with 10–14 days of intermaxillary fixation followed by active range-of-motion therapy to prevent ankylosis.
 - **ORIF**: Indicated for absolute Zide and Kent criteria (displacement into the middle cranial fossa, lateral extracapsular dislocation, foreign bodies, or loss of vertical ramus height precluding occlusal restoration).
+- **Opening Deviation Sign**: On opening, the mandible deviates **toward the side of the fractured condyle** because the injured side loses vertical ramus height and lateral pterygoid translation while the intact contralateral condyle translates forward.
+- **Closed Reduction Principle**: "Closed reduction is a misnomer"—the fracture is often not anatomically reduced; rather, the patient adapts functionally to a repeatable occlusion, and treatment is minimally invasive (can be performed under local anesthesia in the office).
+
+### Condylar Displacement Classification & Decision Framework
+
+| Displacement Class | Angulation | Ramus Height Loss | Deck-Specified Treatment |
+| :--- | :--- | :--- | :--- |
+| Class 1 | < 10 degrees | < 2 mm | Closed reduction |
+| Class 2 | 10 to 45 degrees | 2 to 15 mm | ORIF |
+| Class 3 | > 45 degrees | > 15 mm | ORIF |
+
+- **Additional 2016 Deck Open Indications**:
+  - *Absolute*: Inadequate occlusion after 1 week of closed reduction; inability to open the mouth (fracture blocks movement); other fractures where rigid fixation and early mobilization would reduce fibrosis.
+  - *Relative*: Edentulous or partially dentulous patients with atrophy (MMF difficult); medically or mentally compromised patients unable to tolerate jaw fixation; condylar fracture with a comminuted symphysis or midface fracture; deviations of 45 degrees or more, telescoping, or dislocation from the glenoid fossa; in children under 12, closed treatment unless bilateral and dislocated.
+- **2022 Deck Ten-Factor Open-Treatment Framework**: Location, ramus height loss, angulation, degree of luxation out of the glenoid fossa, fragmentation, associated mandibular injury, occlusion and dentition, associated facial fractures, comorbidities, and a foreign body in the TMJ (intracapsular comminuted fractures cannot be repaired and are mobilized).
 
 ```mermaid
 %% Mandibular Condyle ORIF vs Closed Reduction Algorithm

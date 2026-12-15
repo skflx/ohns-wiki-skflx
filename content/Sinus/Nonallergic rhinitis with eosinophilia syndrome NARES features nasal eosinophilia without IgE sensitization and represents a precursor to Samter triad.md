@@ -12,6 +12,7 @@ status: complete
 sources:
   - "EncycloOto, Vol R, p.67"
   - "EncycloOto, Vol A, p.196"
+  - "ICAR-AR 2023 (Wise et al., Int Forum Allergy Rhinol 2023)"
 aliases:
   - "NARES Nonallergic Rhinitis with Eosinophilia"
   - "Non-Allergic Rhinitis Classification"
@@ -68,6 +69,7 @@ A distinct clinical entity frequently misdiagnosed as non-allergic rhinitis or i
   - Consequently, conventional systemic allergy evaluations—both **skin prick testing (SPT) and serum specific IgE (ImmunoCAP)—are completely negative**.
 - **Diagnostic Confirmation**:
   - Requires **nasal allergen provocation testing (NAPT)** (direct mucosal allergen challenge producing subjective symptoms, acoustic rhinometry drops, and localized mediator release), **basophil activation testing (BAT)**, or direct measurement of **allergen-specific IgE in nasal lavage secretions / mucosal brushings**.
+  - *ICAR-AR 2023 Diagnostic Accuracy*: Nasal allergen challenge is the most accurate confirmation of clinical nasal allergy (**PPV and NPV $>90\%$**), though mostly confined to specialist centers; it is a **recommendation** (rather than an option) for **local allergic rhinitis** and **occupational rhinitis**, and is indicated when skin and in vitro results are equivocal.
 - **Clinical Distinction & Therapy**:
   - Unlike NARES (which is generalized, non-allergic, and features non-specific eosinophilia $>20\%$), LAR represents true localized atopy with specific seasonal or perennial triggers.
   - Highly responsive to intranasal corticosteroids, topical antihistamines, and has been demonstrated in clinical trials to respond favorably to targeted **allergen immunotherapy (AIT)** despite negative serum/skin testing.

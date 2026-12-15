@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Reconstruction of the Lips"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Near-Total Lip Reconstruction"
   - "RFFF with Palmaris Longus Sling"
@@ -32,6 +33,7 @@ Defects involving **$>80\%$ of the lower lip combined with the chin and anterior
 - **Reconstructive Algorithm**:
   1. **Subtotal Lip Defects ($60\text{–}80\%$ loss)**: Reconstructed using an innervated [[Karapandzic orbicularis oris myocutaneous rotation flaps preserve oral sphincter innervation|Karapandzic myocutaneous rotation flap]], preserving the neurovascular bundles (facial artery and buccal/marginal mandibular motor branches) to maintain dynamic oral sphincter competence.
   2. **Near-Total and Total Lip Defects ($>80\%$ loss)**: Requires microvascular free tissue transfer using a [[The radial forearm free flap provides thin, pliable fasciocutaneous tissue for oral and pharyngeal defects|Radial Forearm Free Flap (RFFF)]] incorporating a vascularized **Palmaris Longus Tendon sling** or an [[The anterolateral thigh free flap provides versatile soft tissue volume based on the LCFA|Anterolateral Thigh (ALT) flap]] with vascularized tensor fascia lata.
+     - Free tissue transfer is particularly indicated when local/regional tissue is inadequate due to **prior radiation** or extensive resection; the palmaris longus tendon is absent in **~14%** of individuals (**plantaris tendon** is an alternative), and in irradiated fields the **facial artery and superior thyroid artery** are the usual recipient vessels (ideally accessed outside the radiation zone).
   3. **Modiolus Anchoring**: The harvested tendon graft is sutured under tension between the residual oral modioli or anchored bilaterally to the zygomatic arches/periosteum, establishing a static suspension sling that counteracts gravity, prevents lower lip ptosis, and restores static oral continence.
 
 ```mermaid

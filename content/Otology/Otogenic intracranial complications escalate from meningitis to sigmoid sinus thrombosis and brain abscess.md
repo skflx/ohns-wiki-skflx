@@ -10,6 +10,9 @@ modified: 2026-11-03
 status: complete
 sources:
   - "KJLee, Ch22, p.407"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §52"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 15"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
 aliases:
   - "Otogenic Intracranial Complications"
   - "Complications of Otitis Media"
@@ -27,8 +30,21 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 - **Intratemporal ladder**: coalescent mastoiditis, subperiosteal abscess, facial paralysis, [[Labyrinthitis presents with acute prolonged vertigo combined with sudden sensorineural hearing loss|suppurative labyrinthitis]], and [[Gradenigo triad of otorrhea, retroorbital pain, and abducens nerve palsy indicates suppurative petrous apicitis|petrous apicitis]] precede intracranial spread; routes are direct bone erosion, thrombophlebitic (emissary veins), and preformed pathways (oval/round windows, fracture lines, Hyrtl fissure).
+
+*Figure: Intratemporal and intracranial cholesteatoma complication routes ↗ https://skflx.github.io/oksat-learn.html?g=cholesteatoma&c=complications*
+
 - **Meningitis** is the most common intracranial complication overall; **temporal lobe and cerebellar abscess** follow tegmen and Trautmann routes respectively — the abscess location names the wall that failed.
+  - **CT/MRI must precede lumbar puncture** in suspected meningitis.
 - **Epidural and subdural abscess** may be silent except for headache out of proportion; **otitic hydrocephalus** is raised ICP with normal ventricles after sigmoid thrombosis.
+- **Mandatory Contrast Imaging & Intracranial Matrix**: Whenever intracranial complications of cholesteatoma are suspected, **contrast-enhanced imaging and MRI** are required in addition to noncontrast temporal bone CT.
+
+| Intracranial Complication | Key Presentation, Imaging, LP Rule & Mortality/Trigger |
+| :--- | :--- |
+| Meningitis | Most common intracranial complication of AOM/COM; CT/MRI must precede lumbar puncture |
+| Lateral sinus thrombosis (LST) | Picket-fence fever, Griesinger sign, empty delta sign on contrast CT / MRV; screen children for prothrombotic disorders (5 of 7) |
+| Otitic hydrocephalus | Elevated ICP, papilledema, and CN VI palsy with normal CSF composition and non-enlarged ventricles; worsening vision or ophthalmologic exam indicates optic nerve decompression |
+| Subdural empyema | Neurosurgical emergency with 5–30% mortality even in the antibiotic era; MRI preferred and lumbar puncture is contraindicated |
+| Parenchymal brain abscess | Temporal lobe or cerebellum; 10% mortality, jumping to 80% with intraventricular rupture |
 - Classic exam vignette: chronic ear draining for years that suddenly stops draining, then headache/fever — the cholesteatoma found a new direction.
 
 ```mermaid

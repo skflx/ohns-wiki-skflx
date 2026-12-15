@@ -12,6 +12,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch12, p.265, 276–277"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Perineural Tumor Spread Pathways"
   - "PNS V2 V3 VII Anatomy"
@@ -90,6 +91,9 @@ flowchart TD
 3. **Muscle Denervation Staging**:
    - *Acute/Subacute Phase (Weeks to Months)*: Target muscles exhibit high signal on T2-weighted MRI and STIR sequences due to neurogenic edema, with subtle contrast enhancement, without muscle volume loss.
    - *Chronic Phase (Months to Years)*: Target muscles exhibit profound **volume loss (atrophy) and high T1 signal intensity** reflecting complete fatty replacement. Recognizing unilateral masticator atrophy on neck CT should immediately prompt an active search for an occult V3 tumor at the skull base.
+4. **Cutaneous SCCa Perineural Spread, V1 Corneal Anesthesia & Biopsy Threshold (AAO-HNSF Facial Reanimation)**:
+   - *V2-to-V1 Retrograde/Anterograde Spread*: Nasal or midface cutaneous SCCa (including post-Mohs cases) can spread along V2 retrograde to the Gasserian ganglion and anterograde along **V1**, producing **corneal anesthesia** that compounds CN VII lagophthalmos into extreme corneal ulceration risk.
+   - *Red Flags & Biopsy*: Persistent complete flaccid "Bell's palsy" beyond **4–6 months** without recovery warrants MRI (with/without gadolinium, IAC to parotid bed), CT (fallopian canal widening), and PET-CT if malignancy recurrence is suspected; at **>6 months** of unexplained flaccid paralysis with negative imaging/labs, consider **facial nerve exploration and biopsy** for microscopic perineural invasion.
 
 Comprehensive anatomical and therapeutic integration links these principles directly to [[Trigeminal neuralgia causes paroxysmal lancinating facial pain treated with carbamazepine and microvascular decompression|Trigeminal Nerve Pathways]].
 

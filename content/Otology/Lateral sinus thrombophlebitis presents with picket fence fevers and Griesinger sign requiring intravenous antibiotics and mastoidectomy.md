@@ -11,6 +11,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch1, p.61"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 15"
 aliases:
   - "Lateral Sinus Thrombophlebitis"
   - "Sigmoid Sinus Thrombosis"
@@ -73,6 +74,7 @@ flowchart TD
    - If a fluctuant perisinus abscess is drained, needle aspiration of the sinus lumen can confirm patency versus thrombosis; routine open sinusotomy/thrombectomy or IJV ligation is no longer required unless septic emboli persist despite therapy.
 3. **Anticoagulation Considerations**:
    - Systemic anticoagulation (LMWH / unfractionated heparin) is individualized and strongly considered for **clot propagation** into the transverse/cavernous sinus or internal jugular vein, persistent septic emboli, neurologic deficits, or hypercoagulable states.
+   - **Pediatric Prothrombotic Screening**: Pediatric otogenic lateral sinus thrombosis is frequently associated with **underlying prothrombotic disorders (found in 5 of 7 children in series)**, so a formal thrombophilia workup is essential in affected children.
 ## References
 1. Arts, H.A., Adams, M.E. (2013). Intratemporal and Intracranial [[Otogenic intracranial complications escalate from meningitis to sigmoid sinus thrombosis and brain abscess|Complications of Otitis Media]]. In Johnson, J.J., Rosen, C.A. (Eds.), *Bailey’s Head and Neck Surgery-Otolaryngology* 5e (pp. 2399-2409). Baltimore, MD: Lippincott Williams & Wilkins.
 2. Schilder, A.G., Rosenfeld, R.M., Venekamp, R.P. (2020). Acute Otitis Media and Otitis Media with Effusion. In Flint, P.W., et al. (Eds.), *Cummings Otolaryngology Head and Neck Surgery* 7e (pp. 2956-2969). Philadelphia, PA: Elsevier.

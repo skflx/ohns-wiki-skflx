@@ -10,6 +10,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch21, p.408"
+  - "Kirtane, Ch. 30"
+  - "Gantz BJ et al., 1999 (PMID 10443817)"
+  - "Temporal Bone Trauma (Moneta 2014)"
 aliases:
   - "Facial Nerve Decompression"
   - "Transmastoid Decompression"
@@ -38,6 +41,9 @@ aliases:
      - Unroofs the **tympanic (horizontal) segment, second genu, and mastoid (vertical) segment** down to the stylomastoid foramen.
 - **Transmastoid-Extralabyrinthine Approach (Preserving Hearing)**:
   - Can decompress from the stylomastoid foramen up through the tympanic segment and anterior to the ampulla of the superior canal to reach the geniculate ganglion without craniotomy.
+- **Bell's Palsy Decompression Mandate & Outcomes (Kirtane Ch. 30; Gantz 1999)**:
+  - Middle fossa decompression exposes the **meatal foramen, labyrinthine segment, geniculate ganglion, and tympanic segment**; decompression that omits the meatal foramen misses the primary site of entrapment (`K30`).
+  - Within 14 days of total paralysis (>90% ENoG degeneration and absent voluntary EMG motor units), MCF decompression yielded **91% House-Brackmann Grade I–II** vs **58% poor outcomes (HB III–IV)** in non-randomized, self-selected controls who declined surgery (`Gantz 1999`).
 
 ```mermaid
 %% Facial Nerve Surgical Decompression Corridors
@@ -61,6 +67,10 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Translabyrinthine Decompression**: Utilized when the patient has a pre-existing "dead ear", providing rapid, wide access to the entire intratemporal course through the destroyed labyrinth.
+- Confirm that the **contralateral ear hears** before sacrificing the labyrinth.
+- **Approach Selection & Supralabyrinthine Tradeoff (Moneta 2014)**:
+  - **Transmastoid plus Middle Cranial Fossa** is the most common approach in patients with serviceable hearing.
+  - **Transmastoid Supralabyrinthine** provides a single-approach route to the entire nerve, with the disadvantage that it **requires disarticulating the incus** (producing a conductive hearing loss that must be reconstructed).
 
 ## Connected Concepts & Graph Traversal
 - **Labyrinthine Fallopian Segment**: [[The labyrinthine segment is the narrowest portion of the Fallopian canal and most vulnerable to edema|Labyrinthine Segment Vulnerability]]

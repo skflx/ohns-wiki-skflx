@@ -12,6 +12,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol C, p.204-206"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsReview2017, Ch12, p.277"
 aliases:
   - "Nasal Dermoid Sinus Cyst"
   - "Congenital Midline Nasal Mass"
@@ -31,6 +33,8 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 Congenital nasal dermoid sinus cysts (NDSCs) represent the most common congenital midline nasal mass in children, accounting for approximately $61\%$ of midline nasal lesions. They occur in 1 in 20,000 to 40,000 live births and carry a high clinical index of suspicion due to their potential for intracranial communication:
+
+- **Additional Epidemiology & Imaging Pearls**: Nasal dermoids are the most common midline head and neck dermoid (12.6% of head and neck dermal cysts), arising from failed neuropore closure; elsewhere in the head and neck, multiple well-circumscribed T1-hyperintense fat globules within a floor-of-mouth cystic mass on MRI are pathognomonic for a dermoid cyst (QuintanillaDieck2018; CummingsReview2017 Ch12).
 
 ### Embryology of the Prenasal Space
 - During human embryogenesis, a transient projection of dura mater extends through the **foramen cecum** (anterior to the crista galli) into the **prenasal space** between the nasal bones and the unossified cartilaginous nasal capsule.

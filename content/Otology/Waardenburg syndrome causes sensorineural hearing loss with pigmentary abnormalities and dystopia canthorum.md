@@ -11,6 +11,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch19, p.366"
+  - "CummingsPed2021, Ch13"
+  - "CummingsReview2017, Ch6"
+  - "Kirtane2013, Ch10"
 aliases:
   - "Waardenburg Syndrome"
   - "Waardenburg Subtypes 1 2 3 4"
@@ -33,6 +36,9 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 [[Syndromic pediatric sensorineural hearing loss encompasses Pendred, Usher, Waardenburg, and Jervell and Lange-Nielsen syndromes|Waardenburg syndrome]] accounts for $2\text{–}5\%$ of all congenital hearing loss, with high penetrance and variable phenotypic expressivity:
+
+- **Temporal Bone Imaging Findings (CummingsPed2021 Ch. 13, Table 13.2)**:
+  - Radiographic inner ear anomalies include **semicircular canal absence in 17%** and **cochlear hypoplasia in 8%**.
 
 ```mermaid
 %% Waardenburg Syndrome Classification Matrix

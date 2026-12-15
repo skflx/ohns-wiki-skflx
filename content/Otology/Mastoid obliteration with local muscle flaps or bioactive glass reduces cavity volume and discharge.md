@@ -12,6 +12,8 @@ sources:
   - "KJLee, Ch20, p.377"
   - "EncycloOto, Vol E, p.1, 3"
   - "CummingsPed, Ch16, p.1–2"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 7"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
 aliases:
   - "Mastoid Obliteration"
   - "Palva Flap"
@@ -43,6 +45,11 @@ aliases:
   3. **Biomaterials & Alloplasts**:
      - **Bioactive Glass (S53P4)**: Osteoconductive and naturally bactericidal; bonds to bone without shrinking.
      - **Hydroxyapatite granules / Bone cement**.
+
+- **CWD Preference & Quantitative Revision Outcomes**:
+  - Most surgeons reserve mastoid obliteration for **CWD cases** because of hidden recurrence risk in intact-canal-wall ears.
+  - In **pediatric cholesteatoma**, CWU and CWD alone carry a **15–20% revision rate**, which **mastoid and attic obliteration lowers to 2–3% at 5 years**.
+  - In **Gantz canal wall reconstruction (CWR)** with mastoid obliteration (130 ears), only **1.5%** required revision to CWD.
 
 ```mermaid
 %% Mastoid Obliteration Material Strategy, Clearance Gate, and Outcomes | mode: flowchart | why: gates obliteration on complete cholesteatoma eradication before grouping three parallel material classes converging on resurfacing and cavity-reduction outcomes

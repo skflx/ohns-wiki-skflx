@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch1, p.35"
+  - "OKSAT orbit-noe-trauma (Resident review decks: Baker 2020)"
 aliases:
   - "Skull Base Polyneuropathy Syndromes"
   - "Jugular Foramen Syndromes"
@@ -35,6 +36,8 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 Skull base cranial neuropathies are classified by anatomical compartment and exiting neurovascular bundles:
+
+- **Cavernous Sinus vs. Orbital Apex Localization**: **V2 runs in the lateral wall of the cavernous sinus** (and does not pass through the superior orbital fissure), making **V2 numbness** the clinical clue that a lesion has left the orbit and involves the cavernous sinus (alongside sympathetic fibers, with CN II spared).
 
 ```mermaid
 %% Skull Base Polyneuropathy Foramen Syndromes

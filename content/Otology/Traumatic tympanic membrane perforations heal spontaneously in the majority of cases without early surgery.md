@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Otology"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §40"
 aliases:
   - "Traumatic TM Perforation"
   - "Eardrum Rupture"
@@ -33,6 +34,8 @@ aliases:
 Patients present with acute lancinating otalgia, bloody otorrhea, tinnitus, conductive hearing loss (proportional to perforation size and middle ear volume alteration), and occasionally transient vertigo. More than **80% to 90% of traumatic TM perforations heal spontaneously within 6 to 12 weeks** through native epithelial migration and fibroblastic bridging from the annulus toward the umbo.
 
 Key diagnostic steps include binocular microscopic examination to assess perforation size, margin eversion, and ossicular chain integrity, and comprehensive audiometry. If a concurrent ossicular disruption or stapes subluxation occurs, conductive or mixed hearing loss exceeding >30–35 dB is present. If the perforation fails to close spontaneously after 3 months, it becomes a chronic perforation requiring [[Underlay and overlay tympanoplasty techniques have distinct advantages and complication profiles|Type I underlay tympanoplasty]].
+
+An overlying dry blood clot on an acute posttraumatic TM perforation should be **left undisturbed** rather than suctioned off, because it acts as a natural scaffold guiding spontaneous epithelial migration and healing.
 
 ```mermaid
 %% Traumatic TM Perforation Management Pathway

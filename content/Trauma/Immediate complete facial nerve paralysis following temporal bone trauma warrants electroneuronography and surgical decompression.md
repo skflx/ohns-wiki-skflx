@@ -11,6 +11,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "AOCMF2012, Ch4.2, p.265"
+  - "Kirtane, Ch. 30"
+  - "Jackler, Ch. 9"
+  - "Temporal Bone Trauma (Moneta 2014)"
 aliases:
   - "Post-Traumatic Facial Nerve Paralysis"
   - "Temporal Bone Facial Nerve Decompression"
@@ -57,6 +60,10 @@ Operative pearls:
    - **Profound SNHL (Dead Ear)**: A direct **translabyrinthine approach** provides rapid, complete exposure of the entire intratemporal nerve course from the cerebellopontine angle to the stylomastoid foramen.
 2. **Decompression Extent**: Decompress 180° to 270° of the bony canal circumference and slit the fibrous epineurial sheath if tense intraneural edema is observed.
 3. **Primary Repair**: If nerve transection is discovered, freshen ragged nerve ends with micro-scissors and perform immediate tension-free **direct epineurial repair** using 8-0 or 9-0 monofilament sutures, or interpose a greater auricular or sural nerve cable graft.
+4. **Commonest Injury Sites**: At surgical exploration, traumatic facial nerve injury is usually found at the **second genu or the meatal foramen** (`Kirtane Ch. 30`), and the **geniculate ganglion** is a frequent site of destructive lesions including fracture (`Jackler Ch. 9`).
+5. **Injury Site Distribution & Incomplete Paralysis Management (Moneta 2014)**:
+   - *Anatomical Site Frequencies*: Ranked from most to least common in temporal bone fractures: **geniculate ganglion (66%)**, **second genu (20%)**, **tympanic segment (8%)**, and **mastoid segment (6%)**; **80% to 93%** occur at the perigeniculate region or distal labyrinthine segment due to GSPN tethering (meaning a purely transmastoid decompression may leave the injury site untouched).
+   - *Incomplete Paralysis on Arrival*: Do not intervene surgically for **incomplete** facial weakness (even if present on arrival), as most patients recover full function; observe with eye protection and serial House-Brackmann grading, escalating only if it progresses to complete paralysis.
 
 ## Connected Concepts & Graph Traversal
 - **Electrodiagnostic Thresholds**: [[Electroneuronography showing greater than ninety percent degeneration within fourteen days indicates severe facial nerve axonal injury|ENoG Axonal Degeneration Thresholds]]

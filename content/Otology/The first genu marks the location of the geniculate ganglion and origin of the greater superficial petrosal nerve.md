@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch21, p.387"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Geniculate Ganglion"
   - "First Genu"
@@ -36,6 +37,8 @@ The **first genu (anterior bend)** of the facial nerve lies in the anterior midd
 - **The Greater Superficial Petrosal Nerve (GSPN)**:
   - Arises directly from the anterior aspect of the geniculate ganglion.
   - Carries **preganglionic parasympathetic secretomotor fibers** to the **pterygopalatine (sphenopalatine) ganglion**, which innervates the **lacrimal gland**, nasal mucosal glands, and palatine glands.
+- **Three Branches Arising at the Geniculate Ganglion (AAO-HNSF Facial Reanimation)**:
+  - (1) **Greater superficial petrosal nerve (GSPN)** (parasympathetics to pterygopalatine ganglion $\rightarrow$ lacrimal, nasal, and palatine glands); (2) **lesser petrosal nerve** (travels with CN IX Jacobson's nerve to the otic ganglion and parotid gland); and (3) **external petrosal nerve** (carries sympathetics to the middle meningeal artery). Skull-base sacrifice of the GSPN eliminates lacrimal secretion and dramatically worsens exposure keratopathy when lagophthalmos is present.
 - **Topographical Topography & Surgical Hazards**:
   - The geniculate ganglion is naturally **dehiscent (lacks overlying bone) in $15\text{–}20\%$ of normal temporal bones**, exposing it directly to the middle fossa dura.
   - Traction on the GSPN during middle cranial fossa surgery can avulse the geniculate ganglion, causing facial paralysis and total dry eye (xerophthalmia).

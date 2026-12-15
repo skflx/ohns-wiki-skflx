@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "CummingsReview2017, Ch3"
 aliases:
   - "Chemical Peeling (TCA & Baker-Gordon)"
   - "Fractional CO2 Laser Resurfacing"
@@ -65,6 +66,28 @@ flowchart TD
 
 ### Fractional Laser Resurfacing
 - **Microscopic Treatment Zones (MTZs)**: Fractional $\text{CO}_2$ ($10,600\text{ nm}$) creates micro-columns of thermal injury surrounded by intact islands of reservoir skin, accelerating re-epithelialization ($4\text{–}7\text{ days}$) while reducing hypopigmentation risks.
+
+### Fitzpatrick Sun-Reactive Skin Types & Glogau Photoaging Classification
+- **Fitzpatrick Classification (I–VI)**: Assigned from reaction (burn versus tan) to the first ~60 minutes of unprotected midday sun at the start of spring rather than ancestry or appearance alone.
+
+| Type | Baseline Color | Sun-Reactivity (Burn vs Tan) |
+| :--- | :--- | :--- |
+| **I** | White | Always burns, never tans |
+| **II** | White | Usually burns, tans with difficulty |
+| **III** | White | Sometimes mildly burns, tans on average |
+| **IV** | Brown | Rarely burns, tans with ease |
+| **V** | Dark brown | Very rarely burns, tans very easily |
+| **VI** | Black | Never burns |
+
+- **Fitzpatrick Resurfacing Contraindications**: Fitzpatrick types IV–VI are a **relative contraindication** to resurfacing due to post-inflammatory dyspigmentation and scarring risk (mitigated with pretreatment hydroquinone, photoprotection, or fractionated laser, which is safer in darker skin). **Absolute contraindications** include significant hepatorenal disease, HIV, immunosuppression, collagen vascular disease, and recent isotretinoin use.
+- **Glogau Photoaging Classification (I–IV)**: Anchored on the pivot from dynamic (motion) wrinkles in Type II to static (rest) wrinkles in Type III; deep chemical peels are often required for Glogau III–IV.
+
+| Type | Wrinkle Pattern | Associated Cutaneous Findings | Typical Age |
+| :--- | :--- | :--- | :--- |
+| **I** | No or minimal wrinkles | No keratoses, mild pigment change | 20s–30s |
+| **II** | Wrinkles in motion (hyperkinetic) | Early solar lentigines, palpable keratoses, parallel smile lines | 40s (deck: 30–40) |
+| **III** | Static wrinkles at rest | Dyschromia, telangiectasias, visible keratoses | 50s |
+| **IV** | Only wrinkles | Yellow-gray skin, cutaneous neoplasia | 60s and older |
 
 ## Connected Concepts & Graph Traversal
 - **Wound Healing**: [[Wound healing progresses through hemostasis, inflammation, proliferation, and maturation|Wound Healing Phases]]

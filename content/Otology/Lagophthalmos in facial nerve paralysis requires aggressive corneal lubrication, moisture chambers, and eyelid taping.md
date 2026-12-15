@@ -11,6 +11,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch21, p.401"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Lagophthalmos Management"
   - "Corneal Protection in Facial Palsy"
@@ -63,6 +64,9 @@ flowchart TD
    - Prior to sleep, apply a generous ribbon of **petrolatum-based ophthalmic lubricant ointment** (e.g., Refresh Lacri-Lube or Refresh P.M.) into the inferior conjunctival cul-de-sac.
    - **Horizontal Eyelid Taping**: Instruct the patient or caregiver to pull the upper lid gently downward and apply paper or silicone tape *horizontally* across the lid margin to the cheek. *Never apply tape vertically over an open eye, which risks corneal abrasion from tape adhesive*.
    - Apply a transparent polyethylene moisture barrier over the orbital rim (creating a micro-humidification chamber).
+3. **Compounding Corneal Risk Factors & Universal Minimum Management (AAO-HNSF Facial Reanimation)**:
+   - *Four Highest-Risk Compounding Factors*: (1) Complete lagophthalmos, (2) absent Bell's reflex, (3) **V1 (ophthalmic) trigeminal numbness** (corneal anesthesia eliminates the pain alarm for early epithelial injury), and (4) **GSPN sacrifice/compromise** from skull-base surgery (eliminates lacrimal secretion).
+   - *Universal Minimum Immediate Management*: For **ALL** patients with facial paralysis regardless of etiology, stage, or severity, initiate: (1) frequent daytime artificial tears and nocturnal lubricating ointment, (2) nocturnal eyelid taping or moisture chamber, and (3) **ophthalmology referral** for baseline corneal surface assessment.
 ## References
 1. Baugh, R.F., Basura, G.J., Ishii, L.E., et al. (2013). Clinical Practice Guideline: Bell’s Palsy. *Otolaryngol Head Neck Surg*, 149(3_suppl):S1-S27.
 2. Vrabec, J.T., Lin, J.W. (2013). [[Acute Bell's palsy presents with unilateral lower motor neuron facial paralysis treated with early oral steroids|Acute Facial Nerve Paralysis]]. In Johnson, J.J., Rosen, C.A. (Eds.), *Bailey’s Head and Neck Surgery-Otolaryngology* 5e (pp. 2503-2518). Baltimore, MD: Lippincott Williams & Wilkins.

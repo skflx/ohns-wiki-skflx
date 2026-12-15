@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Otology"
+  - "StatPearls, Otoplasty (NBK538320, 2025-02-03)"
 aliases:
   - "Auricular Perichondritis"
   - "Pseudomonal Chondritis"
@@ -31,6 +32,10 @@ aliases:
 **Acute auricular perichondritis** is an aggressive bacterial infection of the perichondrial sheath of the pinna, frequently initiated by high ear piercings (transcartilaginous piercings of the helix or antihelix), blunt or penetrating auricular trauma, untreated [[Auricular hematoma evacuation and bolster compression prevents permanent cauliflower ear deformity|auricular hematomas]], or extension from severe [[Acute otitis externa is managed with topical antimicrobial-steroid drops and aural debridement|acute otitis externa]].
 
 The predominant causative pathogen is **Pseudomonas aeruginosa** (~90% in piercing-related chondritis), followed by *Staphylococcus aureus* and *Streptococcus pyogenes*. The pathognomonic physical examination finding is intense erythema, warmth, severe pain, and fluctuance involving the cartilaginous pinna (helix, antihelix, tragus, concha) with **strict sparing of the non-cartilaginous ear lobule**. This lobule-sparing feature critically distinguishes perichondritis from generalized cutaneous cellulitis (which involves the lobule) and mimics [[Relapsing polychondritis causes autoimmune auricular and laryngotracheal chondritis with sparing of the non-cartilaginous lobule|relapsing polychondritis]] (an autoimmune inflammatory counterpart).
+
+- **Post-Otoplasty Perichondritis (StatPearls NBK538320)**:
+  - Pain, erythema, and edema appearing **more than 2–3 days after otoplasty** favor perichondritis over early postoperative hematoma (which typically presents within the first 24–48 hours).
+  - *Pseudomonas aeruginosa* is the most common isolate after otoplasty, and a fluoroquinolone such as **ciprofloxacin** is the drug of choice **even in pediatric patients** (oral vs IV therapy guided by severity and early clinical response).
 
 ```mermaid
 %% Auricular Perichondritis vs Cellulitis Decision Framework

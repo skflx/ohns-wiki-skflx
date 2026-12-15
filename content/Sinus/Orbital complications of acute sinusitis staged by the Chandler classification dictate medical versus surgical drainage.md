@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch4, p.66"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Chandler Classification"
   - "Orbital Complications of Sinusitis"
@@ -38,6 +39,20 @@ The **Chandler Classification (1970)** stages orbital complications into five pr
 - **Group III: Subperiosteal Abscess (SPA)**: Purulent collection between the bony **lamina papyracea and the periorbita (orbital periosteum)**. Manifests with marked proptosis (displacing the globe inferolaterally), chemosis, restricted EOM, and potential visual compromise.
 - **Group IV: Orbital Abscess**: Discrete purulent collection within the orbital intraconal or extraconal fat space. Characterized by **severe proptosis, complete ophthalmoplegia**, and progressive loss of visual acuity / [[Retrobulbar hematoma requires emergent bedside lateral canthotomy and cantholysis|orbital compartment syndrome]].
 - **Group V: Cavernous Sinus Thrombosis (CST)**: Retrograde septic thrombophlebitis via ophthalmic veins into the cavernous sinus. Presents with **bilateral orbital signs**, rapid loss of vision, systemic toxicity, and cranial neuropathies (see [[Cavernous sinus thrombosis presents with chemosis, proptosis, and progressive ophthalmoplegia from CN III, IV, V1, V2, and VI involvement|cavernous sinus thrombosis]]; CN VI is affected first due to its free-floating course in the cavernous sinus lumen).
+
+#### EPOS 2020 Criticisms & Anatomical Spread Patterns
+- **Two Criticisms of the Chandler Classification**:
+  1. **Preseptal cellulitis (Stage 1)** is an eyelid infection rather than an orbital infection and is rarely sinogenic (most often caused by upper respiratory tract infection, dacryocystitis, or skin infection). It is frequently a clinical diagnosis treated with oral antibiotics.
+  2. **Cavernous sinus thrombosis (Stage 5)** is an intracranial complication rather than a mandatory endpoint of an orbital sequence, and it is more often linked to **sphenoid** sinusitis than ethmoid or frontal disease.
+- **Spread & Progression**: Orbital spread typically begins at the medial lid; a maxillary source produces lower-lid swelling first, whereas a frontal source involves the upper lid first. Post-septal disease can progress within **24–48 hours**, warranting IV antibiotics, contrast CT (MRI if intracranial spread is suspected), and frequent ophthalmology review (exophthalmometry, tonometry, visual acuity, color vision, and eye movements, sometimes twice daily).
+
+#### EPOS 2020 Surgical Indications, Step-Down & Alarm Symptoms
+- **Three Surgical Indication Groups (EPOS 2020)**:
+  1. **Subperiosteal or intraorbital abscess** on CT or MRI (small abscesses are a possible exception that may be watched with close monitoring and drained for any visual decline, progression, or failure to improve).
+  2. **Threatened vision**: reduced visual acuity, **reduced color vision** (the earliest sentinel sign of optic nerve compromise, preceding acuity loss), an afferent pupillary defect (RAPD), or **inability to assess vision** (e.g., a young or sedated child).
+  3. **Failure of medical therapy**: progression or no improvement in orbital signs (diplopia, ophthalmoplegia, proptosis, swelling, chemosis) despite IV antibiotics.
+- **IV-to-Oral Step-Down**: Step down to oral antibiotics after **48 hours afebrile with resolving orbital signs** (guided by clinical response rather than repeat CT).
+- **Alarm Symptoms Requiring Immediate Referral**: Periorbital edema or erythema, displaced globe, double vision, ophthalmoplegia, reduced visual acuity, severe headache, frontal swelling, sepsis, meningism, or neurologic signs.
 
 ```mermaid
 %% Chandler Classification and Escalation

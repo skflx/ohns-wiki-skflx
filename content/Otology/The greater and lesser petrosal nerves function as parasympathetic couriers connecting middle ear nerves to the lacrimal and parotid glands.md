@@ -12,6 +12,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch27, p.513"
+  - "Glasscock Ch. 2"
 aliases:
   - "Petrosal Parasympathetic Couriers"
   - "GSPN and Lesser Petrosal Nerves"
@@ -45,6 +46,7 @@ The temporal bone houses two parallel parasympathetic conduits—the **Greater S
 - **2. Lesser Petrosal Nerve (CN IX to Parotid Gland)**:
   - *Origin*: Arises from the **tympanic plexus on the promontory**, which is formed by **Jacobson's nerve (tympanic branch of CN IX)**.
   - *Course*: Ascends through the middle ear, emerges onto the middle fossa floor through the superior tympanic canaliculus, and exits the skull base through the **foramen ovale** (or *canaliculus innominatus*).
+  - *Parallel Course with GSPN (Glasscock Ch. 2)*: In the **superior tympanic canaliculus**, the lesser petrosal nerve travels **lateral to and parallel with the greater petrosal nerve**, accompanied by the **superior tympanic artery**.
   - *Synapse & Target*: Synapses in the **otic ganglion** (located medial to CN V3 just below foramen ovale); post-ganglionic parasympathetic secretomotor fibers hitchhike on the **auriculotemporal nerve (CN V3)** to innervate the **parotid gland**.
 
 - **The Three Clinical Payloads of the Lesser Petrosal Circuit**:

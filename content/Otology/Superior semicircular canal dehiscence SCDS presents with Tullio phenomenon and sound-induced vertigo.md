@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.18–20"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Superior Canal Dehiscence"
   - "SCDS"
@@ -37,6 +38,7 @@ aliases:
   4. **Conductive Hyperacusis**: Ability to hear a $512\text{-Hz}$ tuning fork placed on the medial malleolus of the ankle in the affected ear!
 - **Audiometric Hallmarks**:
   - **Pseudo-conductive hearing loss**: Low-frequency air-bone gap ($10\text{–}30\text{ dB}$) with **supranormal bone conduction thresholds ($-5\text{ to }-10\text{ dB HL}$)**.
+  - **Pediatric Masquerade**: Most pediatric SSCD is asymptomatic, but a disproportionate low-frequency air-bone gap (especially with stiff, immobile drums and intact acoustic reflexes) or any vestibular symptom warrants HRCT temporal bones before reflexively attributing the loss to OME and placing [[Tympanostomy tube placement follows guideline criteria for chronic effusion and recurrent acute otitis media|tympanostomy tubes]].
 
 ```mermaid
 %% SCDS Third-Window Pathophysiology and Manifestations

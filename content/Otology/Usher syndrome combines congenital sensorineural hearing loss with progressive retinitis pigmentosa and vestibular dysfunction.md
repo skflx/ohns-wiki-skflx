@@ -11,6 +11,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch20, p.377"
+  - "Kirtane2013, Ch10"
+  - "CummingsReview2017, Ch6"
 aliases:
   - "Usher Syndrome"
   - "Usher SNHL"
@@ -37,6 +39,8 @@ Usher syndrome is an autosomal recessive disorder accounting for $>50\%$ of inhe
 - **Molecular Pathophysiology**:
   - The proteins encoded by Usher genes (*MYO7A*, *USH1C*, *CDH23*, *PCDH15*, *USH2A*, *CLRN1*) assemble into the macromolecular **interstereocilia link complex** in cochlear and vestibular hair cells, scaffolding [[Outer hair cell electromotility driven by prestin amplifies cochlear micromechanics|stereocilia mechanotransduction channels]].
   - In the retina, these same proteins maintain the **connecting cilium** between inner and outer photoreceptor segments; loss of structural integrity produces progressive rod-cone dystrophy (retinitis pigmentosa).
+- **Epidemiology & Genotype Breakdown (Kirtane2013 Ch. 10)**:
+  - Usher syndrome accounts for **3–6% of deaf children**, and **MYO7A (USH1B)** accounts for **~75% of Usher Type I**.
 - **Critical Rehabilitation Mandate**:
   - Because Type I patients face inevitable complete dual sensory deprivation, prompt universal newborn screening and early [[Cochlear implant candidacy criteria include severe to profound bilateral sensorineural hearing loss|cochlear implantation]] ($<12\text{ months}$) is imperative to establish spoken language pathways before visual fields constrict.
 

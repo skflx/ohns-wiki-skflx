@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
+  - "CummingsReview2017, Ch3"
 aliases:
   - "Sinonasal Nerve Blocks"
   - "Sphenopalatine Ganglion Block"
@@ -56,6 +57,7 @@ flowchart TD
 ### Safety Rules & Danger Zones
 - **Orbital Penetration Hazard**: Never insert a needle $>25\text{ mm}$ into the greater palatine canal. Deep insertion risks direct injection into the orbit causing retrobulbar hematoma, proptosis, or transient amaurosis from central retinal artery spasm.
 - **Topical Mucosal Uptake**: Tracheobronchial and nasal mucosal vascularity enables rapid systemic absorption mimicking intravenous administration; calculate maximum weight-based safe dosages before instillation.
+- **External Nasal Nerve Emergence**: The **external nasal branch of the anterior ethmoidal nerve ($V_1$)** exits between the nasal bone and upper lateral cartilage (**keystone area**) to supply the dorsum, nasal tip, and medial alae (explaining post-rhinoplasty tip/dorsum numbness), whereas the supratrochlear and infratrochlear nerves ($V_1$) supply the root and upper sidewall and the infraorbital nerve ($V_2$) supplies the lateral nose and ala.
 
 ## Connected Concepts & Graph Traversal
 - **Epistaxis Anatomy**: [[The crista ethmoidalis guides endoscopic sphenopalatine artery ligation|Sphenopalatine Artery Topography]]

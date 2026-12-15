@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Post-Tonsillectomy Hemorrhage"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Tonsil Bleed Emergency"
   - "Post-Tonsillectomy Hemorrhage Management"
@@ -30,6 +31,7 @@ aliases:
 Severe [[Post-tonsillectomy hemorrhage is classified into primary within twenty-four hours and secondary beyond twenty-four hours|post-tonsillectomy hemorrhage]] is a pediatric airway and hemorrhagic emergency requiring immediate, structured multidisciplinary resuscitation and [[High-stakes pediatric and adult sleep airway complications require rapid structured algorithmic emergency rescue|emergency airway management]]:
 - **Emergency Department Initial Resuscitation Protocol**:
   1. **Positioning & Airway Protection**: Sit patient upright leaning forward (or recovery lateral decubitus) to prevent blood aspiration into the trachea.
+     - Keep **NPO** and perform only **gentle suction** (aggressive suctioning or bedside probing dislodges protective clot). Minor blood-tinged saliva in a stable, closely monitored child may be observed with cool liquids and head-up positioning, whereas **active/pulsatile bleeding, hemodynamic instability, or airway compromise** mandates return to the OR (anticipating a difficult airway from blood and swelling).
   2. **Vascular Access & Volume Resuscitation**: Place two large-bore IVs; draw Type & Crossmatch, CBC, PT/INR, PTT; infuse $20\text{ mL/kg}$ isotonic crystalloid bolus; transfuse packed RBCs if hemodynamically unstable.
   3. **Local Measures (In Cooperative Patients / Adolescents)**:
      - Clear large blood clots from oropharynx with Yankauer suction under direct headlight visualization.

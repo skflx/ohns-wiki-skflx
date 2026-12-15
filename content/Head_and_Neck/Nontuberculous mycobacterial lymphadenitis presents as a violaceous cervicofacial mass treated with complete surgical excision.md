@@ -12,6 +12,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.213, 214"
+  - "CummingsPed, Ch23"
+  - "KJLee, Ch47"
 aliases:
   - "Nontuberculous Mycobacterial Lymphadenitis"
   - "NTM Cervicofacial Lymphadenitis"
@@ -48,6 +50,8 @@ aliases:
   - **Interferon-Gamma Release Assay (IGRA / QuantiFERON-TB Gold)**: **Strictly NEGATIVE** in NTM (specifically targets ESAT-6 and CFP-10 proteins found only in *M. tuberculosis* complex).
   - **Chest Radiograph**: Normal (no hilar lymphadenopathy or parenchymal infiltrates).
   - **AFB Stain & Mycobacterial Culture**: Acid-fast bacilli (AFB) seen in only $30\text{–}50\%$ of smears; automated broth culture (MGIT) and PCR confirm the species.
+  - **Ultrasound & PPD Sensitivity**: Ultrasound demonstrates minimal surrounding inflammation, and the PPD skin test is positive in only about 50% of NTM patients (typically 5–15 mm induration), so a negative PPD cannot rule out NTM (CummingsPed Ch23).
+  - **Alternative Surgical Option (Serial Curettage)**: When complete excision is unsafe due to dense skin adherence or proximity to the marginal mandibular branch of CN VII, **serial curettage** is an effective alternative (CummingsPed Ch23).
 
 ```mermaid
 %% NTM Lymphadenitis Diagnostic and Surgical Excision Cascade

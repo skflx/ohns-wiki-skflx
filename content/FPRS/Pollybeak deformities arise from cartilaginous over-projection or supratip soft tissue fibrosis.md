@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "KJLee, Ch48, p.949"
+  - "Resident review deck 'Facial Analysis' (9/28/26)"
 aliases:
   - "Pollybeak Deformity"
   - "Cartilaginous vs Soft Tissue Pollybeak"
@@ -28,6 +29,8 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 A **pollybeak deformity** is an undesirable postoperative rhinoplasty outcome characterized by an excessive fullness or convexity of the **supratip region**, resembling a parrot’s beak. It destroys the normal aesthetic supratip break.
+
+At an ideal supratip break, the nasal tip should lead the dorsum by **1–2 mm**, and the break is more important aesthetically in women than in men.
 
 ```mermaid
 %% Pollybeak Deformity Differential and Correction

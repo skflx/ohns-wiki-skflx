@@ -14,6 +14,8 @@ sources:
   - "KJLee, Ch35"
   - "Perkins2008, PMID 18503853"
   - "deSerres1995, PMID 7727093"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsReview2017, Ch12, p.281"
 aliases:
   - "Lymphatic Malformation"
   - "LM"
@@ -38,6 +40,7 @@ aliases:
   - Present at birth (though may expand later); grow proportionally with the child; **rarely regress** and have no involution phase (unlike hemangiomas). **Exception**: small, unilocular or few-septated **macrocystic posterior-neck LMs can regress spontaneously**, often within the first year (CummingsPed Ch25; KJLee Ch35).
   - **GLUT-1 Negative**.
   - **Acute Swelling Trigger**: Rapid, painful enlargement occurs during viral upper respiratory infections or following intralesional hemorrhage.
+  - **Epidemiology & MRI Features**: Vascular anomalies occur in up to 4.5% of children, and 75% of lymphatic malformations involve the head and neck (QuintanillaDieck2018). On MRI, lymphatic malformations show nonenhancing muscle signal on T1-weighted images and high signal on T2-weighted images without feeding or draining vessels, characteristically containing fluid-fluid levels (CummingsPed Ch25; CummingsReview2017 Ch12).
 - **Morphological Classification (Macrocystic vs. Microcystic)**:
   1. **Macrocystic LM ($>2.0\text{ cm}$ Cyst Cavities - "Cystic Hygroma")**:
      - Large, discrete, fluid-filled cystic spaces; typically located in the **posterior cervical triangle and submandibular space**.
@@ -74,6 +77,20 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **De Serres Staging (Stage I to V)**: Grades LMs based on unilateral vs. bilateral and suprahyoid vs. infrahyoid involvement; predicts surgical complication rates and tracheostomy requirements.
+
+| Stage | Anatomical Extent |
+| :--- | :--- |
+| Stage 1 | Unilateral infrahyoid |
+| Stage 2 | Unilateral suprahyoid |
+| Stage 3 | Unilateral suprahyoid and infrahyoid |
+| Stage 4 | Bilateral suprahyoid |
+| Stage 5 | Bilateral suprahyoid and infrahyoid |
+
+Low-stage macrocystic lesions respond well to sclerotherapy or surgical excision, whereas high-stage suprahyoid lesions are difficult to treat and frequently cause macroglossia (CummingsPed Ch25).
+
+- **Bilateral Suprahyoid Surgery & Sirolimus Toxicity**: For bilateral suprahyoid (de Serres Stage 4 or 5) LMs, delaying surgery and performing staged unilateral excision helps reduce the risk of permanent macroglossia (CummingsPed Ch25). Sirolimus (an mTOR inhibitor) is a viable systemic therapy for suprahyoid microcystic LMs with mucosal involvement and recurrent inflammation, carrying a 27% rate of blood and bone marrow toxicity requiring routine CBC monitoring (CummingsPed Ch25).
+
+*Figure: Lymphatic Malformation Depth and de Serres Staging (lm-depth-stage.svg) ↗ https://skflx.github.io/oksat-study.html?m=congenital-neck-masses*
 
 ### Primary Literature
 - **Spontaneous regression** — Perkins et al., *Otolaryngol Head Neck Surg* 2008: of 104 children with cervicofacial LMs, 13 (12.5%) regressed in 2–7 months, all macrocystic, mostly posterior neck with <5 septations, so such lesions can be observed. [doi:10.1016/j.otohns.2008.02.016](https://doi.org/10.1016/j.otohns.2008.02.016)

@@ -11,6 +11,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsPed, Ch13, p.22"
+  - "CummingsPed2021, Ch13"
+  - "CummingsReview2017, Ch6"
 aliases:
   - "CHARGE Syndrome"
   - "CHARGE Association"
@@ -33,6 +35,9 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 CHARGE syndrome is an autosomal dominant multisystem malformation syndrome with an incidence of $1\text{ in }10,000$ live births:
+
+- **Feature Frequencies (CummingsReview2017 Ch. 6)**:
+  - **Ear anomalies or deafness >90%**, **coloboma 75–90%**, **heart defects 50–85%**, and **choanal atresia 35–65%**.
 
 ```mermaid
 %% CHARGE Syndrome Genetics Diagnosis and Otolaryngologic Protocol

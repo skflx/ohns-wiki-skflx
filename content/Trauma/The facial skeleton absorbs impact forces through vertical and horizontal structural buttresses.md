@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch1.3, p.21"
+  - "OKSAT midface-fractures (resident review decks; Cienfuegos et al., AOCMF 2012)"
 aliases:
   - "Facial Buttress System"
   - "Midfacial Structural Pillars"
@@ -55,6 +56,10 @@ Surgical reconstruction mandates restoring the continuity and 3D alignment of th
 1. **Vertical Buttress Function**: Dictates **anterior and posterior facial height**. Failure to rigidly reconstruct the nasomaxillary and zygomaticomaxillary pillars results in vertical shortening and an anterior open bite deformity.
 2. **Horizontal Buttress Function**: Dictates **facial width and anteroposterior projection**. Disruption of the zygomatic arches and alveolar arches leads to lateral splaying, a flattened dish-face appearance, and transverse crossbites.
 3. **Rigid Fixation Placement**: Miniplates must be contoured and fixed directly along the dense cortical bone of the buttresses; placing screws into thin inter-buttress bone (e.g., canine fossa or anterior maxillary wall) provides zero screw purchase and results in immediate fixation failure.
+4. **Additional Buttress & Midface Relationships**:
+   - The **mandibular ramus** is also listed as a vertical buttress in resident review decks. Le Fort I fractures sit below the buttress insertions, whereas Le Fort II and III fractures cross them and require more buttress repair.
+   - The **arch of the mandible (angle, body, symphysis)** forms part of the inferior horizontal buttress. The **zygomatic arch, zygomatic bone, and inferior orbital rim** constitute the most important horizontal buttress for defining the anteroposterior position of the malar eminence; a fixated vertical buttress with a collapsed horizontal buttress produces a face that is tall but flat or wide.
+   - **Posterior (Pterygomaxillary) Buttress**: Running from the maxillary tuberosity to the pterygoid plates deep behind the maxilla, this buttress is surgically inaccessible for direct plating and is restored indirectly by reducing the anterior (medial and lateral) buttresses and setting the premorbid occlusion. A posterior open bite after plating indicates the maxilla remains tipped or telescoped at the unseen posterior buttress, prompting re-evaluation of the anterior reduction rather than the bite alone.
 
 ## Connected Concepts & Graph Traversal
 - **🔗 Malar Buttress Alignment (FPRS)**: [[Zygomaticomaxillary complex fractures disrupt four buttress articulations requiring multi-point reduction|ZMC Multi-Point Rigid Fixation]]

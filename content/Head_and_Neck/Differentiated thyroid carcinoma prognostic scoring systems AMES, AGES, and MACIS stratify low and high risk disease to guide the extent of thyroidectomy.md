@@ -11,6 +11,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.106–107"
+  - "2025 ATA Differentiated Thyroid Cancer guidelines — Recommendations 15, 16, 27, 28 with Tables 5–7"
 aliases:
   - "AMES Staging System"
   - "AGES Scoring Thyroid Cancer"
@@ -94,9 +95,27 @@ The ATA guidelines classify patients postoperatively into three distinct categor
    - Any metastatic lymph node $\ge 3.0\text{ cm}$ in maximal dimension or displaying overt extranodal extension.
    - Postoperative thyroglobulin levels suggestive of distant metastatic disease.
    - *Clinical Management*: Mandatory high-dose radioactive iodine ($100\text{–}150+\text{ mCi}$); aggressive TSH suppression ($<0.1\text{ mIU/L}$).
+- **2025 ATA Risk Stratification Updates (Rec 28A/28B)**:
+  - *Inputs & Timeframe*: Integrates tumor histopathology, number of cervical lymph nodes, AJCC staging, postoperative imaging, and serum Tg/TgAb (if appropriate) **within ~3 months of surgery** to predict structural persistence/recurrence and/or survival in PTC, FTC/IEFVPTC, and oncocytic thyroid carcinoma (OTC) *(Strong recommendation, Moderate-certainty evidence)*.
+  - *Tumor Focality*: Unifocal and multifocal $T1a$ PTC remain Low risk (~1–2% unifocal vs ~4–6% multifocal recurrence), whereas **multifocal $T1a$ PTC with microscopic ETE** is classified as **Intermediate risk**. Multifocality is most reliably an independent predictor in tumors $>1\text{ cm}$ (bilateral multifocality HR ~4).
+  - *Nodal Risk Refinements*: Metastatic focus $>5\text{ mm}$ carries ~25.9% recurrence; $pN1$ with a node $>3\text{ mm}$ carries HR ~4.2 (~50% recurrence in one analysis); lymph node ratio ($LNR >0.3$), $>5$ involved nodes, and extranodal extension push toward higher recurrence. Notably, $N1b$ nodes $>2\text{ cm}$ already carry elevated HR (~1.15), challenging the traditional $3\text{ cm}$ binary high-risk cutoff as continuous rather than strictly binary.
+  - *Molecular Profiling (Rec 28B)*: Routine postoperative molecular profiling of histologic specimens is **not recommended routinely**, though existing molecular data may be used to further refine recurrence risk *(Conditional recommendation, Low-certainty evidence)*.
 
 ### AJCC 8th Edition TNM & Age-Dichotomized Staging (Differentiated Thyroid Carcinoma)
 In contrast to histologic risk systems predicting recurrence, the AJCC 8th Edition staging predicts disease-specific mortality and is uniquely dichotomized around **age 55 years**:
+- **8th Edition T-Category & Downstaging Updates**:
+  - The age cutoff was raised from **45 to 55 years** (Change A), and minimal/microscopic ETE was removed from the $T3$ definition with no impact on T category or stage (Change B). Approximately **20–30%** of patients are downstaged from the 7th to 8th edition (~half from age, ~half from tumor characteristics); patients downstaged by tumor characteristics carried a higher recurrence risk than those downstaged purely by age.
+  - The 8th edition split the prior $T3$ category into a size arm ($T3a$) and an extension arm ($T3b$):
+
+| T Category | Defining Criteria (AJCC 8th Edition) |
+| :--- | :--- |
+| **T1a** | $\le 1\text{ cm}$, limited to thyroid |
+| **T1b** | $>1\text{ cm}$ to $\le 2\text{ cm}$, limited to thyroid |
+| **T2** | $>2\text{ cm}$ to $\le 4\text{ cm}$, limited to thyroid |
+| **T3a** | $>4\text{ cm}$, limited to thyroid |
+| **T3b** | Gross ETE invading only strap muscles (sternohyoid, sternothyroid, thyrohyoid, omohyoid), any size |
+| **T4a** | Gross ETE into subcutaneous soft tissue, larynx, trachea, esophagus, or recurrent laryngeal nerve |
+| **T4b** | Gross ETE invading prevertebral fascia, or encasing carotid or mediastinal vessels |
 - **Primary Tumor T4 Subdivisions**:
   - **T4a (Moderately Advanced Local Disease)**: Gross extrathyroidal extension invading subcutaneous soft tissues, larynx, trachea, esophagus, or recurrent laryngeal nerve.
   - **T4b (Very Advanced Local Disease)**: Gross extrathyroidal extension invading prevertebral fascia, or encasing the carotid artery or mediastinal vessels.

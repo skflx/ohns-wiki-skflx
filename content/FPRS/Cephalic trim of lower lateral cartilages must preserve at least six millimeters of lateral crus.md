@@ -53,6 +53,7 @@ flowchart TD
 
 ### Modern Shift: Preservation & Restructuring
 - Aggressive cephalic trimming has been largely replaced in modern rhinoplasty by **lateral crural repositioning, [[Lateral crural steal and overlay maneuvers dynamically modify tip rotation and projection|lateral crural steal]], and lateral crural strut grafting**, preserving cartilaginous integrity.
+- **Additional Tip Rotation Nuances**: Incomplete remaining lateral crural strips increase cephalic rotation further; suspending the cephalic margins of the lateral crura onto the upper lateral cartilages higher than the scroll also increases tip rotation.
 
 ## Connected Concepts & Graph Traversal
 - **External Valve**: [[Alar batten and lateral crural strut grafts prevent external nasal valve inspiratory collapse|Alar Batten & Strut Grafts]]

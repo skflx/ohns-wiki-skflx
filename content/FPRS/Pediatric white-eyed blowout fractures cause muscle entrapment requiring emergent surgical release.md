@@ -10,6 +10,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "OKSAT orbit-noe-trauma (Resident review decks: Baker 2020)"
+  - "Gerbino G, et al. J Oral Maxillofac Surg 2010;68:1310-6"
 aliases:
   - "White-Eyed Blowout Fracture"
   - "Trapdoor Orbital Floor Fracture"
@@ -30,6 +32,9 @@ aliases:
 A **Pediatric "White-Eyed" Blowout Fracture** is a true, sight- and muscle-threatening surgical emergency that requires **emergent surgical release within hours**.
 
 Because pediatric bone is highly elastic and compliant (greenstick properties), sudden hydraulic orbital pressure causes the [[Orbital floor blowout fractures with muscle entrapment or significant enophthalmos mandate reconstruction|orbital floor]] to fracture downward, allowing orbital contents to prolapse. The elastic bone immediately **snaps back into position (trapdoor mechanism)**, tightly incarcerating the **inferior rectus muscle** and surrounding periorbital tissue.
+
+- **Time-to-Release Outcomes (Gerbino et al. 2010)**: In a 24-patient pediatric retrospective series, residual diplopia occurred in **1 of 12** patients repaired **within 24 hours**, **3 of 8** repaired at **24 to 96 hours**, and **4 of 4** repaired **after 96 hours**.
+- **Pediatric Reconstruction Nuance**: Release of the entrapped muscle via a transconjunctival approach may require only an **absorbable or thin implant**—or muscle release without a large implant—with a **forced duction test** confirmed free at the end of the procedure.
 
 ```mermaid
 %% Pediatric White-Eyed Blowout Fracture Emergency Protocol

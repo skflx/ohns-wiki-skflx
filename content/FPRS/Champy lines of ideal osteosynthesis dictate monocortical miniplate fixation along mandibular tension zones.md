@@ -11,6 +11,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Champy Lines"
   - "Mandibular Osteosynthesis"
@@ -72,6 +73,7 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Tooth Root & Nerve Preservation**: Monocortical screws ($6\text{ mm}$ length) prevent damage to the dental roots above and the **inferior alveolar neurovascular bundle** traversing the mandibular canal.
+- **Historical & Two-Plate Caveat**: Michelet (1973) originally described small bendable noncompression miniplates placed transorally with monocortical screws (contrasting AO and Luhr compression/absolute rigidity), which Champy subsequently formalized into ideal lines of osteosynthesis. Schierle et al. reported that two-plate fixation may not offer advantages over a single plate in general.
 
 ## Connected Concepts & Graph Traversal
 - **AO Principles**: [[Mandible fractures require anatomical reduction and load-sharing miniplate fixation along Champy lines of ideal osteosynthesis|AO Fixation Principles]]

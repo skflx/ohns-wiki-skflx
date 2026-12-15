@@ -10,6 +10,7 @@ modified: 2026-11-03
 status: complete
 sources:
   - "AtlasESS19, Primary Endoscopic Sinus Surgery"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Sinonasal Fungal Ball"
   - "Maxillary Sinus Mycetoma"
@@ -61,6 +62,7 @@ flowchart TD
 
 ### Treatment Simplicity vs Invasive Disease
 - **Curative Surgery**: Wide endoscopic [[Maxillary antrostomy requires incorporating accessory fontanelle ostia to prevent recirculation|maxillary antrostomy]] or sphenoidotomy with thorough suction and saline irrigation to wash out the clay-like fungal debris.
+- Common **neo-osteogenesis** of the sinus wall is common, and **persistent mucostasis** occurs in up to **$18\%$** of patients after removal.
 - **No Antifungals**: Because there is no tissue invasion, topical or systemic antifungal therapy is completely unnecessary.
 
 ## Connected Concepts & Graph Traversal

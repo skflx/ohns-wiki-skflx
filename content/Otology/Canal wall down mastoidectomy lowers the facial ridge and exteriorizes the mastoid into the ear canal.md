@@ -10,6 +10,11 @@ modified: 2026-11-03
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.12–14"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 8"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §47"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §53"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §54"
 aliases:
   - "Canal Wall Down Mastoidectomy"
   - "CWD"
@@ -37,6 +42,15 @@ aliases:
   - **Unresectable Sinus Tympani Disease**: Cholesteatoma matrix extending deep into the posterior sinus tympani medial to the descending facial nerve that cannot be cleared even with 45°/70° endoscopes.
   - **Labyrinthine Fistula on an Only-Hearing Ear**: Matrix over a large lateral semicircular canal dome fistula is exteriorized and left in situ as a protective epithelial barrier, avoiding labyrinthine evulsion and deafness.
   - **Extensive Posterior Canal Wall Destruction**: [[Auto-mastoidectomy occurs when chronic expansive cholesteatoma exteriorizes spontaneously into the canal|Natural exteriorization]] (auto-mastoidectomy) or massive erosion by expansive cholesteatoma.
+  - **Additional Adult Indications & Second-Stage Conversion**: Primary CWD is also favored in adults for **bilateral cholesteatoma** (high recurrence after ICW) and **severe mastoid hypopneumatization** (yielding a small, manageable cavity), as well as conversion from CWU at second-stage surgery when **recurrent cholesteatoma or posterior canal wall absorption** is encountered.
+  - **Consistent Facial Nerve Landmarks**: The **cochleariform process** and the **digastric ridge** are the two consistent landmarks for identifying the facial nerve during CWD tympanoplasty.
+
+| Technical Cause of Wet CWD Cavity | Operative Fix |
+| :--- | :--- |
+| Narrow external meatus | Wide conchomeatoplasty for aeration and cleaning |
+| High facial ridge | Lower facial ridge smoothly to eliminate posterior sump |
+| Overhanging cavity edges | Bevel and saucerize all bony overhangs |
+| Prominent mastoid tip ("sink trap") | Amputate mastoid tip to reduce volume and eliminate dependent pooling |
 
 - **The Three Pillars & The Sump Rule**:
   1. **Lowering the Facial Ridge (The Sump Rule)**:

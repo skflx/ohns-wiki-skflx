@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, FPRS"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Mandible Fractures"
   - "Champy's Lines of Osteosynthesis"
@@ -40,6 +41,22 @@ Biomechanical loading of the mandible creates distinct internal stress distribut
 - **Angle**: A single monocortical 2.0 mm miniplate placed on the superior tension border along the **external oblique ridge** (transorally).
 - **Body**: A tension band plate (or arch bar) superiorly, and a 2.0 mm miniplate along the inferior border.
 
+### Anatomic Regions, Weak Points, and Fracture Descriptors
+- **Eight Anatomic Regions**: Symphysis (midline), parasymphysis (extending laterally to the canine, which separates it from the body), body (distal to the canine to the angle), angle (bounding the ramus), ramus, coronoid process, condyle, and alveolus (tooth-bearing dense cortical ridge).
+- **Three Sites of Predilection (Weak Points)**: (1) Third molar area (especially an impacted third molar displacing bone at the angle), (2) mental foramen region (with the canine socket thinning the parasymphysis), and (3) condylar neck (narrow stalk).
+- **Multiple or Unusual Site Populations**: Edentulous atrophic mandibles (fracture at multiple locations) and children in the deciduous phase of dentition (tooth buds fill the body, thinning the cortex).
+- **Standard Fracture Descriptors**: Open (mucosal or skin laceration communicating with the external environment), comminuted (more than two fragments in one anatomic region), greenstick (through one cortex only, seen in children), displaced/nondisplaced (with severity), favorable/unfavorable (by muscle pull), involving a tooth root, and anatomic location.
+
+### Observation Criteria and Fixation Rigidity Tiers
+- **Observation (Soft Diet) Criteria**: Reserved for fractures where all three hold: (1) nonmobile, nondisplaced, or incomplete fracture, (2) stable occlusion, and (3) no mobility at the fracture site (counsel patients that observation can convert to surgical treatment).
+- **Poor IMF Tolerance Populations**: Rigid and semi-rigid fixation obviate prolonged postoperative IMF, which is a major advantage in patients with epilepsy, diabetes, alcoholism, psychiatric disorders, or severe disability.
+
+| Rigidity Tier | Fixation Hardware | Postoperative IMF Need |
+| :--- | :--- | :--- |
+| Rigid | Reconstruction plates, lag screws | Obviates postoperative IMF |
+| Semi-rigid | Miniplates | Obviates postoperative IMF (elastics as needed) |
+| Non-rigid | Interosseous wires | Requires postoperative IMF |
+
 ```mermaid
 %% Champy Biomechanical Tension and Compression Zones
 flowchart TD
@@ -59,6 +76,7 @@ flowchart TD
 
 1. **Maxillomandibular Fixation (MMF)**: The bedrock initial step for all dentate mandible fractures. Re-establishing the patient's pre-morbid **dental occlusion** is the ultimate anatomical guide:
    - Apply [[Maxillomandibular fixation MMF using arch bars, hybrid systems, and IMF screws re-establishes occlusion|Erich arch bars]] with 24- or 26-gauge circumdental stainless steel wires, or use rapid MMF hybrid screw systems.
+   - Establish occlusion first, reduce segments starting with the dentate segments, fixate, and recheck occlusion with passive movement.
    - Secure the maxillary and mandibular arches in tight centric occlusion using intermaxillary wire loops or elastics.
 2. **Transoral Surgical Exposure**:
    - **Angle Fractures**: Incise the gingivobuccal mucosa over the external oblique ridge from the anterior border of the ascending ramus down to the second molar. Elevate a subperiosteal flap.
@@ -67,6 +85,7 @@ flowchart TD
    - Place a monocortical **2.0 mm titanium miniplate** secured with monocortical 6 mm screws along the external oblique ridge for angle fractures.
    - For parasymphysis fractures, place the superior plate monocortically below the apices of the canine and incisor roots, and the inferior plate bicortically along the basal border.
    - Release MMF wires intraoperatively to verify reproducible, smooth occlusion, stable temporomandibular joint seating, and absence of malocclusion or step-offs.
+   - **Transoral vs. Extraoral Approaches**: Complication rates are similar between transoral and extraoral reduction. Posterior body, angle, ramus, and condylar fractures can be treated with combined intraoral and extraoral approaches using a transbuccal trocar to avoid an external scar; extraoral (transcervical) exposure is reserved for extensive comminution or the severely atrophic mandible, protecting the marginal mandibular branch of the facial nerve.
 ### Key Consultation Supplies
 - Coaxial surgical headlight
 - Wooden tongue depressors and cheek retractors

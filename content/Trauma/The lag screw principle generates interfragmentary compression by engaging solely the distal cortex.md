@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch1.5, p.97"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Lag Screw Fixation"
   - "Interfragmentary Compression Mechanics"
@@ -53,6 +54,7 @@ In the craniomaxillofacial skeleton, lag screws are primarily utilized in:
 1. **Mandibular Symphysis and Parasymphysis**: Two $2.4\text{ mm}$ lag screws placed horizontally across an oblique sagittal fracture line produce outstanding rigidity against rotational and torsional splay, often avoiding the need for [[Mandible fractures require anatomical reduction and load-sharing miniplate fixation along Champy lines of ideal osteosynthesis|bulky mandibular miniplates]].
 2. **Mandibular Body and Angle Oblique Fractures**: Sagittal fractures of the lower border can be rigidly compressed using bicortical lag screws.
 3. **ZMC and Orbital Rim Fractures**: Micro-lag screws ($1.3\text{ mm}$ or $1.5\text{ mm}$) secure frontomaxillary or orbital rim bone fragments.
+4. **Screw Count, Spacing, and Practical Advantages**: Two to three lag screws are needed to overcome rotation, placed **at least 7 mm apart** (perpendicular to the fracture; 2016 deck notes divergent angles) through a small-diameter drill hole. Advantages include faster application than plating, rigid fixation, low cost, and minimal equipment.
 
 A fundamental distinction exists between a **true lag screw** (which features a smooth, unthreaded shank near the head or a gliding hole) and a **position screw**. A position screw has threads engaging both cortices; it holds fragments in a fixed spatial relationship without exerting compression, which is mandatory when bridging osteotomies where fragment compression would torque condylar position.
 

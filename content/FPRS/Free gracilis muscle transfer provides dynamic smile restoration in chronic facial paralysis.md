@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Free Gracilis Muscle Transfer"
   - "Microvascular Smile Reconstruction"
@@ -54,6 +55,7 @@ flowchart TD
 
 ### Muscle Tensioning & Inset Craft
 - **Resting Tension Calibration**: The muscle must be inset under appropriate resting stretch tension ($1.0\text{–}1.5\text{ cm}$ [[Cross-facial nerve grafting provides coordinated spontaneous smile excursion in children|excursion]]) with slight over-correction of the oral commissure to account for postoperative settling and gravity.
+- **Reinnervation Timeline & Muscle Viability Principle (AAO-HNSF Facial Reanimation)**: Free gracilis muscle transfer requires a **6–12 month** wait for reinnervation, with **dual-innervation (NTM + CFNG)** representing the most common contemporary approach at high-volume centers. Regarding surgical timing, **"the clock runs on muscle, not on the nerve"**: nerve transfers can succeed even years after injury if the distal nerve is intact and living motor end-plates remain on needle EMG, whereas loss of native muscle viability (>18–24 months with no EMG motor unit activity) mandates free gracilis muscle transfer.
 
 ## Connected Concepts & Graph Traversal
 - **Motor Donor**: [[The masseteric nerve provides a dense motor donor for single-stage facial reanimation|Masseteric Nerve Transfer]]

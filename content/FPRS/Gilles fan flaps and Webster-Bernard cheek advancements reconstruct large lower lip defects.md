@@ -10,6 +10,7 @@ modified: 2026-11-03
 status: complete
 sources:
   - "BakerFlaps3e, Ch19, p.514"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Gilles Fan Flap"
   - "Webster-Bernard Cheek Advancement"
@@ -30,6 +31,9 @@ aliases:
 When lower lip defects exceed **$>70\text{–}80\%$ of total lip width (subtotal or total lip defects)**, tissue cannot be mobilized purely circumorally without causing severe, unmanageable microstomia.
 
 Regional cheek tissue must be recruited using **Gilles Fan Flaps** or the **Webster-Bernard Cheek Advancement Technique**.
+
+- **Gilles Fan Flap & McGregor Modification**: Based on the **superior labial artery**, the Gilles fan flap uses full-thickness incisions starting at the inferior defect edge, extending laterally around the commissure and superiorly into the melolabial fold toward the superior vermilion; it maintains structural orbicularis oris continuity without functional innervation (transecting motor and sensory nerves). The **McGregor modification** rotates the flap about the **commissure itself** (rather than an adjacent point), bringing the medial flap margin up to form the **new vermilion border directly** (reducing the need for separate vermilion reconstruction, though still transecting the neurovascular pedicle and risking a rounded commissure).
+- **Bernard-Burow-Webster Cheek Advancement**: Indicated for near-total or total lower lip defects (`>2/3` lip width) **that spare the commissure** when adequate cheek tissue is available. Each cheek limb's **horizontal length equals half the desired horizontal lip length** and **height equals the desired lip height**, with Burow's triangles excised at the perialar and labiomental creases. Because advanced cheek tissue lacks orbicularis oris muscle (producing passive closure without active sphincteric competence) and lacks vermilion, a separate **buccal mucosal flap or tongue flap** is required to create a neovermilion.
 
 ```mermaid
 %% Large Lower Lip Reconstruction Decision Framework

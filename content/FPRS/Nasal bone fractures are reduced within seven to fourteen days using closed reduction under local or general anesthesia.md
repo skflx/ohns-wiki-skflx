@@ -14,6 +14,7 @@ sources:
   - "CummingsPed, Ch7, p.8"
   - "ENTSecrets"
   - "EncycloOto"
+  - "OKSAT midface-fractures (resident review decks)"
 aliases:
   - "Nasal Bone Fractures"
   - "Closed Reduction of Nasal Fractures"
@@ -50,6 +51,7 @@ The optimal window for **closed reduction is within 7 to 14 days in adults (3 to
    - **Goldman Septal Displacer / Walsham Forceps**: Paired forceps (one blade covered with rubber tubing placed intranasally, one blade externally) used to mobilize and disimpact impacted lateral nasal bones.
    - **Asch Septal Forceps**: Straight blades introduced bilaterally along the nasal septum to grasp, elevate, and straighten the fractured quadrangular cartilage.
 3. **Reduction Technique**: The Boies elevator is inserted into the nasal cavity along the undersurface of the depressed nasal bone up to (but not exceeding) the level of the medial canthal tendon (to avoid cribriform plate injury). The elevator applies upward, anterior, and outward force while the surgeon's external thumb applies counter-pressure against the contralateral displaced nasal bone, snapping the fragments back into midline anatomical alignment.
+4. **Open Treatment Indications**: Open treatment (septorhinoplasty) is reserved for fractures that cannot be reduced or held closed, a deviated septum, or complex injuries; counsel patients that a residual deformity may require later septorhinoplasty.
 ### Key Consultation Supplies
 - Coaxial surgical headlight
 - Nasal speculum (short and medium blade)

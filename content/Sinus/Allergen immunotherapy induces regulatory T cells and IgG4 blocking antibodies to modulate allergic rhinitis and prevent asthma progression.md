@@ -23,6 +23,7 @@ aliases:
 sources:
   - "CummingsReview2017, Ch8, p.188–189"
   - "EncycloOto, Vol O, p.101"
+  - "ICAR-AR 2023 (Wise et al., Int Forum Allergy Rhinol 2023)"
 ---
 
 # Allergen immunotherapy induces regulatory T cells and IgG4 blocking antibodies to modulate allergic rhinitis and prevent asthma progression
@@ -107,6 +108,12 @@ flowchart TD
   - *Schedule*: Initial dose administered under direct medical supervision in the office with a 30-minute observation period. Subsequent doses self-administered daily at home.
   - *Clinical Scope*: Primarily FDA-approved for monotherapy or single-class antigens (e.g., northern pasture grasses, ragweed, dust mites).
   - *Risk Profile*: Exceptional systemic safety profile; systemic anaphylaxis is exceedingly rare. Local adverse effects (oral pruritus, mild tongue/lip edema, throat irritation) occur in up to 70% during initiation but self-resolve over 1 to 2 weeks. Every patient must maintain an unexpired epinephrine autoinjector.
+- **Alternative Immunotherapy Modalities (ICAR-AR 2023)**:
+  - **Conventional SCIT & SLIT Tablets**: Strong recommendations.
+  - **Aqueous SLIT**: Recommendation (dosing is not standardized and may be less effective than tablets).
+  - **Cluster SCIT**: Option; reaches maintenance faster with safety similar to conventional SCIT when premedicated (whereas **rush SCIT** carries more local and systemic reactions).
+  - **Intralymphatic Immunotherapy**: Option (inguinal node injections with few injections and small allergen dose, but long-term data are lacking).
+  - **Epicutaneous Immunotherapy**: Recommended **against** due to limited, variable benefit and systemic reactions in up to $14.6\%$ ($\text{RR } 4.65$).
 
 ### Indications & Patient Selection Criteria
 1. Demonstrated presence of allergen-specific IgE antibodies confirmed via cutaneous skin testing or serum specific IgE (FEIA / ImmunoCAP).

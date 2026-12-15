@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.21–22"
+  - "Glasscock Ch. 2"
 aliases:
   - "Endolymphatic Sac Decompression"
   - "ES Decompression"
@@ -32,6 +33,7 @@ aliases:
 - **Anatomical Landmarks of the Endolymphatic Sac**:
   - Situated on the posterior petrous surface, lying between the **posterior semicircular canal (PSCC)** and the **sigmoid sinus**.
   - **Donaldson's Line**: An imaginary horizontal line drawn through the plane of the **lateral semicircular canal (LSCC)** bisecting the posterior canal; the **endolymphatic sac always lies INFERIOR to Donaldson's line**.
+  - **Trautmann Triangle & Sac Coordinates (Glasscock Ch. 2)**: **Trautmann triangle** is bounded by the **bony labyrinth**, **sigmoid sinus**, and **superior petrosal sinus**, framing the posterior fossa dural plate. The endolymphatic sac lies anterior and medial to the sigmoid sinus, **~10 mm inferior and lateral to the porus of the internal auditory canal**, comprising an intraosseous portion under the operculum and a distal intradural portion.
 - **Surgical Step-by-Step Execution**:
   1. Complete [[Complete cortical mastoidectomy unroofs the mastoid antrum and establishes dependent middle ear drainage|cortical mastoidectomy]]; skeletonize tegmen, sigmoid sinus, and bony labyrinth.
   2. Identify the hard white bone of the posterior semicircular canal.

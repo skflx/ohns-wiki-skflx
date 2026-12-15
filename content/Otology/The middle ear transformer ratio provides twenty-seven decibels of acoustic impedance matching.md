@@ -10,6 +10,9 @@ modified: 2026-11-03
 status: complete
 sources:
   - "CummingsReview2017, CH02"
+  - "Glasscock Ch. 3"
+  - "Am J Otol 1994;15(2):145-154"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Middle Ear Transformer Ratio"
   - "Acoustic Impedance Matching"
@@ -38,11 +41,15 @@ The primary physiological role of the middle ear is to overcome the severe **aco
   2. **Ossicular Lever Ratio ($1.3:1$)**: Length of the manubrium of the malleus ($8.5\text{–}9.0\text{ mm}$) relative to the long process of the incus ($6.5\text{–}7.0\text{ mm}$). Provides $\approx 2.3\text{ dB}$ of gain.
   3. **Catenary / Curved Membrane Lever ($2.0:1$)**: The conical, curved radial fibers of the tympanic membrane buckle, increasing force at the umbo. Provides $\approx 6\text{ dB}$ of gain.
 - **Total Acoustic Gain**: Combined transformer ratio multiplies sound pressure by **$\approx 22\times \text{ to } 44\times$**, recovering **$\approx 27\text{–}30\text{ dB}$** of acoustic energy.
+- **Measured Gain & Frequency Dependence (Cummings Review Ch. 2; Goode et al., *Am J Otol* 1994)**:
+  - Actual measured middle ear gain is approximately **20 dB** rather than the idealized theoretical sum.
+  - Laser Doppler measurements in human temporal bones demonstrate that pressure gain is frequency-dependent, falling above **1000 Hz** as the ossicular rotation axis shifts and the effective lever changes.
 
 - **Conductive Hearing Loss Magnitudes by Pathological Mechanism**:
   - *Pure Stapes Fixation / Transformer Bypass*: $\approx 25\text{–}30\text{ dB}$ air-bone gap (sound reaches the oval window via direct air conduction without middle ear [[Hearing aid selection is driven by audiometric configuration and verified with real-ear measurement|amplification]]).
   - *TM Perforation with Intact Chain*: $\approx 10\text{–}35\text{ dB}$ loss (proportional to surface area of perforation; reduces effective [[The tympanic membrane areal ratio of seventeen to one provides the primary impedance gain|areal ratio]] and catenary lever).
   - *Ossicular Discontinuity with Intact Drum (The Maximal Conductive Loss)*: **$\approx 50\text{–}60\text{ dB}$ maximal flat conductive hearing loss**. *Biophysical Mechanism*: The intact drum physically shields the oval window and round window equally, eliminating the phase difference and acoustic sound pressure differential between the two windows, while the severed ossicular chain provides zero mechanical transfer.
+  - *Mucoid Otitis Media with Effusion (OME)*: **$\approx 30\text{–}40\text{ dB}$ air-bone gap** with normal bone-conduction thresholds; effusion loads the middle ear with mass and high impedance while stiffening the tympanic membrane, preferentially attenuating higher frequencies (low-pass effect). An elevated bone line indicates a sensorineural or mixed component requiring imaging or ABR/OAE before attributing the loss solely to OME.
 
 ```mermaid
 %% Middle Ear Transformer Impedance Matching Matrix

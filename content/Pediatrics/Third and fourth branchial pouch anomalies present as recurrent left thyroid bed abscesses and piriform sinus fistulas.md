@@ -10,6 +10,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch47, p.925"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsPed, Ch23"
+  - "CummingsReview2017, Ch6, p.123"
 aliases:
   - "Third Branchial Pouch Anomaly"
   - "Fourth Branchial Pouch Anomaly"
@@ -46,6 +49,9 @@ aliases:
   - Due to asymmetric embryonic vascular remodeling of the 4th and 6th arches, these anomalies are **overwhelmingly left-sided**.
   - In practice, 3rd and 4th pouch anomalies are indistinguishable on physical examination: **a child with recurrent left acute suppurative thyroiditis or recurrent left perithyroid/deep neck abscess has a pyriform sinus fistula until endoscopy proves otherwise**.
   - **First-Line Endoscopic Management**: Direct microlaryngoscopy with a rigid anterior commissure scope or hypopharyngoscope visualizes the tiny internal opening at the apex of the left pyriform sinus. Endoscopic obliteration using **electrocautery, coblation, or trichloroacetic acid (TCA / silver nitrate)** chemically welds the internal ostium with a $>85\text{–}90\%$ cure rate, avoiding morbid open exploration around the carotid and RLN.
+- **Diagnostic Imaging & Salvage Surgery**:
+  - **Gas Bubbles on CT**: Gas bubbles along the tract on imaging are diagnostic of a piriform fossa anomaly, and direct laryngoscopy is essential prior to definitive surgery to confirm the internal opening in the piriform sinus (KJLee Ch47).
+  - **Salvage Open Excision**: Open cervical excision — which required partial or hemithyroidectomy in 15% of patients in one systematic review — is reserved for treatment failure or recurrence (CummingsPed Ch23).
 
 ```mermaid
 %% Branchial Pouch Fistula and Endoscopic Management Protocol

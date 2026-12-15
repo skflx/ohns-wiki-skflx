@@ -15,6 +15,7 @@ status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
   - "KJLee"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Masseteric Nerve Transfer"
   - "Nerve to Masseter (CN V3)"
@@ -67,6 +68,10 @@ flowchart TD
 2. **Motor Driver for Gracilis Free Flap**:
    - Provides powerful axonal drive to power a transplanted [[Free gracilis muscle transfer provides dynamic smile restoration in chronic facial paralysis|gracilis]] muscle in long-standing chronic paralysis ($>2\text{ years}$).
 3. **Cortical Plasticity**: Initially patients smile by clenching teeth; with biofeedback rehabilitation, cortical reorganization can achieve spontaneous emotional smiling.
+4. **Donor Morbidity Sparing, Resting Tone & Timing Thresholds (AAO-HNSF Facial Reanimation)**:
+   - *Anterior Branch Preservation*: Preserving the **anterior branch to the masseter bulk** minimizes donor-site morbidity.
+   - *Resting Tone & Spontaneity Caveat*: NTM provides strong dynamic excursion but **limited resting tone** compared to hypoglossal transfer (and requires volitional jaw clenching); neither NTM nor hypoglossal transfer restores spontaneous, emotionally-driven smile (only CFNG provides that potential).
+   - *Intervention Timing After Intact-Nerve Injury*: After post-surgical paralysis with an anatomically intact nerve (e.g., post-acoustic neuroma with reduced intraoperative stimulation), **12 months** is the traditional threshold to allow spontaneous recovery (~1 mm/day; motor end-plate viability ~12–18 months), though modern practice trends toward earlier intervention (<12 months, e.g., 6 months) when serial needle EMG shows denervation without reinnervation potentials.
 
 ## Connected Concepts & Graph Traversal
 - **House-Brackmann Classification**: [[The House-Brackmann facial nerve grading system standardizes facial paralysis severity|House-Brackmann Grading]]

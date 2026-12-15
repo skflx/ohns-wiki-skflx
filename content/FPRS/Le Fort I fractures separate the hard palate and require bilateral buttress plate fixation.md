@@ -10,6 +10,7 @@ modified: 2026-11-03
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.201"
+  - "OKSAT midface-fractures (resident review decks; Cienfuegos et al., AOCMF 2012)"
 aliases:
   - "Le Fort I Fracture"
   - "Horizontal Maxillary Fracture"
@@ -61,6 +62,10 @@ flowchart TD
    - Plate the bilateral **nasomaxillary (piriform aperture) buttresses** and bilateral **zygomaticomaxillary buttresses** using four $1.5\text{–}2.0\text{ mm}$ L-shaped or straight plates.
 3. **Release MMF & Verify Occlusion**:
    - Release MMF wires intraoperatively to confirm reproducible, passive dental intercuspation.
+4. **Anatomical Pathway & Diagnostic Pearl**:
+   - The fracture extends horizontally above the tooth roots from the **pyriform aperture**, along the **lateral maxillary walls**, and through the **nasal septum** to the **pterygoid plates**. A mobile tooth-bearing maxilla with an intact nasal bridge and orbit is Le Fort I until proven otherwise.
+5. **Management Goals, Closed Treatment & Sequence**:
+   - The two goals of Le Fort management are restoring **preinjury occlusion** and restoring **facial projection and width**. Closed treatment is considered only for minimal displacement, intact occlusion, and a compliant patient; otherwise open treatment restores the buttresses, followed by soft-tissue repair at the end of the sequence.
 
 ## Connected Concepts & Graph Traversal
 - **Complex Patterns**: [[Le Fort II pyramidal and Le Fort III craniofacial disjunction fractures disrupt facial buttresses|Le Fort II & III]]

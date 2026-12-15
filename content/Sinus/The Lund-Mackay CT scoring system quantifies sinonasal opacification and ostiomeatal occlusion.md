@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Lund-Mackay CT Score"
   - "Radiological Sinus Staging"
@@ -51,6 +52,7 @@ flowchart TD
 
 ### Clinical Correlation & Surgical Thresholds
 - **Asymptomatic Baseline**: Healthy, asymptomatic individuals typically score **$\le 2\text{–}3$** total.
+- **EPOS 2020 Predictive Cutoffs**: A Lund–Mackay score of **$\le 2$** has an excellent negative predictive value for CRS (essentially ruling out CRS), whereas a score of **$\ge 5$** has an excellent positive predictive value.
 - **Surgical Cohorts**: Patients undergoing FESS for occlusion of the [[The hiatus semilunaris and infundibulum form the primary drainage channel of the ostiomeatal complex|ostiomeatal complex]] typically present with mean scores between **$9\text{ and }14$**.
 - **Important Limitation**: LM scores correlate strongly with disease extent and eosinophilic tissue burden on [[The Lund-Kennedy endoscopic staging system tracks mucosal edema, polyps, and discharge|endoscopic staging]], but have **weak-to-moderate correlation with subjective patient-reported symptom scores (SNOT-22)**.
 

@@ -11,6 +11,7 @@ modified: 2026-11-03
 status: complete
 sources:
   - "BakerFlaps3e, Ch19, pp. 511-518"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Oral Commissure Reconstruction"
   - "Estlander Commissural Transposition"
@@ -32,6 +33,7 @@ The oral commissure functions as a critical biomechanical pivot point where the 
 
 When full-thickness defects involve the lateral third of the lip and the commissure:
 - **Estlander Cross-Lip Transposition Flap**: The classic single-stage reconstructive choice. Tissue is transferred from the opposite (usually upper) lip on an axial pedicle containing the labial artery. Because the pedicle is pivoted directly into the newly constructed commissure, no separate pedicle division stage is needed. However, transposition rounds the lateral angle of the mouth and shifts the commissure medially, producing focal microstomia.
+- The donor flap is designed with **width equal to half the defect width** and a lateral incision along the **melolabial sulcus**, forming the **neo-commissure at the pivot point**.
 - **Baker Melolabial Modification**: In superiorly based Estlander flap designs, curving the flap apex so the donor site closure aligns neatly within the melolabial crease minimizes visible facial scarring.
 - **Secondary Commissuroplasty Protocols**:
   - *Standard Mucosal Advancement*: A horizontal incision is made through the blunted neocommissure extending laterally to match the contralateral commissure distance. Oral mucosa is mobilized and advanced outward to re-create the vermilion margin.

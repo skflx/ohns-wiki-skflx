@@ -10,6 +10,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Reconstruction of the Auricle"
+  - "CummingsPed2021, Ch18"
+  - "CummingsPed2021, Ch19"
+  - "StatPearls, Otoplasty (NBK538320, 2025-02-03)"
 aliases:
   - "Medpor Microtia Reconstruction"
   - "Porous Polyethylene Ear Framework"
@@ -28,6 +31,10 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 While autologous costal cartilage (Brent/Nagata) remains the global gold standard, **Porous Polyethylene (Medpor / Su-Por)** frameworks provide a pre-formed, synthetic alternative for [[Microtia autologous costal cartilage framework stages balance four-stage Brent and two-stage Nagata reconstruction protocols|microtia reconstruction]] that eliminates **donor site rib harvest morbidity, supports single-stage-capable reconstruction, and can be performed at an earlier age ($3\text{–}5\text{ years}$)** in exchange for lifetime exposure or fracture risk under a flap-dependent cover. The **temporoparietal fascia flap (TPFF)** is the alloplastic operation's essential insurance policy, so its superficial temporal vascular pedicle must be protected from the very first incision. For acquired total auricular defects, failed reconstructions, and radiated fields, osseointegrated implant-retained prosthetic ears provide an alternative option.
+
+- **Alloplastic Staging & Emerging Reconstruction Media (StatPearls NBK538320)**:
+  - The **Reinisch** alloplastic method uses the same two-stage logic as Nagata with a porous polyethylene implant wrapped in a temporoparietal fascia flap and skin graft.
+  - Additional non-autologous-rib options include adhesive or magnetic prostheses, 3D-printed implants, and (since 2022) a **bioprinted autologous construct**.
 
 ```mermaid
 %% Porcine vs Medpor Synthetic Auricular Frameworks
@@ -50,6 +57,8 @@ flowchart TD
 ### Autologous Rib vs Medpor Frameworks
 - **Autologous Rib (Brent/Nagata)**: Living tissue; highly resistant to trauma and lifelong extrusion; requires waiting until age 6–10 (chest circumference $>60\text{ cm}$).
 - **Medpor**: Synthetic biomaterial; lifelong risk of exposure/extrusion upon blunt trauma; requires immediate vascular coverage.
+- **Atresia & Implant Sequencing (CummingsPed2021 Ch. 18–19)**:
+  - Unlike autologous rib reconstruction (which precedes canal surgery), **atresiaplasty precedes a Medpor framework** because of implant exposure risk. An **osseointegrated bone-conduction device** is placed after microtia repair (or at the second-stage elevation) to spare soft tissue.
 
 ## Connected Concepts & Graph Traversal
 - **Autologous Standard**: [[Microtia autologous costal cartilage framework stages balance four-stage Brent and two-stage Nagata reconstruction protocols|Brent & Nagata Microtia]]

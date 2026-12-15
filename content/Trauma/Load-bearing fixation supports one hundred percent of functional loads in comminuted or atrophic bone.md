@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "AOCMF2012, Ch1.5, p.91"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Load-Bearing Osteosynthesis"
   - "Reconstruction Plate Biomechanics"
@@ -52,6 +53,7 @@ Key technical tenets:
 1. **Section Modulus and Fatigue Life**: Because the plate bears all functional forces, low-profile miniplates ($1.0\text{--}2.0\text{ mm}$) will fail rapidly due to cyclic fatigue bending. Heavy reconstruction plates have a cross-sectional thickness ($2.0\text{--}3.0\text{ mm}$) engineered to survive millions of chewing cycles.
 2. **Locking Screw Superiority**: Utilizing locking reconstruction plates creates a rigid fixed-angle frame that prevents screw toggle, stripping, and secondary plate pull-out in soft, osteopenic, or thin cortical bone.
 3. **Plate Contouring**: The plate must be contoured meticulously to match the mandibular basilar arch or pre-bent using 3D stereolithographic models or intraoperative malleable templates to avoid fragment rotation during screw insertion.
+4. **Periosteal Stripping vs. Stabilization in Comminution**: In dentate comminuted fractures, periosteal stripping during ORIF does not raise infection if fragments are adequately stabilized; most nonunions result from inadequate fragment immobilization rather than stripping, and comminuted fractures treated with reconstruction-plate ORIF have lower complication rates and shorter recovery (the edentulous mandible is the key exception, where periosteum is the primary blood supply).
 
 ## Connected Concepts & Graph Traversal
 - **Load-Sharing Contrast**: [[Load-sharing fixation relies on anatomically interlocked bone fragments to share compressive masticatory forces|Load-Sharing Fixation Contrast]]

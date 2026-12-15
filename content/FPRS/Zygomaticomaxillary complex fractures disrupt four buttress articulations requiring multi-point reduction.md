@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch3, p.47–48"
+  - "OKSAT midface-fractures (resident review decks; Cienfuegos et al., AOCMF 2012)"
 aliases:
   - "ZMC Fractures"
   - "Tetrapod Fractures"
@@ -77,6 +78,34 @@ flowchart TD
    - **Carroll-Girard Malar Screw**: Direct percutaneous bone screw engagement into the malar prominence for direct 3-axis positional control.
 3. **Internal Fixation Strategy (AO Principles)**:
    - Fixation requires $2$-point to $3$-point plate stabilization using low-profile titanium miniplates along tension and compression buttress lines to resist masseteric downward traction.
+4. **Zygoma Articulations, Muscular Attachments & Fracture Lines**:
+   - In frontal view, the zygoma articulates with the maxilla (medially), frontal bone (superiorly), and greater wing of the sphenoid (posteriorly, within the orbit); in lateral view, the temporal process of the zygoma joins the zygomatic process of the temporal bone to form the zygomatic arch. Zygomaticus major, zygomaticus minor, and part of orbicularis oculi attach anteriorly.
+   - All ZMC fractures involve the orbit, radiating from the inferior orbital fissure along: (1) the zygomaticosphenoid suture to the zygomaticofrontal suture; (2) the orbital plate of the maxilla across the infraorbital rim and anterior maxillary face to the zygomaticomaxillary suture or buttress; (3) the infratemporal maxilla passing anteriorly under the zygomaticomaxillary buttress; and (4) the zygomatic arch.
+   - **Gillies Landmark**: A 2 to 3 cm incision approximately 2.5 cm anterosuperior to the helix behind the temporal hairline places the elevator deep to the temporalis fascia and superficial to the temporalis muscle, protecting the temporal branch of the facial nerve (which runs in the superficial temporal fascia).
+5. **Zingg Classification of Zygomatic Fractures**:
+
+| Zingg Type | Subtype | Anatomical Description | Clinical / Fixation Implication |
+| :--- | :--- | :--- | :--- |
+| Type A | A1 | Isolated zygomatic arch fracture | Single-component incomplete injury; often stable |
+| Type A | A2 | Isolated lateral orbital rim fracture | Single-component incomplete injury; often stable |
+| Type A | A3 | Isolated infraorbital rim fracture | Single-component incomplete injury; often stable |
+| Type B | — | Complete tetrapod fracture (all four articulations disjoined without severe comminution) | Classic ZMC; rotates around axis, requiring multi-point verification |
+| Type C | — | Complex, comminuted fracture with fragmentation of malar body and orbital walls | Tends to require more than two-point fixation or orbital reconstruction |
+
+6. **Closed Reduction & 1- to 4-Point Fixation Ladder**:
+   - **Closed Reduction**: Indicated for displaced fractures amenable to a bone hook or Carroll-Girard screw. Contraindicated when stable reduction cannot be achieved by closed technique, internal orbital reconstruction is needed, or the injury is displaced and comminuted. Disadvantages include difficult assessment of reduction, redisplacement without hardware, and possible soft-tissue injury from poorly placed bone.
+
+| Fixation Scheme | Exposed / Fixed Sites | Indications & Limitations |
+| :--- | :--- | :--- |
+| 1-Point Fixation | Single accessible buttress (e.g., ZM buttress) | Displaced simple noncomminuted ZMC with minimal ZF separation that snaps into place; contraindicated in comminuted, unstable, or orbital-reconstruction cases; hard to assess ZF, internal orbit, and arch |
+| 2-Point Fixation | ZM buttress + ZF region (or infraorbital rim) | Removes one rotational axis; orbital floor, medial orbital wall, and arch remain difficult to assess |
+| 3-Point Fixation | Infraorbital rim, SZ and FZ sutures, ZM buttress | Improves verification; orbital floor, medial wall, and arch remain unseen; not for extended orbital reconstruction |
+| 3-Point + Orbital Reconstruction | Infraorbital rim, SZ and FZ sutures, ZM buttress + internal orbit | Addresses orbital floor/wall; arch fractures remain hard to assess; contraindicated if arch reduction is needed |
+| 4-Point + Orbital Reconstruction | Adds zygomatic arch via coronal approach + internal orbit | Complex fractures, or associated frontal sinus or NOE fractures or calvarial graft harvest |
+
+7. **Post-Reduction Forced Duction & Ophthalmology Evaluation**:
+   - Perform a **forced duction test** after ZMC reduction to exclude soft-tissue entrapment; if the globe does not elevate on forced duction, re-explore the orbital floor and free the entrapped tissue before leaving the operating room.
+   - Obtain **pre- and postoperative ophthalmologic examination**, documenting visual acuity and ocular motility preoperatively so postoperative diplopia can be distinguished from a preexisting injury.
 
 ## Connected Concepts & Graph Traversal
 - **Orbital Floor Blowout Correlate**: [[Orbital floor blowout fractures with muscle entrapment or significant enophthalmos mandate reconstruction|Orbital Floor Blowout]]

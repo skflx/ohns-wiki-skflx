@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.13"
+  - "Temporal Bone Trauma (Moneta 2014)"
 aliases:
   - "Temporal Bone Fractures"
   - "Longitudinal vs Transverse Fractures"
@@ -41,6 +42,12 @@ Temporal bone fractures are clinically categorized by their relationship to the 
      - *Neural Casualty*: Facial paralysis occurs in **$30\text{–}50\%$**, is characteristically **immediate and complete at the scene** (due to direct bony spike transection, avulsion, or intraneural maceration in the labyrinthine or IAC segment).
      - *Auditory & Dural Findings*: Immediate permanent profound sensorineural hearing loss ("dead ear"), violent acute vestibular nystagmus/vertigo, hemotympanum behind an intact drum, and **CSF rhinorrhea** (CSF leaks through the fractured labyrinth/IAC into the middle ear and drains down the Eustachian tube).
      - *Management*: Emergent high-resolution CT ($0.5\text{-mm}$ cuts) and urgent electrodiagnostic testing (ENoG / EMG). Immediate complete paralysis with radiological disruption warrants **surgical exploration and nerve decompression / interposition grafting** (via middle fossa / transmastoid if hearing is preserved, or translabyrinthine if the ear is dead).
+
+- **Ulrich (1926) Orientation, Oblique/Mixed Fractures & Clinical Examination (Moneta 2014)**:
+  - *Historical Classification*: Ulrich (1926) first classified temporal bone fractures by orientation to the petrous axis (**longitudinal** parallel to the long axis of the petrous pyramid; **transverse** perpendicular to it). **Oblique** fractures resemble longitudinal fractures with a sloping plane, whereas **mixed** fractures combine longitudinal and transverse components.
+  - *Additional Physical Findings*: Longitudinal fractures classically present with **Battle sign** and an **external auditory canal (EAC) step-off** in addition to EAC bleeding.
+  - *Pediatric & Perigeniculate Facial Nerve Risk*: Facial nerve injury occurs in approximately **3% of pediatric temporal bone fractures**. Although otic capsule-sparing fractures have a lower incidence rate, they account for the **large majority of facial nerve injuries** overall because they are far more numerous. The nerve is tethered by the **greater superficial petrosal nerve (GSPN)** in the perigeniculate region, rendering it vulnerable to shearing forces.
+  - *History & Physical Examination Checklist*: Ask about hearing loss, vertigo, tinnitus, aural fullness, facial weakness, otorrhea, and jaw pain. Examine for auricular hematoma/laceration, EAC hemorrhage, CSF otorrhea, fracture line or step-off, herniation, tympanic membrane status, neurologic and CN VII function (**record baseline facial function before sedation or paralysis**), vertigo with nystagmus, and hearing/tuning fork exam.
 
 ```mermaid
 %% Longitudinal vs Transverse Temporal Bone Fractures

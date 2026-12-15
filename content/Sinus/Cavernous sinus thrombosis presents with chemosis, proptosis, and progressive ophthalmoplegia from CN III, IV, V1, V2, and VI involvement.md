@@ -12,6 +12,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "AtlasESS19, Endoscopic Sinus & Skull Base Surgery"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Cavernous Sinus Thrombosis"
   - "CST in Rhinosinusitis"
@@ -64,6 +65,7 @@ flowchart TD
 ### Diagnostic & Therapeutic Protocol for Septic CST
 - **Contrast-Enhanced MRI / MRV**: Shows filling defects in the cavernous sinus, enlargement of the superior ophthalmic vein, and lateral bowing of the sinus wall.
 - **Aggressive Multimodal Management**: High-dose IV broad-spectrum antibiotics (Vancomycin + Ceftriaxone/Cefepime + Metronidazole), urgent endoscopic surgical drainage of the source sphenoid/ethmoid sinuses (see [[Orbital complications of acute sinusitis staged by the Chandler classification dictate medical versus surgical drainage|Chandler Orbital Complications]]), and therapeutic anticoagulation (unfractionated heparin / LMWH) to arrest thrombus propagation.
+- **EPOS 2020 Sphenoid Association**: EPOS 2020 emphasizes that cavernous sinus thrombosis is an intracranial complication more often linked to **sphenoid sinusitis** (where thin bone with venous connections separates the sinus from the cavernous sinus) than to ethmoid or frontal disease.
 
 ## Connected Concepts & Graph Traversal
 - **🔗 Cranial Nerve Anatomy (Otology)**: [[The twelve cranial nerves are evaluated by functional components, skull base exits, and clinical reflexes|12 Cranial Nerves Functional Anatomy]]

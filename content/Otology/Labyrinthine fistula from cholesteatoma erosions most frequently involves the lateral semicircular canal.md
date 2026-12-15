@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch16, p.321"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 15"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 8"
 aliases:
   - "Labyrinthine Fistula"
   - "Lateral Canal Fistula"
@@ -34,6 +36,9 @@ A **labyrinthine fistula** occurs in $5\text{–}10\%$ of chronic [[Primary acqu
   - **Superior Semicircular Canal**: $5\text{–}10\%$.
   - **Posterior Semicircular Canal**: $3\text{–}5\%$.
   - **Cochlear Promontory / Oval Window**: Rare, carries the highest risk of total deafness.
+- **Mastoid Pneumatization & Coexisting Nerve Erosion**:
+  - Labyrinthine fistulae are more common in **poorly pneumatized (sclerotic) temporal bones**, because dense lateral bone directs erosive force medially onto the otic capsule.
+  - Whenever a semicircular canal fistula occurs, the adjacent **tympanic segment of the facial nerve is also frequently eroded** and requires heightened protection.
 - **Clinical Presentation & Fistula Sign (Hennebert Sign)**:
   - Applying positive pneumatic pressure to the external auditory canal with a Siegle pneumatic speculum displaces perilymph, causing transient **vertigo and nystagmus (positive fistula test)**.
 - **Classification of Labyrinthine Fistulas (Dornhoffer & Milewski)**:
@@ -66,6 +71,7 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **High-Resolution CT**: Demonstrates erosion of the dense bony capsule of the LSCC dome with soft tissue attenuation directly abutting the lumen.
+- **High-Resolution CT Sensitivity Trap**: High-resolution temporal bone CT demonstrates erosion of the dense bony capsule of the LSCC dome, but detects labyrinthine fistulae accurately in only **57–60%** of suspected cases. Surgeons must therefore **presume a fistula in every cholesteatoma operation** until the matrix over the lateral canal is directly inspected.
 
 ## Connected Concepts & Graph Traversal
 - **Matrix Preservation Craft**: [[Management of a labyrinthine fistula requires preservation of the matrix until complete bony exposure|Labyrinthine Fistula Management]]

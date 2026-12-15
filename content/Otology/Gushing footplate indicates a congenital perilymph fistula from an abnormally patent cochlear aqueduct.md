@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch23, p.429"
+  - "Parlak S et al., 2022 (PMID 34914607)"
+  - "Xu W et al., 2024 (PMID 38498189)"
 aliases:
   - "Stapes Gusher"
   - "Perilymph Gusher"
@@ -32,6 +34,7 @@ A **stapes gusher (perilymph gusher)** is a rare, dramatic intraoperative emerge
 - **Pathophysiological Mechanisms**:
   1. **Abnormally Patent Cochlear Aqueduct**: Provides direct, wide communication between the subarachnoid space of the posterior fossa and the perilymph of the scala tympani.
   2. **Congenital Defect of the Internal Auditory Canal (IAC) Fundus**: Associated with **X-linked deafness (DFNX2 / POU3F4 mutation / Incomplete Partition Type III)**, where the cribriform plate between the IAC and cochlea is absent.
+     - *IP-III Additional Features (`Parlak 2022`; `Xu 2024`)*: Imaging shows bilateral bulbous lateral IACs, absent bony modiolus with preserved interscalar septa, a **thin otic capsule**, **intact cochleovestibular and facial nerves**, and frequent **hypothalamic anomalies**. Cochlear implantation is the main treatment but is **surgically more complex**, requiring **postoperative imaging to verify electrode position**.
 - **Immediate Operating Room Crisis Protocol**:
   1. **Elevate Head of Bed ($30\text{–}45^\circ$)**: Immediately lowers intracranial CSF hydrostatic pressure.
   2. **Control Suction & Clear Field**: Maintain suction without applying direct pressure into the vestibule.

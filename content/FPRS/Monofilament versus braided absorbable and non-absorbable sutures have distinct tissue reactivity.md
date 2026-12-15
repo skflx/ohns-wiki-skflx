@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "OKSAT facial-trauma-evaluation (PGY-2 Trauma Crash Course, KLS Martin)"
 aliases:
   - "Suture Biomaterials in FPRS"
   - "Monofilament vs Braided Sutures"
@@ -52,6 +53,15 @@ flowchart TD
 ### The Suture Reactivity Rule
 - **Braided Natural Sutures (Silk, Gut)**: High [[The anterolateral thigh free flap provides versatile soft tissue volume based on the LCFA|tissue]] reactivity and capillary "wicking" of bacteria; contraindicated in clean facial skin closures.
 - **Monofilament Synthetics (Prolene, Monocryl, PDS)**: Lowest tissue drag, negligible inflammatory response, and no bacterial wicking.
+
+### Facial Trauma Tissue-Specific Suture Selection
+
+| Tissue Layer | Recommended Material & Gauge |
+| :--- | :--- |
+| **Hair-bearing scalp** | Staples (or suture) |
+| **Deep tissue and muscle** | 3-0 to 4-0 Vicryl |
+| **Mucosa** | 3-0 to 5-0 chromic gut (or Vicryl) |
+| **Cartilage** | 4-0 to 5-0 PDS (holds longer than Vicryl) |
 
 ## Connected Concepts & Graph Traversal
 - **Deep Dermal Closure**: [[Fusiform ellipse geometry requires a three-to-one ratio to prevent standing cutaneous cones|Fusiform Ellipse Closure]]

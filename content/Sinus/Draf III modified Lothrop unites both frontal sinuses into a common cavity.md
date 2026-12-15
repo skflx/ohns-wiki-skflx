@@ -10,6 +10,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "AtlasESS19, Ch9, p.3"
+  - "Dominas et al., Laryngoscope Investig Otolaryngol 2020;5:360–367"
+  - "Morrissey et al., Int Forum Allergy Rhinol 2016 (PMID 26992029)"
 aliases:
   - "Draf III Procedure"
   - "Endoscopic Modified Lothrop"
@@ -62,6 +64,7 @@ flowchart TD
 ### Clinical Indications
 - Failed prior Draf II procedures with recalcitrant circular cicatricial stenosis.
 - Severe recalcitrant [[Non-Type 2 CRS features neutrophilic inflammation associated with cystic fibrosis and ciliopathies|Type 2 CRS]] with nasal polyposis (especially **[[AERD manifests with asthma, nasal polyps, and severe aspirin-induced respiratory reactions|Aspirin-Exacerbated Respiratory Disease]] / AERD**).
+  - AERD patients carry higher failure rates after traditional ESS without Draf III (Naidoo 2013; standard ESS failure up to 90% in Morrissey 2016). Draf III improves topical rinse distribution (Zhao 2016) and improved symptoms in **82%** overall and **76%** as salvage after failed ESS (Abuzeid 2018 meta-analysis), with AERD associated with greater improvement than non-AERD (Dominas 2020). In Morrissey 2016 ($n=31$ AERD), **58% (18/31)** had polyp recurrence and **22.5% (7/31)** underwent revision Draf III at 36 months (Dominas §5.1 prints 28% at 45 months, an arithmetic discrepancy); whether to perform Draf III at primary ESS in AERD remains debated without randomized data, and surgical series predate modern biologics (Dominas 2020).
 - Frontal sinus osteomas, inverting papillomas, and frontoethmoidal encephaloceles.
 - Expanded skull base access to the anterior cranial fossa.
 

@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.177, 179–183"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
+  - "Hopkins C, N Engl J Med 2019;381:55–63"
 aliases:
   - "Type 2 CRS Endotype"
   - "Biologic Therapies in CRSwNP"
@@ -60,11 +62,23 @@ flowchart TD
 - **Evidence-Based Medical Recommendations (EPOS / ICAR Consensus)**:
   - Intranasal corticosteroids (high-volume steroid irrigations) and oral steroid bursts form the bedrock of medical therapy.
   - *Recommendation Against Antifungals*: Systematic reviews demonstrate that **topical or systemic antifungal therapy is NOT effective and is strongly recommended AGAINST in routine CRSwNP**, as non-invasive fungal colonization does not drive primary disease in non-AFRS polyposis.
+  - *Additional EPOS 2020 Recommendations Against*: EPOS 2020 also recommends against **probiotics**, **proton pump inhibitors (PPIs)**, **traditional Chinese medicine or acupuncture**, and **verapamil** ($1\text{b}(-)$). **Montelukast** is not recommended unless an intranasal steroid is not tolerated and should not be added to one; **antihistamines** have insufficient evidence for CRS (use only for comorbid allergic rhinitis); **decongestants** are reserved as a temporary add-on when the nose is fully blocked.
+- **EPOS 2020 Histologic Threshold for eCRS**: Defined by **$\ge 10$ eosinophils per high-power field ($\times 400$)**, further stratified into **$10\text{–}100$ versus $>100/\text{hpf}$ in at least 2 fields**; higher counts predict worse disease and higher postoperative recurrence (distinct from the $25\%$ nasal cytology criterion for NARES).
+- **Type 2 vs. Non-Type 2 Clinical Pattern (EPOS 2020)**: Pure or mixed Type 2 CRS (IL-4, IL-5, IL-13; ILC2 and Th2) recurs more after surgery than pure Type 1 or Type 3 disease (caveat: Type 2 predominance is described in Western CRSwNP cohorts and may not hold elsewhere).
+
+| Feature | Type 2 Endotype | Non-Type 2 Endotype |
+| :--- | :--- | :--- |
+| Primary Symptom | Smell loss or nasal blockage | Nasal discharge or facial pain |
+| Comorbidities | Asthma, N-ERD, atopy | Less asthma |
+| Endoscopy & Mucin | Bilateral polyps, eosinophilic mucin | Purulence |
+| Biomarkers | Raised total IgE, blood/tissue eosinophilia | Normal IgE |
+| Escalation Options | Biologics, ATAD (if N-ERD), oral steroid taper, revision ESS | Xylitol rinses, long-term antibiotics, revision ESS |
 
 ### Cytokine Networks & Cellular Drivers
 1. **IL-4 & IL-13**:
    - Drive B-cell class-switching to **IgE** production.
    - Stimulate goblet cell hyperplasia, mucin hypersecretion, and basement membrane remodeling.
+   - *Polyp Fibrin Matrix (EPOS 2020, §5.2)*: **IL-13 suppresses tissue plasminogen activator (t-PA)**, reducing plasmin-mediated fibrinolysis so fibrin persists and forms the edematous polyp stroma, while **Factor XIIIa** (from M2 macrophages) is increased and cross-links fibrin. Type 1 polyps also exhibit a fibrin matrix, suggesting t-PA suppression may be shared across endotypes (IL-13 additionally increases MUC5AC and downregulates occludin).
 2. **IL-5**:
    - The primary cytokine for **eosinophil differentiation, bone marrow release, recruitment, and survival**.
    - Eosinophils degranulate **Major Basic Protein (MBP)** and **Eosinophil Cationic Protein (ECP)**, inducing mucosal epithelial shedding and edema.

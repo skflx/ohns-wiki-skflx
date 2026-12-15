@@ -11,6 +11,9 @@ status: complete
 sources:
   - "CummingsReview2017, Otology"
   - "KJLee"
+  - "Kirtane, Ch. 9, 30"
+  - "Gantz BJ et al., 1999 (PMID 10443817)"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Bell's Palsy"
   - "Acute Facial Nerve Paralysis"
@@ -49,6 +52,25 @@ Clinical evaluation reveals acute unilateral paresis or complete paralysis peaki
      - Adding **Valacyclovir ($1,000\text{ mg}$ PO TID for 7 days)** to oral corticosteroids is optional and may provide marginal benefit in severe or complete paralysis (HB Grade IV–VI).
   3. **Mandatory Corneal Protection**:
      - Hourly preservative-free artificial tears by day, ophthalmic lubricating ointment at night, moisture chambers, and horizontal eyelid taping prevent exposure keratopathy and corneal ulceration.
+  4. **Imaging & Decompression Outcomes (Kirtane Ch. 9, 30; Gantz 1999)**:
+     - *Spontaneous Recovery*: **85%** of patients recover spontaneously (`K30`).
+     - *MRI Enhancement Persistence*: Inflammatory CN VII enhancement centres on the **perigeniculate region** without substantial enlargement and can persist **≥ 4 months**, mimicking a small intracanalicular schwannoma; repeat MRI rather than operate (`K9`, `K30`).
+     - *MCF Decompression*: In `Gantz 1999`, middle fossa decompression within 14 days (>90% ENoG degeneration, silent EMG) yielded **91% HB I–II** vs **58% poor outcomes (HB III–IV)** in self-selected controls who declined.
+
+  5. **Diagnostic Workup & Imaging Indications (AAO-HNSF Facial Reanimation)**:
+     - **Uncomplicated Bell's Palsy**: **AAO-HNSF Quality Measure #13** explicitly advises against routine imaging and laboratory testing. Ear pain, mild taste change (chorda tympani), and hyperacusis (stapedius branch) are compatible with Bell's palsy, whereas sensorineural hearing loss, vertigo, or other cranial neuropathies are inconsistent and mandate workup. ENoG should **not** be performed in incomplete facial paralysis.
+     - **Exploration & Biopsy Threshold**: At **>6 months** of unexplained persistent flaccid paralysis with negative MRI, CT, and laboratory workup, **facial nerve exploration and biopsy** should be considered to detect microscopic perineural invasion, granulomatous disease (e.g., sarcoidosis), or rare infiltrative processes not visible on imaging.
+
+| MRI with and without Gadolinium Indications in Facial Palsy | Role of CT |
+| :--- | :--- |
+| Incomplete and/or progressive paralysis | Temporal bone trauma |
+| Recurrent ipsilateral facial palsy | Suspected fallopian canal widening by neoplasm |
+| Concurrent additional cranial neuropathies | — |
+| Associated otologic symptoms (hearing loss, tinnitus, otalgia, vestibular symptoms) | — |
+| Flaccid facial paralysis beyond 4 months with no recovery | — |
+| Clinical suspicion for neoplasm or any feature inconsistent with Bell's palsy | — |
+
+**Key Links**: [[Perineural tumor spread along cranial nerves V2, V3, and VII follows retrograde skull base pathways through the pterygopalatine fossa, foramen ovale, and stylomastoid foramen|Perineural Tumor Spread]] • [[Electroneuronography showing greater than ninety percent degeneration within fourteen days indicates severe facial nerve axonal injury|ENoG Prognostication]]
 
 ```mermaid
 %% Acute Bell Palsy Diagnosis and Medical Management

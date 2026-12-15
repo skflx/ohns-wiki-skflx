@@ -11,6 +11,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch17, p.340"
+  - "Kirtane2013, Ch10"
+  - "CummingsReview2017, Ch6"
 aliases:
   - "Jervell and Lange-Nielsen Syndrome"
   - "JLNS"
@@ -53,6 +55,8 @@ flowchart TD
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
   class N7 red
 ```
+
+- **Beta-Blocker Limit (Kirtane2013 Ch. 10)**: Beta-blockers lower the risk of sudden death but do not eliminate it.
 
 ### Cardiology Co-Management & Anesthetic Safeguards
 1. **Cardiac Pharmacotherapy**:

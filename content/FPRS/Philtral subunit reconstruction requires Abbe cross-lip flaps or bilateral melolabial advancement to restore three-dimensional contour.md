@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch19, pp. 488-490, 506-512"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Philtral Subunit Reconstruction"
   - "Philtrum Flap Repair"
@@ -33,8 +34,10 @@ The philtrum constitutes the central organizing aesthetic subunit of the upper l
 For full-thickness or deep cutaneous defects:
 - **Full Philtral Subunit Abbe Flap**: When a defect involves $>50\%$ of the philtrum, excising residual philtral skin to convert the wound into a complete aesthetic subunit defect produces superior cosmetic outcomes. A full-thickness cross-lip flap matching the exact triangular or trapezoidal dimensions of the philtrum is harvested from the central lower lip, pedicled on a labial artery. Rotation into the defect restores the central dimple, vermilion tubercle, and philtral column symmetry.
 - **Bilateral Symmetrical Advancement Flaps**: For central defects where cross-lip surgery is contraindicated, bilateral medial advancement flaps can be used. Incisions along the alar-facial sulci and subnasal creases recruit lateral lip skin. Flaps must be designed symmetrically (mirror-image) to prevent lateral deviation of the upper lip midline.
+- Specifically, **bilateral perialar crescentic advancement flaps** (with crescentic skin excisions along the alar-facial sulcus and dissection **superficial to the orbicularis oris**) are preferred for central upper lip defects because splitting tension between two flaps reduces nasal base/commissure distortion and improves perfusion, whereas a **unilateral** flap suffices for defects just off midline.
 - **Subcutaneous Pedicled Melolabial Island Flaps**: In older patients with significant perioral skin laxity, unilateral or bilateral island flaps mobilized from the melolabial crease can be tunneled or transposed to resurface the cutaneous philtrum.
 - **Preservation of the Cupid's Bow**: Any advancement crossing the vermilion border risks distorting Cupid's bow peaks. Precise surgical alignment of the white roll (pars peripheralis of the orbicularis oris) is paramount.
+- Even a **1 mm malalignment** at the white roll (the subtle cutaneous ridge at the vermilion-cutaneous junction) is visible at conversational distance; therefore, the vermilion border must be marked **before infiltrating local anesthetic**, as anesthetic swelling distorts these landmarks.
 
 ```mermaid
 %% Philtral Subunit Reconstruction Decision Tree

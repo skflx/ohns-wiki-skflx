@@ -12,6 +12,7 @@ status: complete
 sources:
   - "EncycloOto, Vol C, p.275"
   - "EncycloOto, Vol D, p.72"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Two-Stage CFNG Free Gracilis Transfer"
   - "Cross-Facial Nerve Grafting and Free Muscle Transfer"
@@ -77,6 +78,7 @@ flowchart TD
 ### The "Baby-Sitter" Alternative Procedure
 - In patients evaluated between 6 and 18 months post-injury whose motor endplates are still viable, waiting 12 months for CFNG axons alone risks irreversible endplate loss.
 - The **Terzis "Baby-sitter" procedure** solves this dilemma: an ipsilateral split hypoglossal (or masseteric) nerve transfer is immediately coapted to the facial trunk to rapidly deliver trophic axons and preserve motor endplates within 3 to 6 months, while a CFNG is placed simultaneously. When CFNG axons arrive 12 months later, they are spliced in to "supercharge" the system, conferring spontaneous emotional excursion onto an already toned muscular bed.
+- **Dual-Innervation Gracilis Free Muscle Transfer (AAO-HNSF Facial Reanimation)**: In contemporary dual-innervation gracilis free muscle transfer, the masseteric nerve provides reliable axonal load for resting tone and volitional movement, while the CFNG is coapted to a **separate intramuscular nerve branch** to provide spontaneity potential.
 
 ## Critical Failure Modes & Error Traps
 - **Inadequate Donor Axon Count (<900 Axons)**: Sacrificing only a diminutive terminal branch on the normal side results in insufficient reinnervation density, causing weak muscle twitching rather than functional commissure excursion.

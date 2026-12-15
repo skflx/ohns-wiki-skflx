@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.184–189"
+  - "ICAR-AR 2023 (Wise et al., Int Forum Allergy Rhinol 2023)"
 aliases:
   - "Rhinitis Subtypes"
   - "Rhinitis Medicamentosa"
@@ -37,10 +38,18 @@ aliases:
      - *Signs*: Pale, boggy, bluish nasal mucosa, allergic shiners, transverse nasal crease.
      - *Testing*: Skin prick testing, serum allergen-specific IgE (ImmunoCAP).
      - *Therapy*: Intranasal corticosteroids (first-line), intranasal antihistamines (azelastine), sublingual/subcutaneous immunotherapy (SLIT/SCIT).
+     - *ICAR-AR 2023 Pharmacotherapy Guidance*:
+       - **Intranasal corticosteroids (INCS)**: Grade A evidence, strong recommendation.
+       - **Intranasal cromolyn**: Grade A evidence, second-line recommendation (less effective than INCS or intranasal antihistamine; usable from age 2; works best as pre-exposure prophylaxis and is useful in pregnancy).
+       - **Leukotriene receptor antagonists (LTRAs)**: Grade A for efficacy against placebo, but policy **against first-line monotherapy** (inferior to INCS, no better than oral antihistamines, and carries an FDA boxed warning for neuropsychiatric events).
+       - **Oral corticosteroids**: Strong recommendation against for routine use (rare exception: obstruction so severe that sprays cannot reach the mucosa, after risk discussion).
+       - **Injectable corticosteroids**: Recommended against; intraturbinate injection carries a small but serious risk of ocular complications including **vision loss** (alongside systemic HPA-axis, growth, bone, and glucose effects).
   2. **Non-Allergic Vasomotor Rhinitis (Autonomic Dysregulation)**:
      - Neurogenic imbalance characterized by **parasympathetic hyper-reactivity** triggered by temperature changes, cold air, dry air, strong odors, or emotional stress.
      - *Therapy*: Intranasal **Ipratropium bromide** (anticholinergic) or **posterior nasal nerve (PNN) cryoablation / radiofrequency ablation (RhinAer/ClariFix)**.
+     - **Capsaicin** desensitizes TRPV1 afferents and helps nonallergic and mixed rhinitis.
   3. **Gustatory Rhinitis**: Vagally mediated watery rhinorrhea triggered immediately upon consuming hot, spicy foods; highly responsive to pre-prandial ipratropium nasal spray.
+     - Alcohol-worsened nasal symptoms should prompt consideration of CRSwNP or AERD before gustatory rhinitis.
   4. **Rhinitis Medicamentosa**:
      - Rebound nasal congestion caused by prolonged use ($>3\text{–}5\text{ days}$) of **topical vasoconstrictors (oxymetazoline / phenylephrine)**.
      - Chronic stimulation leads to alpha-adrenergic receptor downregulation and severe rebound venous engorgement; treated with immediate cessation, high-dose oral steroid burst, and intranasal steroid sprays.

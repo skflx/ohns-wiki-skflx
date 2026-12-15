@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Kirtane, Ch. 31"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Koos Classification"
   - "Koos Grading System"
@@ -34,6 +36,14 @@ The **Koos Classification System** stratifies [[Vestibular schwannomas arise fro
   - **Koos Stage II (Small CPA Tumor)**: Tumor extends out of the porus acusticus into the cerebellopontine angle cistern, measuring **$\le 2.0\text{ cm}$ in maximal diameter**; **NO contact with the brainstem**.
   - **Koos Stage III (Medium CPA Tumor)**: Tumor measures **$\le 3.0\text{ cm}$ in maximal diameter**; **touches the brainstem WITHOUT displacing or compressing it**.
   - **Koos Stage IV (Large / Giant CPA Tumor)**: Tumor measures **$>3.0\text{ cm}$**; causes **marked displacement, compression, and indentation of the brainstem and fourth ventricle**, with potential obstructive hydrocephalus.
+  - **Baseline Facial Function**: Over **90%** of patients are **House–Brackmann Grade I** at diagnosis (`K31`).
+- **Absolute CPA Size Convention (AAO-HNSF Core Curriculum)**: Distinct from Koos radiologic staging (which tracks anatomical reach and brainstem contact), the absolute diameter convention for the CPA component guides observation and facial-nerve counseling:
+
+| CPA Size Category | Greatest CPA Diameter | Key Management / Outcome Threshold |
+| :--- | :--- | :--- |
+| Small | < 1.5 cm | Observation most defensible |
+| Medium | 1.5–3.0 cm | Observation, microsurgery, or radiosurgery; favorable CN VII outcomes (HB I–II >90% in small-to-medium tumors) |
+| Large | > 3.0 cm | CN VII outcomes deteriorate (translabyrinthine outcomes fall off above ~3–4 cm) |
 
 ```mermaid
 %% Koos Vestibular Schwannoma Classification System

@@ -10,6 +10,9 @@ modified: 2026-11-03
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "CummingsReview2017, Ch3"
+  - "PubMed 7708862"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Facial Artery Anatomy"
   - "Facial Vein Relationships"
@@ -54,6 +57,8 @@ flowchart TD
 1. **Mandibular Crossing**: Crosses the inferior border of the mandible immediately anterior to the masseter muscle. The facial artery is **tortuous and deep to the platysma**, while the anterior facial vein runs **straight and posterior** to the artery.
 2. **Nerve Relationship**: The **marginal mandibular branch of CN VII** crosses superficial to the facial vein and artery (see [[The marginal mandibular nerve courses deep to platysma over the facial vessels|Marginal Mandibular Nerve]]).
 3. **Angular Artery Anastomosis**: The terminal angular artery anastomoses with the dorsal nasal artery (from the ophthalmic artery / Internal Carotid system) at the medial canthus, forming a critical ECA-ICA collateral bridge.
+4. **Nasal Tip Watershed & Transcolumellar Safety**: The ophthalmic artery also contributes via the anterior ethmoidal artery (external nasal branch). Cadaver injection studies show the **lateral nasal artery** is present in **97%** of specimens in the subdermal plexus **2–3 mm above the alar groove**, whereas the **columellar branch of the superior labial artery** is bilateral in only **9%** and absent in **23%**. When columellar branches are transected, crossover flow from the lateral nasal arcades preserves perfusion, validating the safety of a **transcolumellar incision**; however, **extensive tip defatting or extended alar base resections** risk compromising tip perfusion.
+5. **Labial Artery Constants**: The **superior labial artery** is a single vessel in **100%** of specimens (submucosal in ~81%, intramuscular in ~19%), lies within **10 mm** of the free lip margin near the midline, and near the oral commissure runs **superior to the vermilion border in 94%** of dissections. The **inferior labial artery** is also a single vessel (submucosal in ~87%) but more variable, lying up to **15 mm** from the free margin at the commissure.
 
 ## Connected Concepts & Graph Traversal
 - **Forehead Supratrochlear Supply**: [[The paramedian forehead flap is an axial interpolated flap pedicled on the supratrochlear artery|Supratrochlear Artery]]

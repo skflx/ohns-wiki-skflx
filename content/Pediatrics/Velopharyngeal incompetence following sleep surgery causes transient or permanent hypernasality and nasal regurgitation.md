@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Cleft Lip and Palate Reconstruction"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Velopharyngeal Incompetence Sleep"
   - "VPI Post-UPPP"
@@ -36,6 +37,7 @@ aliases:
 - **Transient vs. Permanent VPI**:
   - **Transient VPI (Common, $10\text{–}30\%$)**: Caused by acute postoperative muscular edema, local neuropraxia, and pain splinting; spontaneously resolves within **$2\text{ to }6\text{ weeks}$** as muscle healing and sensorimotor compensation occur.
   - **Permanent VPI (Rare, $<1\text{–}2\%$ in modern modified UPPP)**: Caused by excessive surgical resection of the soft palate musculature (amputation of levator/tensor veli palatini), severe cicatricial contracture, or unmasked occult [[Velopharyngeal insufficiency VPI causes hypernasal resonance and nasal air emission during speech|submucous cleft]].
+  - **Neural Supply & Syndromic Workup**: The relevant palatal motor supply is the **vagus nerve ($\text{CN X}$)** via the levator veli palatini and pharyngeal plexus (not $\text{CN XI}$). Persistent post-adenotonsillectomy VPI ($<1\%$) warrants evaluation for an occult cause such as **22q11 deletion (velocardiofacial syndrome)** or submucous cleft palate, and is prevented by avoiding deep superior tonsillar dissection into palatal musculature and over-superior adenoidectomy.
 - **Management Protocol**:
   - Reassurance and swallowing modifications (small sips, chin-tuck posture) during the first 6–12 weeks.
   - Speech therapy for persistent hypernasality.

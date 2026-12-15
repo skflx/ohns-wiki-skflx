@@ -11,6 +11,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Ch16, p.4"
+  - "CummingsPed2021, Ch12"
+  - "CummingsReview2017, Ch6"
+  - "Kirtane2013, Ch10"
 aliases:
   - "Connexin 26"
   - "GJB2 Mutation"
@@ -31,8 +34,12 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 Non-syndromic genetic mutations and congenital viral infections account for the vast majority of non-syndromic pediatric sensorineural hearing loss:
+- **Hereditary SNHL Epidemiology & Inheritance Patterns (CummingsPed2021 Ch. 12; Kirtane2013 Ch. 10)**:
+  - Roughly **50% of congenital hearing loss is genetic** (~**70% nonsyndromic**, **15–30% syndromic**).
+  - Autosomal **recessive** nonsyndromic loss is typically **prelingual and severe to profound**, whereas autosomal **dominant** loss typically has a **later onset and milder** course.
 - **GJB2 Mutation (Connexin 26) — The Leading Genetic Cause ($>50\%$ of Non-Syndromic SNHL)**:
   - *Genetics*: Autosomal recessive mutation in the **GJB2 gene** (chromosome 13q12), encoding the gap junction protein **Connexin 26**. (The 35delG mutation is the most common variant in Caucasian populations).
+  - *35delG Share (Kirtane2013 Ch. 10)*: 35delG makes up to **85% of mutant alleles in Europeans**.
   - *Mechanism*: Connexin 26 forms hexameric gap junctions between supporting cells in the cochlea, essential for **potassium ($K^+$) recycling** from hair cells back to the stria vascularis to maintain the endocochlear potential.
   - *Clinical Course*: Typically non-progressive, bilateral, moderate-to-profound SNHL with completely **normal temporal bone CT imaging**.
   - *Prognosis*: Outstanding candidates for **cochlear implantation**, achieving superior speech outcomes because the spiral ganglion and auditory nerve fibers are intact.

@@ -11,6 +11,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch17, p.340"
+  - "CummingsPed2021, Ch13"
+  - "CummingsPed2021, Ch14"
+  - "CummingsReview2017, Ch6"
 aliases:
   - "Pendred Syndrome"
   - "SLC26A4 Mutation"
@@ -33,6 +36,25 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 [[Syndromic pediatric sensorineural hearing loss encompasses Pendred, Usher, Waardenburg, and Jervell and Lange-Nielsen syndromes|Pendred syndrome]] is the most common syndromic form of hereditary sensorineural hearing loss, accounting for approximately $5\text{–}10\%$ of all prelingual deafness:
+
+- **EVA Diagnostic Criteria & Third-Window Physiology (CummingsPed2021 Ch. 14; CummingsReview2017 Ch. 6)**:
+  - Children with EVA frequently exhibit a **low-frequency air-bone gap with a normal tympanogram and normal-looking middle ear** (a third-window effect); evaluate for EVA before placing tympanostomy tubes in a dry ear.
+  - **Normal vestibular aqueduct** measures **0.4–1.0 mm** at its midpoint. EVA continues to grow after birth (likely from failed fluid absorption in the endolymphatic sac), and **gene sequencing has replaced the perchlorate discharge test**.
+
+| EVA Criteria System | Midpoint Diameter | Operculum Width |
+| :--- | :--- | :--- |
+| Classic Valvassori | >1.5 mm | — |
+| Cincinnati | >=1.0 mm | >=2.0 mm |
+
+- **Natural History & Intervention Outcomes (CummingsPed2021 Ch. 13–14)**:
+  - Hearing course in EVA: **51% stable, 28% fluctuating, 21% progressive**, with **>=40%** reaching profound loss. **Endolymphatic sac obliteration or shunting** yielded poor results and **worsened hearing in ~half of ears**; no rigorous evidence supports steroids or any intervention to halt progression (though cochlear implantation works as well in EVA as in normal anatomy).
+- **SLC26A4 Genotype Stratification (CummingsPed2021 Ch. 14, Table 14.1)**:
+
+| Genotype Class | Frequency (NA White) | Phenotype & Thyroid Surveillance | Sibling Recurrence Risk |
+| :--- | :--- | :--- | :--- |
+| M2 (2 mutant alleles) | ~25% | Bilateral EVA, worse hearing loss, abnormal organification; thyroid US indicated | 1 in 4 |
+| M1 (1 mutant allele) | ~25% | Intermediate; thyroid US possibly indicated (serology only for symptoms) | 1 in 4 |
+| M0 (0 mutant alleles) | ~50% | Sporadic EVA; thyroid serology only for symptoms | ~0 |
 
 ```mermaid
 %% Pendred Syndrome Genetics and Clinical Spectrum

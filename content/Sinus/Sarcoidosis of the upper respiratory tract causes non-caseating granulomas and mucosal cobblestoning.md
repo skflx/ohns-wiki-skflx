@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.184–185"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Sinonasal Sarcoidosis"
   - "Non-Caseating Granulomas"
@@ -54,6 +55,7 @@ flowchart TD
 
 ### Diagnostic & Therapeutic Paradigm
 - **Diagnostics**: Elevated **Serum Angiotensin-Converting Enzyme (ACE)** levels and hypercalcemia/hypercalciuria; bilateral hilar lymphadenopathy on chest imaging.
+- **EPOS 2020 ACE Performance**: Serum ACE is approximately **$60\%$ sensitive and $70\%$ specific**.
 - **Therapy**: High-potency topical steroid irrigations (Budesonide); systemic Corticosteroids, Methotrexate, or TNF-$\alpha$ inhibitors (Infliximab) for refractory disease.
 
 ## Connected Concepts & Graph Traversal

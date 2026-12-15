@@ -10,6 +10,11 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch23, p.446"
+  - "CummingsPed2021, Ch16"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 8"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §47"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §54"
 aliases:
   - "Canal Wall Up Mastoidectomy"
   - "CWU"
@@ -37,7 +42,19 @@ aliases:
     - *Residual Cholesteatoma*: Microscopic squamous cells left behind in blind spots (sinus tympani, anterior epitympanum).
     - *Recurrent Cholesteatoma*: Continued [[Eustachian tube dysfunction divides into dilatory and patulous forms with opposite treatment goals|Eustachian tube dysfunction]] causes a new retraction pocket in the reconstructed attic.
 - **The Mandatory Second-Look Protocol**:
+  - Four classic sites of residual cholesteatoma are **under the tympanic facial nerve**, **around the stapes/oval window**, the **facial recess**, and the **sinus tympani**.
   - Because the intact canal wall prevents direct visual inspection of the mastoid and attic, patients require **[[Second-look surgery or non-EPI DWI MRI is indicated twelve to eighteen months after canal wall up mastoidectomy|second-look surgery]] or non-echo-planar DWI MRI at 12–18 months**.
+- **Pediatric vs Adult CWU vs CWD Selection**:
+
+| Feature | Pediatric | Adult |
+| :--- | :--- | :--- |
+| Preferred primary approach | CWU (~90%); initial CWD only ~10% (constricted mastoid, poor follow-up, or reluctance for second-stage surgery) | Adult meta-analyses show lower recidivism with CWD (Sanna uses CWU in <10% of adults) |
+| Cavity tolerance | Poor; open cavities often require general anesthesia for debridement | Office cavity debridement tolerated |
+| Mastoid bone behavior | Robust cortical bone regrowth narrows and compromises CWD meatoplasty access | Stable bony cavity |
+| Only-hearing ear, fistula, or bilateral disease | Pediatric consensus (Cummings Pediatric) rejects mandatory CWD | Classic indications favoring primary CWD |
+| Revision rate with obliteration | 15–20% CWU/CWD alone reduced to 2–3% at 5 years with attic/mastoid obliteration | Gantz CWR with obliteration: 1.5% revision CWD |
+
+*Figure: Pediatric vs adult cholesteatoma management flowchart ↗ https://skflx.github.io/oksat-learn.html?g=cholesteatoma&c=surgery*
 
 ```mermaid
 %% Canal Wall Up Mastoidectomy Corridor and Facial Recess

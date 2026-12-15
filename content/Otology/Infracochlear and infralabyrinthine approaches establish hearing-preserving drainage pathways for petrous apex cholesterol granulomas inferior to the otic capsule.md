@@ -12,6 +12,8 @@ status: complete
 sources:
   - "EncycloOto, Vol P, p.98-107"
   - "EncycloOto, Vol I, p.112-113"
+  - "Glasscock Ch. 2"
+  - "Eur Arch Otorhinolaryngol 2021;279(1):159-168"
 aliases:
   - "Infracochlear Approach"
   - "Infralabyrinthine Petrous Apicotomy"
@@ -35,6 +37,10 @@ Lesions of the petrous apex represent a diverse diagnostic spectrum including ch
 When managing symptomatic cholesterol granulomas (presenting with headache, retro-orbital pain, abducens nerve palsy, or secondary Eustachian tube obstruction) in patients with intact, serviceable hearing, radical otic-capsule-sacrificing corridors are contraindicated. Instead, hearing-preserving petrous apicotomies—specifically the **Infracochlear Approach** and the **Infralabyrinthine Approach**—are indicated to achieve permanent cyst decompression. These techniques are distinct from [[Petrous apex cholesteatoma requires infracochlear, translabyrinthine, or middle cranial fossa exteriorization|exteriorization corridors]] intended for epithelial removal.
 
 The **Infracochlear Approach** accesses the anterior petrous apex via the hypotympanum inferior to the cochlear capsule. It can be performed through an extended transcanal tympanotomy or combined with a postauricular cortical mastoidectomy. By dissecting within the triangle formed by the promontory, carotid artery, and jugular bulb, the surgeon follows the infracochlear air cell tract directly into the expansile cystic cavity. Conversely, the **Infralabyrinthine Approach** utilizes a transmastoid corridor inferior to the posterior semicircular canal and ampulla, traversing between the vertical segment of cranial nerve VII and the jugular bulb into the inferior petrous apex.
+
+- **Peritubal CSF Leak Pathway & Cadaveric Bulb Cutoff (Glasscock Ch. 2; Comert & Comert, *Eur Arch Otorhinolaryngol* 2021)**:
+  - **Peritubal Cell CSF Leak**: Peritubal air cells opening directly into the Eustachian tube anterior to its tympanic orifice can cause persistent CSF rhinorrhea after translabyrinthine schwannoma resection despite adequate tympanomastoid obliteration (Glasscock Ch. 2).
+  - **Infracochlear Bulb Restriction**: In a cadaveric series of the transcanal infracochlear approach (*Eur Arch Otorhinolaryngol* 2021), a tympanic-cavity jugular bulb **closer than 3 mm to the cochlea** was the sole anatomic factor that restricted the corridor.
 
 ```mermaid
 %% Infracochlear Drainage Corridor

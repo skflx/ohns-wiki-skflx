@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.185"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Eosinophilic Granulomatosis with Polyangiitis"
   - "EGPA"
@@ -66,6 +67,7 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Therapeutics**: High-dose systemic corticosteroids; cyclophosphamide for organ-threatening disease; **[[Biologic therapeutics in chronic rhinosinusitis target IgE, IL-4, IL-5, and IL-13 inflammatory pathways|Mepolizumab]] (anti-IL-5 monoclonal antibody)** is FDA-approved specifically for relapsing or refractory EGPA.
+- Suspect EGPA in severe nasal polyps unresponsive to usual care (the prodromal polyp and asthma phase mimics AERD, making blood eosinophil counts $>1,500/\mu\text{L}$ or $>10\%$ and systemic organ screening essential). Systemic immunosuppressive regimens include prednisolone combined with cyclophosphamide, azathioprine, mycophenolate, or methotrexate.
 
 ## Connected Concepts & Graph Traversal
 - **GPA Vasculitic Differential**: [[Granulomatosis with polyangiitis presents with necrotizing sinonasal granulomas and saddle nose|GPA Vasculitis]]

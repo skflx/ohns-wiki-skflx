@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch1.5, p.109"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Teeth in the Fracture Line"
   - "Tooth Retention vs Extraction Criteria"
@@ -52,6 +53,7 @@ Key decision rules:
 1. **Third Molars in Angle Fractures**: A non-displaced, fully impacted third molar that does not interfere with fracture reduction or plate placement should be **left in place**; extracting it intraoperatively destroys the superior alveolar tension shelf and leaves a massive bony defect. Conversely, a partially erupted third molar with pericoronal infection should be extracted.
 2. **Anterior Dentition**: Anterior incisors and canines should be preserved whenever possible because losing an anterior tooth leads to severe alveolar resorption and aesthetic compromise.
 3. **Endodontic Follow-Up**: Preserved teeth frequently exhibit transient pulpal neurapraxia with negative electric pulp testing acutely. True pulpal vitality should be re-evaluated at **3 and 6 months** post-injury before initiating definitive endodontic therapy unless acute apical radiolucency or symptomatic pulpitis develops.
+4. **Antibiotic Prophylaxis & Ellis Angle Fracture Cohort**: Tooth-bearing fractures communicating with the oral cavity through a gingival laceration are open fractures requiring **prophylactic antibiotics for 24 to 48 hours** plus **chlorhexidine (Peridex) oral rinse**. In Ellis's series of 402 patients with angle fractures, teeth were removed in **75%** of fractures containing teeth; overall complication rates were **19%** (removed) versus **19.5%** (retained), and infection rates were **15.8%** (without teeth) versus **19.1%** (with teeth)—showing no clinically significant difference overall, provided retained teeth receive dental follow-up.
 
 ## Connected Concepts & Graph Traversal
 - **Symphyseal Plating Craft**: [[Mandibular symphyseal and parasymphyseal fractures require dual-plate fixation to neutralize torsional rotational vectors|Mandibular Symphysis Dual-Plating]]

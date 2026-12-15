@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsPed, Ch3, p.7"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Adenotonsillectomy"
   - "Pediatric T&A"
@@ -32,10 +33,15 @@ aliases:
 - **Efficacy & The Childhood Adenotonsillectomy Trial (CHAT)**:
   - CHAT (Marcus et al., NEJM 2013) randomized children with mild-to-moderate OSA to early T&A vs. watchful waiting.
   - **Surgical Outcomes**: Early T&A produced significant normalization of polysomnographic findings (**$79\%$ normalized PSG** vs. $46\%$ watchful waiting), dramatic improvements in quality of life, daytime behavior, executive function, and reduction in healthcare utilization.
+  - **2019 AAO-HNS Guideline & Meta-Analysis Cure Rates**: The **2019 AAO-HNS guideline** recommends tonsillectomy for children with PSG-documented OSA without an AHI floor. In the **Friedman meta-analysis**, cure rates were **66.3%** using each study's own cutoff (AHI $<1$ to $5$) and **59.8%** at $\text{AHI} < 1$, whereas a multicenter review found **27.2%** reached $\text{AHI} < 1$.
+  - **Natural History vs. Untreated Severe OSA**: Although adenotonsillar tissue peaks at **3–5 years** and regresses (spontaneous OSA resolution **~10–30%/year**), untreated severe OSA risks **pulmonary hypertension/cor pulmonale, failure to thrive, and neurobehavioral/cognitive impairment**, favoring prompt surgery.
 - **Surgical Anatomical Goals**:
   - Resection of the **palatine tonsils** expands the oropharyngeal lateral airway dimensions.
   - Curettage, suction coagulator, or microdebrider ablation of the **pharyngeal adenoid pad** relieves nasopharyngeal obstruction and restores nasal breathing.
+  - **Capsule Distinction**: Unlike the palatine tonsil, the **adenoid lacks a true fibrous capsule**, making adenoidectomy a curettage/ablation against the nasopharyngeal roof rather than a capsular plane dissection.
+  - **Preoperative Workup in Severe OSA**: Quantify severity with PSG (or home oximetry if PSG is unavailable), assess airway anatomy (Mallampati, tonsil/adenoid size, retrognathia, hypotonia), obtain a **coagulation/von Willebrand screen** when personal or family bleeding history suggests (universal screening is not mandated), and obtain an **echocardiogram** if signs of cor pulmonale (loud P2, hepatomegaly, RV strain) are present.
 - **Brodsky Tonsil Sizing Scale**:
+  - **Grade 0**: Tonsils situated entirely within the tonsillar fossa.
   - **Grade 1**: Tonsils in tonsillar pillar ($<25\%$ airway obstruction).
   - **Grade 2**: Tonsils extend beyond pillars ($25\text{–}50\%$).
   - **Grade 3**: Tonsils extend beyond pillars ($50\text{–}75\%$).
@@ -65,6 +71,7 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Persistent OSA Risk Factors**: Obesity ($\text{BMI } z\text{-score} > 2$), severe baseline OSA ($\text{oAHI} > 20$), Down syndrome, craniofacial dysmorphism, and age $>7\text{ years}$ (success rate drops to $40\text{–}50\%$, requiring post-op PSG and DISE) (see [[Pediatric endoscopic sinus surgery employs a stepwise escalation algorithm following adenoidectomy and preserves midfacial growth centers through conservative mucosal sparing dissection|Pediatric ESS Escalation]]).
+- **Incomplete Adenoidectomy Pitfall**: The most common resident error producing "failed" adenotonsillectomy with persistent obstruction is **incomplete adenoidectomy** leaving residual tissue laterally in the **fossa of Rosenmüller** or at the choanae (from inadequate neck extension, poor retraction, or limited visualization). Confirm a clean nasopharyngeal roof under direct/mirror/endoscopic view and palpate, while avoiding lateral sweeps into the **Eustachian tube orifice** (stenosis/scarring risk).
 
 ## Connected Concepts & Graph Traversal
 - **🔗 Pediatric Sinus Surgery Escalation (Rhinology)**: [[Pediatric endoscopic sinus surgery employs a stepwise escalation algorithm following adenoidectomy and preserves midfacial growth centers through conservative mucosal sparing dissection|Pediatric ESS Escalation]] is the next surgical tier when adenoidectomy alone fails to resolve refractory pediatric rhinosinusitis.

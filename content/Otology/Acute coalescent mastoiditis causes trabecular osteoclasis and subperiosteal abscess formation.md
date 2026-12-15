@@ -11,6 +11,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch22, p.412"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 15"
+  - "CummingsReview2017, Ch2"
+  - "CummingsPed2021, Ch16"
 aliases:
   - "Acute Coalescent Mastoiditis"
   - "Coalescent Mastoiditis"
@@ -45,6 +48,17 @@ aliases:
      - **Bezold's Abscess**: Medial mastoid tip erosion into the SCM muscle insertion and parapharyngeal space.
      - **Citelli's Abscess**: Posterior digastric groove erosion tracking toward the occipital bone.
      - **Luc's Abscess**: Subperiosteal pus tracking along the root of the zygomatic arch and temporal fossa.
+
+- **Epidemiology & Masked Mastoiditis**:
+  - Intratemporal and intracranial otogenic complications occur in a **9:1 ratio favoring COM/cholesteatoma over AOM**, with **7–25% postantibiotic mortality**.
+  - **Coalescent mastoiditis** (CT erosion of mastoid air cell septations) must be distinguished from **masked mastoiditis** (partially antibiotic-treated mastoiditis that remains painful without septal erosion).
+- **Pediatric vs Adult Presentation & Cochlear Implant Salvage**:
+
+| Feature | Pediatric | Adult |
+| :--- | :--- | :--- |
+| Site of maximal tenderness | Fossa mastoidea near the antrum (incomplete pneumatization) | Mastoid tip |
+| Subperiosteal abscess pathway | Postauricular via open newborn cribriform channels | Bezold abscess perforating thin medial mastoid tip cortex medial to SCM |
+| Cochlear-implanted patient with abscess | Early I&D, myringotomy/ventilation tube, and IV antibiotics virtually always save the cochlear implant without explantation | Pediatric focus |
 
 ```mermaid
 %% Coalescent Mastoiditis Pathogenesis and Complications

@@ -10,6 +10,15 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch1, p.64"
+  - "Kirtane, Ch. 31"
+  - "House Clinic Atlas, Ch. 5–6"
+  - "Stanford Skull Base Surgery Atlas, Fig. 6"
+  - "Komatsuzaki A, Tsunoda A, 2001 (PMID 11410128)"
+  - "Rahne T et al., 2021 (PMID 33883565)"
+  - "Xenellis JE, Linthicum FH, 2003 (PMID 12544018)"
+  - "Gupta S et al., 2023 (PMID 37399929)"
+  - "Radiopaedia: Transition zone (nerve)"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Vestibular Schwannoma"
   - "Acoustic Neuroma"
@@ -32,9 +41,12 @@ aliases:
 - **Site of Origin & Transition Zone**:
   - Arise at the **Obersteiner-Redlich zone (glial-Schwannian junction)**, where central oligodendroglial myelin transitions to peripheral Schwann cell myelin within the lateral internal auditory canal (IAC).
   - Arise most commonly from the **Inferior Vestibular Nerve (IVN)** or Superior Vestibular Nerve (SVN).
+  - *Scarpa's Ganglion*: Schwann-cell density peaks at **Scarpa's (vestibular) ganglion**, whose variable position along the IAC helps explain variable tumor origin along the canal.
 - **Genetic Basis**:
   - Driven by biallelic inactivation of the **NF2 tumor suppressor gene** on chromosome 22q12, which encodes the protein **merlin (schwannomin)**.
   - *Unilateral / Sporadic*: 95% of cases.
+  - *Merlin & Locus (AAO-HNSF Core Curriculum)*: The NF2 locus is **22q12.2**; merlin is a membrane–cytoskeleton scaffold protein governing contact-dependent growth inhibition, cell motility, and adhesion (distinct from neurofibromin on chromosome 17 in NF1). Sporadic tumors carry the mutation only in tumor cells.
+  - *NF2-Associated*: ~5% of cases (germline autosomal-dominant mutation with near-complete penetrance and variable expressivity).
   - *Bilateral*: Diagnostic hallmark of **Neurofibromatosis Type 2 (NF2)**.
   - *Pediatric Population Nuance*: While vestibular schwannomas represent the overwhelming majority ($>85\%$) of cerebellopontine angle (CPA) masses in adults, they are exceptionally rare in children; a **CPA vestibular schwannoma in a pediatric patient is considered pathognomonic for underlying Neurofibromatosis Type 2 (NF2)** until proven otherwise, mandating prompt genetic testing, neuroaxis MRI screening for spinal ependymomas/meningiomas, and ophthalmologic screening for juvenile posterior subcapsular cataracts.
 - **Clinical Presentation**:
@@ -43,6 +55,30 @@ aliases:
   - Word recognition score drop out of proportion to pure-tone threshold.
   - Mild imbalance / disequilibrium (vertigo is rare due to gradual central compensation).
   - Trigeminal nerve hypoesthesia (corneal reflex loss) in large tumors ($>2.5\text{–}3.0\text{ cm}$).
+  - Dysphagia or dysphonia from lower cranial nerve compression in large tumors; ataxia or obtundation in very large tumors causing brainstem compression or hydrocephalus.
+  - *Hitselberger Sign*: Hypesthesia of the posterior external auditory canal skin from compromise of sensory (nervus intermedius) fibers of CN VII, which can appear before motor weakness.
+- **Nerve of Origin, Facial Nerve Displacement & Audiometric Staging (Kirtane Ch. 31; Komatsuzaki 2001; Rahne 2021; House Clinic Atlas Ch. 5–6)**:
+  - *Nerve of Origin Series*: In 271 translabyrinthine cases, **84.8%** arose from the inferior vestibular nerve, **8.9%** from the superior vestibular nerve, **5.6%** were undetermined, **0.7%** from the facial nerve, and **0%** from the cochlear nerve (`Komatsuzaki & Tsunoda 2001`); Kirtane cites up to **91%** inferior vestibular origin (`K31`). Preoperative **vHIT + VEMP** scores predict inferior vestibular nerve origin with **73% sensitivity and 80% specificity** (`Rahne 2021`).
+  - *Facial Nerve Displacement & Adherence*: The facial nerve most often lies **anterior** to a vestibular schwannoma (displaced opposite to the vestibular nerve of origin per Stanford Atlas, placing CN VII between the tumour and the middle fossa surgeon in an inferior vestibular schwannoma). In retrosigmoid surgery CN VII is found more anteriorly along the brainstem (`HCA5 p. 65`), and along the canal it is **thinnest and most adherent at the porus** (`HCA6 p. 81`).
+  - *Facial Nerve Course (AAO-HNSF Core Curriculum)*: After anterior, the course is **anteroinferior** then **anterosuperior**; posterior or lateral courses are rare. CN VII takes an **acute angle** across the anterior aspect of the porus—the single most difficult portion of the dissection and where most facial nerve injury occurs.
+  - *Obersteiner-Redlich Transition Zone Metrics*: Over a few millimetres, central (glial) myelin transitions to peripheral (Schwann) myelin with central myelin reaching further in the nerve core; adopted distances from the root entry zone are **2–3 mm (CN VII)** and **9–14 mm (CN VIII)** (`Radiopaedia`), vs **3.7 mm (VII)** and **3.6 mm (VIII)** at maximum convexity in cadaver histomorphometry (`Gupta 2023`). Vascular compression at this zone causes **hemifacial spasm (CN VII)** or **vestibular paroxysmia (CN VIII)**.
+  - *Presentation & Baseline Facial Function*: Progressive unilateral or asymmetric high-frequency SNHL occurs in almost **90%** and sudden hearing loss in **10%** (fitting disrupted cochlear blood supply; `K31`). Over **90%** of patients are **House-Brackmann Grade I** at diagnosis (`K31`).
+- **Histopathology & Immunohistochemistry (AAO-HNSF Core Curriculum)**:
+  - *Architecture*: Fibrous pseudocapsule (which can itself harbor tumor cells) enclosing **Antoni A** regions (compact spindle cells with elongated nuclei, including **Verocay bodies**—two parallel rows of palisading nuclei flanking intervening eosinophilic cytoplasm) and **Antoni B** regions (hypocellular, myxoid, often microcystic).
+  - *Immunohistochemistry & Subtypes*: Diffusely **S-100 and SOX10 positive** (neural-crest Schwann cells), distinguishing VS from EMA-positive meningioma (which shows psammoma bodies and whorls). Beyond conventional VS, four histologic subtypes are recognized: **epithelioid, cellular, plexiform, and melanotic** (melanotic can contain melanin and must be distinguished from melanoma).
+- **Epidemiology, Natural History & Differential (AAO-HNSF Core Curriculum)**:
+  - *Incidence & Prevalence*: Annual incidence rose from **~1/100,000** person-years (1970s) to **~3–5/100,000** (2010s) and **~20/100,000** in age $\ge 70$—driven by widespread contrast MRI and asymmetric-SNHL protocols rather than environmental/cell-phone exposure—with up to **one-quarter (25%)** found incidentally. Lifetime prevalence is **~1 in 500**, most commonly identified in the **6th–7th decades**. Forty-year Danish registry data (Reznitsky/Caye-Thomasen) show diagnosis shifting toward older age (**49 → 60 years**), smaller tumor size (**2.8 → 0.7 cm**), and milder hearing loss.
+  - *Growth & Natural History*: Radiographic growth is defined as **$\ge 2\text{ mm}$** linear change; **21–48%** grow within 5 years, with larger tumor size (especially **$>2\text{ cm}$ CPA extension**) being the only reliably reproducible predictor. Among observed patients with serviceable baseline hearing, **~60%** retain serviceable hearing at 5 years and **~40%** at 10 years (sudden drops can occur and may respond to steroids). **~50%** have a reduced vestibular response at diagnosis, whereas only **~25%** have moderate-to-severe dizziness due to central compensation.
+  - *Medical Therapy*: In sporadic VS, **metformin, NSAIDs, and aspirin** have not consistently reduced tumor growth.
+  - *CPA/IAC Differential*: **Meningioma** is the second most common CPA/IAC lesion (eccentric to IAC, homogeneous enhancement, dural tail); **cochlear schwannoma** and **facial schwannoma** (sometimes with preoperative facial weakness) complete the differential.
+  - *Postoperative Facial Nerve Outcomes*: **Delayed facial weakness** occurs in **30–40%** of cases from nerve edema and usually responds to **corticosteroids**. Immediate favorable outcomes (House-Brackmann I–II) occur in **85–90%** of small, non-complex tumors versus **50–60%** for tumors $>3\text{ cm}$.
+
+| AAO-HNS Class | Pure-Tone Average (PTA) | Speech Discrimination |
+| :--- | :--- | :--- |
+| Class A | ≤ 30 dB | ≥ 70% |
+| Class B | > 30–50 dB | ≥ 50% |
+| Class C | > 50 dB | ≥ 50% |
+| Class D | Any level | < 50% |
 
 ```mermaid
 %% Vestibular Schwannoma Origin and Management Paradigm

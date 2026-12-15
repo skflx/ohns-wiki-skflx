@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch4.3, p.267"
+  - "Temporal Bone Trauma (Moneta 2014)"
 aliases:
   - "Traumatic CSF Leak Management"
   - "Post-Traumatic CSF Fistula"
@@ -52,6 +53,9 @@ Clinical decision points:
 1. **Target Sign and Halo Test**: While bedside filtering of blood-tinged discharge onto filter paper (showing an inner ring of blood and outer ring of clear CSF) is suggestive, beta-2 transferrin or beta-trace protein electrophoresis is required for definitive confirmation.
 2. **Lumbar Drainage**: A continuous lumbar subarachnoid drain (draining 10 mL/hr) can be placed for 3 to 5 days to reduce CSF pulsatile pressure against the healing dural tear before subjecting the patient to open surgery.
 3. **Endoscopic Multilayer Closure**: Modern endoscopic techniques utilize an "underlay" layer of fascia placed intracranial to the bone, followed by an "overlay" layer of bone/cartilage and a vascularized mucosal flap, achieving success rates > 90–95%.
+4. **Temporal Bone CSF Leak Surgical Selection (Moneta 2014)**:
+   - *Otic Capsule-Sparing with Preserved Hearing*: Perform a **mastoidectomy with a mini middle cranial fossa craniotomy** to repair the tegmen from both sides without obliterating a hearing ear.
+   - *Otic Capsule-Disrupting with Profound SNHL (Dead Ear)*: Perform **resection of the EAC and tympanic membrane with obliteration of the middle ear and Eustachian tube** (blind-sac closure), which can be combined with facial nerve decompression in the same sitting.
 
 ## Connected Concepts & Graph Traversal
 - **Posterior Table Cranialization**: [[Comminuted posterior table frontal sinus fractures with dural lacerations mandate frontal sinus cranialization|Posterior Table Cranialization]]

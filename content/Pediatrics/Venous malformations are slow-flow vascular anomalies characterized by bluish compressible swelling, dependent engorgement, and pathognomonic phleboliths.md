@@ -12,6 +12,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol V, p.9-12"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsPed, Ch25"
 aliases:
   - "Venous Malformation"
   - "Craniofacial Venous Malformation"
@@ -60,6 +62,7 @@ Venous malformations (VMs) are the most common vascular malformations encountere
   - **Agents**: Sodium tetradecyl sulfate (STS, 1–3% foam), polidocanol, or absolute ethanol (highest potency but carries risk of tissue necrosis and nerve injury). Sclerotherapy damages endothelial linings, precipitating controlled thrombosis and fibrotic obliteration.
 - **Targeted Pharmacotherapy**: Oral **Sirolimus (mTOR inhibitor)** is indicated for extensive, diffusely infiltrative, or refractory VMs causing airway obstruction or severe chronic pain.
 - **Surgical Excision**: Indicated for localized, well-circumscribed lesions, or following pre-operative sclerotherapy to consolidate lesion bulk and minimize intraoperative hemorrhage.
+- **Multimodal Session & Mucosal Laser Nuances**: Alcohol-based sclerotherapy is commonly delivered over up to 4 sessions, combined with surgery where anatomically favorable and **Nd:YAG laser therapy for mucosal lesions** (QuintanillaDieck2018). Oral propranolol is ineffective for venous malformations (CummingsPed Ch25).
 
 ```mermaid
 %% Venous Malformation Diagnostic and Therapeutic Matrix

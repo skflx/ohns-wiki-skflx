@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "CummingsReview2017, Ch3"
 aliases:
   - "Anderson Tripod Theory"
   - "Nasal Tip Kinetics"
@@ -68,6 +69,10 @@ flowchart TD
    - Interdomal ligament (pitanguy ligament) bridging the domes.
    - Cartilaginous dorsal septal angle.
    - Membranous septum and attachments to overlying thick skin.
+   - Sesamoid cartilages, anterior nasal spine, LLC attachment to the skin-soft tissue envelope, and lateral crural attachment to the pyriform aperture.
+
+### Keystone Area vs Scroll Region
+- **Keystone Area**: The superior osseocartilaginous junction where the nasal bones meet the cephalic edge of the upper lateral cartilages (ULCs) and the septum (distinct from the **scroll region**, where the caudal ULC overlaps the cephalic LLC).
 
 ## Connected Concepts & Graph Traversal
 - **Surgical Modifications**: [[Lateral crural steal and overlay maneuvers dynamically modify tip rotation and projection|Lateral Crural Steal & Overlay]]

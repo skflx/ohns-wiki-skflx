@@ -9,6 +9,13 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch12, p.224"
+  - "CummingsReview2017, Ch2"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 14"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 5"
+  - "Glasscock Ch. 2"
+  - "Handbook Ch. 3"
+  - "Otolaryngol Head Neck Surg 2021;165(6):862-867"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Eustachian Tube Dysfunction"
   - "Patulous Eustachian Tube"
@@ -29,6 +36,14 @@ aliases:
 - **Dilatory ETD**: failed tubal opening (tensor veli palatini-mediated) with negative middle ear pressure, retraction, and effusion; **patulous ETD**: a tube that will not close, producing **autophony of one's own breathing and voice** relieved when supine or with head-dependent positioning.
 - The autophony discriminator: patulous patients hear their **breathing**; third-window ([[Superior semicircular canal dehiscence SCDS presents with Tullio phenomenon and sound-induced vertigo|SCDS]]) patients hear somatic sounds (eyes, heartbeat) without respiratory autophony and without positional relief.
 - Patulous associations: significant weight loss (Ostmann fat pad atrophy), pregnancy/estrogen states, dehydration.
+- **Tubal Proportions & Developmental Growth**: The Eustachian tube is **two-thirds cartilaginous and one-third bony**, growing from **18 mm and horizontal at birth** to **35 mm with a 45-degree inclination in adults**, increasing slope, length, diameter, and opening efficiency.
+- **Epithelial Lining, Growth Milestones & Carotid Proximity (Handbook Ch. 3; Glasscock Ch. 2; Magro et al., *Otolaryngol Head Neck Surg* 2021)**:
+  - *Epithelial Lining*: The bony lateral third (opening from the protympanum a few millimeters above the floor) is lined by **ciliated cuboidal** epithelium, whereas the cartilaginous medial two-thirds (ending at the torus tubarius) are lined by **pseudostratified columnar** epithelium.
+  - *Growth Timeline*: More than half of tubal growth occurs by **8 years**, reaching adult morphology in **early adolescence**.
+  - *Petrous Carotid Proximity*: After its knee, the petrous internal carotid artery runs **medial to the bony Eustachian tube** (and inferomedial to the tensor semicanal) behind a bony shell often **<0.5 mm thick** and **dehiscent in 6%** of cases, mandating gentle dissection along the medial tubal wall.
+- **Pediatric Neuromuscular & Developmental Milestones**:
+  - The **tensor veli palatini** ($\text{CN V}_3$) is the principal active dilator of the Eustachian tube during swallowing and yawning, whereas the **levator veli palatini** ($\text{CN X}$) elevates the palate.
+  - In young children, the Eustachian tube is short, horizontal, and compliant (floppy), and the adenoid pad at the tubal torus can obstruct drainage; by **6–7 years of age**, the tube verticalizes and stiffens, improving self-clearance and explaining why most childhood OME is outgrown.
 - Diagnosis is largely clinical plus tympanometry; observing medial drum excursion with respiration confirms patulous disease.
 
 ```mermaid
@@ -52,6 +67,7 @@ flowchart TD
 
 ### Management & Critical Safety Checks
 - Refractory dilatory ETD: **balloon eustachian tuboplasty** of the cartilaginous tube after nasopharyngeal exam excludes neoplasm; treat rhinitis/reflux contributors first.
+- During balloon dilation, catheter advancement must stop immediately upon meeting resistance at the **bony isthmus**.
 - Patulous ETD is treated in the opposite direction: hydration, avoiding decongestants, and augmentation of the tubal valve (injection or shim) for severe cases.
 
 ## Connected Concepts & Graph Traversal

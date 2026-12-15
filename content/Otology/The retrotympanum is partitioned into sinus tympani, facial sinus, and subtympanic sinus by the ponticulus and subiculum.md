@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Auris Nasus Larynx 2021;49:606-12"
+  - "Eur Arch Otorhinolaryngol 2025;282:6139-47"
 aliases:
   - "Retrotympanum Surgical Anatomy"
   - "Sinus Tympani Anatomy"
@@ -33,6 +35,12 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 The **retrotympanum** is the posterior compartment of the middle ear cavity lying posterior to the promontory and labyrinthine wall. It contains critical anatomical recesses that harbor microscopic epithelial remnants in [[Primary acquired cholesteatoma arises from retraction pocket invagination of the pars flaccida into Prussak space|cholesteatoma]] surgery:
+
+*Figure: Medial Wall and Retrotympanic Partitions (medial-wall.svg) ↗ https://skflx.github.io/oksat-learn.html?g=ear-anatomy&c=spaces*
+
+- **Pediatric Sinus Tympani Distribution & Class C Mandate (*Auris Nasus Larynx* 2021; *Eur Arch Otorhinolaryngol* 2025)**:
+  - In 300 temporal bones from children under 5 years, Marchioni **Class B** was most common (**59.3%**), followed by **Class C (34.3%)** and **Class A (6.3%)**, with mean entrance width **1.47 mm** and depth **3.38 mm**.
+  - When **Class C** (posteromedial extension) is identified, a purely transmeatal approach is unlikely to clear the sinus bottom; clear via a **transmastoid retrofacial route** followed by transmeatal endoscopic inspection of the entrance. (Older term for the posterior tympanic sinus above the ponticulus: *fossula of the vestibular fenestra*.)
 
 ```mermaid
 %% Retrotympanum Compartments and Bony Ridges

@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee"
+  - "OKSAT midface-fractures (resident review decks)"
 aliases:
   - "Mandibular Coronoidectomy"
   - "Zygomatic Arch Impingement Trismus"
@@ -55,6 +56,7 @@ flowchart TD
 
 ### Gillies vs Keen Elevation
 - In acute isolated zygomatic arch fractures, trismus is relieved by elevating the arch via the **Gillies temporal approach** (deep to deep temporal fascia) or **Keen intraoral approach** (sulcus incision) without needing a coronoidectomy.
+- **Isolated Zygomatic Arch Presentation & Indications**: Isolated arch fractures present with pain or swelling, a palpable step-off over the arch, and trismus without zygomaticofrontal or inferior orbital rim findings, and do not alter orbital volume (look for enophthalmos only if other fractures coexist). Surgical indications are malar asymmetry and trismus; an unstable comminuted arch requires open exposure.
 
 ## Connected Concepts & Graph Traversal
 - **ZMC Reduction**: [[Zygomaticomaxillary complex fractures disrupt four buttress articulations requiring multi-point reduction|ZMC Tetrapod Fixation]]

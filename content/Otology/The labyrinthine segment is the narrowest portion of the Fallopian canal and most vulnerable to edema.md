@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch21, p.387"
+  - "Kirtane, Ch. 2, 30 (citing Fisch & Esslen 1972; Proctor & Nager 1982)"
 aliases:
   - "Labyrinthine Segment"
   - "Meatal Foramen"
@@ -33,6 +34,7 @@ The **labyrinthine segment** of the facial nerve extends from the fundus of the 
   - The entrance into the Fallopian canal at the fundus of the IAC (**the meatal foramen**) measures only **$0.68\text{ mm}$ in diameter**.
   - The nerve occupies **$>83\%$ of the cross-sectional area** of the bony canal at this site (compared to $30\text{–}50\%$ in the mastoid segment).
   - The fibrous epineurium is densely adherent to the surrounding bone.
+  - A **periosteal band** reinforces the meatal foramen, and the **arachnoid sleeve terminates at the meatal foramen** (`Fisch & Esslen 1972, via K30`). Beyond the meatal foramen, the **labyrinthine segment** is **3–5 mm** long (shortest and thinnest fallopian segment), bounded by the **cochlea anteriorly**, **superior semicircular canal posteriorly**, and **vestibule inferiorly** (`K30`, `K2`).
 - **Watershed Microvascular Architecture**:
   - The labyrinthine segment is a microvascular **watershed zone** between the anterior inferior cerebellar artery (AICA / internal auditory artery) medially and the superficial petrosal artery (from the middle meningeal) laterally.
 - **Pathophysiological Consequence in Bell's Palsy & Trauma**:

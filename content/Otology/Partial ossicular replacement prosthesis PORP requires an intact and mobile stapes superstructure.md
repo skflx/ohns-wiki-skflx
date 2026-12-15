@@ -10,6 +10,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch19, p.370"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 17"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §51"
+  - "CummingsPed2021, Ch16"
 aliases:
   - "PORP"
   - "Partial Ossicular Replacement Prosthesis"
@@ -58,6 +61,10 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Hearing Outcomes**: Closes the air-bone gap to $\le 10\text{–}20\text{ dB}$ in $>75\text{–}85\%$ of cases.
+- **Alternative Incus Reconstructions & Adolescent Counseling**:
+  - **Bone Cement Ossiculoplasty**: Appropriate only for limited distal incus necrosis with a **<1–2 mm gap**; larger gaps with an intact mobile stapes superstructure require an autologous incus, incus-bridge prosthesis, or PORP.
+  - **Autologous Incus Interposition**: Preferred reconstruction material at **second-stage tympanoplasty**; achieves **normal hearing in 75% of pediatric ears** (outperforming fascia myringostapediopexy).
+  - **Adolescent Counseling**: Teenage patients often cope well with **unilateral moderate conductive hearing loss** and decline hearing aids or ossiculoplasty.
 
 ## Connected Concepts & Graph Traversal
 - **Total Prosthesis Alternative**: [[Total ossicular replacement prosthesis TORP bridges the malleus or tympanic membrane to the stapes footplate|TORP Reconstruction]]

@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch49, p.976"
+  - "Pediatric OR Day Study Guide"
 aliases:
   - "Level IIA and IIB"
   - "Submuscular Recess"
@@ -32,6 +33,7 @@ Level II extends from the skull base to the hyoid bone:
 - **Level IIA**: Situated **anteromedial** to CN XI, abutting the IJV. Drains oral cavity, oropharynx, larynx, and hypopharynx.
 - **Level IIB (Submuscular Recess)**: Situated **posterolateral** to CN XI, lying on splenius capitis and levator scapulae beneath the upper SCM.
 - **Clinical Relevance**: Level IIB involvement is rare in N0 oral cavity cancers ($<3\%$), permitting selective preservation of Level IIB in supraomohyoid neck dissections unless gross Level IIA disease is present.
+- **Node Excision Nerve Safety & Surveillance**: Injury to CN XI causes trapezius palsy (shoulder droop, pain, weak abduction past 90°, and lateral scapular winging). If a Level II node is densely adherent to CN XI, partial excision is safer than risking permanent palsy (and should be documented). Horner syndrome (ipsilateral miosis, ptosis, anhidrosis) is unlikely in a properly bounded Level IIA–IIB excision because the cervical sympathetic chain lies deep along the lower carotid sheath. Postoperative surveillance checks CN XI, CN XII, CN X, and the wound for hematoma; most nerve injuries from edema or traction recover within 3 months, whereas deficits persisting at 3 months suggest permanent injury (Pediatric OR Day Study Guide).
 
 ```mermaid
 %% Level II Upper Jugular Nodal Subcompartments and Dissection Algorithm

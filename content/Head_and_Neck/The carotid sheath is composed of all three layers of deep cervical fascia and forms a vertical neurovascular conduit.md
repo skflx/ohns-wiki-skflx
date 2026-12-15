@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch32, p.609"
+  - "Pediatric OR Day Study Guide"
 aliases:
   - "Carotid Sheath Anatomy"
   - "Lincoln Highway of the Neck"
@@ -59,6 +60,8 @@ flowchart TD
    - **Sympathetic Trunk**: Courses posteriorly, embedded within or immediately deep to the posterior prevertebral fascia of the sheath (vulnerable during carotid endarterectomy or radical neck dissection).
 3. **Infectious & Thrombotic Spread**:
    - Suppurative infections originating in the [[Lemierre syndrome involves Fusobacterium necrophorum internal jugular thrombophlebitis and septic emboli|retropharyngeal, peritonsillar, or parapharyngeal spaces]] can erode through the thin medial wall of the sheath, leading to internal jugular vein thrombosis (Lemierre syndrome) or carotid pseudoaneurysm.
+4. **Intraoperative Vascular Bleeding Principle**:
+   - For brisk internal jugular vein (IJV) bleeding during node excision, apply direct pressure first, identify the source, and control tributaries or ligate proximally and distally—unilateral IJV ligation is tolerated via contralateral IJV, external jugular, and vertebral collaterals (whereas bilateral ligation risks raised ICP/cerebral edema). A main carotid injury requires maintaining direct pressure and immediately calling anesthesia and vascular surgery for backup (Pediatric OR Day Study Guide).
 
 ## Connected Concepts & Graph Traversal
 - **Surgical Mobilization**: [[Levels II through IV internal jugular chain dissection mobilizes the carotid sheath packet|Carotid Sheath Packet Dissection]]

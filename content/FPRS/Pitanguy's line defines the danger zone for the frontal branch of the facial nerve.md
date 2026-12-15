@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "BakerFlaps3e, Cheek"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Pitanguy's Line"
   - "Frontal Branch Facial Nerve Danger Zone"
@@ -67,6 +68,7 @@ flowchart TD
 ## Critical Surgical Traps & Brow Ptosis
 - **Pitanguy's Line**: A line drawn from **$0.5\text{ cm}$ inferior to the tragus** to a point **$1.5\text{ cm}$ superior to the lateral brow**.
 - **Transection Consequence**: Laceration of the frontal branch causes immediate, permanent **unilateral brow ptosis**, inability to elevate the forehead, and loss of upper facial symmetry.
+- **Lateral Canthus Reference (AAO-HNSF Facial Reanimation)**: The temporal (frontal) branch crosses the zygomatic arch **approximately 4 cm behind the lateral canthus (10–19 mm anterior to the EAC)**, innervating the frontalis.
 
 ## Connected Concepts & Graph Traversal
 - **Browlift Landmark**: [[The sentinel vein marks the trajectory of the frontal branch of the facial nerve|Sentinel Vein & Browlift]]

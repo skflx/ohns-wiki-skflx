@@ -11,6 +11,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Ch3, p.4"
+  - "CummingsReview2017, Ch6"
+  - "Kirtane2013, Ch10"
 aliases:
   - "Treacher Collins Syndrome"
   - "Mandibulofacial Dysostosis"
@@ -33,6 +35,9 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 Treacher Collins syndrome (mandibulofacial dysostosis / Franceschetti-Zwahlen-Klein syndrome) is a congenital pan-craniofacial disorder occurring in $1\text{ in }50,000$ live births:
+
+- **Diagnostic Differentiation (CummingsReview2017 Ch. 6; Kirtane2013 Ch. 10)**:
+  - **Bilateral symmetry** of mandibular/zygomatic hypoplasia, down-slanting palpebral fissures, lower-lid coloboma, and microtia/atresia separates Treacher Collins syndrome from **hemifacial microsomia**.
 
 ```mermaid
 %% Treacher Collins Multidisciplinary Staged Protocol

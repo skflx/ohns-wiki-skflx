@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.176, 179, 182"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Non-Type 2 CRS Endotype"
   - "Neutrophilic Rhinosinusitis"
@@ -55,10 +56,13 @@ flowchart TD
    - Autosomal recessive mutation in the **CFTR gene** (chromosome 7), causing defective chloride secretion and unregulated sodium/water hyper-absorption.
    - Dehydrated, hyper-viscous secretions paralyze mucociliary transit; colonized by *Pseudomonas aeruginosa*.
    - **Therapeutic Breakthrough**: **CFTR Modulators (Trikafta: Elexacaftor / Tezacaftor / Ivacaftor)** dramatically restore CFTR channel function and mucosal hydration.
+   - *EPOS 2020 CF Metrics & Surgical Indications*: Nasal polyps in a child **under age 16** should prompt sweat chloride and *CFTR* genetic testing; polyps occur in approximately **$20\%$** of CF patients, and secretions are **$>2\times$ normal viscosity**. Sinus and lung bacteria are concordant; ESS is recommended when there is no chronic lung infection or after lung transplant to clear gram-negative organisms, and topical antibiotics are safe and helpful (CFTR modulators such as ivacaftor and tezacaftor improve rhinologic quality of life).
 3. **Primary Ciliary Dyskinesia (PCD / Kartagener Syndrome)**:
    - Genetic mutations in **outer/inner dynein arms** (*DNAH5*, *DNAI1*), causing complete ciliary immotility or dysmotility.
    - Triad of Kartagener: *Situs inversus*, *chronic sinusitis*, and *bronchiectasis*.
+   - *EPOS 2020 PCD Metrics & Management*: Mostly autosomal recessive, with **situs inversus in $\sim 50\%$** (Kartagener), infertility, and **CRSwNP in $15\text{–}30\%$**. Confirm with [[Nitric oxide produced in the paranasal sinuses provides host defense and ciliary stimulation|nasal NO ($<77\text{ nL/min}$)]], ciliary electron microscopy (which **may be normal**), and genetics. Usual organisms are *H. influenzae*, *S. pneumoniae*, and *P. aeruginosa*; manage with prolonged macrolides, and ESS if medical therapy fails.
 4. **Immunodeficiency Syndromes**: Common Variable Immunodeficiency (CVID), selective IgA deficiency, and IgG subclass deficiencies.
+   - *Humoral Workup (EPOS 2020)*: Suspect in recalcitrant CRS, rapid relapse after antibiotics, pneumonia, or bronchiectasis; order **IgG, IgA, IgM**, plus **vaccine titers to both protein (tetanus, T-dependent) and polysaccharide (pneumococcal, T-independent) antigens** before and after immunization (specific antibody deficiency can spare protein responses).
 
 ## Medical Management Paradigm
 - **Antibiotics & Biofilm Disruptors**: Culture-directed parenteral or topical irrigations (e.g., tobramycin for *Pseudomonas* in CF).

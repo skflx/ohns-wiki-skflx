@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "AtlasESS19, Ch32, p.4"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Pott's Puffy Tumor"
   - "Frontal Bone Osteomyelitis"
@@ -51,6 +52,7 @@ flowchart TD
 - **Triad**: Forehead swelling/edema, severe frontal headache, and fever.
 - **Microbiology**: Polymicrobial (Streptococcus milleri/anginosus group, *Staphylococcus aureus*, anaerobes).
 - **Treatment**: Combined **endoscopic [[The uncinate process superior attachment dictates the frontal sinus drainage pathway|frontal sinus]] drainage (Draf IIa/Draf III)** + incision and drainage of subperiosteal abscess + **$6\text{ weeks}$ of targeted intravenous antibiotic therapy**.
+- **EPOS 2020 Complication Grouping**: EPOS 2020 classifies acute rhinosinusitis complications into **orbital** (preseptal and orbital cellulitis, subperiosteal and orbital abscess; children dominate orbital cases), **intracranial** (epidural and subdural empyema, brain abscess, meningitis, encephalitis, superior sagittal and cavernous sinus thrombosis), and **osseous** (frontal osteomyelitis, Pott's puffy tumor, frontocutaneous fistula). Because intracranial extension can coexist with Pott's puffy tumor, imaging with contrast is part of the work-up.
 
 ## Connected Concepts & Graph Traversal
 - **Anatomical Boundary**: [[The frontal recess is bounded by the agger nasi, middle turbinate, and skull base|Frontal Recess Anatomy]]

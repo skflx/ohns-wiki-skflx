@@ -12,6 +12,7 @@ status: complete
 sources:
   - "EncycloOto, Vol E, p.32"
   - "EncycloOto, Vol P, p.53"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Pediatric Functional Endoscopic Sinus Surgery (PESS)"
   - "Stepwise Pediatric CRS Escalation"
@@ -65,6 +66,7 @@ flowchart TD
 ### The Stepwise Pediatric Surgical Algorithm
 Ramadan and colleagues demonstrated that surgical success rates vary dramatically based on the child's age and surgical procedure: FESS with adenoidectomy ($87\%$), FESS alone ($75\%$), and adenoidectomy alone ($52\%$). In children aged 6 years and younger without asthma or massive polyposis, adenoidectomy alone provides equivalent clinical cure to FESS while avoiding intranasal dissection. Therefore, international consensus establishes a **stepwise escalation ladder**:
 1. **Initial Surgical Intervention (Step 1)**: **Adenoidectomy** is performed first in young children ($\le 6$ years). It eliminates the pathogenic biofilm reservoir, relieves postnasal obstruction, and permits simultaneous middle meatal culture and maxillary sinus lavage to direct postoperative oral antimicrobial therapy.
+   - *EPOS 2020 Nuances*: Add **antral irrigation** in asthmatic children with high CT scores. Pediatric FESS carries approximately **$0.6\%$ major** and **$2\%$ minor** complication rates. First-line medical therapy is **saline irrigation and an intranasal corticosteroid** (there is no good evidence for oral or intravenous antibiotics or prolonged macrolides in pediatric CRS). Evaluate children with CRS for **cystic fibrosis, primary ciliary dyskinesia (PCD), or primary immunodeficiency** before surgery.
 2. **Targeted Endoscopic Sinus Surgery (Step 2)**: Indicated when symptoms persist following adenoidectomy, or primarily in children over 6 years of age with significant ostiomeatal CT opacification.
 3. **Absolute Indications for Immediate Primary Pediatric FESS**:
    - Complete nasal airway obstruction from massive sinonasal polyposis in cystic fibrosis (CF).

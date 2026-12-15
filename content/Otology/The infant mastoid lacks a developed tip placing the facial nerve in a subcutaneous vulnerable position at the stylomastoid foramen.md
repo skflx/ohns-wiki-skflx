@@ -11,6 +11,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch21, p.393"
+  - "Glasscock Ch. 1"
+  - "Myers Ch. 134"
+  - "Vula, Mastoidectomy and epitympanectomy"
 aliases:
   - "Infant Mastoid Anatomy"
   - "Subcutaneous Facial Nerve in Infants"
@@ -38,6 +41,7 @@ The infant temporal bone differs fundamentally from the adult framework in its d
   - *Embryological Development*: The mastoid process does not exist at birth. It forms postnatally as the sternocleidomastoid (SCM) muscle exerts traction during head-lifting, crawling, and upright walking, completing its descent around **$2\text{ to }3\text{ years of age}$**.
   - *Surgical Vulnerability*: In infants and young children under 2 years, the **stylomastoid foramen lies superficial and directly subcutaneous** on the lateral surface of the skull base without bony mastoid tip protection.
   - *Incision Modification*: Standard adult postauricular incision and inferior soft-tissue elevation will cause direct transection of [[The facial nerve traverses six distinct anatomical segments from the pons to the parotid gland|CN VII]]. In infants, the postauricular incision must be placed **superior and posterior**, curving well back over the squama, and dissection must strictly avoid deep inferior traction over the rudimentary mastoid.
+  - *Antral Size, Tip Origin & Pediatric Incision (Glasscock Ch. 1; Myers Ch. 134; Vula)*: The **mastoid antrum approximates adult size at birth** (pneumatized by ~21 weeks), whereas the mastoid process develops laterally and inferiorly after the first year (tip deriving from the **petrous part**) and grows up to **19 years**. In children, Myers places the inferior limb of the postauricular incision farther posteriorly, and Vula notes the sigmoid sinus can lie close to the lateral surface.
 
 - **Incomplete Tympanic Ring & Foramen of Huschke**:
   - The tympanic bone at birth is a delicate, C-shaped ring. Bony growth proceeds from anterior and posterior prominences that fuse around age 5.

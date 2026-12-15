@@ -10,6 +10,12 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch17, p.337"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 8"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §46"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §56"
+  - "CummingsPed2021, Ch16"
+  - "CummingsPed2021, Ch19"
 aliases:
   - "Congenital cholesteatoma presents as an anterosuperior white mass behind an intact tympanic membrane"
   - "Congenital Cholesteatoma"
@@ -28,9 +34,24 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 - **Derlacki-Clemis criteria**: white mass medial to an intact TM with no history of perforation, otorrhea, or prior otologic surgery; epithelial rest theory places the anlage at the **anterosuperior mesotympanum**.
+- **Derlacki-Clemis criteria & Epidemiology**: Accounts for **2–7%** of all cholesteatomas; defined as an epidermoid cyst (white mass) medial to an intact TM with no history of perforation, otorrhea, or prior otologic surgery — **prior uncomplicated AOM does NOT exclude the diagnosis**. Hypothesized to arise from persistence of **Michaels structure** (a fetal epidermoid rest present in the anterosuperior tympanum at **10–33 weeks of gestation**), placing the classic board-keyed anlage at the **anterosuperior quadrant / promontory anterior to the malleus**. Even in congenital cholesteatoma, pediatric patients exhibit **smaller, underdeveloped mastoid volume** compared with normal controls. *(Series caveat: while the anterosuperior quadrant is the keyed board site, the Sanna series reported posterior mesotympanum predominance — Type A 52.27%, Type B 6.83%, Type A/B 40.90%; 46.72% retromalleolar vs 5.55% premalleolar.)*
 - Often found incidentally in a child at well-visit otoscopy; hearing loss appears late once the mass reaches the ossicular chain.
 - **Potsic staging** grades by quadrant involvement and ossicular/mastoid extension and predicts residual disease risk.
+- **Potsic and Nelson Staging (Stages I–IV)**:
+
+| Potsic Stage | Extent |
+| :--- | :--- |
+| I | Single anterosuperior quadrant |
+| II | Multiple quadrants, no ossicular or mastoid involvement |
+| III | Ossicular involvement, no mastoid involvement |
+| IV | Mastoid involvement |
+
+Early or protympanic disease is removed in a single stage (0–13% recurrence); advanced disease needs staged CWU (recurrence up to two-thirds).
+
+*Figure: Potsic staging of congenital cholesteatoma (Stages I–IV) ↗ https://skflx.github.io/oksat-learn.html?g=cholesteatoma&c=cholesteatoma-dx*
+
 - Distinguish from primary acquired disease by site and drum integrity: congenital is anterosuperior behind an intact drum; acquired is attic/posterosuperior with retraction.
+- **Atresia vs Stenosis Caveat (CummingsPed2021 Ch. 19)**: In **congenital aural atresia**, congenital cholesteatoma is **extremely rare**; by contrast, **congenital ear canal stenosis** is the classic setting for ear canal cholesteatoma.
 
 ```mermaid
 %% Potsic Congenital Cholesteatoma Staging
