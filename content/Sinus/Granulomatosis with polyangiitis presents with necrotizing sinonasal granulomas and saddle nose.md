@@ -13,6 +13,7 @@ sources:
   - "KJLee, Ch12, p.203–204"
   - "CummingsReview2017, Ch4, p.68"
   - "EncycloOto, Vol V, p.15–16"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Granulomatosis with Polyangiitis (GPA)"
   - "Wegener's Granulomatosis"
@@ -33,6 +34,8 @@ aliases:
 **Granulomatosis with Polyangiitis (GPA / formerly Wegener’s)** is an autoimmune necrotizing small-to-medium vessel vasculitis characterized by a classic **triad of upper airway, lower respiratory tract (pulmonary nodules/cavitations), and renal (pauci-immune crescentic glomerulonephritis)** involvement.
 
 The sinonasal tract is involved in **$>90\%$ of patients** and is frequently the presenting site.
+
+Per EPOS 2020, GPA presents with ENT symptoms in approximately **two-thirds** of patients (crusting $75\%$, discharge $70\%$, stuffiness $65\%$, bleeding $59\%$, smell loss $52\%$, pain $33\%$); **c-ANCA/PR3** is positive in up to **$95\%$** of active systemic disease. Untreated systemic GPA carries a mean survival of approximately **$5\text{ months}$** versus **$21.7\text{ years}$** when treated. **Intranasal cocaine use** must be excluded before diagnosing limited GPA, as cocaine causes vasoconstrictive necrosis and perforation and can produce positive ANCA and PR3 serology.
 
 ```mermaid
 %% Granulomatosis with Polyangiitis Presentation, Diagnosis, and Management | mode: flowchart | why: separates organ triad and saddle nose sequela from diagnostic workup and medical-surgical management without a false single-node fan-out

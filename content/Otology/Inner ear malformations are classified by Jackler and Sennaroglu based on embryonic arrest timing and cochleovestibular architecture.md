@@ -11,6 +11,11 @@ modified: 2026-11-30
 status: complete
 sources:
   - "KJLee"
+  - "Parlak S et al., 2022 (PMID 34914607)"
+  - "Xu W et al., 2024 (PMID 38498189)"
+  - "CummingsPed2021, Ch12"
+  - "CummingsPed2021, Ch13"
+  - "CummingsReview2017, Ch6"
 aliases:
   - "Sennaroglu Inner Ear Classification"
   - "Jackler Inner Ear Dysplasias"
@@ -35,6 +40,32 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 Inner ear organogenesis progresses from the **otic placode** (3rd gestational week) through otocyst invagination, differential outpocketing, and full $2.5-2.75$ cochlear turn coiled maturation (8th to 10th week):
+
+- **Embryonic Maturation & Diagnostic Imaging (CummingsPed2021 Ch. 12–13; CummingsReview2017 Ch. 6)**:
+  - The membranous labyrinth reaches adult configuration by the **end of week 8**, otic capsule ossification is **complete by birth**, and hair cells and auditory neurons are largely mature by **weeks 26–28**; most structural malformations reflect arrest during **weeks 4–8**.
+  - **MRI of the IAC** is now the preferred first imaging study in pediatric SNHL (measures the cochlear nerve without radiation; **CT misses ~57%** of inner ear soft-tissue abnormalities; CT/MRI concordance is **70–80%**). Imaging identifies an abnormality in **~20%** (`CP13`) to **27–39%** (`CP12`) of congenital SNHL; **EVA is commonest overall**, whereas in **unilateral SNHL** the commonest finding is a **hypoplastic or absent cochlear nerve (26%)** (smaller than facial nerve on sagittal MRI; narrow IAC **<3 mm** predicts absent cochlear nerve).
+  - **Michel Aplasia vs Labyrinthitis Ossificans**: The otic capsule bone **anterior to the IAC is absent in Michel aplasia and dense in labyrinthitis ossificans** (acquired after meningitis, not congenital).
+- **Jackler Developmental Arrest Ladder & Relative Incidence (CummingsPed2021 Ch. 13, Table 13.1)**:
+
+| Arrest Timing | Cochlear Malformation | Relative Incidence |
+| :--- | :--- | :--- |
+| Before otic vesicle | Complete labyrinthine aplasia (Michel) | 1% |
+| Week 4 (otic cyst) | Common cavity | 26% |
+| Week 5 | Cochlear aplasia | 3% |
+| Week 6 | Cochlear hypoplasia (<=1 turn) | 15% |
+| Week 7 | Incomplete partition (1.5 turns, classic Mondini) | 55% |
+| Week 8 | Normal cochlea (2.5 turns) | — |
+
+  - *Additional Caveats*: **~40%** of malformed cochleae also have a dysplastic lateral semicircular canal; mean three-tone threshold in incomplete partition is **75 dB**. Membranous-only malformations (normal CT) account for **>90%** of congenital deafness overall (Scheibe commonest). In **DFNX2 / IP-III**, Cummings Ch. 13 notes the air-bone gap may arise from altered cochlear mechanics rather than true stapes fixation.
+  - **Recurrent Unexplained Meningitis**: Obtain temporal bone CT for inner ear malformation/CSF leak; **71%** of such meningitis is **pneumococcal**, mandating pneumococcal vaccination and avoidance of **contact sports and scuba diving**.
+
+*Figure: Jackler developmental arrest ladder of inner ear malformations (malformation-ladder.svg) ↗ https://skflx.github.io/oksat-study.html?m=pediatrics*
+
+*Figure: Incomplete Partition Type III (mri-ip3.svg) ↗ https://skflx.github.io/oksat-learn.html?g=iac-anatomy&c=imaging*
+
+- **Incomplete Partition Type III (IP-III) Imaging & CI Caveats (Parlak 2022; Xu 2024)**:
+  - *Additional Features*: Bilateral bulbous lateral IACs with absent bony modiolus and preserved interscalar septa are accompanied by a **thin otic capsule**, **intact cochleovestibular and facial nerves**, and frequent **hypothalamic anomalies** (`Parlak 2022`).
+  - *Surgical & CI Caveat*: Cochlear implantation is the main treatment (whereas stapes surgery risks a CSF gusher) but is **surgically more complex**, requiring **postoperative imaging to verify electrode position** (`Xu 2024`).
 
 ```mermaid
 %% Inner Ear Malformation Classification Map | mode: mindmap | why: a classification is a set of siblings, not a sequence, so a map shows it whole without false arrows

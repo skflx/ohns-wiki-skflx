@@ -10,6 +10,7 @@ modified: 2026-11-03
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.8"
+  - "Kirtane2013, Ch10"
 aliases:
   - "Traveling Wave"
   - "Basilar Membrane Mechanics"
@@ -33,6 +34,7 @@ Acoustic energy transmitted to the stapes footplate initiates a fluid displaceme
   - **Apex of Cochlea (Helicotrema)**: Wide ($500\ \mu\text{m}$), compliant/flaccid, and heavy; responds maximally to **low frequencies ($20\text{–}200\text{ Hz}$)**.
 - **Wave Dynamics & Peak Resonance**:
   - The traveling wave starts at the base with high velocity and low amplitude, slows down as it propagates apically, and reaches a **sharp peak of maximum displacement** at its characteristic resonance frequency before abruptly dying out due to fluid damping.
+  - *Apical / Low-Frequency Genetic Correlation (Kirtane2013 Ch. 10)*: **WFS1 (DFNA6)** causes one of the few dominantly inherited, slowly progressive **low-frequency sensorineural hearing losses** (pointing to a cochlear apex abnormality; progresses without reaching profound levels), whereas recessive *WFS1* mutations cause **Wolfram syndrome** (diabetes, optic atrophy, and often deafness).
 
 ```mermaid
 %% Cochlear Traveling Wave and Tonotopic Mapping

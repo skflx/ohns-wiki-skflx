@@ -11,6 +11,8 @@ modified: 2026-11-30
 status: complete
 sources:
   - "KJLee"
+  - "Kirtane, Ch. 30"
+  - "Gantz BJ et al., 1999 (PMID 10443817)"
 aliases:
   - "Electroneuronography showing greater than ninety percent degeneration within fourteen days indicates severe facial nerve axonal injury"
   - "Electroneuronography in Facial Paralysis"
@@ -59,6 +61,9 @@ flowchart TD
   - When degeneration reaches $\ge 90\%$ within 14 days, spontaneous recovery to Grade I drops below 50%, with high rates of severe permanent synkinesis (Grade III–IV).
 - **Voluntary EMG Adjudication**:
   - Needle [[Electromyography EMG detects voluntary motor unit potentials and fibrillations indicating denervation|electromyography]] (EMG) is performed when ENoG shows $\ge 90\%$ loss. If active voluntary motor unit potentials are detected on needle EMG, intact axons traverse the lesion (neuroapraxia rather than neurotmesis), precluding surgical decompression.
+- **Gantz 1999 Decompression Outcomes & Trauma Extrapolation (Kirtane Ch. 30; Gantz 1999)**:
+  - *Outcomes & Study Design*: In `Gantz 1999`, middle cranial fossa decompression within 14 days of total Bell's palsy yielded **91% House-Brackmann Grade I–II** recovery versus **58% poor outcomes (HB III–IV)** in controls who declined surgery; the series was prospective but **non-randomized with small groups and self-selected controls**.
+  - *Trauma Extrapolation*: The `> 90%` ENoG degeneration within 2 weeks criterion is extrapolated from Bell's palsy to traumatic facial nerve paralysis (`K30`).
 ## References
 1. Baugh, R.F., Basura, G.J., Ishii, L.E., et al. (2013). Clinical Practice Guideline: Bell’s Palsy. *Otolaryngol Head Neck Surg*, 149(3_suppl):S1-S27.
 2. Fisch, U. (1984). Prognostic value of electrical tests in acute facial paralysis. *Am J Otol*, 5(6):494-498.

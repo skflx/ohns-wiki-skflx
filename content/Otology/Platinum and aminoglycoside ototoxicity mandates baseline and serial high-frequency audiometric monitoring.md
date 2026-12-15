@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Kirtane2013, Ch10"
+  - "CummingsPed2021, Ch13"
 aliases:
   - "Ototoxicity"
   - "Cisplatin Ototoxicity"
@@ -29,6 +31,7 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 - **Cisplatin**: dose-cumulative, bilateral, high-frequency-first, can progress after completion; injures basal outer hair cells and stria via oxidative stress. **Sodium thiosulfate** is protective in pediatric localized disease when timed after infusion.
 - **Aminoglycosides**: gentamicin/streptomycin are predominantly **vestibulotoxic** ([[Bilateral vestibulopathy causes oscillopsia and dark-dependent imbalance from bilateral hair cell loss|bilateral vestibulopathy]], oscillopsia); amikacin/kanamycin predominantly cochleotoxic. The **mitochondrial m.1555A>G** variant confers single-dose susceptibility.
+  - *MT-RNR1 Details (Kirtane2013 Ch. 10; CummingsPed2021 Ch. 13)*: The 1555A>G change in **12S rRNA** reshapes the aminoglycoside binding pocket and is **maternally inherited** with **incomplete penetrance** (only **15–20%** of carriers given aminoglycosides became deaf). Aminoglycosides given in pregnancy can damage the **fetal cochlea** even at doses below adult ototoxic levels.
 - **Aminoglycoside Dosing Pharmacodynamics (Nephrotoxicity vs Ototoxicity)**:
   - *Extended-Interval (Once-Daily) Administration*: Provides prolonged low trough serum concentrations that allow renal tubular clearance and significantly decreases the incidence of **nephrotoxicity**.
   - *Ototoxicity Dissociation*: Extended-interval dosing does **NOT reduce the incidence of ototoxicity**. Sensory hair cells clear aminoglycosides extremely slowly via endocytosis; once sequestered intracellularly, aminoglycosides persist in labyrinthine fluids and hair cells for months, resulting in cumulative otic accumulation regardless of peak-to-trough dosing frequency.

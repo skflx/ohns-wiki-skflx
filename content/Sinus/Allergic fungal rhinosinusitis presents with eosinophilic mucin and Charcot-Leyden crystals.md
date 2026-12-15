@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch4, p.61–62"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Allergic Fungal Rhinosinusitis (AFRS)"
   - "Bent-Kuhn Diagnostic Criteria"
@@ -56,10 +57,20 @@ flowchart TD
 - **"Peanut Butter" Mucin**: Sinuses are filled with thick, tenacious, dark green/brown, highly viscous "allergic mucin" resembling peanut butter or clay.
 - **CT Double-Density Sign**: High-attenuation (hyperdense) areas within the sinus cavity on non-contrast CT, caused by concentrated **heavy metals (manganese, iron)** and calcium phosphate precipitated by fungal metabolism, surrounded by hypodense mucosal edema.
 - **Bony Remodeling**: Expansile pressure causes extensive bone erosion and remodeling of the [[Lamina papyracea dehiscence predisposes to orbital fat herniation and medial rectus injury|lamina papyracea]] and skull base without direct fungal tissue invasion.
+- **Epidemiology & Clinical Presentation (EPOS 2020)**: AFRS accounts for **$5\text{–}10\%$ of CRS**, typically affecting young, atopic patients with asthma in warm, humid climates (highest in the southwestern US). Proptosis and visual disturbance can occur.
+- **MRI Signal Voids**: On MRI, inspissated allergic mucin produces characteristic **signal voids on both T1 and T2** sequences.
+
+### Bent–Kuhn Diagnostic Criteria (EPOS 2020)
+
+| Criterion Category | Criteria |
+| :--- | :--- |
+| Major Criteria (5) | Nasal polyposis; fungi on staining; eosinophilic mucin without tissue invasion; type I hypersensitivity to fungi; characteristic CT (differential densities, unilateral or discrete sinus involvement) |
+| Minor Criteria (6) | Bone erosion; Charcot–Leyden crystals; unilateral disease; peripheral eosinophilia; positive fungal culture; no immunodeficiency or diabetes |
 
 ## Surgical & Medical Management
 - **Meticulous Debridement**: Complete surgical evacuation of all allergic mucin and unroofing of all involved sinuses is mandatory (residual mucin acts as an ongoing antigen depot driving rapid recurrence).
 - **Postoperative Steroid Delivery**: High-volume [[Postoperative FESS debridement timing and technique prevent crusting and synechiae formation|budesonide irrigations]] to suppress local eosinophilic inflammation; systemic steroids during acute flares. Antifungals play a minimal role because the pathology is immunological, not infectious.
+- **Adjunct Medical Evidence (EPOS 2020)**: Perioperative oral corticosteroids before and after surgery help, and **nebulized topical steroids** reduce recurrence; allergen immunotherapy may help atopic patients (weak data); **oral antifungals** may reduce recurrence but do not improve symptoms.
 
 ## Connected Concepts & Graph Traversal
 - **Parent Endotype**: [[Type 2 CRS exhibits eosinophilic inflammation responsive to targeted biologics|Type 2 CRS]]

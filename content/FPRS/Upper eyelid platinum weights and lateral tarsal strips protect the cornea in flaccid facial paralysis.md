@@ -15,6 +15,7 @@ status: complete
 sources:
   - "BakerFlaps3e, Eyelids"
   - "BakerFlaps3e, Ch17, p.393"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Upper Eyelid Gold/Platinum Weight"
   - "Gold Weight Implant"
@@ -65,6 +66,7 @@ flowchart TD
 - **Sizing**: Trial weights ($0.6\text{ to }1.6\text{ g}$) are taped to the upper eyelid in the clinic; the ideal weight provides **complete eyelid closure in the upright position without inducing $>1.0\text{–}2.0\text{ mm}$ of mechanical ptosis** in primary gaze.
 - **Platinum vs Gold**: Platinum ($21.45\text{ g/cm}^3$) is denser than gold ($19.3\text{ g/cm}^3$), permitting a **$10\text{–}12\%$ thinner, lower-profile implant** with reduced visibility and lower capsule allergy/extrusion rates.
 - **Surgical Inset**: Make a supratarsal crease incision, dissect through orbicularis oculi to expose the anterior **tarsal plate**, fixate the weight to the upper half of the tarsus (centered medial to the pupil) with **6-0 Prolene** sutures, and perform layered muscle and skin closure.
+- **Positional Mechanics & Tarsorrhaphy Reserve (AAO-HNSF Facial Reanimation)**: Upper eyelid weights assist closure via gravity when the patient is **upright**, whereas **Bell's reflex** (upward-outward globe rotation during attempted closure) provides additional corneal protection in the **supine** position. **Tarsorrhaphy** (partial or complete lid fusion) is reserved for refractory lagophthalmos or patients who cannot tolerate an implant.
 
 ## Connected Concepts & Graph Traversal
 - **Dynamic Reanimation**: [[Free gracilis muscle transfer provides dynamic smile restoration in chronic facial paralysis|Gracilis Free Transfer]]

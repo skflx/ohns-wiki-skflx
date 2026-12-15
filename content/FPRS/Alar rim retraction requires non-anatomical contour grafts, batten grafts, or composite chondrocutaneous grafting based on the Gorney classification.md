@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "EncycloOto, Vol A, p.113"
+  - "Resident review deck 'Facial Analysis' (9/28/26)"
 aliases:
   - "Alar Rim Retraction Repair"
   - "Gorney Classification of Alar Retraction"
@@ -41,6 +42,17 @@ aliases:
 - **Class II (Moderate)**: $2\text{ to }3\text{ mm}$ of alar retraction; visible notching, cartilage weakness, mild external valve collapse.
 - **Class III (Severe)**: $3\text{ to }4\text{ mm}$ of alar retraction; marked asymmetry, severe cartilage deficiency, dynamic valve collapse.
 - **Class IV (Complex / Cicatricial)**: $>4\text{ mm}$ retraction with gross tissue loss, dense inner vestibular cicatricial scarring, or external cutaneous tethering.
+
+### Six-Type Alar–Columellar Relationship Classification
+
+| Type | Anatomical Finding | Columellar Show |
+| :--- | :--- | :--- |
+| **Type I** | Hanging columella | Excess show |
+| **Type II** | Retracted ala | Excess show |
+| **Type III** | Combination of Type I and Type II | Excess show |
+| **Type IV** | Hanging ala | Insufficient show |
+| **Type V** | Retracted columella | Insufficient show |
+| **Type VI** | Combination of Type IV and Type V | Insufficient show |
 
 ```mermaid
 %% Alar Retraction Classification and Graded Reconstruction

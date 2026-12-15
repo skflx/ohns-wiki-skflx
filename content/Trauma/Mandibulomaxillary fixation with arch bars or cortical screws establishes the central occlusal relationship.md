@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "AOCMF2012, Ch1.5, p.115"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Mandibulomaxillary Fixation"
   - "Maxillomandibular Fixation MMF"
@@ -56,6 +57,7 @@ Techniques for establishing MMF:
 2. **IMF Cortical Bone Screws**: Rapid, minimally invasive system using $2.0\text{ mm}$ self-drilling screws placed into maxillary and mandibular alveolar bone between tooth roots. Screws are connected with 24-gauge wire loops.
 3. **Hybrid Arch Bars**: Pre-formed arch bar strips secured with self-drilling bone screws, combining the speed of IMF screws with the multi-tooth control of arch bars.
 4. **Palatal Consideration**: If an unrecognized sagittal palatal fracture exists, applying MMF wedging the maxilla against the wider mandibular arch flares the hemipalates into a severe crossbite.
+5. **Closed Reduction Duration & Prolonged IMF Risks**: Standard closed reduction with IMF (arch bars or IMF screws) is maintained for **4 to 6 weeks** for symphysis, angle, and body fractures. Prolonged IMF (4 to 6 weeks) is avoided or shortened in condylar fractures because it is associated with poor range of motion, TMJ ankylosis, muscle atrophy, and loss of interincisal opening.
 
 ## Connected Concepts & Graph Traversal
 - **Palatal Splay Prevention**: [[Sagittal palatal split fractures require transpalatal reduction prior to mandibulomaxillary fixation to prevent arch widening|Palatal Fracture Transverse Reduction]]

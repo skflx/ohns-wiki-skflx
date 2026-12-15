@@ -11,6 +11,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch22, p.409"
+  - "Glasscock Ch. 2"
+  - "Cummings Review Ch. 2"
+  - "ORL 2023;85(3):172-176"
 aliases:
   - "Gradenigo Triad"
   - "Gradenigo Syndrome"
@@ -35,6 +38,10 @@ Suppurative **petrous apicitis (Gradenigo syndrome)** occurs when infection from
 1. **Persistent Suppurative Otorrhea**: Due to underlying middle ear and mastoid purulence.
 2. **Deep Retro-orbital or Facial Pain**: Due to inflammatory irritation of the [[Trigeminal neuralgia causes paroxysmal lancinating facial pain treated with carbamazepine and microvascular decompression|trigeminal ganglion (Gasserian ganglion)]] and ophthalmic division ($V_1$) residing in Meckel's cave on the anterosuperior surface of the petrous apex.
 3. **Ipsilateral Abducens Nerve ($CN\text{ VI}$) Palsy**: Producing lateral rectus weakness and horizontal diplopia as the nerve passes under the petrosphenoidal ligament (Gruber's ligament) within **Dorello's canal** adjacent to the inflamed apex tip.
+
+- **Six-Direction Petrous Apex Relations & Non-Infectious Mass Mimic (Glasscock Ch. 2; *ORL* 2023)**:
+  - *Six-Direction Map*: **Lateral** = cochlea; **Posterior** = internal auditory canal; **Anterior & Inferior** = horizontal petrous internal carotid artery (with **Meckel cave** / trigeminal ganglion anterolateral on the middle fossa face); **Medial** = **Dorello canal** (abducens nerve) at the apex tip and **petroclival fissure**. Most apices are **diploic** (less often pneumatized, rarely sclerotic).
+  - *Non-Infectious Diplopia*: Expanding cystic apical lesions (e.g., a 3.5 cm cholesterol granuloma) can compress CN VI at the apex tip or cavernous sinus entry without infection (*ORL* 2023).
 
 ```mermaid
 %% Gradenigo Triad Pathophysiology and Dorello Canal

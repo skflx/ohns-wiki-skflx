@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Facial Synkinesis Treatment"
   - "Aberrant Facial Reinnervation"
@@ -55,6 +56,20 @@ flowchart TD
 
 ### DAO Chemodenervation
 - The **Depressor Anguli Oris (DAO)** pulls the oral commissure downward. In ocular-oral synkinesis, voluntary eye blinking triggers involuntary DAO spasm, locking the smile. Infiltrating $2\text{–}4\text{ units}$ of Botox into the DAO releases the smile vector.
+- **Nonflaccid Facial Palsy (NFFP) Timeline, Exam & Treatment Algorithm (AAO-HNSF Facial Reanimation)**:
+  - *Natural History & Counseling*: NFFP begins as early as **3–4 months** after acute facial palsy and continues to evolve for **up to 2 years** (including synkinesis, hypertonicity, gustatory epiphora/crocodile tears, and platysmal banding). Patients should be counseled that synkinesis may worsen over this 2-year window; at the **2-year plateau**, chemodenervation targets become more predictable and surgical planning more definitive. Unlike flaccid palsy (12–18 month muscle viability clock), NFFP management is not time-limited by muscle fibrosis.
+  - *Contraindication*: **Nerve transfer is contraindicated in NFFP** because adding disorganized axonal input worsens hypertonicity and synkinesis.
+  - *Three-Step NFFP Algorithm*: (1) **Physical therapy (always first-line)**: patient education, soft tissue mobilization, facial neuromuscular retraining with biofeedback, and relaxation/meditation techniques; (2) **Botulinum toxin chemodenervation** (q3–4 months): ipsilateral targets include frontalis, orbicularis oculi, corrugator, buccinator, DAO, mentalis, and platysma; **contralateral (healthy-side) targets** include frontalis, corrugator, orbicularis oculi, and **most importantly depressor labii inferioris (DLI)** to reduce excess lower lip depression ("over-pull") during smiling; (3) **Surgery** (modified selective neurectomy/neurolysis, targeted myectomies, or free muscle augmentation) for refractory cases.
+
+| Clinical Feature | Flaccid Facial Palsy | Nonflaccid Facial Palsy (NFFP) |
+| :--- | :--- | :--- |
+| Palpebral fissure | Widened (paralytic lagophthalmos) | Narrowed (orbicularis hypertonicity) |
+| Nasolabial fold (NLF) | Effaced | Deepened |
+| Resting tone & commissure | Absent tone; drooped commissure | Elevated tone at rest; restricted commissure excursion |
+| Synkinesis | Absent | Present (oro-ocular, oculo-oral co-contraction) |
+| Treatment goal | Restore movement and tone | Reduce hyperactivity and synkinesis |
+
+**Key Links**: House-Brackmann Grading • Masseteric Nerve Transfer
 
 ## Connected Concepts & Graph Traversal
 - **Grading Scale**: [[The House-Brackmann facial nerve grading system standardizes facial paralysis severity|House-Brackmann Grade III]]

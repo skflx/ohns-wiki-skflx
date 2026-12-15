@@ -11,6 +11,9 @@ status: complete
 sources:
   - "CummingsPed, Ch24, p.10"
   - "KJLee, Ch30, p.574"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsPed, Ch23"
+  - "KJLee, Ch47"
 aliases:
   - "First Branchial Cleft Anomaly"
   - "Work Classification"
@@ -55,6 +58,12 @@ aliases:
 - **Preauricular Pits (Lineage Distinction)**:
   - Preauricular pits/sinuses arise from failed fusion of the **hillocks of His** (Hillocks 1–3 from Arch 1 forming tragus, helical crus, helix; Hillocks 4–6 from Arch 2 forming antihelix, antitragus, lobule).
   - They sit at the anterior helical root and track toward auricular perichondrium (not the EAC), carrying **no facial nerve risk** — distinguishing them completely from first branchial cleft anomalies.
+- **Additional Anatomic & Surgical Nuances**:
+  - **Tragus Landmark**: Preauricular pits lie anterior to the external auditory canal and **superior to the tragus**, whereas true first branchial cleft anomalies occur **below the tragus** and course through facial nerve territory toward the EAC (CummingsPed Ch23).
+  - **Work Type I Umbo Attachment**: Type I anomalies may pass beneath the tympanic annulus to attach to the **umbo of the malleus** (QuintanillaDieck2018; KJLee Ch47).
+  - **Work Type II CN VII Distribution**: Type II tracts pass **superficial (57%), deep (30%), or between (13%)** facial nerve branches (KJLee Ch47).
+
+*Figure: Pediatric Neck Mass Locations — Preauricular Pit vs First Branchial Cleft (neck-mass-map.svg) ↗ https://skflx.github.io/oksat-study.html?m=congenital-neck-masses*
 
 ```mermaid
 %% First Branchial Cleft Work Classification Protocol | mode: flowchart | why: Stratifies Work Type I and Type II first branchial cleft anomalies by tissue composition, facial nerve relationship, and parotidectomy/EAC cuff resection strategy

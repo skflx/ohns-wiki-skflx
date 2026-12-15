@@ -10,6 +10,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.211–212"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsPed, Ch25"
 aliases:
   - "Sclerotherapy"
   - "Bleomycin Sclerotherapy"
@@ -41,6 +43,8 @@ aliases:
      - Lyophilized mixture of *Streptococcus pyogenes* treated with penicillin; induces powerful cytokine-mediated immune inflammation (IL-6, TNF-$\alpha$).
   3. **Doxycycline**:
      - Readily available, inexpensive; causes intense chemical sclerosis (higher post-procedure inflammatory edema).
+  4. **Additional Agents & OK-432 Rationale**:
+     - Established sclerosing agents also include **ethanol** and **sodium tetradecyl sulfate (STS)** (QuintanillaDieck2018); **OK-432 (Picibanil)** has been used specifically because of theoretically lower toxicity and scarring risks (CummingsPed Ch25).
 
 ```mermaid
 %% Lymphatic Malformation Sclerotherapy Protocol

@@ -10,6 +10,8 @@ modified: 2026-11-03
 status: complete
 sources:
   - "KJLee"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §52"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 8"
 aliases:
   - "Fistula Repair Protocol"
   - "Labyrinthine Fistula Management"
@@ -35,6 +37,7 @@ Surgical management of a [[Labyrinthine fistula from cholesteatoma erosions most
 - **Matrix Management Strategy by Fistula Type**:
   - **Small / Medium Fistula ($<2\text{ mm}$, Type I/II)**: Gently peel matrix off the fistula under continuous irrigation using a slow rolling motion with a Rosen needle or Gelfoam; **immediately seal with fascia and bone pâté**.
   - **Large Fistula ($>2\text{ mm}$, Type III) or Only Hearing Ear**: Perform a **Canal Wall Down (CWD) mastoidectomy and leave the cholesteatoma matrix undisturbed over the fistula**, exteriorizing it into the cavity to preserve inner ear integrity.
+  - Open cavity (CWD): matrix generally left over the fistula; closed cavity (CWU): matrix removed with a planned 6-month second look (E52, J8).
 
 ```mermaid
 %% Cholesteatoma Labyrinthine Fistula Management Sequence
@@ -57,6 +60,7 @@ flowchart TD
 ```
 
 ### Surgical Technique & Critical Safety Checks
+- **Opened Canal Lumen Precaution**: If a semicircular canal lumen is entered during surgery, **avoid potentially ototoxic ear drops on the postoperative packing**.
 - **Postoperative Care**: High-dose IV dexamethasone to reduce [[Labyrinthitis presents with acute prolonged vertigo combined with sudden sensorineural hearing loss|labyrinthitis]] and strict bed rest for 48 hours.
 
 ## Connected Concepts & Graph Traversal

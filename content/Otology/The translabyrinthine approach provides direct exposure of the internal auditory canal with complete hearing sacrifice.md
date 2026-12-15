@@ -10,6 +10,10 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch43, p.782"
+  - "House Clinic Atlas, Ch. 6 (pp. 68–81)"
+  - "Kirtane, Ch. 2, 31"
+  - "Jackler, Ch. 9"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Translabyrinthine Approach"
   - "Translab"
@@ -43,6 +47,16 @@ The **translabyrinthine approach** (standardized by William House in 1964) provi
   4. **IAC Skeletonization ($270^\circ$)**: Unroof the superior, posterior, and inferior walls of the internal auditory canal from porus acusticus to fundus.
   5. **Identify Bill's Bar & Transverse Crest**: Locate **Bill's bar (vertical crest)** separating the facial nerve anterosuperiorly from the superior vestibular nerve posterosuperiorly ("7-up, Coke down").
   6. **Dural Incision & Tumor Resection**: Open presigmoid and IAC dura; mobilize the tumor capsule away from the facial nerve with continuous intraoperative electromyographic neuromonitoring; permanently plug the Eustachian tube and aditus ad antrum with muscle/fascia and obliterate the mastoid defect with an **autologous abdominal fat graft**.
+
+*Figure: Translabyrinthine Corridor & Right Fundus View (corridors-translab.svg, fundus-tl-right.svg) ↗ https://skflx.github.io/oksat-learn.html?g=iac-anatomy&c=approaches*
+
+- **Fundus & Drilling Borders (House Clinic Atlas Ch. 6; Kirtane Ch. 2, 31; Jackler Ch. 9)**:
+  - *Fundal Compartments*: The IAC runs **~1.2–1.4 cm** from the medial porus acusticus to the lateral fundus. The **transverse (falciform) crest** divides the fundus into a **smaller upper zone** and a **larger lower zone**; **Bill's bar** divides **only the upper zone** and never extends below the transverse crest, so no bony bar separates the cochlear and inferior vestibular nerves (`K2`, `K31`).
+  - *Superior & Inferior Borders*: During IAC skeletonization, the **superior semicircular canal ampulla** marks the **superior border** of the IAC, and the **posterior semicircular canal ampulla** marks the **inferior border** (`HCA6 pp. 75, 77`).
+  - *Inferior/Anterior Drilling Limit*: Inferior bone removal extends to the **jugular bulb** (working around or in front of a high bulb; `HCA6 p. 75`) and stops at the **cochlear aqueduct**, with **cranial nerves IX–XI** lying immediately below it (`HCA6 p. 77`).
+  - *Early CN VII Identification & Complete Exposure*: Exposes the tumour extradurally with early identification of CN VII in the **labyrinthine segment**; a **right-angle hook** rises over the vertical crest (Bill's bar) to identify the labyrinthine facial nerve, and the **superior vestibular nerve** is stimulated, divided, and reflected posteriorly to open the facial nerve plane (`HCA6 pp. 78, 80–81`). In a deaf ear, the translabyrinthine approach achieves complete intratemporal facial nerve exposure from brainstem to stylomastoid foramen alone (`HCA6 p. 68`, `J9 fig 9.23`), and leaves **0% residual tumour at the fundus** (vs ~7% retrosigmoid; `K31`).
+  - *CSF Leak Prevention*: Wax **apical air cells above the IAC** (`HCA6 p. 78`), plug the **Eustachian tube**, and **obliterate the middle ear** (`HCA6 pp. 77–78`). Despite meticulous closure, the postoperative CSF-leak rate is **~10%**.
+  - *Corridor & Size Limits (AAO-HNSF Core Curriculum)*: Because the translabyrinthine corridor is anatomically variable, preoperative imaging is used to assess the **jugular bulb and sigmoid sinus**. Facial nerve outcomes are favorable in most small and medium tumors but fall off above **~3–4 cm** in the CPA.
 
 ```mermaid
 %% Translabyrinthine Lateral Skull Base Approach

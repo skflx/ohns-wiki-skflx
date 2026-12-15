@@ -12,6 +12,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.17"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Single-Sided Deafness (SSD) Rehabilitation"
   - "CROS and Bi-CROS Systems"
@@ -63,6 +64,7 @@ flowchart TD
 - **Cochlear Implantation in SSD**:
   - Restores access to both ITD and ILD cues.
   - Significantly reduces severe unilateral [[Chronic subjective tinnitus is managed with cognitive behavioral and sound-based therapy rather than cure|tinnitus]] in up to $80-90\%$ of implanted SSD patients by restoring afferent auditory input.
+  - In **vestibular schwannoma** patients with non-serviceable hearing and an intact cochlear nerve, cochlear implantation is increasingly used at **simultaneous resection, after radiosurgery, or in observed tumors** (whereas a monaural hearing aid suffices when serviceable hearing remains).
 
 ## Connected Concepts & Graph Traversal
 - **BAHA Implantation Mechanics**: [[Bone-anchored hearing implants BAHA stimulate the cochlea directly via bone conduction pathways|BAHA Bone Conduction Pathways]]

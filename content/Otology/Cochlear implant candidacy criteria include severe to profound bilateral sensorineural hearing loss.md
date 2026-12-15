@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.16–17"
+  - "CummingsPed2021, Ch17"
 aliases:
   - "Cochlear Implant Candidacy"
   - "CI Criteria"
@@ -39,6 +40,10 @@ aliases:
 - **Pediatric Candidacy Criteria**:
   - **Infants (9 to 24 Months)**: Bilateral profound SNHL ($\ge 90\text{ dB HL}$); lack of auditory skill progression with hearing aids.
   - **Children (2 to 17 Years)**: Bilateral severe-to-profound SNHL; **$\le 30\%$ on open-set word/sentence testing (PBK / MLNT / LNT)**.
+  - **Pediatric Outcomes, Contraindications & Post-Meningitis Urgency (CummingsPed2021 Ch. 17)**:
+    - Children implanted **before 12 months** achieve language comparable to hearing peers; **bilateral access** (bilateral CI or bimodal) yields better speech and language than a single implant, and sequential implantation should keep the inter-implant interval short.
+    - **Absolute contraindications** are limited to an **absent cochlea (cochlear aplasia)** and **ossification preventing insertion**; **cochlear nerve deficiency (CND)** is **not** an absolute contraindication (try CI in one ear before considering an ABI in bilateral CND). A **deficient modiolus** risks electrode entry into the IAC with CSF leak and meningitis.
+    - **Post-Meningitic Ossification**: After bacterial (especially pneumococcal) meningitis, **labyrinthine fibrosis precedes ossification** and appears first as **loss of perilymph signal on T2 MRI (not CT)**; early ossification justifies **prompt CI even outside standard FDA criteria**.
 
 ```mermaid
 %% Cochlear Implant Candidacy Evaluation Matrix

@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch2.4, p.169"
+  - "Bruce & Ellis 1993 (PMID 8336228); Luhr et al. 1996 (PMID 8600229), via OKSAT mandible-fractures"
 aliases:
   - "Luhr Atrophic Mandible Classification"
   - "Pencil-Thin Mandible Fracture"
@@ -53,6 +54,7 @@ The biological and mechanical realities dictate rigid operative protocols:
 1. **Centripetal Periosteal Vascular Reliance**: In the elderly edentulous mandible, the inferior alveolar artery is frequently thrombosed. Cortical bone survives almost exclusively on centripetal blood supply from the attached periosteum and musculature (digastric, geniohyoid, mylohyoid). Transoral approaches require extensive degloving that strips this tenuous blood supply; therefore, a **transcervical (submandibular) approach** is preferred to expose the lateral and inferior border while leaving lingual soft tissues strictly attached.
 2. **Mandate for Load-Bearing Osteosynthesis**: Because the fracture surfaces have negligible cross-sectional area, the bone fragments cannot absorb compressive forces. The hardware must assume **100% of all functional masticatory loads**.
 3. **Hardware Specifications**: A heavy $2.4\text{ mm}$ or $2.7\text{ mm}$ titanium reconstruction plate with locking screw technology is mandatory. At least **3 to 4 bicortical locking screws** must be placed in solid bone on either side of the fracture line.
+4. **Nonunion Risk, Occlusion Paradox, and Supraperiosteal Class III Plating**: Nonunion rates in edentulous or atrophic mandibles reach **~20%**. Paradoxically, exact occlusion matters little because new dentures can accommodate minor discrepancies, yet the absence of teeth renders MMF and closed reduction unusable. Per Bruce & Ellis (1993) and Luhr et al. (1996), the lowest complication rates occur with an extraoral approach, rigid fixation (compression or reconstruction plate), and minimal subperiosteal dissection—with **supraperiosteal plate placement** in Luhr Class III mandibles to avoid periosteal degloving.
 
 Closed reduction with Gunning splints or old dentures wired to the mandible is reserved strictly for non-displaced fractures in medically frail patients who cannot tolerate general anesthesia. For all displaced fractures, load-bearing locking reconstruction plating is the gold standard.
 

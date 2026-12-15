@@ -10,6 +10,8 @@ modified: 2026-11-03
 status: complete
 sources:
   - "KJLee"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §48"
+  - "Otol Neurotol 2020;41:e64-9"
 aliases:
   - "TEES"
   - "Transcanal Endoscopic Ear Surgery"
@@ -37,7 +39,11 @@ aliases:
     4. **Hypotympanic Cellular Tracts**.
 - **TEES Advantages**:
   - Brings the light source and high-definition wide-angle lens directly inside the tympanic cavity ("fish-eye" perspective).
+  - In clinic and intraoperatively, a **30-degree rigid endoscope** visualizes epitympanic retraction pocket extent missed by direct microscopic view.
   - Permits complete transcanal eradication of attic and sinus tympani cholesteatoma, **avoiding postauricular incisions, mastoidectomy, and healthy bone removal**.
+  - In a cadaveric series of 11 ears (*Otol Neurotol* 2020), removing the **pyramidal eminence and stapedial bony crest** adjacent to the facial nerve allowed a **0-degree endoscope** to expose the entire retrotympanum in every ear regardless of sinus tympani depth.
+
+*Figure: Retrotympanum Sight Cones by Approach (retro-base.svg) ↗ https://skflx.github.io/oksat-learn.html?g=ear-anatomy&c=spaces*
 
 ```mermaid
 %% TEES Endoscopic Corridors and Hidden Recesses

@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch2.2, p.153"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Comminuted Angle Fracture Fixation"
   - "Load-Bearing Mandibular Angle Plating"
@@ -51,6 +52,7 @@ Operative pearls for comminuted angle repair:
 1. **Third Molar Management**: If an impacted or partially erupted third molar is comminuted, mobile, or sits directly in the infected fracture gap, it must be extracted. If the tooth has an intact root and does not impede plate placement, it can be preserved to provide vertical occlusal stops during MMF.
 2. **Transcervical Exposure**: Although transoral trocars exist for simple plates, heavy $2.4\text{ mm}$ reconstruction plates cannot be accurately contoured or secured with multi-screw bicortical purchase without open transcervical exposure.
 3. **Restoring Ramus Height**: In comminuted angle fractures, the proximal ramus segment is pulled upward and medially by the temporalis and medial pterygoid muscles. The surgeon must apply inferior traction with a bone hook to restore vertical ramus height before locking screws into the ramus.
+4. **Simple Unfavorable Angle Fractures**: ORIF is recommended for unfavorable simple angle fractures to prevent post-reduction displacement and avoid extended MMF, though the 2018 deck notes that angle fracture treatment overall "remains controversial."
 
 ## Connected Concepts & Graph Traversal
 - **Load-Bearing Doctrine**: [[Load-bearing fixation supports one hundred percent of functional loads in comminuted or atrophic bone|Load-Bearing Reconstruction Plating]]

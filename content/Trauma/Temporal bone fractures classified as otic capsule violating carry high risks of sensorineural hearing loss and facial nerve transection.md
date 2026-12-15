@@ -11,6 +11,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "AOCMF2012, Ch4.2, p.261"
+  - "Temporal Bone Trauma (Moneta 2014)"
+  - "Orbital and Temporal Bone Trauma (Pandrangi)"
 aliases:
   - "Otic Capsule Violating Fractures"
   - "Temporal Bone Trauma Classification"
@@ -52,6 +54,7 @@ Diagnostic and management pearls:
 1. **High-Resolution CT**: Multi-detector thin-slice (0.5 mm) CT without contrast with dedicated axial and coronal bone algorithm reformatting (including Poschl and Stenvers planes) is the diagnostic standard.
 2. **CSF Leak Precautions**: CSF otorrhea through a ruptured tympanic membrane or CSF rhinorrhea via the eustachian tube mandates strict head elevation, avoidance of straining, and serial monitoring for signs of meningismus.
 3. **Conductive vs Sensorineural Deficit**: Immediate tuning fork testing (Weber and Rinne 512 Hz) at the trauma bedside rapidly separates ossicular conductive injury from otic capsule destruction before formal audiometry is feasible.
+4. **Force Vectors & Associated Structures at Risk (Moneta 2014; Pandrangi)**: Otic capsule-disrupting fractures typically result from **occipital** force and carry higher rates of intracranial complications, whereas otic capsule-sparing fractures run **anterolateral** to the capsule from **temporoparietal** force and cause conductive or **mixed** hearing loss. Additional structures at risk within or adjacent to the temporal bone include **CN IX, X, and XI** (jugular foramen), the **carotid artery and jugular vein**, and the **temporomandibular joint (TMJ)**.
 
 ## Connected Concepts & Graph Traversal
 - **Facial Nerve Decompression**: [[Immediate complete facial nerve paralysis following temporal bone trauma warrants electroneuronography and surgical decompression|Post-Traumatic Facial Nerve Decompression]]

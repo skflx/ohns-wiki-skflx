@@ -10,6 +10,10 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch14, p.265"
+  - "CummingsPed2021, Ch12"
+  - "CummingsReview2017, Ch6"
+  - "Kirtane2013, Ch10"
+  - "Otolaryngol Head Neck Surg 2026;175:1165-8 (PMID 42470357)"
 aliases:
   - "Otoacoustic Emissions"
   - "OAE"
@@ -36,6 +40,7 @@ aliases:
 - **Auditory Neuropathy Spectrum Disorder (ANSD)**:
   - Characterized by **NORMAL OAEs / Cochlear Microphonics** (intact OHC function) with **ABSENT or severely abnormal ABR waveforms** and poor word recognition out of proportion to pure-tone thresholds.
   - Caused by mutations in otoferlin (*OTOF*), synaptic dysfunction at the inner hair cell ribbon synapse, or auditory nerve dyssynchrony.
+  - *Clinical & Management Nuances (CummingsPed2021 Ch. 12; CummingsReview2017 Ch. 6; OTOF26)*: Present TEOAEs imply hearing of **~20–40 dB HL or better** across 500–4000 Hz. In ANSD, ABR does not predict behavioral thresholds: fit hearing aids only if behavioral responses are poor (at conservative gain), image the cochlear nerves, and monitor closely (~**1 in 5** recover thresholds in a Toronto series, while **20–30%** later lose outer hair cell function). For biallelic ***OTOF* (DFNB9)** profound prelingual recessive ANSD, **FDA-approved AAV *OTOF* gene therapy** achieved the 24-week hearing endpoint in **75%** of evaluable children in early trials, with cochlear implantation remaining the bypass option when restoration is not possible.
 
 ```mermaid
 %% OAE Generation and Cochlear vs ANSD Differentiation

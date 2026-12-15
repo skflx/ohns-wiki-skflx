@@ -13,6 +13,7 @@ sources:
   - "KJLee, Ch54, p.1067"
   - "ENTSecrets"
   - "EncycloOto, Vol H, p.95"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Auditory Brainstem Response"
   - "ABR"
@@ -70,6 +71,7 @@ flowchart TD
   2. Absolute Wave V latency $>6.1\text{ ms}$.
   3. Prolonged I–V interpeak interval ($>4.4\text{ ms}$).
   4. Poor morphology or absence of waves III and V with intact Wave I.
+- **Role in Vestibular Schwannoma Workup (AAO-HNSF Core Curriculum)**: In vestibular schwannoma evaluation, ABR is **optional** (it does not supplant contrast-enhanced MRI as the diagnostic study of choice) and serves primarily as a **prognostic factor for hearing-preservation surgery**; videonystagmography (VNG) is similarly optional, most commonly demonstrating a reduced vestibular response on the tumor side.
 
 ## Connected Concepts & Graph Traversal
 - **Wave Generators Anatomy**: [[Wave I of the ABR arises from the distal auditory nerve while wave V originates at the lateral lemniscus and inferior colliculus|ABR Generators]]

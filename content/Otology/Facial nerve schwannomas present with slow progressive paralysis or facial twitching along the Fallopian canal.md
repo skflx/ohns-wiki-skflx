@@ -10,6 +10,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch21, p.389"
+  - "Kirtane, Ch. 9, 30"
+  - "Jackler, Ch. 9"
 aliases:
   - "Facial Nerve Schwannoma"
   - "Facial Neuroma"
@@ -40,6 +42,7 @@ aliases:
 - **High-Resolution CT & MRI Characteristics**:
   - **CT**: Smooth, expansile bony remodeling and widening of the [[The facial nerve traverses six distinct anatomical segments from the pons to the parotid gland|Fallopian canal]] / geniculate fossa.
   - **MRI**: T1 isointense, T2 hyperintense, avidly enhancing mass tracking along the course of the facial canal.
+  - **Normal vs Abnormal Enhancement (`Kirtane Ch. 9, 30`; `Jackler Ch. 9`)**: Normal facial nerve enhancement begins at the **geniculate ganglion (genu) and distally**; enhancement in the **intracanalicular or labyrinthine segment** is always abnormal (`K9`, `K30`). Focal lesions at the geniculate ganglion include **hemangioma** and **facial nerve schwannoma** (`J9`).
 
 ```mermaid
 %% Facial Nerve Schwannoma Management Matrix

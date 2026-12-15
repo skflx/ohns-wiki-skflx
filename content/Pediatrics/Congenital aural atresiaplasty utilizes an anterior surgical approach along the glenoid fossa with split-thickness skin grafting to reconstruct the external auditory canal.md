@@ -12,6 +12,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "EncycloOto, Vol S, p.293-300"
+  - "CummingsPed2021, Ch13"
+  - "CummingsPed2021, Ch19"
+  - "Nadaraja et al., Otol Neurotol 2013;34:1394-9"
 aliases:
   - "Congenital Aural Atresiaplasty"
   - "Atresiaplasty"
@@ -31,6 +34,13 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 Congenital aural atresia (CAA) occurs in 1 in 10,000 to 20,000 live births, representing complete failure of recanalization of the first branchial cleft and first branchial pouch ectodermal cord. The inner ear originates independently from the otic placode and is typically anatomically intact, resulting in maximal conductive hearing loss ($50\text{–}60\text{ dB}$ air-bone gap) with preserved cochlear sensorineural reserves:
+
+- **Audiologic Workup & Inner Ear Caveats (CummingsPed2021 Ch. 13, 19)**:
+  - Obtain **ABR with air and bone conduction thresholds in the first 2–3 months** (canal stenosis may produce a lesser conductive loss than complete atresia). **~5% of atretic ears have a cochlear deformity** and **10% have a semicircular canal malformation**, so normal bone conduction must be verified rather than assumed.
+- **Atresiaplasty vs Osseointegrated Devices & Medpor Sequencing (Nadaraja 2013; CummingsPed2021 Ch. 19)**:
+  - A systematic review of 41 studies (**Nadaraja 2013**) showed **mean hearing gain of 38.0 dB** with osseointegrated bone conduction devices vs **24.1 dB** after atresiaplasty (**PTA <30 dB in 95.9% vs 60.3%**), with atresiaplasty results deteriorating over time; however, atresiaplasty provides **better sound localization** without hardware.
+  - While atresiaplasty **follows autologous rib reconstruction**, it **precedes a Medpor framework** due to implant exposure risk.
+  - **Complication Rates**: Transient facial palsy occurs in **~6%** (mean recovery **16 weeks**), alongside canal stenosis, TM lateralization, persistent conductive loss, and rare CN VII injury or SNHL.
 
 ### Surgical Candidacy & Preoperative Staging
 - Candidacy is determined by high-resolution temporal bone CT scored on the 10-point Jahrsdoerfer scale (evaluating presence of stapes bone, patent round window, open oval window, middle ear volume, facial nerve course, malleus-incus complex, mastoid pneumatization, incus-stapes connection, and external ear appearance).

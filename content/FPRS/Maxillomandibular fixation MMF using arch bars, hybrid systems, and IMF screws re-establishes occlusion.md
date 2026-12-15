@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Maxillomandibular Fixation (MMF / IMF)"
   - "Erich Arch Bars"
@@ -55,6 +56,11 @@ flowchart TD
 - **Class I (Normal)**: Mesiobuccal cusp of maxillary first molar occludes in the buccal groove of [[Champy lines of ideal osteosynthesis dictate monocortical miniplate fixation along mandibular tension zones|mandibular]] first molar.
 - **Class II (Retrognathic / Overjet)**: Mandibular molar occludes distal to maxillary molar.
 - **Class III (Prognathic / Underbite)**: Mandibular molar occludes mesial to maxillary molar.
+
+### MMF Device Categories
+- **Tooth-Borne Devices**: Ivy loops, Ernst ligatures, Minne ties, and arch bars (Schuchardt, Erich).
+- **Bone-Borne Devices**: IMF screws and Matrix Wave systems.
+- **Edentulous Devices**: Splints and dentures (Gunning splint).
 
 ## Connected Concepts & Graph Traversal
 - **Mandible Plating**: [[Champy lines of ideal osteosynthesis dictate monocortical miniplate fixation along mandibular tension zones|Champy's Mandible Plating]]

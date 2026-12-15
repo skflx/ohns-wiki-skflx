@@ -10,6 +10,7 @@ modified: 2026-11-03
 status: complete
 sources:
   - "BakerFlaps3e, Ch19, p.497"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Karapandzic Flap"
   - "Innervated Lip Reconstruction"
@@ -30,6 +31,8 @@ aliases:
 The **Karapandzic Flap** is a circumoral myocutaneous rotation-advancement flap designed to [[Gilles fan flaps and Webster-Bernard cheek advancements reconstruct large lower lip defects|reconstruct]] large **lower lip defects spanning $50\text{ to }80\%$ of the total lip length**.
 
 Its revolutionary biomechanical advantage is the **preservation of the neurovascular pedicles (facial arteries and buccal/marginal mandibular motor nerves)**, maintaining dynamic oral sphincter competence.
+
+Described in **1974**, the Karapandzic flap—unlike Abbe and Estlander flaps (initially denervated, reinnervating over ~12 months) and Gillies fan flaps (permanently denervated)—is the **only** large-defect lip flap that preserves immediate postoperative dynamic sphincter function, motor innervation, and sensation.
 
 ```mermaid
 %% Karapandzic Flap Neurovascular Preservation Architecture

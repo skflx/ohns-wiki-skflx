@@ -10,6 +10,7 @@ modified: 2026-11-03
 status: complete
 sources:
   - "CummingsReview2017, Ch10, p.200, 202"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Odontogenic Sinusitis (ODS)"
   - "Maxillary Sinusitis of Dental Origin"
@@ -28,6 +29,7 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 **Odontogenic Sinusitis (ODS)** accounts for **up to $30\text{–}40\%$ of all unilateral maxillary sinus disease**, resulting from disruption of the thin floor of the maxillary sinus by **periapical dental abscesses, periodontal disease, dental extractions (oroantral fistulas), or maxillary dental implants**.
+- In the **EPOS 2020 classification**, odontogenic sinusitis is categorized as **secondary, localized CRS (local pathology)**.
 
 ```mermaid
 %% Odontogenic Sinusitis Pathogenesis and Surgical Protocol

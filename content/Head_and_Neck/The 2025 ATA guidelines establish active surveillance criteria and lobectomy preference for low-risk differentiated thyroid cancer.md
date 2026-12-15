@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch5, p.107"
+  - "2025 ATA Differentiated Thyroid Cancer guidelines — Recommendations 15, 16, 27, 28 with Tables 5–7"
 aliases:
   - "2025 ATA Thyroid Guidelines"
   - "Active Surveillance for PTC"
@@ -48,10 +49,29 @@ The **2025 American Thyroid Association (ATA) Guidelines for Differentiated Thyr
   - *$cT1\ (\le 2.0\text{ cm},\ cN0M0)$*: Thyroid **lobectomy** is the mandatory initial surgical procedure unless bilateral nodularity or prior head/neck irradiation dictates total removal.
   - *$cT2\ (>2.0\text{ cm to } 4.0\text{ cm},\ cN0M0)$*: Thyroid **lobectomy is the preferred initial surgery** for low-risk unilateral tumors, drastically reducing rates of permanent [[Post-thyroidectomy hypocalcemia is managed with oral calcium, calcitriol, and intravenous calcium gluconate|hypoparathyroidism]] ($<1\%$ vs $2\text{–}5\%$) and bilateral vocal fold paralysis while maintaining equivalent disease-specific survival. Total thyroidectomy is reserved for cases requiring adjuvant radioactive iodine (RAI) or with suspicious contralateral disease.
   - *$cT3\ (>4.0\text{ cm})$ or $cT4$ / $cN1$ / $cM1$*: Mandates **total thyroidectomy** with macroscopic clearance of gross disease and therapeutic central/lateral neck dissection.
+  - **2025 ATA Rec 15 Strength, Rationale & Table 5**:
+    - *Rec 15A ($\le 2\text{ cm}$, $cT1N0M0$)*: Lobectomy is a **Strong recommendation (Moderate-certainty evidence)** unless bilateral cancers or other indications for contralateral removal exist.
+    - *Rec 15B ($>2\text{ to }\le 4\text{ cm}$, $cT2N0M0$)*: Lobectomy is a **Conditional recommendation (Low–moderate-certainty evidence)**—meta-analyses are split (~half show no recurrence difference with higher complications for total; ~half show lower recurrence with total). Total thyroidectomy may still be chosen to (1) enable RAI administration, (2) enhance follow-up (e.g., Tg surveillance), or (3) address suspicious contralateral nodularity and/or patient preference. Counsel patients on a **~20% possibility of conversion** to total thyroidectomy if higher-risk features emerge.
+    - *Rec 15C ($>4\text{ cm}$ $cT3a$, gross ETE $cT3b/cT4$, $cN1$, or $cM1$)*: Total thyroidectomy is a **Strong recommendation (Moderate-certainty evidence)**.
+    - *RAI Mechanism*: Postoperative RAI remnant ablation/adjuvant therapy requires near-total/total thyroidectomy because residual normal thyroid avidly takes up iodine, defeating ablation and obscuring Tg surveillance; moving away from routine low-risk RAI removes much of the historical justification (contralateral nodules, prior radiation, FNMTC) for routine total thyroidectomy in 1–4 cm $N0$ tumors.
+
+| Clinical Stage | Extent of Initial Surgery (2025 ATA Table 5) |
+| :--- | :--- |
+| **cT1N0M0 (unilateral)** | Thyroid lobectomy |
+| **cT1(m)N0M0 (bilateral/multifocal)** | Total thyroidectomy |
+| **cT2N0M0 (unilateral)** | Thyroid lobectomy or total thyroidectomy |
+| **cT2(m)N0M0 (bilateral)** | Total thyroidectomy |
+| **cT3–4, or cN1, or cM1** | Total thyroidectomy |
 
 - **NIFTP & Low-Risk Neoplasm Reclassification**:
   - *Noninvasive Follicular Thyroid Neoplasm with Papillary-like Nuclear Features (NIFTP)*, Follicular Tumor of Uncertain Malignant Potential (FTUMP), and Hyalinizing Trabecular Tumors (HTT) have negligible metastatic potential.
   - *Management*: Treated definitively with lobectomy; completion thyroidectomy, lymphadenectomy, and adjuvant RAI are strictly contraindicated.
+  - *Nuclear-Cytology vs Invasion Matrix*:
+
+| PTC Nuclear Cytology | Non-Invasive | Invasive |
+| :--- | :--- | :--- |
+| **Absent** | Follicular adenoma (FA) | Follicular thyroid carcinoma (FTC) |
+| **Present** | NIFTP (reclassified out of carcinoma) | Invasive encapsulated follicular variant of PTC (IEFVPTC) |
 
 - **Germline & Somatic Genetic Testing Criteria**:
   - *Germline Panel Testing*: Indicated for clinical suspicion of Cowden syndrome (*PTEN* mutation), Familial Adenomatous Polyposis (*APC*), Werner syndrome (*WRN*), Carney complex (*PRKAR1A*), *DICER1* syndrome, familial non-medullary thyroid cancer ($\ge 3$ affected first-degree relatives), or young age of onset ($<18\text{ years}$ for PTC, $<30\text{ years}$ for FTC).
@@ -78,6 +98,7 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Pathology Reporting Standards**: The 2025 guidelines require synoptic reporting of: (1) exact number of invaded blood vessels (focal $<4$ vs extensive $\ge 4$ vascular invasion); (2) total number of lymph nodes harvested and positive; (3) millimeter size of largest nodal metastasis; (4) extranodal extension (ENE); and (5) histological subtype (unfavorable: tall cell, columnar cell, hobnail, widely invasive FTC vs favorable: minimally invasive FTC, encapsulated follicular variant).
+- **Rec 27 Good Practice Statements (Additional Reporting & Familial Flags)**: Reports must include **resection margin status** alongside essential AJCC features; additionally flag **widely invasive OTC** and **high-grade follicular-cell–derived non-anaplastic carcinoma** as unfavorable, **IEFVPTC with minimal invasion** as favorable, and **cribriform-morular carcinoma** (associated with FAP) as well as **PTEN hamartoma tumor syndrome (PHTS)–associated FTC or PTC**.
 
 ## Connected Concepts & Graph Traversal
 - **Cytopathology & Molecular Stratification**: [[Bethesda cytology and molecular testing stratify thyroid nodule malignancy risk before surgery|Bethesda Cytology & Molecular Diagnostics]]

@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Pediatric Airway & Stridor Evaluation"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Postoperative Sleep Airway"
   - "Sleep Surgery Safety"
@@ -37,6 +38,10 @@ Patients with obstructive sleep apnea undergoing pharyngeal or skeletal sleep su
   2. **Multimodal Opioid-Sparing Analgesia**: Scheduled IV acetaminophen, NSAIDs (ketorolac / ibuprofen), dexamethasone, and local bupivacaine infiltration; strictly minimize systemic opioids.
   3. **Head-of-Bed Elevation ($30\text{–}45^\circ$)**: Reduces venous engorgement and gravitational tongue base collapse.
   4. **Postoperative CPAP Management**: If CPAP is required, use lower pressures ($2\text{–}4\text{ cm H}_2\text{O}$ below baseline) or auto-CPAP to prevent subcutaneous emphysema or mucosal wound disruption.
+- **Severe Pediatric OSA Intraoperative & Extubation Protocol**:
+  - Handle friable, congested OSA tonsils gently with early proactive hemostasis (often electrocautery dissection) and larger-bore suction.
+  - Avoid heavy premedication; use gentle inhalational induction preserving **spontaneous ventilation**, opioid-sparing maintenance, and intraoperative **IV dexamethasone (~0.5 mg/kg)** to blunt airway edema and PONV.
+  - Extubate **fully awake with an intact gag reflex** (never deep), keeping reintubation equipment and **nebulized epinephrine** immediately available at the bedside.
 
 ```mermaid
 %% Postoperative Sleep Surgery Airway Safety Protocol

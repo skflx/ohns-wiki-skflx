@@ -10,6 +10,10 @@ modified: 2026-11-03
 status: complete
 sources:
   - "KJLee"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 5"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §36"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §39"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §45"
 aliases:
   - "Medial Underlay Grafting"
   - "Temporalis Fascia Graft"
@@ -59,6 +63,11 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Technical Hazards**: Inadvertent displacement of the graft into the middle ear (avoided by adequate anterior middle ear Gelfoam packing) or failure to de-epithelialize the rim (causes persistent perforation).
+- **Intraoperative Graft-Success & Safety Steps**:
+  - Freshen the perforation edge thoroughly to promote graft attachment and prevent entrapped squamous skin (**iatrogenic cholesteatoma**).
+  - **Remove large dense myringosclerosis / tympanosclerosis plaques**, because they impair drum vibration and graft vascularity.
+  - **Elevate anterior meatal skin lateral-to-medial** (never medial-to-lateral off the annulus) to avoid **anterior angle blunting**.
+  - **Block the tympanic orifice of the Eustachian tube** with saline-soaked Gelfoam to prevent the anterior graft lip from falling into the tube.
 
 ## Connected Concepts & Graph Traversal
 - **Underlay vs Overlay Dynamics**: [[Underlay and overlay tympanoplasty techniques have distinct advantages and complication profiles|Underlay vs Overlay Tympanoplasty]]

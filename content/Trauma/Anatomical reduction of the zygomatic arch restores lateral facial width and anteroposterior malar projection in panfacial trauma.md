@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch5.1, p.281"
+  - "OKSAT midface-fractures (resident review decks)"
 aliases:
   - "Zygomatic Arch Reduction in Panfacial Trauma"
   - "Lateral Facial Width Restoration"
@@ -54,6 +55,7 @@ Key technical principles:
 1. **The Straight Arch**: An anatomical pearl is that the normal zygomatic arch is almost entirely straight in the horizontal plane, only bowing slightly at the anterior root. Surgeons frequently make the mistake of contouring plates with excessive outward curvature, recreating lateral facial widening.
 2. **Sequential Landmark**: In Paul Manson's panfacial sequencing, the outer frame (cranial vault, orbital rims, zygomatic arches) provides the rigid structural box into which the tooth-bearing occlusal units are suspended.
 3. **Rigid Fixation Requirements**: Because masseteric downward pull exerts repetitive distraction forces on the arch during jaw movement, plates must be rigidly secured with at least two screws on either side of each fracture line.
+4. **Coronal Approach Risks & Mitigation**: Specific risks of the coronal approach used for zygomatic arch and fourth-point exposure include a visible scar, long operative time, temporal hollowing, and temporal branch facial nerve injury (whereas ectropion and entropion belong to subciliary and transconjunctival orbital floor approaches). Resuspending the temporalis at closure limits temporal hollowing.
 
 ## Connected Concepts & Graph Traversal
 - **ZMC Sphenozygomatic Alignment**: [[The sphenozygomatic suture along the lateral orbital wall serves as the primary key for three-dimensional ZMC reduction|Sphenozygomatic Suture Reduction]]

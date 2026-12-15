@@ -10,6 +10,7 @@ modified: 2026-12-14
 status: complete
 sources:
   - "KJLee, Ch45, p.845"
+  - "CummingsPed2021, Ch19"
 aliases:
   - "Congenital Aural Atresia"
   - "Jahrsdoerfer Scale"
@@ -33,6 +34,9 @@ aliases:
 - The absent tympanic ring lets the **mastoid facial nerve drift anterolateral** — it commonly crosses the drilling path of the neocanal, the central hazard of the operation.
 - Atresia is graded with the microtia it accompanies; inner ear structures are usually normal because the capsule develops separately (invariant embryology).
 - Bone-conduction implants are the alternative for low scores or family preference, with excellent audiologic outcomes.
+- **CT Timing, Canal Stenosis Risk & Shonka Outcomes (CummingsPed2021 Ch. 19)**:
+  - In **complete aural atresia**, temporal bone CT waits until canal reconstruction is considered (**~4–5 years**, or later if following rib-cartilage microtia repair) and is unnecessary if surgery is not planned. By contrast, **congenital ear canal stenosis (CEACS)** carries a **~1 in 5** risk of ear canal cholesteatoma (**50% by age 20 if canal <4 mm**), justifying **CT at 4–5 years**.
+  - **Shonka Outcomes & Exclusion**: A Jahrsdoerfer score **>=7** yields an **89%** chance of postoperative speech reception threshold **<=30 dB** versus **45% for <=6**. **Any inner ear anomaly excludes atresiaplasty** regardless of score because of SNHL risk.
 
 ```mermaid
 %% Jahrsdoerfer Grading Scale for Aural Atresia Candidacy | mode: flowchart | why: scored criteria branch to a candidacy decision

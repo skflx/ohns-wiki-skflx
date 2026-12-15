@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Cheek"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Advancement Flaps"
   - "V-Y & Y-V Advancement"
@@ -52,6 +53,7 @@ flowchart TD
    - Requires excision of **bilateral Burow's triangles** at the base to prevent standing cone puckering.
 2. **V-Y Advancement (Island Pedicle Flap)**:
    - A triangular skin island is incised down to subcutaneous fat and advanced forward into a defect; the donor site is closed as a straight line, converting a "V" into a "Y". Excellent for lateral alar and upper lip defects.
+   - For lateral cutaneous lip defects **>1 cm² (up to 3 cm²)**, **flap width equals defect height** and **incision length equals 2× defect width** tapered to a point along the alar-facial sulcus and vermilion border; the deep subcutaneous pedicle can be **narrowed to the central third** without compromising perfusion, and undermining is **superficial to orbicularis oris** (not for full-thickness defects).
 3. **Antia-Buch Helical Rim Advancement**:
    - Chondrocutaneous advancement along the helical rim to repair defects up to $1.5\text{–}2.0\text{ cm}$ without altering ear contour.
 

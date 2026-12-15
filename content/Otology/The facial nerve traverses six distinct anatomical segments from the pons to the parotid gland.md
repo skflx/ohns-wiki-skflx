@@ -10,6 +10,16 @@ modified: 2026-12-14
 status: complete
 sources:
   - "CummingsReview2017, CH02"
+  - "Glasscock Ch. 2"
+  - "Myers Ch. 134"
+  - "Vula, Mastoidectomy and epitympanectomy"
+  - "Surg Radiol Anat 2024;46(9):1501-1516"
+  - "Indian J Otolaryngol Head Neck Surg 2022;75(Suppl 1):93-96"
+  - "Head Face Med 2025;21(1):33"
+  - "Kirtane, Ch. 2, 9, 30"
+  - "Tian GY et al., 2008"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Facial Nerve Segments"
   - "Fallopian Canal"
@@ -40,6 +50,22 @@ The **facial nerve (CN VII)** has the longest intra-osseous course of any crania
   - **Second Genu**: Located at/just anteroinferior to the posterior limb of the lateral semicircular canal. The **short process of the incus** in the fossa incudis points directly toward the second genu. Primary site of drill burr injury during mastoidectomy when chasing disease medial to the incus.
   - **Mastoid (Vertical) Segment ($12\text{–}14\text{ mm}$)**: Descends through the anterior mastoid wall in the **exact plane of, and never lateral to, the lateral semicircular canal**. Gives off the **nerve to the stapedius** and the **chorda tympani** (which ascends into the middle ear through the iter chordae posterius). Terminates at the **stylomastoid foramen**, delivered reliably by following the **digastric ridge** anteriorly.
   - **Extratemporal Segment ($15\text{–}20\text{ mm}$)**: Exits the stylomastoid foramen, bifurcates at the pes anserinus within the parotid gland into temporofacial and cervicofacial divisions.
+
+*Figure: Intratemporal Facial Nerve Course and Arterial Supply (facial-nerve-course.svg) ↗ https://skflx.github.io/oksat-learn.html?g=ear-anatomy&c=synthesis*
+
+- **Chorda Takeoff, Canal Relations & Dehiscence Appraisal (Glasscock Ch. 2; Vula; Myers Ch. 134)**:
+  - *Chorda Tympani Takeoff*: Usually separates **~4 mm proximal to the stylomastoid foramen** (ranging up to the lateral semicircular canal level, or rarely extratemporally; Glasscock Ch. 2). The mastoid segment runs **~2.5 mm anterior to the posterior semicircular canal** (Vula), and **Arnold nerve** enters the facial canal via the mastoid canaliculus over the jugular bulb dome (Glasscock Ch. 2).
+  - *Mastoidectomy Injury Risk*: Iatrogenic facial nerve injury occurs in **<1% of primary** mastoidectomies and **4–10% of revisions** (Myers Ch. 134).
+  - *Dehiscence Prevalence Appraisal*: Pooled healthy temporal bone dehiscence is **29%** (*Surg Radiol Anat* 2024), whereas surgical series report **50% in cholesteatoma** vs **3.3% in otosclerosis controls** (*Indian J Otolaryngol Head Neck Surg* 2022), and cone-beam CT overcalls thin bone (**25/36** vs **10/36** on micro-CT, *Head Face Med* 2025).
+- **IAC & Meatal Bottleneck Metrics (Kirtane Ch. 2, 9, 30; Proctor & Nager 1982; Tian 2008)**:
+  - *Labyrinthine Boundaries & Arachnoid Sleeve*: The labyrinthine segment is bounded by the **cochlea anteriorly**, **superior semicircular canal posteriorly**, and **vestibule inferiorly**, and the arachnoid sleeve ends at the **meatal foramen** (`K2`, `K30`).
+  - *Cross-Sectional Canal Occupancy*: CN VII fills **83%** of the canal at the meatal foramen, **73%** in the tympanic segment, and **64%** in the mastoid segment (`Proctor & Nager 1982, via K30`).
+  - *Intracanalicular Rotation Variability*: Across 30 temporal bones, CN VII rotated **0° (none) in 37%** and **30–90° in 63%** (`Tian 2008`). Moving medially from fundus to porus, the nerves rotate **~90°**, with CN VII starting **anterior** medially and rotating into **anterosuperior** at the fundus; at the pontine root exit zone, CN VII lies **1–2 mm anteroinferior** to CN VIII and travels superolaterally toward the IAC.
+  - *Normal MRI Enhancement*: Normal CN VII enhancement begins at the **geniculate ganglion (genu) and distally**; enhancement of the **intracanalicular or labyrinthine segment** is always abnormal (`K9`, `K30`).
+- **Additional Segmental & Branching Landmarks (AAO-HNSF Facial Reanimation)**:
+  - *Meatal Segment Sheath*: The meatal segment lacks epineurium and perineurium, rendering it vulnerable to inflammatory infiltration.
+  - *Tympanic Segment Dehiscence vs. Aberrant Nerve*: The tympanic segment courses from the geniculate ganglion to the second genu above the pyramidal eminence; simple bony dehiscence (normal trajectory lacking bony cover, identified on preoperative temporal bone CT) must be distinguished from an aberrant (ectopic) facial nerve following an abnormal course in congenital aural atresia.
+  - *Mastoid Segment Branches (Proximal-to-Distal)*: (1) **Nerve to the stapedius** (loss of acoustic reflex causes hyperacusis); (2) **general sensory branch** to the posterior external auditory canal and auricular concha (anatomical basis of the **Hitselberger sign** in vestibular schwannoma); and (3) **chorda tympani** (parasympathetics to submandibular/sublingual glands and taste to anterior two-thirds of tongue).
 
 ```mermaid
 %% Facial Nerve Six Anatomical Segments | mode: flowchart | why: segments follow the nerve's course in order

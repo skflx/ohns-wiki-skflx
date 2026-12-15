@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.15"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Sudden Sensorineural Hearing Loss"
   - "ISSNHL Protocol"
@@ -31,6 +32,8 @@ aliases:
 **Idiopathic sudden sensorineural hearing loss (ISSNHL)** is defined as a sensorineural hearing loss of **$\ge$ 30 dB across at least 3 contiguous audiometric frequencies occurring within a 72-hour window**. It represents an otologic emergency with an estimated incidence of 5–20 per 100,000 persons per year. Although the exact pathophysiology remains idiopathic in >90% of cases, proposed mechanisms include microvascular cochlear ischemia, [[Labyrinthitis presents with acute prolonged vertigo combined with sudden sensorineural hearing loss|viral labyrinthitis]] (e.g., Herpes simplex, CMV), acute autoimmune inner ear inflammation, and intracochlear membrane rupture.
 
 The cornerstone of diagnosis is urgent **pure-tone audiometry with bone conduction** and speech discrimination testing, which distinguishes true sensorineural loss from conductive pathology (e.g., cerumen impaction, otitis media with effusion). Approximately 1–3% of patients presenting with sudden SNHL harbor a retrocochlear lesion; therefore, **contrast-enhanced MRI of the internal auditory canals (IACs) and cerebellopontine angle (CPA)** or diagnostic [[Auditory brainstem response waves I through V identify retrocochlear and brainstem pathology|auditory brainstem response (ABR)]] is mandatory to rule out [[Vestibular schwannomas arise from the Schwann cell sheath of the inferior or superior vestibular nerve|vestibular schwannoma]] or demyelinating disease. In severe presentations, concurrent vestibular symptoms mimic acute labyrinthitis.
+
+Sudden SNHL caused by a vestibular schwannoma may still respond to corticosteroids, so steroid responsiveness does not exclude an underlying tumor.
 
 ### Key Consultation Supplies
 - 512 Hz aluminum tuning fork (Weber and Rinne testing)

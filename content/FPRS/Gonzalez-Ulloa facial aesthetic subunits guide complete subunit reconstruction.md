@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Nose"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Gonzalez-Ulloa Facial Subunits"
   - "Aesthetic Subunit Principle"
@@ -50,6 +51,7 @@ flowchart TD
 1. **Light Reflections & Natural Shadows**: The boundaries between subunits form natural ridges and valleys that cast shadows. Scars placed precisely along these junctions become virtually imperceptible.
 2. **The 50% Rule**: If a surgical defect encompasses **greater than 50% of an aesthetic subunit** (particularly on the nose, lip, or forehead), excising the remaining normal tissue of that subunit and reconstructing the *entire subunit as a single unit* yields superior aesthetic outcomes compared to patching the defect.
 3. **Preventing Trapdoor Deformity**: Replacing an entire subunit avoids circular scar contracture and "[[The Zitelli bilobed flap restricts rotation to ninety degrees to prevent pincushioning|pincushioning]]" within a flat surface.
+4. **Lip Aesthetic Subunits**: The **upper lip** comprises **three aesthetic subunits**—the central philtrum (bounded by the philtral columns) and two lateral subunits extending to the melolabial crease (bounded superiorly by the nasal base and alar-facial sulcus)—whereas the **lower lip** is a **single aesthetic subunit** from commissure to commissure.
 
 ## Connected Concepts & Graph Traversal
 - **Incision Placement**: [[Relaxed skin tension lines minimize scar hypertrophy along perpendicular muscular vectors|Relaxed Skin Tension Lines (RSTLs)]]

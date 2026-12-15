@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch49, p.968"
+  - "CummingsPed2021, Ch19"
+  - "CummingsReview2017, Ch6"
 aliases:
   - "BAHA"
   - "Bone-Anchored Hearing Implants"
@@ -49,6 +51,7 @@ aliases:
   - **FDA Age Cutoff for Surgical Implantation**: **$\ge 5\text{ years of age}$**.
   - *Anatomical Rationale*: Children $<5\text{ years}$ have thin calvarial bone ($<2.5\text{–}3.0\text{ mm}$), soft diploic bone with poor mineralization, and higher risks of dural injury or failure of osseointegration.
   - *Infant & Toddler Solution*: Non-surgical **BAHA Softband or elastic headband** holds the transducer against the skull with calibrated tension to provide immediate auditory stimulation during critical speech acquisition windows.
+  - *CAA Softband & Single-Stage Thickness (CummingsPed2021 Ch. 19; CummingsReview2017 Ch. 6)*: In bilateral congenital aural atresia, softband devices can start at **6–12 months** once bone thresholds are confirmed normal; at age **>=5 years**, **skull thickness >=3 mm** allows single-stage osseointegrated implantation. In **unilateral CAA**, device use is controversial (observation, softband, or hearing aid if an auricle is present).
 
 ```mermaid
 %% BAHA Osseointegration and Bone Conduction Mechanics

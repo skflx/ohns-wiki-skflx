@@ -11,6 +11,8 @@ modified: 2026-11-03
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.213, 214"
+  - "CummingsPed, Ch24"
+  - "CummingsReview2017, Ch12, p.274"
 aliases:
   - "Plunging Ranula"
   - "Ranula"
@@ -31,6 +33,7 @@ aliases:
 - 'Plunging' is anatomy, not biology: the pseudocyst herniates **around the posterior free edge of mylohyoid** (or through a dehiscence) into the submandibular space — a soft neck mass whose engine remains on the floor of the mouth.
 - Imaging tell: the **tail sign** — a tract connecting the neck collection back to the sublingual space on CT/MRI names the diagnosis.
 - Differential of the cystic submandibular mass: lymphatic malformation, dermoid, thyroglossal (midline), and second-arch cysts — the tail sign and floor-of-mouth component separate the ranula.
+- **MRI, FNA & Large/Recurrent Management**: On MRI, ranulas are T1-hypointense and T2-hyperintense with peripheral wall enhancement, and FNA confirms the diagnosis by demonstrating **amylase** in the aspirated fluid (CummingsReview2017 Ch12). Complete excision of the pseudocyst wall is unnecessary; for large or recurrent plunging ranulas, a cervical incision is warranted to confirm diagnosis, place a neck drain, and apply a pressure dressing (CummingsPed Ch24).
 
 ```mermaid
 %% Plunging Ranula Pathogenesis and Surgical Excision

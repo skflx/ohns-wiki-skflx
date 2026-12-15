@@ -18,6 +18,8 @@ sources:
   - "Hoskins2007, PMID 17357085"
   - "Propst2005, PMID 16222209"
   - "Tian2022, PMID 34498539"
+  - "CummingsPed2021, Ch13"
+  - "Kirtane2013, Ch10"
 aliases:
   - "Branchio-Oto-Renal Syndrome"
   - "BOR Syndrome"
@@ -63,6 +65,8 @@ flowchart TD
   classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
   class N6 red
 ```
+
+- **Frequencies & Imaging (Kirtane2013 Ch. 10; CummingsPed2021 Ch. 13 Table 13.2)**: **Preauricular pits in ~80%**, **branchial cysts or fistulas in up to 60%**, and temporal bone imaging showing a **hypoplastic cochlea with or without EVA**.
 
 ### Otolaryngologic Surgical Interventions
 - **Branchial Fistula Excision**:

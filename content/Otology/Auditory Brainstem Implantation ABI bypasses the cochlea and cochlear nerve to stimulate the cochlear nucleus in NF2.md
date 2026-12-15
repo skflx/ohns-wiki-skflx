@@ -11,6 +11,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Jeong SW, Kim LS, 2013 (PMID 23768056)"
+  - "Valero J et al., 2012 (PMID 21750462)"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Auditory Brainstem Implant"
   - "ABI"
@@ -33,7 +36,9 @@ aliases:
 The **Auditory Brainstem Implant (ABI)** is a surgically implanted neuroprosthetic device that restores sound sensation in patients with profound bilateral hearing loss where the cochlea or cochlear nerves are absent or non-functional:
 - **Primary Indications**:
   1. **Neurofibromatosis Type 2 (NF2)**: Following bilateral [[Vestibular schwannomas arise from the Schwann cell sheath of the inferior or superior vestibular nerve|vestibular schwannoma]] resection where the cochlear nerves (CN VIII) are sacrificed or anatomically disrupted. In the United States, FDA approval for ABI in NF2 is designated for patients **age 12 years and older**.
+     - In NF2, bilateral vestibular schwannomas grow at similar rates with hearing loss expected by the **third decade**, making proactive planning between cochlear implantation (when the cochlear nerve is intact) and ABI (when it is non-functional) essential.
   2. **Congenital Cochlear Nerve Aplasia** (or bilateral severe cochlear ossification/malformation).
+     - *CND & ANSD Outcomes (`Jeong 2013`; `Valero 2012`)*: Bony cochlear nerve canal width and cochlear nerve calibre predict cochlear implant outcomes in auditory neuropathy spectrum disorder (`Jeong 2013`); children with auditory nerve hypoplasia (**2.5%** of a pediatric CI programme) perform poorly with a cochlear implant (`Valero 2012`).
 - **Anatomical Target & Surgical Inset**:
   - The electrode paddle (containing 12–21 platinum electrodes) is placed directly on the surface of the **cochlear nucleus complex (specifically the dorsal and ventral cochlear nuclei)**.
   - **Surgical Approach**: Translabyrinthine or retrosigmoid approach to the cerebellopontine angle.

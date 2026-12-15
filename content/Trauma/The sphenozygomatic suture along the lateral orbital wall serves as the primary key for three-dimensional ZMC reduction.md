@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "AOCMF2012, Ch3.3, p.211"
+  - "OKSAT midface-fractures (resident review decks)"
 aliases:
   - "Sphenozygomatic Suture Reduction Landmark"
   - "3D ZMC Alignment Key"
@@ -54,6 +55,7 @@ Clinical biomechanics of ZMC alignment:
    - First: Plate the zygomaticomaxillary (ZM) buttress via intraoral gingivobuccal approach (resists masseteric downward pull).
    - Second: Plate the ZF suture or infraorbital rim.
    - Third: Explore and reconstruct the orbital floor if comminution or fat herniation is present.
+4. **SZ vs. Arch Diagnostic Principle**: If the sphenozygomatic suture lines up and the zygomatic arch is out, facial width is wrong; if the arch is right and the sphenozygomatic suture is off, orbital volume is wrong.
 
 ## Connected Concepts & Graph Traversal
 - **Multi-Point Buttress Fixation**: [[Zygomaticomaxillary complex fractures disrupt four buttress articulations requiring multi-point reduction|ZMC Multi-Point Rigid Fixation]]

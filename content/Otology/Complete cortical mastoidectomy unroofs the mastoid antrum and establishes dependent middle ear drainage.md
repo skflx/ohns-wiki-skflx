@@ -12,6 +12,9 @@ status: complete
 sources:
   - "CummingsReview2017, Ch2, p.7–8"
   - "KJLee, Ch21, p.400"
+  - "Glasscock Ch. 1–2"
+  - "Myers Ch. 134"
+  - "Vula, Mastoidectomy and epitympanectomy"
 aliases:
   - "Cortical Mastoidectomy"
   - "Complete Mastoidectomy"
@@ -45,6 +48,12 @@ aliases:
   - **Spine of Henle (Spina suprameatum)**: Bony projection at the posterosuperior canal edge.
   - **Mastoid Antrum**: The largest constant air cell ($1\text{ cm}^3$ volume), located $\approx 15\text{ mm}$ deep to the cortex in adults (more superficial in infants) and separated laterally in some temporal bones by **Körner's septum** (persistent petrosquamous suture).
   - **Lateral Semicircular Canal (LSCC) Dome**: Forms the medial wall of the aditus ad antrum in immutable endochondral [[The otic capsule is an immutable endochondral bone that provides fixed surgical reference landmarks|otic capsule]] bone; serves as the constant depth governor and landmark for the tympanic segment and second genu of [[The facial nerve traverses six distinct anatomical segments from the pons to the parotid gland|CN VII]].
+  - **Antral Development, Five Air-Cell Tracts & Pneumatization vs Ventilation (Glasscock Ch. 1–2; Vula Mastoidectomy)**:
+    - Pneumatization reaches the mastoid antrum by **~21 weeks gestation** (approximating adult size at birth), spreads beyond the antrum from **~33 weeks**, and continues growing up to **19 years** along five tracts: **posterosuperior**, **posteromedial**, **subarcuate**, **perilabyrinthine**, and **peritubal**.
+    - *Pneumatization vs Ventilation*: **Pneumatization** (well pneumatized, reduced, or sclerotic) records Eustachian tube function during roughly the **first 4 years of life**, whereas **ventilation** (aerated vs opacified) reflects current function; poor pneumatization or poor ventilation of impaired tracts favors an open cavity.
+  - **Intraoperative Color & Drill-Direction Cues (Myers Ch. 134; Vula Mastoidectomy)**:
+    - The **tegmen** signals via a **pink hue** (often with small veins) and the **sigmoid sinus** via a **blue hue** alongside a burr pitch change.
+    - Once the LSCC is exposed, drilling shifts **medial-to-lateral** to avoid touching the incus and inducing sensorineural hearing loss.
 
 ```mermaid
 %% Cortical Mastoidectomy Step-by-Step Sequence | mode: flowchart | why: ordered drilling steps with branch points

@@ -10,6 +10,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "CummingsReview2017, Ch3"
+  - "OKSAT facial-trauma-evaluation (All of Facial Trauma / PGY-2 Trauma Crash Course)"
+  - "OKSAT orbit-noe-trauma (Resident review decks: Baker 2020, All of Facial Trauma, Moneta 2017)"
 aliases:
   - "Naso-Orbito-Ethmoid (NOE) Fractures"
   - "Markowitz-Manson Staging"
@@ -29,7 +32,21 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 **Naso-Orbito-Ethmoid (NOE) Fractures** involve traumatic comminution of the central upper midface [[Zygomaticomaxillary complex fractures disrupt four buttress articulations requiring multi-point reduction|buttress]] where the nasal bones, frontal process of maxilla, ethmoid labyrinth, and lacrimal bones converge.
 
+Because the cribriform plate and fovea ethmoidalis are close, NOE fractures carry a risk of **CSF rhinorrhea**.
+
+The **medial canthal tendon (MCT)** has an **anterior attachment** to the frontal process of the maxilla (**anterior lacrimal crest**) and a **posterior attachment** to the lacrimal bone (**posterior lacrimal crest**), embracing the **lacrimal sac** (putting the lacrimal system at risk upon avulsion); by contrast, the **lateral canthal tendon** inserts on **Whitnall tubercle** of the zygomatic bone.
+
 The defining diagnostic landmark is the **central bone fragment bearing the insertion of the Medial Canthal Tendon (MCT)**.
+
+On CT imaging, **3D reconstructions** help distinguish **Markowitz-Manson Type II** from **Type III** NOE fractures. Intraoperative findings can change the type assigned from CT.
+
+| Markowitz-Manson Type | Central Fragment & MCT Anatomy | Associated Injuries & Operative Repair |
+| :--- | :--- | :--- |
+| Type I | Single large central fragment bearing intact MCT | Often involves nasal bone and frontal sinus (CSF leak risk); miniplate fixation of the single fragment |
+| Type II | Comminuted central fragment, with MCT still attached to a fragment large enough to fixate | Often associated with nasolacrimal duct injury; transnasal wiring through a hole drilled posterior and superior to the lacrimal fossa with plating of comminuted bone |
+| Type III | Severe comminution with MCT detached/avulsed from bone | Identify the tendon and perform transnasal canthal suspension (overcorrect slightly because the canthus drifts laterally) |
+
+- **Nasal Dorsum & Exposure Adjuncts**: Use dorsal nasal plating for poor dorsal support and bone grafting if comminuted; surgical exposure options include **existing laceration, direct incisions, coronal** (for wide nasofrontal exposure and **calvarial bone graft harvest**), **orbital, and sublabial** approaches.
 
 ```mermaid
 %% Markowitz-Manson NOE Classification and Medial Canthal Reconstruction
@@ -51,6 +68,9 @@ flowchart TD
 ### Physical Exam & Telecanthus
 - **Traumatic Telecanthus**: Intercanthal distance $>35\text{–}40\text{ mm}$ (normal $\sim 30\text{–}32\text{ mm}$, equal to interpupillary distance / 2 or palpebral fissure width).
 - **Bimanual Examination (Furnas Test)**: Clamp central fragment with Kelly clamp intranasally while palpating the MCT externally to test mobility.
+- **Associated Findings & Differential**: NOE fractures present with telecanthus ($>40\text{ mm}$), saddle nose deformity, and **epiphora**; telecanthus (medial canthal tendon disruption) must be distinguished from **hypertelorism** (increased bony intraorbital distance).
+- **Telecanthus Additional Points**: The normal intercanthal distance is also roughly equal to **alar base width**. Distinguish **telecanthus** (MCT displacement/avulsion) from **hypertelorism** (wide interorbital bony distance) or increased IPD; because early edema can mask an abnormal ICD, **compare with pre-injury photographs**.
+- **Furnas Test Additional Points**: A **pinch test** or a hemostat placed intranasally at the MCT is the same idea. **Examination under anesthesia (EUA)** is more reliable than in the awake, swollen patient.
 
 ## Connected Concepts & Graph Traversal
 - **ZMC Fractures**: [[Zygomaticomaxillary complex fractures disrupt four buttress articulations requiring multi-point reduction|ZMC Tetrapod Fractures]]

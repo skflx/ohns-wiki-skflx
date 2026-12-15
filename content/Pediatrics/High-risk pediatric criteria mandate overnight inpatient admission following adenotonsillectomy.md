@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "CummingsPed, Tonsils, Adenoids, and Pediatric Sleep Disorders"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "High-Risk Tonsillectomy"
   - "Overnight Inpatient Criteria"
@@ -41,6 +42,9 @@ While elective [[Adenotonsillectomy is the first-line surgical treatment for ped
   6. **Neuromuscular Disorders**: Cerebral palsy, muscular dystrophy, spinal muscular atrophy.
   7. **Cardiovascular / Pulmonary Complications**: Cor pulmonale, pulmonary hypertension, congenital heart disease.
   8. **Sickle Cell Disease / Coagulopathies**.
+- **High-Risk Observation Window & Discharge Criteria**:
+  - Postoperative airway edema, hypoxia, and re-intervention risk cluster in the **first 12–24 hours**.
+  - **Standard Discharge Criteria**: Stable oxygen saturations on room air, absence of stridor or respiratory distress, tolerating oral liquids, controlled pain, no signs of bleeding, and a reliable caregiver.
 
 ```mermaid
 %% HighRisk Pediatric PostTA Inpatient Admission Protocol

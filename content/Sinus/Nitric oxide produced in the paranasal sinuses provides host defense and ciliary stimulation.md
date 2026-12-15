@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.176"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Sinonasal Nitric Oxide (nNO)"
   - "Inducible Nitric Oxide Synthase (iNOS)"
@@ -63,6 +64,7 @@ flowchart TD
 ### Diagnostic Role in Ciliopathies & Cystic Fibrosis
 - **Nasal Nitric Oxide (nNO) Measurement**:
   - **Primary Ciliary Dyskinesia (PCD)**: Characterized by **extremely low / absent nNO levels ($<77\text{ nL/min}$)**. Measurement of nNO via stationary chemiluminescence during velopharyngeal closure is the gold-standard non-invasive screening tool for [[Non-Type 2 CRS features neutrophilic inflammation associated with cystic fibrosis and ciliopathies|PCD and Kartagener syndrome]].
+  - Once cystic fibrosis and acute viral infection are excluded, nasal NO $<77\text{ nL/min}$ detects PCD with approximately **$98\%$ sensitivity and $>99\%$ specificity**. Nasal NO is not useful for routine diagnosis of allergic rhinitis.
   - **Cystic Fibrosis (CF)**: Demonstrates moderately reduced nNO due to thickened mucus obstruction and impaired gas diffusion across blocked sinonasal ostia.
 
 ## Connected Concepts & Graph Traversal

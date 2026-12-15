@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch1.4, p.55"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Locking Plate Fixation"
   - "Internal Fixator Biomechanics"
@@ -51,6 +52,7 @@ Locking systems decouple bone stability from plate-to-bone contact:
 2. **Fixed-Angle Structural Rigidity**: Every screw functions as a rigid cantilever beam locked perpendicular (or at defined angles) to the plate. The system behaves mechanically like an external fixator placed beneath the soft tissue envelope.
 3. **Prevention of Primary Stripping & Loosening**: In thin cortical bone or osteopenic fractures (e.g., the atrophic edentulous mandible), conventional screws frequently strip their thread tracks during final tightening. Locking screws cannot strip the bone because the mechanical stop is governed by the plate thread, not bone resistance.
 4. **Forgiving Plate Contouring**: Exact anatomical adaptation of the plate to bone is no longer required. Even if a $1\text{--}2\text{ mm}$ gap exists between the plate and cortex, driving the locking screws home will **NOT** displace the bone fragments into malalignment.
+   - Locking plates maintain their yield load, yield displacement, and stiffness despite imprecise contouring, whereas nonlocking plates change significantly with as little as **1 mm of gap** between plate and bone; this benefit is less apparent in load-sharing constructs, where nonlocking plates are often sufficient.
 
 ## Connected Concepts & Graph Traversal
 - **Biomechanical Strain Control**: [[Primary contact bone healing requires absolute stability with interfragmentary strain under two percent|Primary Contact Bone Healing Threshold]]

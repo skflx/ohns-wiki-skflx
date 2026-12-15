@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.242–243"
+  - "2025 ATA Differentiated Thyroid Cancer guidelines — Recommendations 15, 16, 27, 28 with Tables 5–7"
 aliases:
   - "Papillary Thyroid Carcinoma"
   - "PTC"
@@ -37,6 +38,7 @@ aliases:
   - Total thyroidectomy or thyroid lobectomy for tumors $1\text{–}4\text{ cm}$ without extrathyroidal extension.
   - **Therapeutic central compartment neck dissection** for clinically evident central nodal disease ($cN1a$).
   - **Therapeutic lateral neck dissection (Levels II–V)** for biopsy-proven lateral cervical metastasis ($cN1b$).
+  - **AJCC 8th Edition Nodal Classification**: Level VII (superior mediastinal) nodes were reclassified from lateral neck ($N1b$) to central neck ($N1a$, Change F). **$N1a$** denotes metastasis to Level VI or VII (pretracheal, paratracheal, prelaryngeal/Delphian, upper mediastinal), unilateral or bilateral; **$N1b$** denotes metastasis to unilateral, bilateral, or contralateral lateral neck (Levels I–V) or retropharyngeal nodes.
 
 ```mermaid
 %% PTC Lymphatic Staging and Surgical Decision Tree

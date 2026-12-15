@@ -10,6 +10,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch15, p.305"
+  - "House Clinic Atlas, Ch. 3, 5, 6"
+  - "Kirtane, Ch. 31"
+  - "Stanford Skull Base Surgery Atlas, Fig. 6"
 aliases:
   - "Intraoperative Monitoring"
   - "CN VII Monitoring"
@@ -39,6 +42,9 @@ Continuous multimodality intraoperative neurophysiological monitoring during lat
 - **Cochlear Nerve (CN VIII) Monitoring**:
   - **Brainstem Auditory Evoked Potentials (BAEP / ABR)**: Continuous Wave V tracking ([[Wave I of the ABR arises from the distal auditory nerve while wave V originates at the lateral lemniscus and inferior colliculus|auditory brainstem response origins]]); alert at $>1.0\text{ ms}$ latency shift or $>50\%$ amplitude drop.
   - **Direct Cochlear Nerve Action Potential (CNAP)**: Near-field recording electrode placed on the proximal nerve stump; gives instantaneous real-time feedback with zero averaging delay.
+- **Anatomical Mechanisms of Nerve Injury & Hearing Loss (House Clinic Atlas Ch. 3, 5, 6; Kirtane Ch. 31; Stanford Atlas)**:
+  - *CN VII Displacement & Adherence*: The facial nerve most often lies **anterior** to a vestibular schwannoma (displaced opposite to the vestibular nerve of origin per Stanford Atlas, placing CN VII between tumour and surgeon in an inferior vestibular schwannoma via MCF); it is **thinnest and most adherent at the porus** (`HCA6 p. 81`) and found more anteriorly along the brainstem in retrosigmoid surgery (`HCA5 p. 65`).
+  - *Surgical Hearing Loss Mechanisms*: The **internal auditory (labyrinthine) artery** runs hidden between CN VII and the cochlear nerve in the MCF view and must be preserved (`HCA3 p. 45`). Dissecting **lateral to medial** puts traction on the cochlear nerve and risks **avulsing cochlear fibres at the habenula perforata** (`HCA3 p. 45`, `HCA5 p. 63`), and separating cochlear from inferior vestibular fibres **mid-canal** risks injuring the cochlear nerve. Once tumour involves the **cochlea**, the chance of preserving hearing is **lost** (`K31`).
 
 ```mermaid
 %% Intraoperative Facial and Cochlear Nerve Monitoring

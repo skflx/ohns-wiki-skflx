@@ -10,6 +10,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 17"
+  - "CummingsPed2021, Ch16"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 8"
 aliases:
   - "TORP"
   - "Total Ossicular Replacement Prosthesis"
@@ -61,6 +64,10 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Prosthesis Displacement Hazards**: Subluxation out of the oval window niche is the most common cause of late failure; footplate shoes and malleus-coupling heads enhance stability.
+- **Pediatric TORP Outcomes & Stapes Arch Craft**:
+  - **Pediatric Durability**: Long-term pediatric hearing after TORP is poor (**~1/3 maintaining good hearing at 5 years**).
+  - **Intact Footplate Adjustment**: When the stapes superstructure is absent with a mobile footplate, incus, and malleus, a **stapes prosthesis crimped to the incus must be shortened by 0.25 mm** to account for the intact footplate.
+  - **Laser Stapes Arch Removal**: When cholesteatoma involves the stapes arch, **laser removal leaving a high anterior crus** allows safe microdissection of matrix from the footplate and facilitates future ossiculoplasty.
 
 ## Connected Concepts & Graph Traversal
 - **Partial Prosthetic Alternative**: [[Partial ossicular replacement prosthesis PORP requires an intact and mobile stapes superstructure|PORP Reconstruction]]

@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Temporalis Muscle Tendon Transfer (TMTT)"
   - "Orthodromic Temporalis Transfer"
@@ -54,6 +55,7 @@ flowchart TD
 ### Motor Innervation & Smile Trigger
 - Innervated by **Deep Temporal Nerves (CN V3)**.
 - Dynamic excursion is initiated by **biting down / jaw clenching**; patients undergo biofeedback therapy to transition movement into natural smile expression.
+- **Patient Selection & Complementary Role (AAO-HNSF Facial Reanimation)**: TTT is single-stage, requires shorter anesthesia, provides **immediate resting symmetry improvement**, and carries minimal donor morbidity—making it the optimal profile for **elderly or medically comorbid patients** unable to wait 6–12 months for free muscle reinnervation. Disadvantages include reliance on volitional jaw clenching (no spontaneity) and a fixed single vector; however, TTT **does not preclude future free gracilis muscle transfer** (the two are complementary).
 
 ## Connected Concepts & Graph Traversal
 - **Free Muscle Alternative**: [[Free gracilis muscle transfer provides dynamic smile restoration in chronic facial paralysis|Free Gracilis Transfer]]

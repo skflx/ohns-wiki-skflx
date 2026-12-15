@@ -10,6 +10,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.4–5"
+  - "Glasscock Ch. 2"
+  - "Vula, Mastoidectomy and epitympanectomy"
 aliases:
   - "Macewen Triangle"
   - "Spine of Henle"
@@ -35,6 +37,9 @@ The **Macewen triangle (suprameatal triangle)** is the constant surface anatomic
   3. **Posterior Boundary**: A vertical line drawn tangent to the posterior curve of the external auditory meatus connecting the spine of Henle to the supramastoid crest.
 - **Surgical Relevance**:
   - Drilling initiated directly through the cribriform area within the Macewen triangle leads straight medially into the **mastoid antrum** at a depth of **$1.0\text{–}1.5\text{ cm}$** in adults.
+  - *Temporal Line & Emissary Foramen (Cummings Review Ch. 2; Glasscock Ch. 2)*: The temporal line approximates the middle fossa floor within **±5 mm** and forms an avascular plane for the top of the postauricular T-incision; posteriorly, the **mastoid foramen** transmits an emissary vein (with the sigmoid sinus typically anterior to it) and one or two mastoid arteries.
+
+*Figure: Right Temporal Bone Lateral Surface Landmarks (temporal-bone-lateral.svg) ↗ https://skflx.github.io/oksat-learn.html?g=ear-anatomy&c=mastoid*
 
 ```mermaid
 %% Macewen Triangle Surgical Landmarks and Antral Axis

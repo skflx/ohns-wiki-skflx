@@ -10,6 +10,10 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch43, p.782"
+  - "House Clinic Atlas, Ch. 5 (pp. 59–67)"
+  - "House Clinic Atlas, Ch. 6 (p. 69)"
+  - "Kirtane, Ch. 31"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Retrosigmoid Approach"
   - "Suboccipital Approach"
@@ -40,6 +44,14 @@ The **retrosigmoid (suboccipital) approach** provides a posterior corridor to th
   5. **The Fundus Limitation & Semicircular Canal Hazard**:
      - The **posterior semicircular canal (PSCC)** and the **common crus** lie immediately lateral to the posterior wall of the IAC.
      - Drilling more than **$6.0\text{–}8.0\text{ mm}$ lateral to the porus** risks opening the labyrinth, causing **immediate complete hearing loss**.
+
+*Figure: Retrosigmoid Corridor & Right Fundus View (corridors-retrosigmoid.svg, fundus-rs-right.svg) ↗ https://skflx.github.io/oksat-learn.html?g=iac-anatomy&c=approaches*
+
+- **Exposure Limits, CSF Leak Prevention & Meningioma Nuance (House Clinic Atlas Ch. 5–6; Kirtane Ch. 31)**:
+  - *Medial Two-Thirds & Lateral Limit*: Typically exposes the **medial two-thirds** of the IAC because the lateral third hides behind the posterior semicircular canal and common crus (`HCA5 p. 63`), leaving **~7% residual tumour at the fundus** (vs 0% translabyrinthine; `K31`). The **vestibular aqueduct** marks the lateral limit of drilling in hearing preservation (`HCA5 p. 67`).
+  - *Dissection & CN VII*: Dissect **medial to lateral**; CN VII is found **more anteriorly along the brainstem** with a variable course (`HCA5 p. 65`).
+  - *CSF Leak & Headache*: Watertight dural closure is generally impossible; opened posterior-lip air cells are **waxed and covered with fat** because apical cells are hard to seal, and postoperative headache may come from **bone dust** (`HCA5 pp. 65–66`). Long-term postoperative headache (**~10% overall**) is significantly more common after retrosigmoid surgery; beyond intradural bone dust and dural adhesions, modern mechanisms implicate **craniotomy size and occipital soft-tissue dissection**, mitigated by careful incision planning, gentle dural handling, bone-flap replacement, and preventing bone-dust accumulation in the posterior fossa.
+  - *CPA Meningioma*: Meningiomas **displace rather than invade** CN VII and VIII, so a hearing-preserving corridor may still be chosen even for large tumours (`HCA6 p. 69`).
 
 ```mermaid
 %% Retrosigmoid Suboccipital Approach Workflow

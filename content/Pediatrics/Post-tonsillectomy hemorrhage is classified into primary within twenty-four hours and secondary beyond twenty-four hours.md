@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Tonsils, Adenoids, and Pediatric Sleep Disorders"
+  - "Pediatric Otolaryngology OR Day Study Guide (Q&A adapted to MCQ)"
 aliases:
   - "Post-Tonsillectomy Hemorrhage"
   - "Primary vs Secondary Hemorrhage"
@@ -38,6 +39,7 @@ aliases:
   - **Peak Incidence**: Occurs on **postoperative days 5 to 8** (range 4–14 days).
   - *Mechanism*: Normal physiological **sloughing of the white-grey fibrin eschar / pseudomembrane** covering the tonsillar fossa, exposing underlying granulation tissue or eroded submucosal arterioles.
   - *Risk Factors*: Dehydration (causes crust desiccation and premature cracking), older age ($>12$ years), male sex, hot/abrasive diet, NSAID overuse, and active local infection.
+  - *Additional Systemic & Operative Risk Factors*: **Coagulopathy (e.g., von Willebrand disease)**, **thrombocytopenia**, and **difficult/large-gland dissection** (e.g., severe OSA) also increase post-tonsillectomy hemorrhage risk.
 
 ```mermaid
 %% PostTonsillectomy Hemorrhage Classification Protocol

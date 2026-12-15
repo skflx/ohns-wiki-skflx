@@ -10,6 +10,11 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 5"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §35"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §36"
+  - "Glasscock Ch. 1–2"
+  - "Handbook Ch. 3"
 aliases:
   - "Areal Ratio"
   - "Hydraulic Principle Middle Ear"
@@ -41,6 +46,16 @@ The **areal ratio (hydraulic ratio)** of the middle ear operates on the hydrauli
   $$\text{Areal Ratio} = \frac{55\ \text{mm}^2}{3.2\ \text{mm}^2} \approx 17.2 : 1$$
 - **Pressure & Decibel Gain**:
   $$\text{Gain (dB)} = 20 \log_{10}(17.2) \approx 24.7\text{ dB}$$
+
+- **Vascular Supply & Perforation Acoustics**:
+  - The **vascular strip** in the posterior-superior external auditory canal supplies blood to the central portion of the tympanic membrane.
+  - Conductive hearing loss from tympanic membrane perforation affects **low frequencies** more than high frequencies. For equal-sized defects, **posterior perforations** classically produce greater low-frequency conductive hearing loss than anterior ones because sound strikes the round window directly, causing **phase cancellation** against the oval window (though modern acoustic evidence from Merchant and Rosowski indicates perforation size rather than location determines the loss).
+  - **Marginal perforations** lack the fibrous annulus and are considered "unsafe" because external auditory canal skin can advance medially into the middle ear to form cholesteatoma.
+
+- **Geometry, Malleolar Fixation & Ring Ossification (Glasscock Ch. 1–2; Handbook Ch. 3)**:
+  - *Dimensions & Neonatal Orientation*: The tympanic membrane measures approximately **10 mm high by 9 mm wide** and subtends an acute angle with the inferior canal wall. In the neonate it lies nearly horizontal; postnatal lateral growth of the tympanic ring and squama carries it to the adult angulation by **age 4–5 years**.
+  - *Two-Point Malleolar Fixation*: The drum is firmly attached to the malleus at only two points—the **lateral process** (whose cartilaginous cap merges with the pars propria) and the **umbo** (where the pars propria splits to envelop the manubrium tip)—with only a flimsy mucosal fold (**plica mallearis**) between them, requiring sharp dissection off the lateral process during tympanoplasty.
+  - *Tympanic Ring Development*: The tympanic ring ossifies from **four centers at 9 weeks** of gestation and fuses by the **10th week** except superiorly at the **notch of Rivinus**; the meatal plug canalizes from its medial end in the second half of gestation.
 
 ```mermaid
 %% Tympanic Membrane Areal Ratio Gain Mechanics

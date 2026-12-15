@@ -10,6 +10,9 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch1, p.36"
+  - "Kirtane, Ch. 31"
+  - "House Clinic Atlas, Ch. 5–6"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "CSF Otorrhea"
   - "CSF Rhinorrhea"
@@ -33,9 +36,17 @@ aliases:
   - **CSF Otorrhea**: Leakage of clear watery fluid through the postauricular incision or external auditory canal.
   - **CSF Rhinorrhea**: Fluid tracking from the mastoid/IAC through the middle ear and **Eustachian tube into the nasopharynx** (presents as salty taste in throat or clear nasal drip upon leaning forward).
   - **Pseudomeningocele**: Fluctuant, ballottable subcutaneous fluid collection under the postauricular skin flap.
+- **Lateral Skull Base Air-Cell Pathway & Incidence (Kirtane Ch. 31; House Clinic Atlas Ch. 5–6)**:
+  - *Incidence & Pneumatization*: CSF leak is the commonest complication after vestibular schwannoma resection (**~10%**; `K31`), and **highly pneumatized temporal bones** carry higher risk of postoperative CSF rhinorrhea (`K31`).
+  - *Meningitis Risk (AAO-HNSF Core Curriculum)*: After vestibular schwannoma surgery, **aseptic (chemical) meningitis** occurs in **~2–4%** (more common, responds to steroids and conservative care) and **bacterial meningitis** in **~1–2%** (requiring CSF studies and culture-directed therapy); a persistent CSF leak raises bacterial-meningitis risk roughly sevenfold to **~14%**.
+  - *Air-Cell Tract & Prevention*: Because watertight dural closure is generally impossible, CSF follows **opened posterior-lip and petrous-apex air cells** to the middle ear and out the Eustachian tube (`HCA5 pp. 65–66`, `HCA6 pp. 77–78`). Retrosigmoid surgery waxes and fat-packs opened posterior-lip and apical cells (`HCA5`), while translabyrinthine surgery adds **Eustachian tube plugging** and **middle ear obliteration** (`HCA6`).
+
+*Figure: Postoperative CSF Leak Tracts Through Opened Temporal Bone Air Cells (csf-base.svg) ↗ https://skflx.github.io/oksat-learn.html?g=iac-anatomy&c=clinical-correlations*
+
 - **Stepwise Treatment Algorithm**:
   1. **Conservative Management (First 48–72 Hours)**:
      - Strict bed rest with head of bed elevated $30\text{–}45^\circ$, avoidance of straining/Valsalva, stool softeners, compressive pressure dressing.
+     - *Incisional Leaks (AAO-HNSF Core Curriculum)*: Incisional leaks usually respond to **over-closure**, lumbar drainage, and pressure-lowering measures (e.g., **acetazolamide**).
      - **Continuous Lumbar Subarachnoid Drainage**: Divert CSF at **$10\text{–}15\text{ mL/hr}$ (150–250 mL/day)** for 3–5 days to lower hydrostatic pressure and allow the dural seal to heal. Successfully resolves $>70\text{–}80\%$ of leaks.
   2. **Surgical Re-exploration**:
      - Indicated if leak persists $>4\text{–}5\text{ days}$ or in high-volume leaks.

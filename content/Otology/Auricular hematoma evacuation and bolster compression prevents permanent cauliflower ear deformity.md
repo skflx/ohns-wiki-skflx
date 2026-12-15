@@ -10,6 +10,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Otology"
+  - "Glasscock Ch. 2"
+  - "Handbook Ch. 3"
+  - "StatPearls, Otoplasty (NBK538320, 2025-02-03)"
 aliases:
   - "Auricular Hematoma Evacuation"
   - "Cauliflower Ear Prevention"
@@ -31,6 +34,16 @@ aliases:
 **Auricular hematoma** is an acute accumulation of blood within the subperichondrial space of the anterior auricle, typically resulting from blunt shearing trauma during contact sports (wrestling, rugby, martial arts). Because the avascular auricular cartilage depends entirely on diffusion from its overlying **perichondrium** for oxygen and nutrient delivery, subperichondrial blood accumulation mechanically separates the perichondrium from the underlying cartilage framework.
 
 If left unevacuated, cartilage ischemia triggers **aseptic necrosis**, followed by fibroblastic proliferation and disorganized neocartilage deposition, yielding the permanent calcified, fibrotic deformity known as **"cauliflower ear"** (wrestler's ear). Furthermore, stagnant subperichondrial blood acts as a culture medium for secondary bacterial infection, precipitating [[Acute perichondritis of the auricle requires antipseudomonal therapy to prevent cartilage necrosis|auricular suppurative perichondritis]] or [[Relapsing polychondritis causes autoimmune auricular and laryngotracheal chondritis with sparing of the non-cartilaginous lobule|cartilage lysis]].
+
+- **Lateral vs Medial Auricular Skin & Cartilage Plane (Glasscock Ch. 2; Handbook Ch. 3)**:
+  - The auricle is shaped by a single plate of **elastic cartilage** continuous with the lateral external auditory canal cartilage (the Handbook terms canal cartilage fibrocartilage); only the **lobule** and **incisura terminalis** lack cartilage.
+  - **Lateral (anterior) surface**: Skin is tightly bound to perichondrium with almost no subcutis, confining hematomas to the subperichondrial plane and preventing primary closure of lateral skin defects.
+  - **Medial (posterior) surface**: Skin is loosely attached with a subcutaneous layer that accommodates mobile advancement.
+- **Surgical Reconstruction of Established Cauliflower Ear (StatPearls NBK538320)**:
+  - *Prerequisite*: Defer elective otoplasty until the patient has **stopped contact-sport activities** likely to cause further auricular trauma, because repaired cauliflower ear has a high risk of post-traumatic recurrence.
+  - *Incisions*: Junction of antihelix and concha (conchal access), medial edge of the helical rim (scapha and antihelix), or postauricular approach (helix itself).
+  - *Fibrocartilage Reshaping*: Mild–moderate deformities (contour changed, outline intact) are sculpted with a scalpel or curettes; calcified fibrocartilage (long-standing deformities, older patients) requires an **otologic drill with 4 mm and 6 mm cutting and diamond burs** (plus 3–6 mm biopsy punches). Concha-only involvement permits **complete conchal cartilage resection** without loss of support or appearance.
+  - *Contouring & Closure*: Release scar contracture along the medial helical cartilage, re-contour with Mustardé or Furnas sutures as needed, place a **quilting suture** to obliterate dead space, and follow with standard post-otoplasty drain, pressure dressing, and headband care. Severe cartilage loss or soft-tissue contracture requires postauricular skin flaps or grafts of contralateral concha, septum, or costal cartilage.
 
 ```mermaid
 %% Auricular Hematoma Compression Bolster Anatomical Sandwich

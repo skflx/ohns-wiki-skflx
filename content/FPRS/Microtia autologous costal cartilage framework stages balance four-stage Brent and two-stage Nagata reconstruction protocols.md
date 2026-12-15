@@ -13,6 +13,9 @@ status: complete
 sources:
   - "BakerFlaps3e, Ch23, pp. 636-646; Ch22, pp. 592, 616-624"
   - "BakerFlaps3e, Auricle"
+  - "CummingsPed2021, Ch18"
+  - "CummingsPed2021, Ch19"
+  - "StatPearls, Otoplasty (NBK538320, 2025-02-03)"
 aliases:
   - "Microtia Framework Staging"
   - "Brent vs Nagata Staging Protocols"
@@ -41,6 +44,26 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 Surgical reconstruction of congenital microtia (Marx Grades I–IV; Aguilar Grades I–III) represents the pinnacle of autologous facial reconstructive complexity, often presenting alongside syndromic fields such as hemifacial microsomia and Treacher Collins syndrome. The multi-tiered architecture of the auricle is fabricated using autologous rib cartilage sculpted to replicate the three-dimensional cartilaginous skeleton. Success requires strict coordination between the plastic reconstructive surgeon and the pediatric otologist (while bone-conduction devices decouple early hearing rehabilitation from the reconstruction calendar), adherence to extraperichondrial rib harvest (accepting donor-site chest scar and rare pneumothorax in exchange for living, durable tissue), tension-free skin envelope expansion, and rapid salvage with a [[Pitanguy's line defines the danger zone for the frontal branch of the facial nerve|temporoparietal fascia]] flap if framework exposure develops. Modality selection among staged autologous cartilage, synthetic [[Porcine and porous polyethylene Medpor frameworks provide synthetic alternatives in microtia repair|porous polyethylene (Medpor)]], and osseointegrated auricular prostheses (ideal for acquired total defects, failed reconstructions, or radiated fields) is a values-based conversation weighing donor-site tolerance, age, and lifetime implant exposure risk.
+
+- **Epidemiology & Associations (CummingsPed2021 Ch. 18–19)**:
+  - Most microtia is **unilateral (77–93%)** with a **male excess of ~2.5:1**.
+  - Associated craniofacial findings include **facial asymmetry (36.5%)**, **facial nerve weakness (15.2%)**, and **hemifacial microsomia in 40%** of ostensibly "isolated" cases (examine jaw, face, and CN VII for hemifacial microsomia, Treacher Collins, and Goldenhar syndromes).
+
+### Marx Classification of Microtia (StatPearls NBK538320)
+
+| Marx Grade | Clinical Features |
+| :--- | :--- |
+| Grade I | Small auricle at least 2 SD below normal size with all subunits present |
+| Grade II | Small auricle with some subunits underdeveloped or absent |
+| Grade III | Minimal cartilage remnant ("peanut ear") with an anterosuperiorly rotated (malpositioned) lobule; the grade most often reconstructed |
+| Grade IV | Anotia (complete absence of the auricle) |
+
+Isolated auricular malformation does not cause meaningful conductive hearing loss; the hearing problem in microtia comes from associated canal stenosis or atresia.
+
+- **Additional Staging & Construct Complication Details (StatPearls NBK538320)**:
+  - **Tanzer 4-Stage Protocol**: (1) Transpose lobule; (2) harvest and implant costal cartilage (contralateral ribs 6–8); (3) elevate the implant; (4) form tragus (separate piece) and conchal bowl. Tanzer and Brent differ only in whether lobule transposition or framework implantation comes first.
+  - **Nagata Rib Harvest**: Nagata's Stage 1 integrated multilayer construct harvests **ipsilateral ribs 6–9**.
+  - **Construct Breakdown & Late Risks**: The **superior helix** is the classic site of skin and cartilage necrosis due to pressure and tenuous perfusion, and secondary *Pseudomonas* infection can follow. Late risks of any construct include trauma-related necrosis and exposure, **resorption** (cartilage), **infection** (synthetic), and **migration or extrusion** (lower with costal cartilage than porous polyethylene).
 
 ### Rib Cartilage Harvesting Mechanics
 1. **Harvest Site Selection**:

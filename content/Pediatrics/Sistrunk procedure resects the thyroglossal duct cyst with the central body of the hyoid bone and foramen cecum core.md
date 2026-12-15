@@ -10,6 +10,8 @@ modified: 2026-12-14
 status: complete
 sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsPed, Ch23"
 aliases:
   - "Sistrunk Procedure"
   - "TGDC Resection"
@@ -36,6 +38,11 @@ The **Sistrunk Procedure (Walter Sistrunk, 1920)** is the gold standard surgical
   1. **En-Bloc Cyst Excision**: Resect the cyst with a generous cuff of surrounding pretracheal and infrahyoid strap muscles.
   2. **Central Hyoid Bone Body Resection**: Resect a **$1.0\text{–}1.5\text{-cm}$ central segment of the hyoid bone body** en-bloc with the tract (between the lesser cornua).
   3. **Core of Tongue Base Musculature to Foramen Cecum**: Core out a **$5\text{–}10\text{-mm}$ cylindrical cone of [[Geniohyoid and genioglossus muscles are primary upper airway dilators maintaining pharyngeal patency|genioglossus muscle]]** along the tract up to, but not through, the mucosa of the **foramen cecum** (placing an assistant's finger in the oral cavity to push the foramen cecum forward).
+- **Continuity, Modified Sistrunk & Vascular Warning Signs**:
+  - The thyroglossal duct traverses the hyoid bone body in approximately 25% of cases, requiring resection of the central one-third to one-half of the hyoid body while keeping the cyst, a $1.0\text{–}1.5\text{ cm}$ central hyoid muscle cuff, and the suprahyoid tongue-base core in continuity; the modified Sistrunk procedure omits entering the pharynx at the foramen cecum (QuintanillaDieck2018; CummingsPed Ch23). Prior infected, draining sinuses increase postoperative recurrence risk (QuintanillaDieck2018).
+  - Encountering bleeding from the ranine veins superior and lateral to the hyoid warns the surgeon of proximity to CN XII; CN XII runs superficial to the hyoglossus muscle while the lingual artery courses deep to it (owner operative notes).
+
+*Figure: Sistrunk En Bloc Resection and Lesser Cornua Safe Zone (tgdc-sistrunk.svg) ↗ https://skflx.github.io/oksat-study.html?m=congenital-neck-masses*
 
 ```mermaid
 %% Sistrunk Resection Triad and CN XII Safety Protocol | mode: flowchart | why: ordered resection steps with a safety branch

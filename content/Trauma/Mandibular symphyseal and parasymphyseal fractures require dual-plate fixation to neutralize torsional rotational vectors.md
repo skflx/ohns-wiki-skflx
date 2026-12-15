@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch2.1, p.137"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Mandibular Symphyseal Fixation"
   - "Parasymphyseal Fracture Dual-Plating"
@@ -54,6 +55,7 @@ Key surgical tenets:
 2. **Alternative Lag Screw Technique**: In oblique fractures with adequate cross-sectional thickness, two $2.4\text{ mm}$ lag screws crossing the fracture line horizontally provide superior rigidity and interfragmentary compression with lower hardware profile.
 3. **Lingual Cortical Splay**: Reduction forceps placed on the buccal cortex naturally squeeze the labial bone tight while flaring the lingual cortex open. The surgeon must inspect the lingual cortex manually or over-bend plates slightly to guarantee lingual cortical compression.
 4. **Mentalis Muscle Resuspension**: Transoral degloving of the anterior mandible strips the origin of the **mentalis muscle** from the anterior symphyseal cortex. During layered wound closure, meticulous **resuspension of the mentalis muscle to the superior labial periosteal cuff** using heavy absorbable sutures (3-0 or 4-0 polyglactin) is mandatory. Failure to resuspend the mentalis causes downward descent of the soft-tissue chin pad, producing an intractable **chin ptosis ("witch's chin" deformity)**, excessive lower incisor show at rest, and oral incompetence with drooling.
+5. **Closed Treatment vs. ORIF Selection**: For symphysis and parasymphysis fractures, ORIF without extended MMF is indicated for unstable fractures and noncompliant patients, whereas closed treatment remains an accepted alternative for simple fractures (2022 deck). For body fractures, ORIF is used for complete simple fractures to avoid extended MMF, and for all displaced fractures and noncompliant patients.
 
 ## Connected Concepts & Graph Traversal
 - **Tension Band Biomechanics**: [[Mandible fractures require anatomical reduction and load-sharing miniplate fixation along Champy lines of ideal osteosynthesis|Mandibular Tension Band & Load-Sharing]]

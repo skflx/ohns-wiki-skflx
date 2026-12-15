@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch6.1, p.295"
+  - "OKSAT mandible-fractures (resident review decks 2016, 2018, 2022)"
 aliases:
   - "Pediatric Mandibular Fracture Plating"
   - "Tooth Bud Preservation in Mandibular Trauma"
@@ -51,6 +52,7 @@ Surgical craft rules:
 1. **Resorbable Hardware Advantage**: Resorbable poly-L/D-lactide-co-glycolide (PLGA) plates avoid the potential restriction of skeletal growth and eliminate the need for a second general anesthetic for hardware removal.
 2. **Circummandibular Splints**: For minimally displaced symphyseal and body fractures in children aged 3–8, prefabricated acrylic splints wired around the lower border of the mandible provide robust stability without open periosteal dissection.
 3. **Hardware Removal Rule**: If permanent titanium miniplates are placed across the inferior border, they should be electively removed 2 to 3 months post-injury to prevent plate osseointegration and growth restriction.
+4. **Deciduous Crown Limitations & Pediatric ORIF Indications**: Short, conical deciduous crowns and unerupted tooth buds make arch bars and MMF wiring unreliable in young children. Consequently, closed reduction is favored, with ORIF reserved for severely displaced, unfavorable, or delayed fractures, or when airway or medical issues preclude closed management.
 
 ## Connected Concepts & Graph Traversal
 - **Pediatric Elasticity**: [[Pediatric craniofacial fractures demonstrate high elasticity and greenstick patterns governed by thick osteogenic periosteum|Pediatric Craniofacial Elasticity]]

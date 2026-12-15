@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "StatPearls, Otoplasty (NBK538320, 2025-02-03)"
 aliases:
   - "Gibson's Principle of Cartilage Warping"
   - "Stenstrom Otoplasty Technique"
@@ -28,6 +29,10 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 In 1958, Gibson and Davis established **Gibson's Principle of Cartilage Warping**: *When cartilage is scored, incised, or abraded on one surface, the intact, uninterrupted tensile forces on the opposing, intact perichondrial surface cause the cartilage to curl and warp away from the injured side.*
+
+- **Cartilage-Modifying Adjuncts, Trade-offs & Drawbacks (StatPearls NBK538320)**:
+  - **Davis Technique**: Partial-thickness conchal cartilage resection augments Furnas setback when the bowl is bulky, but over-resecting the central concha causes the **telephone-ear deformity**.
+  - **Scoring Drawbacks**: Anterior scoring/rasping (Chongchet/Stenström) carries a risk of unnatural sharp edges (full-thickness incisions should be sutured closed) and a **higher incidence of prolonged tenderness/hypersensitivity**; posterior scoring and rasping are rarely used today. Compared with cartilage-sparing sutures (reversible, higher recurrence), scoring techniques recur less but carry greater contour and chronic-pain risk.
 
 ```mermaid
 %% Gibson Principle Cartilage Scoring in Otoplasty

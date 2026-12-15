@@ -10,6 +10,10 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
+  - "QuintanillaDieck2018, Clin Perinatol 45:769-785"
+  - "CummingsPed, Ch23"
+  - "KJLee, Ch54"
+  - "CummingsReview2017, Ch12, p.279"
 aliases:
   - "Second Branchial Cleft Anomaly"
   - "Bailey Classification"
@@ -38,6 +42,10 @@ aliases:
   - **Type II (Most Common)**: Abuts the carotid sheath and adheres to the internal jugular vein.
   - **Type III**: Extends medially between the internal and external carotid arteries to the pharyngeal wall.
   - **Type IV**: Lies deep to the pharyngeal wall in the parapharyngeal space abutting the tonsillar fossa.
+- **Imaging, Acute Superinfection & Recurrence**:
+  - **CT Landmarks & "Teat Sign"**: On CT, a second branchial cleft cyst classically appears as a unilocular cystic mass **displacing the submandibular gland anteriorly and the sternocleidomastoid muscle posteriorly** (KJLee Ch54); a sinus tract along the medial border can produce a **"teat sign"** pointing toward the carotid bifurcation (CummingsReview2017 Ch12).
+  - **Acute Superinfection & Timing**: Acute superinfection during an upper respiratory infection can cause respiratory compromise, torticollis, or dysphagia (QuintanillaDieck2018); treat acutely with antibiotics (and incision and drainage if needed) and defer definitive excision until inflammation resolves (CummingsPed Ch23).
+  - **Recurrence & Counseling**: Baseline recurrence after excision is ~3%, rising up to 20% after prior surgery or infection (owner operative notes); counsel families preoperatively regarding the potential need for multiple stair-step (stepladder) cervical incisions for long fistula tracts (CummingsPed Ch23).
 
 ```mermaid
 %% Second Branchial Cleft Trajectory and Bailey Matrix

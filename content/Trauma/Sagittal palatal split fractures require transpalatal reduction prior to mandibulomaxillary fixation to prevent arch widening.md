@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "AOCMF2012, Ch3.1, p.184"
+  - "OKSAT midface-fractures (resident review decks; Cienfuegos et al., AOCMF 2012)"
 aliases:
   - "Sagittal Split Palatal Fracture"
   - "Transpalatal Maxillary Reduction"
@@ -54,6 +55,7 @@ The clinical pitfall in palatal trauma lies in the mechanical assumption that pl
 1. **Clinical Indicators**: Look for longitudinal lacerations of the palatal mucosa, ecchymosis along the midpalatal raphe, stepped occlusal planes between the central incisors, or splaying of the maxillary tuberosities upon manual palpation.
 2. **Prioritization Before MMF**: The palate must be transformed into a **single cohesive rigid unit** before locking into intermaxillary fixation. An unreduced palate entered into MMF guarantees a widened maxillary arch and permanent crossbite.
 3. **Rigid Transverse Plating**: Apply a heavy miniplate ($1.5\text{ mm}$ or $2.0\text{ mm}$) across the labial alveolar bone directly beneath the anterior nasal spine. If posterior splay persists, an acrylic palatal splint wired to molar teeth or a direct transpalatal plate placed via a palatal split incision neutralizes rotational torque.
+4. **CT & Arch Width Verification**: Inspect the axial bone window CT for a palatal split, and verify the intercanine and intermolar widths of the reduced maxillary arch against the intact mandibular arch before locking fixation.
 
 ## Connected Concepts & Graph Traversal
 - **Maxillary Buttress Continuity**: [[Le Fort I fractures separate the hard palate and require bilateral buttress plate fixation|Le Fort I Maxillary Buttress Fixation]]

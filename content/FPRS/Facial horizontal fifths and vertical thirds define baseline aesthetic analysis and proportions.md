@@ -11,6 +11,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Ch3, p.27–29"
+  - "Resident review deck 'Facial Analysis' (9/28/26)"
 aliases:
   - "Facial Fifths and Thirds"
   - "Facial Aesthetic Proportions"
@@ -42,6 +43,12 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 Systematic preoperative facial analysis requires evaluating the face across standardized photographic views oriented along the **Frankfort horizontal plane** (line connecting the superior border of the external auditory canal to the inferior orbital rim). The facial architecture is systematically dissected into vertical thirds, transverse fifths, and profile angular relationships.
+- **Frankfort Plane Orientation & Photo Quality**: Drawn from **porion** (superior margin of external auditory canal, often approximated clinically by the tragus) to **orbitale** (inferior orbital rim) and kept **parallel to the floor** to fix head pitch independent of soft tissues. Head pitch alters apparent nasal rotation, nasolabial angle, and chin position; standard photographs also require symmetric lighting, focus, and exposure.
+
+### Midline Soft-Tissue Landmarks & Reference Planes
+- **Superior-to-Inferior Profile Sequence**: Trichion (anterior hairline at midline) → glabella (most anterior forehead point) → **nasion** (skeletal nasofrontal suture) / **sellion** (soft-tissue equivalent: deepest point of nasofrontal angle where forehead slope meets proximal nasal bridge) → rhinion (caudal end of nasal bones) → supratip → nasal tip (pronasale) → columellar point → subnasale → labrale superius → stomion → labrale inferius → mentolabial sulcus → pogonion (most anterior chin) → menton (lowest chin) → cervical point (innermost submental–neck point).
+- **Radix Position**: Ideal vertical level of the nasal root lies at the **supratarsal (upper eyelid) crease**. A low/deep radix with an acute nasofrontal angle makes the nose appear shorter, whereas a high radix (forehead running straight into dorsum) makes the nose appear longer.
+- **Facial Plane**: Line from **glabella to pogonion** (forms ~80–95° with the Frankfort plane per resident review deck). Because one endpoint is the pogonion, a retrusive chin tilts the facial plane and falsely elevates the measured nasofacial angle.
 
 ### Transverse Facial Fifths
 
@@ -55,6 +62,7 @@ The transverse dimension is divided into five equal segments, each approximately
 
 **Key Surgical Alignment**:
 - A vertical line dropped from the **medial canthus** intersects the **alar-facial groove**. If the alar base exceeds this line, an alar base reduction (Weir excision) is indicated.
+- **Weir Excision (Alar Base Reduction)**: Described by Weir (1892), excises a wedge of skin and soft tissue (~3–4 mm) from the alar base and nostril sill with the external incision hidden in the **alar–facial groove** (or modified with a nasal sill step) to narrow the base and reduce alar flare.
 - A vertical line dropped from the **pupil** at rest intersects the **oral commissure** (chelion).
 - A vertical line dropped from the **lateral limbus** approximates the lateral extent of the oral aperture.
 
@@ -70,6 +78,7 @@ The vertical face is appraised across three canonical tiers:
    - Internally divided into unequal segments:
      - **Upper 1/3**: Subnasale to Stomion (upper lip length: ideally $18\text{–}20\text{ mm}$ in females, $20\text{–}22\text{ mm}$ in males).
      - **Lower 2/3**: Stomion to Menton (lower lip and chin complex: ideally $36\text{–}40\text{ mm}$ in females, $40\text{–}44\text{ mm}$ in males).
+     - A tall lower third points to **vertical maxillary excess** or a long chin, whereas a short lower third points to deficiency.
 
 ```mermaid
 %% Vertical and Horizontal Facial Proportions
@@ -100,12 +109,15 @@ Standard aesthetic eyebrow landmarks dictate surgical brow rejuvenation and fore
 - **Sexual Dimorphism (Male vs. Female Brow Aesthetics)**:
   - *Male Eyebrow*: Flatter, horizontal trajectory resting **directly at the level of the supraorbital rim**, with minimal arching and its subtle peak situated at the lateral limbus.
   - *Female Eyebrow*: Graceful, arched trajectory sitting **several millimeters (–10\text{ mm}$) above the supraorbital rim**, with its highest apex/peak situated along a vertical line tangent to the **lateral corneal limbus or lateral canthus**.
+  - *Thickness & Feminization Pitfall*: Female brows are thinner and more arched than thicker, flatter male brows; elevating a male brow into a female position creates a feminized, surprised appearance.
 
 ### Lower Facial Profile & Chin Projection Metrics (Riedel & Gonzalez-Ulloa)
 - **Lower Facial Profile Reference Lines**:
   - *Riedel's Line / True Vertical Plane*: Evaluated from standardized lateral profile photography using a vertical line dropped perpendicular to the Frankfort horizontal plane tangent to the **vermilion border of the lower lip (labrale inferius)**.
   - *Male Chin Projection*: In **men**, the **pogonion (most anterior point of the bony/soft-tissue chin) should rest directly tangent to this vertical line** (flush with the lower lip).
   - *Female Chin Projection*: In **women**, the pogonion should rest slightly recessed, ** to 3\text{ mm}$ posterior to the vertical line** from the lower lip, imparting a softer, more delicate mandibular profile.
+- **Zero Meridian of Gonzalez-Ulloa**: A vertical line dropped through the **nasion** perpendicular to the Frankfort horizontal plane. The **mentolabial sulcus** lies ~4 mm posterior to this line, and the **pogonion** should lie within **0 ± 2 mm** (on or just posterior to it; slightly more anterior in men, slightly more posterior in women).
+- **Chin–Nose Balance & Ricketts' E-Line**: A small (underprojected) chin makes the nose look larger (and distorts pogonion-based angles), so chin position is evaluated first (chin augmentation or genioplasty) before reducing a normal nose; per the resident review deck, a prominent forehead makes the nose look smaller and a small forehead makes it look larger. Relative to **Ricketts' esthetic line (E-line)** from nasal tip (pronasale) to soft-tissue pogonion (printed as menton-to-tip in Cummings Review), the Caucasian upper lip sits **4 mm posterior** and the lower lip **2 mm posterior**, with a **1:2** upper-to-lower lip height ratio.
 
 ### Standard Aesthetic Profile Angles
 
@@ -119,6 +131,11 @@ Profile harmony is quantified by four core angles measured from standardized lat
 | **Nasomental Angle** | Line along nasal dorsum intersecting line connecting nasal tip to pogonion | $120^\circ\text{–}132^\circ$ | Evaluates chin projection relative to nasal dorsum; retrogenia increases angle |
 
 Comprehensive physiological and surgical principles connect these findings directly to [[Androgenic alopecia management spans Norwood-Hamilton staging, medical five-alpha reductase blockade, and follicular unit transplantation|hairline analysis]].
+
+### Mentocervical Angle & Powell–Humphreys Aesthetic Triangle
+- **Mentocervical (Cervicomental) Angle**: Formed by the facial plane intersecting the menton–cervical point line (norm **80–95°**; labeled "nasocervical" on the deck profile slide).
+- **Aesthetic Triangle of Powell and Humphreys**: Integrates forehead, nose, chin, and neck via four angles—**nasofrontal, nasofacial, nasomental, and mentocervical** (the nasolabial angle is reported alongside them but is not one of the four triangle angles).
+- **Sex-Specific Nasofrontal Ranges (Deck Figure)**: 115–120° in men and 120–130° in women (both fall within the overall 115–135° textbook norm).
 
 ## Connected Concepts & Graph Traversal
 - **Aesthetic Units**: [[Gonzalez-Ulloa facial aesthetic subunits guide complete subunit reconstruction|Gonzalez-Ulloa Subunit Reconstruction]]

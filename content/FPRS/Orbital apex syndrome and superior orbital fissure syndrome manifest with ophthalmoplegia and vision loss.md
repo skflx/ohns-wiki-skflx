@@ -10,6 +10,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "OKSAT orbit-noe-trauma (Resident review decks: Baker 2020)"
+  - "Badakere A, Patil-Chhablani P. Eye Brain 2019;11:63-72"
 aliases:
   - "Orbital Apex Syndrome (OAS)"
   - "Superior Orbital Fissure Syndrome (SOFS)"
@@ -28,6 +30,10 @@ aliases:
 
 ## Core Clinical & Mechanistic Principles
 [[Acute retrobulbar hematoma in facial trauma requires immediate bedside lateral canthotomy|Trauma]] or compressive lesions involving the superior orbital fissure and optic canal produce distinct, localized neuro-ophthalmological syndromes differentiated by the presence or absence of **Optic Nerve (CN II) visual impairment**.
+
+- **Superior Orbital Fissure Syndrome (Rochon-Duvigneaud syndrome)**: Affects **CN III, IV, V1, and VI** (plus the **ophthalmic veins**) while sparing CN II; a fracture at the lateral orbital wall near the greater wing of the sphenoid can produce ophthalmoplegia and forehead numbness with normal vision.
+- **Orbital Apex Syndrome**: Superior orbital fissure syndrome plus **CN II** (visual loss); etiologies include trauma, neoplasm, infection (**mucormycosis, aspergillosis**), and inflammation.
+- **Diagnostic Safeguard**: **A normal CT does not exclude traumatic optic neuropathy**, and the afferent pupillary defect must be documented before any treatment.
 
 ```mermaid
 %% Superior Orbital Fissure vs Orbital Apex Syndrome

@@ -11,6 +11,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Cummings Review Ch. 2"
+  - "Glasscock Ch. 2"
 aliases:
   - "Otic Capsule Invariant"
   - "Temporal Bone Three Invariants"
@@ -51,6 +53,17 @@ Temporal bone surgery is organized around **three core anatomical invariants** t
     2. **Neural Crest Mesenchyme**: Middle fibrous layer of the tympanic membrane, ossicular chain.
     3. **Endoderm**: Middle ear and Eustachian tube mucosa.
     4. **Invaginated Placodal Ectoderm**: The **membranous labyrinth**—the deepest structure is embryologically external surface ectoderm that invaginated and became encased within the endochondral capsule.
+
+- **Temporal Bone Portions & Seams (Cummings Review Ch. 2; Glasscock Ch. 2)**:
+  - *Four vs Five Parts*: Cummings Review counts four portions (**squamous, petrous, tympanic, mastoid**); Glasscock's development chapter counts five including the **styloid process**, whereas its anatomy chapter treats the styloid as closely related rather than a core portion.
+  - *Bony Canal Contributions*: The **squama** forms the superior and posterosuperior canal wall, scutum, and zygomatic root; the **tympanic bone** forms the anterior, inferior, and part of the posterior canal wall plus the tympanic sulcus; the **petrosa** forms the medial wall of the tympanic cavity, otic capsule, tegmen, carotid canal, and jugular fossa.
+
+| Seam | Between | Transmitted / Surgical Landmark |
+| :--- | :--- | :--- |
+| Tympanosquamous suture | Tympanic bone and squama, superiorly | Superior vascular strip incision |
+| Tympanomastoid suture | Tympanic bone and mastoid, posteriorly | Arnold nerve (X); posterior vascular strip incision |
+| Petrotympanic (Glaserian) fissure | Tympanic bone and petrosa, in glenoid fossa | Chorda tympani (canal of Huguier), anterior malleal ligament with anterior process, anterior tympanic artery |
+| Petrosquamous suture | Petrosa and squama | Tegmen; laterally forms Korner septum in the mastoid |
 
 ```mermaid
 %% Otic Capsule Endochondral Bone Architecture

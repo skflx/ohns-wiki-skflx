@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsReview2017, Ch11, p.242, 244"
+  - "2025 ATA Differentiated Thyroid Cancer guidelines — Recommendations 15, 16, 27, 28 with Tables 5–7"
 aliases:
   - "Follicular Thyroid Carcinoma"
   - "FTC"
@@ -34,6 +35,7 @@ aliases:
 - **Definitive Histological Criteria for Malignancy**:
   1. **Full-Thickness Capsular Invasion**: Complete penetration of tumor cells through the fibrous capsule on permanent histological sections.
   2. **Vascular Invasion**: Tumor cells penetrating the endothelial lining of blood vessels within or outside the fibrous capsule.
+  - **2025 ATA Angioinvasion Definition & Vessel-Count Thresholds**: Vascular invasion (angioinvasion, more reproducible than lymphatic invasion) is defined as tumor cells invading through a vessel wall **with adherent fibrin thrombus**. In PTC, vascular invasion places the tumor in **Intermediate risk** (historically 15–30% recurrence; newer data suggest it more commonly predicts distant metastasis than locoregional recurrence). In FTC, vessel count separates **Low risk** ($<4$ vessels/focal: ~2–3% recurrence; ~1% in one series; distant-met HR ~2.5) from **High risk** ($\ge 4$ vessels/extensive: ~30–55% recurrence; ~26% in one series; distant-met HR ~8, OR ~26 for distant recurrence).
 - **Metastatic Pathway**: Spreads predominantly **hematogenously** (bone, lung, brain), with cervical lymph node metastases occurring in $<5\text{–}10\%$ of cases.
 
 ```mermaid

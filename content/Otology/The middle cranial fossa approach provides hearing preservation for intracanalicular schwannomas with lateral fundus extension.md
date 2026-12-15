@@ -10,6 +10,12 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch1, p.53"
+  - "House Clinic Atlas, Ch. 3 (pp. 40–51)"
+  - "Kirtane, Ch. 31"
+  - "Jackler, Ch. 9"
+  - "Sahana BN et al., World Neurosurg 2023 (PMID 37141941)"
+  - "Maina R et al., 2007 (PMID 18449332)"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Vestibular Schwannoma (Raymond, Manzoor, Peng; Walsh, Chair)"
 aliases:
   - "Middle Cranial Fossa Approach"
   - "MCF Approach"
@@ -40,6 +46,21 @@ The **Middle Cranial Fossa (MCF) approach** (subtemporal extradural approach) pr
   4. **Garcia-Ibanez Bisection Technique**: The IAC lies along the line bisecting the angle between the GSPN and the arcuate eminence.
   5. Unroof the superior bony wall of the IAC from the porus acusticus to the **lateral fundus**, directly exposing **Bill's bar** and the facial nerve.
 
+*Figure: Middle Cranial Fossa Corridor & Landmark Methods (corridors-mcf.svg, mcf-base.svg) ↗ https://skflx.github.io/oksat-learn.html?g=iac-anatomy&c=approaches*
+
+- **Surgical Landmarks, Fundus Constraints & Dissection Vector (House Clinic Atlas Ch. 3; Kirtane Ch. 31; Sahana 2023; Maina 2007)**:
+  - *Dural Elevation & Boundaries*: Elevate dura from **posterior to anterior** because the **geniculate ganglion is dehiscent in ~16%** of temporal bones (`HCA3 p. 43`). Anterior exposure is bounded by the **middle meningeal artery** (`HCA3 p. 41`), and in an extended MCF approach the **vein of Labbé** must be watched (`HCA3 p. 49`).
+  - *Porus Safe Zone vs Lateral Fundus*: Start drilling medially at the **porus** (the safe zone, where **270°** of bone can be removed; `HCA3 pp. 42, 45`). Laterally, the **basal turn of the cochlea** lies **≤ 1 mm anterior** to the labyrinthine facial nerve, and only **~2.5 mm** separates the cochlear base from the **superior semicircular canal ampulla**, requiring **≤ 2 mm burrs**; the **superior vestibular nerve** can be followed only half the labyrinthine length before reaching the ampulla (`HCA3 p. 45, figs 3.6–3.7`).
+  - *Dural Opening, Dissection & Hidden IAA*: Open the IAC dura **posteriorly**; CN VII lies **on top and in front** (superficial in the anterior canal). Dissect **medial to lateral** to avoid avulsing cochlear fibres at the habenula perforata and to preserve the **internal auditory (labyrinthine) artery**, which typically runs hidden between CN VII and the cochlear nerve (`HCA3 p. 45`).
+  - *Fundal CSF Cap*: A **fundal CSF cap** on T2 MRI (CSF between the lateral tumour pole and the fundus) is a favourable House Clinic predictor for hearing preservation (`HCA3 table 3.2`), whereas lateral fundal extension usually precludes serviceable hearing (`K31`). Hearing preservation also depends on **surgeon experience, tumor size, and nerve of origin (superior vestibular > inferior vestibular)**.
+  - *Complete CN VII Exposure*: In a hearing ear, complete intratemporal facial nerve exposure requires combining the MCF and transmastoid approaches (`J9 fig 9.23`).
+
+| Landmark Method | Anatomical Definition | Measured Angles & Caveats |
+| :--- | :--- | :--- |
+| House (1961) | Follow GSPN posteriorly to geniculate ganglion, then trace labyrinthine segment into IAC | Gentle bone removal required (~16% geniculate dehiscence; cochlea ≤ 1 mm anterior) |
+| Fisch | Angle from arcuate eminence / superior semicircular canal to IAC | 45–60° or ~60° (House Clinic Atlas Ch. 3); 73.5 ± 11.7° on CT (Sahana 2023); arcuate eminence relation is inconstant |
+| Garcia-Ibañez | Bisect angle between arcuate eminence and GSPN | 126 ± 12° on CT, bisector 63 ± 6° (Sahana 2023); simplest and most reliable in cadavers (Maina 2007), though all three angles vary widely |
+
 ```mermaid
 %% Middle Cranial Fossa (MCF) Approach Hierarchy
 flowchart TD
@@ -66,6 +87,7 @@ flowchart TD
 ### Surgical Technique & Critical Safety Checks
 - **Technical Hazards & Limitations**:
   - **Temporal Lobe Retraction**: Prolonged retraction can cause temporal lobe contusion, edema, seizures, or aphasia (in dominant hemisphere); relative contraindication in patients $>65\text{ years}$.
+  - The AAO-HNSF Core Curriculum also lists **encephalomalacia** (more likely in older adults) and **aphasia with left-sided tumors**.
   - **Comparative Cranial Nerve VII Morbidity**: Compared to both the translabyrinthine and retrosigmoid suboccipital corridors, the **middle cranial fossa approach carries the highest relative risk of acute and permanent facial nerve (CN VII) paresis or paralysis**. Because the facial nerve courses anterosuperiorly in the IAC, it sits directly between the surgical trajectory from above and the underlying vestibular schwannoma (arising from the inferior or superior vestibular nerve), mandating careful dissection over and around the mobilized motor trunk.
 
 ## Connected Concepts & Graph Traversal

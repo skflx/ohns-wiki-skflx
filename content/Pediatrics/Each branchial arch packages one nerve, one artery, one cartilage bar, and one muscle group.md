@@ -13,6 +13,10 @@ sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
   - "CummingsPed, Ch23"
   - "CummingsReview2017, Ch6"
+  - "KJLee, Ch47"
+  - "Handbook Ch. 3"
+  - "Hear Res 2013;301:19-26"
+  - "Acta Otolaryngol 2016;136(11):1130-1136"
 aliases:
   - "Branchial Arch Package Rule"
   - "Pharyngeal Arch Embryology"
@@ -57,6 +61,20 @@ The **branchial (pharyngeal) apparatus** develops between the 4th and 7th gestat
     - *Skeletal*: **Cricoid cartilage**, arytenoid cartilages, and corniculate cartilages.
     - *Muscles*: All intrinsic laryngeal muscles (except cricothyroid).
     - *Arterial Fate*: Right pulmonary artery; Left **ductus arteriosus** (ligamentum arteriosum, which anchors the left RLN loop under the aorta).
+
+- **Clefts, Pouches & the Branchial Tract Rule**:
+  - External branchial clefts are lined by ectoderm and internal pharyngeal pouches by endoderm; only the first pharyngeal cleft normally persists in adults (forming the external auditory canal and outer layer of the tympanic membrane), while the fifth arch degenerates (CummingsPed Ch23; KJLee Ch47).
+  - **Branchial Tract Rule**: A branchial cyst (0 openings), sinus (1 opening: skin or pharynx), or fistula (2 openings: both skin and pharynx) courses **deep to derivatives of its own pharyngeal arch and superficial to derivatives of the subsequent arch** (CummingsPed Ch23; KJLee Ch47).
+  - **Ossicular & Arch Nuances**: Arch 1 (CN V2/V3) also forms the short process of the incus; Arch 2 (CN VII) also forms the manubrium of the malleus and long process of the incus, whereas the stapes footplate derives from the otic capsule (CummingsPed Ch23; KJLee Ch47).
+  - **Ossicular Maturation & Lineage Caveat**: Cartilaginous ossicles reach adult size and shape by **~16 weeks** and the manubrium never fully ossifies (Handbook Ch. 3); mouse/chick lineage reviews (Sienknecht, *Hear Res* 2013) suggest mixed cell provenance rather than a strict single-arch split.
+  - **Paratubal Muscle Electromyography (*Acta Otolaryngol* 2016)**: In healthy volunteers, **levator veli palatini** (pharyngeal plexus, X) demonstrated the strongest and longest-acting paratubal activity during opening, while **salpingopharyngeus** was weakest and inactive in some ears (tensor veli palatini, V3, remains the primary dilator).
+- **Pharyngeal Pouch Derivatives (Pouches 1–4)** (CummingsPed Ch23; KJLee Ch47):
+  - **Pouch 1**: Tubotympanic recess (middle ear, eustachian tube, inner layer of the tympanic membrane).
+  - **Pouch 2**: Epithelial lining of the tonsillar fossa and palatine tonsil.
+  - **Pouch 3**: Inferior parathyroid glands (superior portion) and thymus (inferior portion), migrating further inferiorly past Pouch 4.
+  - **Pouch 4**: Superior parathyroid glands; neural crest cells in the ultimobranchial body form calcitonin-secreting parafollicular C cells.
+
+*Figure: Branchial Cleft and Pouch Tracts (branchial-tracts.svg) ↗ https://skflx.github.io/oksat-study.html?m=congenital-neck-masses*
 
 ```mermaid
 %% Branchial Arch Generative Code and Anatomical Derivatives

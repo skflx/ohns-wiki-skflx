@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch19, p.510"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Abbe Lip Switch Flap"
   - "Estlander Flap"
@@ -31,8 +32,11 @@ The **Abbe** and **Estlander** flaps are full-thickness composite cross-lip flap
 
 The reconstructive ladder of the lip dictates initial defect stratification by size:
 - **Defects $<30\%$ ($<1/3$ Lip Width)**: Full-thickness defects measuring less than one-third of the lip width (and up to 35–40% in elderly patients with profound soft-tissue laxity) can be closed by **direct primary closure** in three anatomical layers (oral mucosa, orbicularis oris muscle, and skin/vermilion) using a vertical wedge, shield, or M-plasty excision without microstomia.
+- Refinements include **W-plasty** (redirects the scar to avoid crossing the mental/labiomental crease), **barrel excision** (rounds wedge tips to reduce standing cutaneous deformities), and a **skewed (asymmetric) V-excision** in the lateral lower lip to align with slanted relaxed skin tension lines (RSTLs), whereas central lower lip RSTLs run more vertically.
 - **Defects $30\%\text{ to }65\%$ ($1/3\text{ to }2/3$ Lip Width)**: Mandate composite cross-lip flaps (Abbe for central philtral/labial defects sparing the commissure; Estlander for lateral defects involving the oral commissure) or circumoral rotational flaps (Karapandzic).
 - **Defects $>65\%$ ($>2/3$ Lip Width)**: Require regional cheek advancement (Webster-Bernard) or free tissue transfer (radial forearm or anterolateral thigh free flap).
+- **Orbicularis Oris Realignment**: Failure to realign orbicularis oris muscle fibers along their original orientation allows unbalanced wound contraction during healing, producing a permanent notch at the wet-lip border and impaired sphincteric function.
+- **Labial Artery Submucosal Course**: Cadaveric dissections show the superior labial artery runs submucosally in **~81%** (intramuscular in ~19%) and sits within **10 mm** of the free lip margin near the midline, while the inferior labial artery is submucosal in **~87%**.
 
 ```mermaid
 %% Abbe vs Estlander Cross-Lip Flap Decision Framework
@@ -56,7 +60,11 @@ flowchart TD
 ### Abbe vs Estlander Comparison
 1. **Abbe Flap (Lip Switch)**:
    - Reconstructs **central defects** of the upper or lower lip that do not involve the oral commissure (especially philtral [[Gonzalez-Ulloa facial aesthetic subunits guide complete subunit reconstruction|subunit]] defects).
+   - The flap is pedicled on the **contralateral labial artery** relative to the defect (e.g., a left lower lip defect is reconstructed from the upper lip on the right superior labial artery), with **donor flap width equal to one-half the defect width** (and height equal to defect height) measured **before orbicularis oris retraction** distorts apparent width, so both lips heal to equal width.
    - The flap is rotated $180^\circ$ into the defect; the pedicle bridges the oral aperture for **$2\text{–}3\text{ weeks}$** before division.
+   - During the pedicle phase (~21 days), the patient is kept on a liquid or soft diet because the pedicle restricts mouth opening.
+   - **Reinnervation**: Although initially denervated, motor and sensory function typically return over **approximately 1 year (6–12 months)** via recipient-bed reinnervation without special neuromuscular retraining.
+   - **Extended Abbe Flap**: Incorporates a **vertical labiomental branch** of the inferior labial artery to extend coverage to the columella, perialar area, or premaxilla when adjacent cheek tissue is inadequate.
 2. **Estlander Flap**:
    - Reconstructs **lateral defects involving the oral commissure**.
    - Rotates tissue around the commissure in a single stage. Results in a blunted, rounded oral commissure requiring secondary **commissuroplasty**.

@@ -13,6 +13,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch35, p.681"
+  - "CummingsPed, Ch25"
+  - "KJLee, Ch47"
+  - "AAP2019, Pediatrics 143:e20183475 (PMID 30584062)"
 aliases:
   - "Subglottic Hemangioma"
   - "Pediatric Airway Hemangioma"
@@ -42,8 +45,10 @@ aliases:
   - **Cutaneous "Beard Distribution" Association**: $50\%$ of infants have concurrent **cutaneous hemangiomas**; lesions across the **$V_3$ dermatomal "beard distribution"** (preauricular, mandibular body, chin, lower lip, anterior neck) carry a **$50\%\text{–}60\%$ risk** of synchronous symptomatic airway involvement (**PHACE syndrome screening mandatory** with brain MRI/MRA and echocardiogram).
 - **Endoscopic Appearance & Biopsy Contraindication**:
   - Direct laryngoscopy and bronchoscopy (DLB) reveals a smooth, compressible, non-ulcerated submucosal reddish-pink or bluish mass typically located in the **left posterolateral subglottis** ($>80\%$). **Diagnostic biopsy is strictly contraindicated** due to high-flow capillary/venous channels risking fatal intraluminal airway hemorrhage and asphyxiation.
+  - During bronchoscopy, intubation prior to visualization must be avoided because the endotracheal tube can compress and obscure the lesion (KJLee Ch47).
 - **Medical Treatment Standard of Care (Oral Propranolol)**:
   - **Pre-Treatment Screening & Dosing**: Obtain baseline vitals and **ECG** (rule out heart block or prolonged QTc) and assess reactive airway history. Initiate on Day 1 at $1.0\text{ mg/kg/day}$ divided BID, escalating on Days 2–3 to **$2.0\text{–}3.0\text{ mg/kg/day}$ divided BID/TID administered with or immediately after feeds** (to prevent hypoglycemia; monitor for bradycardia/hypotension). Non-selective beta-blockade induces immediate vasoconstriction, downregulates VEGF/bFGF, and triggers capillary endothelial apoptosis, achieving **$>95\%$ resolution**.
+  - Up to **50% of patients** still require a procedure eventually (CummingsPed Ch25; AAP2019).
 
 ```mermaid
 %% Subglottic Hemangioma Presentation and Propranolol Protocol

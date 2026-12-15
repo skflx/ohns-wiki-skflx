@@ -10,6 +10,11 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "CummingsReview2017, Ch2"
+  - "CummingsPed2021, Ch16"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §43"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §52"
 aliases:
   - "Non-EPI DWI MRI"
   - "Diffusion Weighted MRI Cholesteatoma"
@@ -36,6 +41,15 @@ aliases:
 - **Superiority over Standard EPI-DWI**:
   - Conventional EPI-DWI suffers from severe magnetic susceptibility artifacts at the air-bone interfaces of the temporal bone, causing false positives and distortion.
   - **Non-EPI DWI eliminates susceptibility artifacts**, achieving a **sensitivity of $>90\text{–}95\%$ and specificity of $>95\%$** for lesions down to **$\mathbf{2.0\text{–}3.0\text{ mm}}$**.
+  - Non-EPI DWI also reduces the need for routine second-stage CWU surgery.
+- **Clinical Diagnosis & Preoperative Imaging Indications**:
+  - Cholesteatoma is diagnosed **clinically on physical exam (otomicroscopy)**; routine CT or MRI is not required to establish the diagnosis.
+
+| Modality | Key Indications & Diagnostic Discriminators |
+| :--- | :--- |
+| Noncontrast HRCT temporal bone (axial and coronal) | Surgical planning and mandatory for 5 red-flag symptoms (headache, vertigo, facial nerve paralysis, severe SNHL, sudden deafness). Both tympanosclerosis and attic cholesteatoma show soft-tissue density, but attic cholesteatoma erodes the scutum whereas tympanosclerosis does not |
+| Contrast-enhanced CT + MRI | Required in addition to noncontrast temporal bone CT whenever intracranial complications are suspected |
+| Non-EPI DWI (HASTE) MRI | Detects residual or recurrent keratin as bright hyperintense restricted diffusion without EPI skull-base susceptibility artifact; reduces routine second-stage CWU surgery |
 
 ```mermaid
 %% Non-EPI DWI MRI Recidivism Surveillance

@@ -11,6 +11,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Pediatric Otolaryngology Core Principles"
+  - "CummingsPed2021, Ch12"
+  - "CummingsPed2021, Ch13"
+  - "Miller & Kim, OHSU Pediatric Otolaryngology Teaching Notes (cCMV & Oregon HB 2685)"
 aliases:
   - "Congenital CMV Hearing Loss"
   - "cCMV SNHL Diagnosis and Treatment"
@@ -34,6 +37,20 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 **Cytomegalovirus (cCMV)**, a double-stranded DNA herpesvirus, is the leading non-genetic cause of sensorineural hearing loss and neurodevelopmental disability in children:
+
+- **Epidemiology & Course (Miller & Kim; CummingsPed2021 Ch. 12)**:
+  - Affects **~1 in 200 US births (0.5–1.7% of newborns)**; asymptomatic infants outnumber symptomatic infants **~9:1**, and **at least 1 in 5** infected infants develops long-term sequelae (hearing loss commonest).
+  - Hearing loss occurs in **up to 75% of symptomatic** and **10–15% of asymptomatic** infants; **over 40%** of children with cCMV pass the newborn hearing screen, and **more than half** of infants with loss at birth progress.
+- **Diagnostic Window, Confirmation & Imaging (Miller & Kim; CummingsPed2021 Ch. 12–13)**:
+  - Collect **saliva PCR at least 90 minutes after breastfeeding** (breast milk CMV causes false positives) and confirm positive results with **urine PCR**, all within **21 days**. After 3 weeks, stored newborn **dried blood spot** PCR has only **34% sensitivity** (99.9% specificity; Oregon stores blood spots for **1 year**, requiring parental release).
+  - Classic clinical clues include petechiae ("blueberry muffin" rash), hepatosplenomegaly, and microcephaly; **head ultrasound** is the first imaging study after a positive test (**MRI** if abnormal or CNS signs), looking for **periventricular calcifications, polymicrogyria, white matter signal/cysts, leukomalacia, lissencephaly, or schizencephaly**.
+  - Post-diagnosis workup bundle: **CBC with differential, CMP, ophthalmology within 2 weeks, head ultrasound, diagnostic ABR regardless of newborn screen result, early intervention referral, and pediatric ID if symptomatic**.
+- **Antiviral Nuances & Screening Policy (CummingsPed2021 Ch. 12; Miller & Kim)**:
+  - Kimberlin 2015 established **6 months** of oral valganciclovir (over 6 weeks) started within the **first month** for symptomatic infants (earlier 6-week IV ganciclovir trial <30 days showed **0% vs 41%** hearing deterioration at 6 months). **Maternal hyperimmune globulin** failed in a phase III trial.
+  - **Hearing-targeted vs Universal Screening**: Hearing-targeted CMV testing (first adopted in **Utah in 2013**) detected **57%** of CMV-related SNHL at birth while **missing 43%** plus all late-onset cases (Fowler 2017); universal screening (implemented in **Minnesota and Connecticut**) costs **~5x more per cCMV case** and **~28x more per hearing-loss case** (Gantt).
+  - **Oregon House Bill 2685**: Directs testing within **14 days of birth** (ideally before discharge) with results reported to parents and PCP and insurer coverage once CMV is on the newborn blood spot panel.
+
+*Figure: Congenital CMV diagnosis, treatment, and monitoring timeline (cmv-clock.svg) ↗ https://skflx.github.io/oksat-study.html?m=pediatrics*
 
 ```mermaid
 %% Congenital CMV Diagnostic and Treatment Pathway

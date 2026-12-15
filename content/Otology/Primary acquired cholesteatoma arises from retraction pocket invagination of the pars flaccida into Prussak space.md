@@ -10,6 +10,13 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee, Ch54, p.1093"
+  - "CummingsReview2017, Ch2"
+  - "CummingsPed2021, Ch16"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 8"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §46"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §47"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §48"
 aliases:
   - "Primary Acquired Cholesteatoma"
   - "Pars Flaccida Cholesteatoma"
@@ -33,11 +40,23 @@ aliases:
   - **Medial Boundary**: Neck of the malleus.
   - **Superior Boundary**: Lateral malleolar fold / scutum.
   - **Inferior Boundary**: Lateral process of the malleus.
+
+*Figure: Coronal Attic and Prussak Space Boundaries (coronal-attic.svg) ↗ https://skflx.github.io/oksat-learn.html?g=ear-anatomy&c=spaces*
 - **Pathogenesis & Spread Patterns**:
   1. Chronic [[Eustachian tube dysfunction divides into dilatory and patulous forms with opposite treatment goals|Eustachian tube dysfunction]] creates negative epitympanic pressure.
   2. Pars flaccida retracts into Prussak's space; desquamated keratin accumulates, preventing normal self-cleaning.
   3. Osteolytic osteoclast activation (driven by TNF-alpha, IL-1, collagenases) erodes the **scutum (outer attic wall)**.
   4. Expands through the **posterior pouch of von Tröltsch** into the **epitympanum (attic)**, engulfing the incus body and malleus head, then spreads posteriorly into the **aditus ad antrum** and **mastoid antrum**.
+- **Molecular Biology & Additional Acquired Mechanisms**:
+  - Cholesteatoma matrix exhibits a characteristic biological triad driving expansion and bone erosion: **elevated basal keratinocyte proliferation (Ki-67 and MIB-1)**, **decreased apoptosis**, and **elevated matrix metalloproteinases (MMPs)**.
+  - Primary acquired cholesteatoma is strongly associated with **mastoid hypopneumatization, purulent discharge, and a tendency to be bilateral**. Additional acquired mechanisms beyond retraction pockets and marginal migration include **basal cell hyperplasia** (ingrowth through a basement membrane defect) and **epithelial migration without contact inhibition**.
+- **Pediatric vs Adult Acquired Cholesteatoma**:
+
+| Feature | Pediatric | Adult |
+| :--- | :--- | :--- |
+| Dominant acquired origin | Pars tensa 2x more likely than pars flaccida, causing early incus and stapes erosion | Pars flaccida / posterior epitympanum most common |
+| Congenital vs acquired | Acquired much more common; even 3- to 4-year-olds can have extensive bone erosion | Overwhelmingly acquired |
+| Mastoid pneumatization | Underdeveloped / smaller mastoid volume is the norm in both congenital and acquired disease (Cummings Pediatric; Sanna describes cellular pediatric mastoids) | Strong association with mastoid hypopneumatization |
 
 ```mermaid
 %% Primary Acquired Cholesteatoma Prussak Space Ingress
@@ -61,7 +80,9 @@ flowchart TD
 ```
 
 - **Audiometric Patterns & Clinical Significance**:
+  - **Fetid otorrhea and hearing loss** are the primary presenting complaints.
   - *Conductive Hearing Loss (CHL)*: The most frequent presentation, resulting from ossicular chain discontinuity (most commonly erosion of the **incus long process** and stapes superstructure) or mass loading of the tympanic membrane. Paradoxically, extensive keratin debris can bridge an ossicular gap, yielding deceptively normal hearing until suction clearance.
+  - *Cholesteatoma hearer*: This deceptively normal hearing is termed the **"cholesteatoma hearer"**; counsel patients preoperatively that hearing may worsen immediately after disease removal.
   - *Mixed or Sensorineural Hearing Loss (SNHL)*: Signals advanced, aggressive disease with inner ear involvement. The emergence of SNHL or down-sloping bone-conduction thresholds indicates **[[Labyrinthine fistula from cholesteatoma erosions most frequently involves the lateral semicircular canal|labyrinthine fistula]]** (most commonly erosion of the lateral semicircular canal), toxic labyrinthitis from bacterial toxins diffusing across the round window membrane, or direct otic capsule osteolysis.
 
 ### Surgical Technique & Critical Safety Checks

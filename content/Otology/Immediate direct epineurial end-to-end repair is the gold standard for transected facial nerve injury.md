@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch28, p.538"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
 aliases:
   - "Direct Nerve Repair"
   - "Epineurial Neurorrhaphy"
@@ -61,6 +62,7 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Realistic Recovery Expectations**: Following complete transection and repair, the best possible functional outcome is **House-Brackmann Grade III** (mass movement with synkinesis); Grade I or II recovery is biologically impossible due to non-specific axonal misdirection.
+- **72-Hour Distal Excitability Window & Benchmark (AAO-HNSF Facial Reanimation)**: Returning to the operating room within **72 hours** of unrecognized transection is critical because distal nerve branches retain electrical excitability for ~48–72 hours before Wallerian degeneration completes, allowing nerve-stimulator identification in an edematous field. Expected outcome after primary epineural repair or cable grafting is **HB Grade III in at least 50% of cases**.
 
 ## Connected Concepts & Graph Traversal
 - **🔗 Dynamic Reanimation Alternative (FPRS)**: [[The masseteric nerve provides a dense motor donor for single-stage facial reanimation|Masseteric Nerve Transfer]]

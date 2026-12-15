@@ -10,6 +10,12 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Pediatric Neck Masses & Congenital Cysts"
+  - "Glasscock Ch. 1–2"
+  - "Handbook Ch. 3"
+  - "Baker, Local Flaps in Facial Reconstruction, 3e, Ch. 22"
+  - "Laryngoscope 2020;130(10):2467-2474"
+  - "CummingsPed2021, Ch18"
+  - "StatPearls, Otoplasty (NBK538320, 2025-02-03)"
 aliases:
   - "Auricular Hillocks of His"
   - "Embryology of the Pinna"
@@ -33,6 +39,20 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 The external ear develops during the **sixth week of embryonic gestation** through the proliferation of six distinct mesenchymal swellings called the **auricular hillocks of His**, flanking the first [[Each branchial arch packages one nerve, one artery, one cartilage bar, and one muscle group|branchial]] (pharyngeal) groove:
+
+- **Growth Milestones & Normal Auricular Proportions (Glasscock Ch. 1; Handbook Ch. 3; Baker Ch. 22)**:
+  - The hillocks fuse into an anterior and posterior fold, reaching adult configuration by the **fifth fetal month** and approximately **85% of adult size by age 5** (Handbook Ch. 3).
+  - *Standard Adult Proportions*: Height **5.5–6.5 cm**, width approximately **55% of height**, long axis tilted **~15° posteriorly**, conchoscaphal angle **~90°**, and auriculocephalic angle **20–30°**.
+- **Arch Origin Appraisal (Handbook Ch. 3; Veugen et al., *Laryngoscope* 2020)**:
+  - The Handbook notes that derivatives of hillocks 4–6 remain controversial (its table assigns hillock 4 to crus of antihelix, 5 to antihelix, and 6 to antitragus and lobule). A 3D reconstruction study of 22 human embryos (stages 13–23, *Laryngoscope* 2020) argued from facial nerve innervation that almost the entire auricle except the tragus and anterior canal is second-arch derived, though nerve territory does not prove cell lineage.
+- **Four-Quadrant Canal Infiltration (Glasscock Ch. 2)**:
+  - Because Arnold nerve (X) and facial nerve sensory twigs enter the concha and posterior canal from deep inside a peripheral ring block, Glasscock adds cartilaginous canal infiltration in four quadrants (**2, 4, 8, and 10 o'clock**) for canal surgery.
+- **Auricular Migration & Free Ear Fold (CummingsPed2021 Ch. 18)**:
+  - The auricular complex begins low in the neck and ascends during **weeks 8–12** as the mandible grows, which explains why mandibular hypoplasia and low-set malformed ears co-occur in first-arch syndromes.
+  - Newer embryologic work credits a **free ear fold behind the second-arch hillocks** with forming the helix and scapha, and notes that the **lobule** is the least vulnerable subunit (some lobule is almost always present even in severe microtia).
+- **First-Arch Lineage & Auricular Block Timing (StatPearls NBK538320)**:
+  - Hillocks 1–3 share their first pharyngeal arch origin with **Meckel cartilage**, explaining why microtia travels with **hemifacial microsomia**.
+  - When performing an auricular ("diamond") ring block for otoplasty, **measure auricular prominence before injecting**, because large anesthetic volumes—especially anteriorly—distort auricular contour.
 
 ```mermaid
 %% Six Auricular Hillocks of His Embryology

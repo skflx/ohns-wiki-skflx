@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch8, p.185"
+  - "ICAR-AR 2023 (Wise et al., Int Forum Allergy Rhinol 2023)"
 aliases:
   - "Vidian Neurectomy"
   - "Posterior Nasal Nerve (PNN) Ablation"
@@ -56,6 +57,7 @@ flowchart TD
 - Dissect the posterior wall of the maxillary sinus and anterior sphenoid face.
 - Identify the **Vidian canal** at the junction of the pterygoid process and sphenoid body (inferomedial to the foramen rotundum).
 - Cauterize and transect the nerve bundle within the canal aperture with bipolar cautery.
+- *Complication & Durability Profile (ICAR-AR 2023)*: Vidian neurectomy risks include **dry eye, palatal or lip numbness, and nasal dryness**, with **uncertain long-term durability**. Distal **posterior nasal nerve (PNN) cryoablation or radiofrequency** targets the same secretomotor supply with listed risks of **epistaxis and transient facial pain**.
 
 ## Connected Concepts & Graph Traversal
 - **Autonomic Foundations**: [[The Vidian nerve carries parasympathetic secretomotor and sympathetic vasomotor fibers|Vidian Nerve Neuroanatomy]]

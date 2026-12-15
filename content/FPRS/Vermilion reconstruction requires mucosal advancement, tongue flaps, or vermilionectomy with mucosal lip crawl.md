@@ -11,6 +11,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "BakerFlaps3e, Ch19, p.482"
+  - "Krane — Lip Reconstruction Study Guide"
 aliases:
   - "Vermilion Reconstruction Techniques"
   - "Labial Mucosal Advancement Flap"
@@ -32,6 +33,7 @@ Vermilion defects disrupt both the dry-wet mucosal transition and the protective
 
 Surgical restoration relies on [[Advancement flaps recruit adjacent tissue laxity along a linear vector without rotation|advancement flap]] biomechanics or interpolated mucosal transfer:
 - **Labial Mucosal Advancement Flap**: The primary workhorse for partial-to-total transverse vermilion defects (including post-vermilionectomy for actinic cheilitis). A horizontal mucosal incision is made along the gingivolabial border or labial sulcus; dissection proceeds deep to the minor salivary glands directly over the orbicularis oris. To protect sensation, dissection utilizes selective spreading to preserve traversing neurovascular structures. The mobilized mucosa is advanced forward across the free lip border and sutured to the anterior vermilion cutaneo-mucosal junction. Potential complications include post-contraction rounding of the lip margin and slight hyperpigmentation (a deeper red tint compared to weathered natural vermilion).
+- Carrying the minor salivary glands with the flap provides bulk and preserves mucosal moisture; because the reconstructed red lip is thinner than native vermilion, some surgeons augment with a **supraclavicular dermal-fat graft** placed under the flap to restore bulk.
 - **Mucosal V-Y Island Advancement Flap**: Indicated for focal or volume-deficient vermilion notches. Designed with a mucosal V-incision pointed toward the gingivolabial sulcus, elevated on a submucosal/muscular soft-tissue stalk, and advanced vertically or horizontally to fill the contour gap.
 - **Cross-Lip Mucosal Switch Flap**: Single-pedicled or bipedicled ("bucket handle") mucosal bands harvested from the opposing lip posterior to the vermilion line. Incorporated into large defects and divided at 2 to 3 weeks.
 - **Interpolated Tongue Flaps**: Utilized when severe traumatic loss or prior radiation precludes local labial tissue recruitment. Ventral tongue flaps are rotated onto the lower lip, while dorsal flaps resurface the upper lip. Flap pedicles remain attached across the oral aperture for 3 weeks prior to division and final contour inset.

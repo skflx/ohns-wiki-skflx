@@ -11,6 +11,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.6–7"
+  - "Otolaryngol Clin North Am 2016;49(5):1097-1106"
+  - "Ann Otol Rhinol Laryngol 2002;111(6):530-536"
 aliases:
   - "Patulous Eustachian Tube Syndrome"
   - "Autophony and Respiratory Tinnitus"
@@ -34,6 +36,10 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 The **cartilaginous Eustachian tube** (medial two-thirds) is normally closed at rest by the passive elastic recoil of tubal cartilage, [[Pulsatile tinnitus is differentiated into arterial and venous etiologies by auscultation, jugular compression, and targeted vascular imaging|venous]] plexus turgor, and the **Ostmann fatty pad** situated anterolaterally:
+
+- **Cartilaginous Wall & Lumen Microanatomy (Leuwer, *Otolaryngol Clin North Am* 2016; Ishijima et al., *Ann Otol Rhinol Laryngol* 2002)**:
+  - The tubal cartilage forms the **craniomedial wall** (with a **medial lamina** and **lateral lamina**), while a **membranous wall** completes the **inferolateral** side.
+  - The cartilaginous lumen is divided into two functional compartments: **Rüdinger safety canal** and the **auxiliary gap**.
 
 ```mermaid
 %% Patulous Eustachian Tube Diagnostic and Therapeutic Pathway

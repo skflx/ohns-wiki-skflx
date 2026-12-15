@@ -11,6 +11,9 @@ modified: 2026-11-20
 status: complete
 sources:
   - "CummingsPed, Ch12, p.1"
+  - "CummingsPed2021, Ch12"
+  - "CummingsReview2017, Ch6"
+  - "JCIH 2019 Position Statement"
 aliases:
   - "Newborn Hearing Screening"
   - "EHDI"
@@ -32,6 +35,15 @@ aliases:
 - Screening technology maps to nursery: OAE misses neural (auditory neuropathy) disease; **well-baby screens often use OAE, NICU graduates require ABR** — prolonged NICU stay, hyperbilirubinemia, and aminoglycosides enrich for neuropathy-spectrum disease.
 - **Congenital CMV** is the leading nongenetic cause: a failed screen triggers saliva/urine CMV PCR **within the first three weeks of life** — after that window, congenital cannot be separated from postnatal acquisition; dried blood spot retrieval is the late-window salvage.
 - 'Passed the newborn screen' is not immunity: delayed-onset and progressive losses (CMV, EVA/Pendred, GJB2 variants) mandate re-testing any child with language delay or parental concern.
+- **JCIH 2019 & Screening Metrics (CummingsPed2021 Ch. 12; JCIH 2019)**:
+  - JCIH 2019 retains **1-3-6** as the benchmark and encourages states already meeting it to target **1-2-3 months**; risk-factor screening alone identifies at most half of congenital hearing loss.
+  - AABR uses a **30–45 dB HL** click (lower false-positive/referral rates and less middle-ear interference, though it may miss mild loss); published referral rates are **5.8%** (TEOAE), **1.6%** (two-step TEOAE then AABR), and **0.8%** (AABR). Screen **>=12 hours after birth**, ideally near discharge.
+  - **22–30%** of children who pass the newborn screen are later diagnosed with hearing loss (and **24%** of infants who fail OAE then pass AABR have hearing loss on diagnostic testing). Children with any JCIH risk indicator (caregiver concern, family history, NICU >5 days, ototoxic drugs, TORCH infection, craniofacial anomaly, syndrome, postnatal infection, temporal bone fracture, chemotherapy) require **diagnostic audiology at 24–30 months regardless of passing the screen**.
+- **Middle Ear Effusion & Etiologic Workup Sequence (CummingsPed2021 Ch. 12)**:
+  - Middle ear effusion is present in **55–65%** of infants who fail the newborn screen, yet **~11%** still have underlying SNHL; therefore, complete a **frequency-specific tone-burst ABR with air and bone conduction** rather than attributing the referral to fluid. Allow **~3 months** for effusion clearance before tympanostomy tubes (earlier in high-risk infants such as Down syndrome or NICU graduates).
+  - **Idiopathic SNHL Workup**: Test **CMV first regardless of laterality** (confirmed/probable CMV in **30%** of 83 children, lowest cost per diagnosis except in ANSD where imaging was cheapest). If CMV-negative: **bilateral loss -> genetic testing**; **unilateral or asymmetric loss -> imaging (MRI preferred)**.
+
+*Figure: Newborn hearing screen to etiologic workup (screen-to-workup.svg) ↗ https://skflx.github.io/oksat-study.html?m=pediatrics*
 
 ```mermaid
 %% EHDI OneThreeSix Screening and Early CMV Protocol

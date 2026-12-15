@@ -11,6 +11,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.22–24"
+  - "Glasscock Ch. 2"
+  - "Handbook Ch. 3"
 aliases:
   - "Stapedius Acoustic Reflex Arc"
   - "Acoustic Reflex Decay Test"
@@ -34,6 +36,10 @@ aliases:
 ## Core Clinical & Mechanistic Principles
 
 The **stapedius acoustic reflex** is an involuntary, bilateral [[Tympanometry classifies middle ear compliance and pressure into Jerger Types A, As, Ad, B, and C|middle]] ear muscle contraction triggered by high-intensity acoustic stimuli ($70\text{ to }100\text{ dB HL}$ above pure-tone threshold) designed to attenuate low-frequency sound transmission:
+
+- **Stapedius Muscle Anatomy & Insertion Discrepancy (Glasscock Ch. 2; Cummings Review Ch. 2; Handbook Ch. 3)**:
+  - The stapedius lies in a vertical sulcus in the posterior tympanic wall beside the mastoid facial nerve, with its tendon exiting the **pyramidal eminence** to pull the stapes posteriorly (second-arch muscle, CN VII nerve to stapedius).
+  - *Source Discrepancy*: Insertion is reported on the stapes **neck** (Cummings Review), **posterior crus** and occasionally head (Glasscock), or **posterior capitulum / posterior crus** (Handbook).
 
 ```mermaid
 %% Acoustic Reflex Arc and Retrocochlear Diagnostics

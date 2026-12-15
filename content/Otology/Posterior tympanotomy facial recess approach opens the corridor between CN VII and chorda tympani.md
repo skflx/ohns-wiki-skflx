@@ -11,6 +11,10 @@ status: complete
 sources:
   - "KJLee, Ch43, p.781"
   - "KJLee, Ch43, p.770"
+  - "Kirtane, Otology and Neurotology (2013), Ch. 16"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §53"
+  - "Myers Ch. 134"
+  - "Glasscock Ch. 2"
 aliases:
   - "Facial Recess Approach"
   - "Posterior Tympanotomy"
@@ -49,6 +53,8 @@ A **posterior tympanotomy (facial recess approach)** opens a direct $2\text{–}
 - **Chorda Tympani Course & Apertures**:
   - *Entrance (Iter Chordae Posterius)*: The chorda tympani emerges from the descending facial canal and enters the posterior middle ear cavity through a discrete bony aperture termed the **iter chordae posterius** (posterior aperture of the chordal canaliculus), located just lateral to the pyramidal eminence at the level of the upper third of the tympanic membrane.
   - *Exit (Petrotympanic / Huguier Fissure)*: After crossing the medial neck of the malleus and lateral surface of the incus long process, the chorda exits the middle ear anteriorly through the **petrotympanic fissure (Glaserian fissure / Huguier canal)** to enter the infratemporal fossa, joining the lingual nerve.
+  - *Petrotympanic Fissure Contents (Glasscock Ch. 2)*: The petrotympanic fissure also transmits the **anterior malleal ligament** (with the anterior process) and the **anterior tympanic artery** (Glasscock Ch. 2).
+  - *Safest Entry Point*: After thinning the posterior canal wall, enter the facial recess **superiorly just below the incus buttress**, where the corridor is widest, drilling parallel to the nerve (Myers Ch. 134).
 
 - **Distinction from Sinus Tympani**:
   - The **facial recess lies LATERAL** to the vertical facial nerve.
@@ -83,6 +89,8 @@ flowchart TD
 *Figure: Posterior tympanotomy opens the 2–3 mm facial recess lateral to the mastoid facial nerve between the chorda tympani and fossa incudis, exposing the mesotympanum, stapes, and round window niche for cholesteatoma clearance and cochlear implant insertion. Source: KJLee; this note.*
 
 ### Boundary-Derived Complications & Safety Rules
+- **Lateral Semicircular Canal (LSCC) Proximity**: During CWU posterior tympanotomy, the **LSCC lies just superomedial to the second genu** and must not be inadvertently opened.
+- **Middle Ear Silastic Sheeting**: Placing **Silastic sheeting** through the facial recess toward the Eustachian tube prevents adhesions between the TM graft and denuded medial wall and promotes mucosal regeneration prior to staged second-look surgery.
 - **Chorda Tympani Injury**: Over-lateral drilling stretches or transects the chorda, causing temporary metallic dysgeusia or anterior tongue numbness.
 - **Incus Buttress Fracture**: Chipping the buttress destabilizes the incus or transmits mechanical vibration to the stapes.
 - **Thermal Facial Nerve Damage**: Drilling bone overlying CN VII without copious continuous irrigation transmits heat through intact bone and risks **thermal neuropraxia**; skeletonize with diamond burrs under cold saline flow.

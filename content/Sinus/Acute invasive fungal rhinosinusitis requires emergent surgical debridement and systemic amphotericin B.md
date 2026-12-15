@@ -10,6 +10,7 @@ modified: 2026-11-30
 status: complete
 sources:
   - "CummingsReview2017, Sinus"
+  - "EPOS 2020 (Fokkens et al., Rhinology 2020;58 Suppl 29:1–464)"
 aliases:
   - "Acute Invasive Fungal Rhinosinusitis (AIFRS)"
   - "Mucormycosis & Invasive Aspergillosis"
@@ -30,6 +31,7 @@ aliases:
 **Acute Invasive Fungal Rhinosinusitis (AIFRS)** is a catastrophic, rapidly progressive, life-threatening angioinvasive infection occurring primarily in **immunocompromised hosts** (prolonged neutropenia from hematologic malignancy, solid organ transplant, or uncontrolled diabetic ketoacidosis).
 
 Mortality exceeds **$50\text{–}80\%$** without immediate surgical and medical intervention.
+- **EPOS 2020 Host & Diagnostic Metrics**: Immunocompromise is present in almost all cases (**diabetes in $\sim 50\%$**, **hematologic malignancy in $\sim 40\%$**). **Loss of mucosal contrast enhancement** (from angioinvasive thrombosis and infarction) is approximately **$86\%$ sensitive on MRI versus $69\%$ on CT**. Serum **PCR and galactomannan** aid diagnosis in invasive aspergillosis.
 
 ```mermaid
 %% AIFRS Diagnostic and Emergent Management Protocol

@@ -10,6 +10,8 @@ modified: 2026-11-20
 status: complete
 sources:
   - "BakerFlaps3e, Facial Plastic and Reconstructive Surgery"
+  - "AAO-HNSF Otolaryngology Core Curriculum — Facial Reanimation (Lu, Baddour, Coviello)"
+  - "OKSAT facial-trauma-evaluation (PGY-2 Trauma Crash Course, KLS Martin)"
 aliases:
   - "Direct Epineural Neurorrhaphy"
   - "Cable Nerve Grafting"
@@ -30,6 +32,8 @@ aliases:
 When acute facial nerve (CN VII) transection occurs, **direct primary epineural neurorrhaphy** or **interposition cable nerve grafting** provides the highest rate of functional axonal regeneration.
 
 Timing is critical: reinnervation must occur **within 12 to 18 months** before irreversible motor endplate atrophy and fibrotic myocyte replacement take place.
+
+In acute facial nerve branch lacerations, surgical repair should be performed **within 72 hours**, while the distal nerve stump still responds to a nerve stimulator.
 
 ```mermaid
 %% Facial Nerve Neurorrhaphy and Cable Graft Timing
@@ -52,6 +56,7 @@ flowchart TD
 ### Microscopic Craft Standards
 - **Fascicular Alignment**: Trim epineural sleeve; place 3 to 5 interrupted **9-0 or 10-0 [[Monofilament versus braided absorbable and non-absorbable sutures have distinct tissue reactivity|monofilament nylon]] sutures** through the epineurium without penetrating the endoneurium.
 - **Fibrin Glue Seal**: Fibrin sealant stabilizes the coaptation site and prevents axonal egress.
+- **72-Hour Window, Additional Cable Donors & Outcome Benchmark (AAO-HNSF Facial Reanimation)**: Acting within **72 hours** of acute transection preserves distal electrical excitability prior to Wallerian degeneration (48–72 hours), enabling stimulator localization in an edematous field. In addition to great auricular and sural nerves, cable graft donors include the **lateral antebrachial cutaneous nerve** and the **motor nerve to vastus lateralis** (for larger caliber mismatches). Expected outcome is **HB Grade III in at least 50% of cases**.
 
 ## Connected Concepts & Graph Traversal
 - **Nerve Transfer**: [[The masseteric nerve provides a dense motor donor for single-stage facial reanimation|Masseteric Nerve Transfer]]

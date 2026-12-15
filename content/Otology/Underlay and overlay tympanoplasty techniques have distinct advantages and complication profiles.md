@@ -10,6 +10,12 @@ modified: 2026-11-09
 status: complete
 sources:
   - "KJLee"
+  - "Jackler, Ear Surgery Illustrated (2019), Ch. 5"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §39"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §40"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §41"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §44"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §53"
 aliases:
   - "Underlay Tympanoplasty"
   - "Overlay Tympanoplasty"
@@ -36,6 +42,10 @@ Surgical closure of tympanic membrane perforations utilizes two primary anatomic
   - The squamous epithelium is completely stripped off the lateral surface of the TM and anterior canal wall; the graft is placed **lateral to the fibrous layer and annulus** but medial to the repositioned canal skin.
   - *Advantages*: Highest graft take rate ($>95\%$) for total, anterior, or revision perforations with no residual rim.
   - *Disadvantages*: Technically demanding, prolonged healing, risk of **anterior blunting** (blunting of anterior sulcus causing conductive hearing loss), **lateralization of the graft** away from the malleus, and **epithelial pearl inclusion cysts**.
+- **Outcomes, Approach Selection & Role of Mastoidectomy**:
+  - Microsurgical repair of chronic TM perforation achieves **>90% success** in experienced hands, with **~5% reperforation** (revision indicated after a few months).
+  - In chronic otitis media **without cholesteatoma**, **tympanoplasty alone** yields the same graft failure rate and postoperative hearing status as tympanoplasty plus cortical mastoidectomy.
+  - Perforations posterior to the malleus can be approached transcanally, whereas anterior perforations are best approached postauricularly for visualization.
 
 ```mermaid
 %% Underlay vs Overlay Tympanoplasty Technique Matrix
@@ -60,6 +70,9 @@ flowchart TD
 
 ### Surgical Technique & Critical Safety Checks
 - **Over-Under Technique**: Graft placed medial to the malleus handle but lateral to the anterior annulus, combining stability with low blunting risk.
+- **Absolute Contraindications & Staging Red Lines**:
+  - Elective myringoplasty is **contraindicated in an only-hearing ear** because of surgical risk to the sole hearing ear.
+  - In **tympanosclerosis with TM perforation and stapes fixation**, surgery must be **staged**: perform myringoplasty first, followed by stapedotomy a few months later (never open the vestibule through an unhealed perforation).
 
 ## Connected Concepts & Graph Traversal
 - **Medial Underlay Fascia Craft**: [[Medial underlay fascia grafting avoids anterior blunting and lateral graft displacement|Medial Underlay Fascia Grafting]]

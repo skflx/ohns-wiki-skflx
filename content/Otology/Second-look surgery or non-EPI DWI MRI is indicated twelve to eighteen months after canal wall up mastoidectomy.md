@@ -10,6 +10,7 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.12–14"
+  - "Sanna, Color Atlas of Endo-Otoscopy (2017), §53"
 aliases:
   - "Second-Look Surgery"
   - "Planned Revision Tympanoplasty"
@@ -37,7 +38,9 @@ Following a Canal Wall Up (CWU) mastoidectomy for extensive cholesteatoma, a str
 - **Modern Management Algorithm**:
   1. Perform **[[Non-echo-planar diffusion-weighted MRI detects recurrent and residual cholesteatoma as small as two millimeters|non-EPI DWI MRI]] at 12–18 months**.
   2. If MRI is **negative** and TM is healthy: Continue annual clinical/MRI surveillance, avoiding surgery.
+     - Also continue regular **otoscopic follow-up for at least 10 years** (even when non-EPI DWI reduces routine second-stage CWU surgery) to detect new retraction pockets or late recurrent disease.
   3. If MRI is **positive** ($>2\text{ mm}$ DWI pearl) or if [[Partial ossicular replacement prosthesis PORP requires an intact and mobile stapes superstructure|ossicular reconstruction]] (Stage II ossiculoplasty) is planned: Perform **targeted second-look exploration**.
+     - Encountering **recurrent cholesteatoma or absorption of the posterior canal wall** at second-stage CWU surgery prompts **conversion to CWD**.
 
 ```mermaid
 %% CWU Recidivism Surveillance and Second-Look Strategy

@@ -10,6 +10,7 @@ modified: 2026-11-20
 status: complete
 sources:
   - "KJLee, Ch49, p.963"
+  - "CummingsReview2017, Ch3"
 aliases:
   - "Columellar Strut Graft"
   - "Medial Crural Stabilization"
@@ -53,6 +54,15 @@ flowchart TD
 ### Strut vs Septal Extension Graft
 - **Columellar Strut**: Preserves natural tip compressibility and dynamic elasticity; ideal for primary rhinoplasties.
 - **Septal Extension Graft**: Rigidly fixed to septum; ideal when massive projection or rotation is required in revision cases.
+
+### Cummings Review Methods to Modify Tip Projection
+- **Increase Tip Projection**:
+  - **Columellar strut**: Provides the **most tip support** of any technique (need not touch the nasal spine).
+  - **Transdomal suturing**: Mild increase in projection with no added support.
+  - **Lateral crural steal**: Greater increase in projection with no added support.
+  - **Tip grafting (shield-shaped onlay)**: Adds tip definition.
+  - **Septocolumellar suture high on the caudal septum**: Best performed with a columellar strut or septal extension graft.
+- **Decrease Tip Projection**: Full transfixion incision, shortening the medial crura, dome division, medial crural steal, shaving an excessive dorsal or caudal septum, and septocolumellar suture **low** on the caudal septum.
 
 ## Connected Concepts & Graph Traversal
 - **Tripod Model**: [[The Anderson tripod theory governs nasal tip projection, rotation, and support dynamics|Anderson Tripod Model]]

@@ -11,6 +11,8 @@ modified: 2026-11-09
 status: complete
 sources:
   - "CummingsReview2017, Ch2, p.5"
+  - "Glasscock Ch. 1–2"
+  - "Handbook Ch. 3"
 aliases:
   - "EAC anatomy"
   - "Fissures of Santorini"
@@ -84,6 +86,19 @@ flowchart TD
 The **auricle** is supplied entirely by the **external carotid artery** system:
 - **Superficial temporal artery** → anterior auricle and helical root
 - **Posterior auricular artery** → posterior conchal surface and mastoid skin
+
+### Canal Dimensions, Walls, Relations & Sensory Innervation (Glasscock Ch. 1–2; Cummings Review Ch. 2; Handbook Ch. 3)
+
+- **Dimensions, Isthmus & Otoscopic Straightening**:
+  - The external auditory canal measures approximately **2.5 cm** long (lateral third cartilaginous, medial two-thirds bony), with its narrowest point—the **isthmus**—located just medial to the bony-cartilaginous junction.
+  - Because the adult canal is S-shaped, pull the auricle **up and back** to straighten it; in infants, the tympanic bone is a flat ring with minimal bony canal, so pull **down and back**.
+- **Bony Canal Skin, Overhang & Vascular Strip**:
+  - Bony canal skin has no subcutis or adnexa and lies directly on periosteum (among the thinnest skin in the body), tearing and bleeding easily.
+  - Medial to the isthmus, the **anterior bony overhang** conceals the **anterior tympanomeatal recess**; overzealous anterior canalplasty risks **temporomandibular joint (TMJ) prolapse** into the canal. Keratin migrates laterally from the center of the drum to self-clean the canal.
+  - The **squama** forms the superior and posterosuperior bony wall and the **tympanic bone** forms the anterior, inferior, and posteroinferior walls; they meet at the **tympanosquamous** (superior) and **tympanomastoid** (posterior) sutures, which anchor skin and bound the **vascular strip** incisions.
+- **Six-Direction Relations & Innervation**:
+  - *Relations*: Anterior = TMJ (glenoid fossa) and parotid; Posterior = mastoid air cells and the **mastoid facial nerve** (lying **lateral** to the tympanic annulus in its lower course); Superior = epitympanum and middle fossa dura; Inferior = parotid and styloid process.
+  - *Sensory & Arterial Supply*: Anterior/superior walls are supplied by the **auriculotemporal nerve (V3)**; posterior/inferior walls by **Arnold nerve (X)** (entering via the tympanomastoid suture) and **facial nerve (VII)** somatic sensory fibers (**Hitselberger sign** = posterior canal hypesthesia from a cerebellopontine angle tumor). The **deep auricular artery** (maxillary) supplies the bony canal and lateral tympanic membrane.
 
 ## Connected Concepts & Graph Traversal
 - **Carcinoma Staging**: [[The University of Pittsburgh staging system classifies external auditory canal carcinoma from T1 canal limited to T4 medial wall and facial paralysis|EAC Carcinoma Staging]]
