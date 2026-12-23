@@ -40,7 +40,7 @@ export const NoteFeedback: QuartzComponent = ({ fileData, cfg }: QuartzComponent
 
 NoteFeedback.afterDOMLoaded = `
 (function() {
-  var WHO_KEY = 'oksat:fb_who';
+  var WHO_KEY = 'quiz:fb_who';
   var KINDS = [
     { id: 'error', label: 'Factual error' },
     { id: 'wording', label: 'Unclear wording' },

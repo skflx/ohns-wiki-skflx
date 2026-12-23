@@ -12,8 +12,8 @@ import path from "node:path"
 import { fileURLToPath } from "node:url"
 import vm from "node:vm"
 
-const FILES = ["js/oksat/terms.js", "js/oksat/sources.js"]
-const GLOBALS = { Terms: "OKSATTerms", Cite: "OKSATCite" }
+const FILES = ["js/quiz/terms.js", "js/quiz/sources.js"]
+const GLOBALS = { Terms: "QuizTerms", Cite: "QuizCite" }
 const RAW = "https://raw.githubusercontent.com/skflx/skflx.github.io/master/"
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
@@ -47,11 +47,11 @@ console.log(`wrote ${lexicon.Terms.keys().length} terms and the source registry 
 // Quiz items name the notes they rest on (`skoto`); turn that around: note path -> its questions.
 const site = vm.createContext({})
 site.window = site
-vm.runInContext(read("js/oksat/manifest.js"), site)
+vm.runInContext(read("js/quiz/manifest.js"), site)
 const questions = {}
-for (const { slug, title, data } of site.OKSAT_MANIFEST) {
+for (const { slug, title, data } of site.QUIZ_MANIFEST) {
   vm.runInContext(read(data), site)
-  for (const item of site.OKSAT_MODULES[slug].ITEMS) {
+  for (const item of site.QUIZ_MODULES[slug].ITEMS) {
     const stem = plain(item.stem)
     const refs = [item.skoto ?? [], (item.options ?? []).map((o) => o.skoto ?? [])].flat(2)
     for (const note of new Set(refs)) (questions[note] ??= []).push({ m: slug, module: title, q: String(item.id), stem })
