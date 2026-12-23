@@ -37,6 +37,9 @@ jobs:
           git diff --exit-code quartz/plugins/transformers/dist/ || {
             echo "::error::quartz/plugins/transformers/dist is stale: run npm run build there and commit"; exit 1; }
 
+      - name: Abbreviation and citation tests
+        run: npx tsx scripts/test-acronyms.mjs
+
       - name: Lazy-graph bundle is current
         run: |
           (cd quartz/plugins/components/lazy-graph && npm run build)
