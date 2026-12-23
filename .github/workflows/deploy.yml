@@ -1,4 +1,4 @@
-name: Deploy sk.oto Knowledge Graph to GitHub Pages
+name: Deploy the Wiki to GitHub Pages
 
 on:
   push:

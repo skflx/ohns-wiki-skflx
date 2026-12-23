@@ -305,6 +305,8 @@ var window = {};
     "IP-II": "incomplete partition type II; Mondini dysplasia",
     "AAV": "adeno-associated virus (gene therapy vector)",
     "PCV13": "13-valent pneumococcal conjugate vaccine",
+    "PCV15": "15-valent pneumococcal conjugate vaccine",
+    "PCV20": "20-valent pneumococcal conjugate vaccine",
     "PPSV23": "23-valent pneumococcal polysaccharide vaccine",
     "SRT": "speech reception threshold",
     "M0": "no mutant SLC26A4 allele found (EVA genotype)",
@@ -313,7 +315,12 @@ var window = {};
     "WHO": "World Health Organization (tumor classification)",
     /* ---- brow lift guide ---- */
     "MRD1": "margin reflex distance 1 (corneal light reflex to upper lid margin)",
-    "PDS": "polydioxanone suture (absorbable monofilament)"
+    "PDS": "polydioxanone suture (absorbable monofilament)",
+    /* ---- operative guides ---- */
+    "ESMO": "European Society for Medical Oncology",
+    "NCCN": "National Comprehensive Cancer Network",
+    "SMAS": "superficial musculoaponeurotic system",
+    "SSO": "Society of Surgical Oncology"
   };
   const PLAIN = /* @__PURE__ */ new Set([
     "ACE",
@@ -347,6 +354,7 @@ var window = {};
     "EoE",
     "ESR",
     "FDA",
+    "CDC",
     "FEV1",
     "FOXP3",
     "GERD",
@@ -446,7 +454,7 @@ var window = {};
     "JOS",
     "Ki-67",
     "LP",
-    "OKSAT",
+    "Quiz",
     /* pediatric OSA guide: gases, units, general clinical terms */
     "EtCO\u2082",
     "SpO\u2082",
@@ -476,6 +484,8 @@ var window = {};
     "T4",
     "T4a",
     "T4b",
+    "T1a",
+    "T1b",
     "M1",
     "M3",
     "PLAG1",
@@ -559,7 +569,7 @@ var window = {};
     }
     return { hits, unknown };
   }
-  window.OKSATTerms = {
+  window.QuizTerms = {
     get: (k) => Object.prototype.hasOwnProperty.call(TERMS, k) ? TERMS[k] : null,
     scan,
     keys: () => Object.keys(TERMS)
@@ -581,7 +591,7 @@ var window = {};
     "Owner": "The site owner\u2019s own teaching or decision (unpublished)",
     "OWN": "The site owner\u2019s own teaching or decision (unpublished)",
     "Constructed case": "A teaching case written for this guide, not a real patient",
-    "sk.oto": "The owner\u2019s sk.oto notes (study notes, not a primary source)",
+    "sk.oto": "The owner\u2019s own notes, published as the Wiki (study notes, not a primary source)",
     "Radiopaedia": "Radiopaedia.org (online radiology reference)"
   };
   const SOURCES = {
@@ -589,7 +599,14 @@ var window = {};
       "MK": "Miller and Kim, pediatric otolaryngology teaching notes, OHSU (Dr. Yuna Kim: congenital CMV and Oregon House Bill 2685)",
       "JCIH19": "Joint Committee on Infant Hearing. Year 2019 position statement. J Early Hear Detect Interv 2019;4(2):1-44",
       "NAD13": "Nadaraja GS, Gurgel RK, Kim J, Chang KW. Atresia surgery vs osseointegrated bone conduction device in congenital aural atresia: a systematic review. Otol Neurotol 2013;34:1394-9 (PMID 24005171)",
-      "OTOF26": "Selvasingh, Shinn. OTOF gene therapy. Otolaryngol Head Neck Surg 2026;175:1165-8 (PMID 42470357)"
+      "OTOF26": "Selvasingh, Shinn. OTOF gene therapy. Otolaryngol Head Neck Surg 2026;175:1165-8 (PMID 42470357)",
+      "AAP26": "Tesini BL, et al; AAP Committee on Infectious Diseases et al. Care of the infant with congenital cytomegalovirus infection: clinical report. Pediatrics 2026;158(4):e2026078595 (PMID 42764165)",
+      "ECCI24": "Leruez-Ville M, et al. European congenital infection initiative consensus on congenital CMV. Lancet Reg Health Eur 2024;40:100892 (PMID 38590940)",
+      "CDC26": "CDC. Pneumococcal vaccination for people with cochlear implants. cdc.gov/pneumococcal/vaccines/cochlear-implants.html, reviewed 25 Feb 2026",
+      "OHA26": "Oregon Health Authority. Congenital CMV screening under House Bill 2685 (2025). oregon.gov/oha hearing screening pages, accessed Dec 2026",
+      "FDA25": "FDA PMA P000025/S134: MED-EL cochlear implant indication expanded to bilateral SNHL from 7 months, Dec 2025",
+      "FDA26": "FDA accelerated approval of lunsotogene parvec (Otarmeni) for biallelic OTOF hearing loss, Apr 2026 (ASGCT news report)",
+      "CHU24": "Chung PK, et al. Valganciclovir in infants with hearing loss and clinically inapparent congenital CMV: a nonrandomized controlled trial. J Pediatr 2024;268:113945"
     },
     "ar-crs-aerd": {
       "ICAR": "Wise SK, et al. International Consensus Statement on Allergy and Rhinology: Allergic Rhinitis 2023. Int Forum Allergy Rhinol 2023 (PMID 36878860)",
@@ -687,7 +704,7 @@ var window = {};
   const parsed = {};
   function fromModule(slug) {
     if (parsed[slug]) return parsed[slug];
-    const mod = window.OKSAT_MODULES && window.OKSAT_MODULES[slug];
+    const mod = window.QUIZ_MODULES && window.QUIZ_MODULES[slug];
     const list = mod && mod.meta && Array.isArray(mod.meta.sources) ? mod.meta.sources : null;
     if (!list) return null;
     const map = {};
@@ -720,7 +737,7 @@ var window = {};
       }
     }
     const v = /^V-(.+)$/.exec(p);
-    if (v) return { name: "The owner\u2019s sk.oto note \u201C" + v[1] + "\u201D (study notes, not a primary source)", where: "" };
+    if (v) return { name: "The owner\u2019s own note \u201C" + v[1] + "\u201D (study notes, not a primary source)", where: "" };
     const pm = /(?:^PM-|PMID\s*)(\d{5,9})/.exec(p);
     if (pm) {
       const who = p.replace(/,?\s*(?:PM-|PMID\s*)\d+.*$/, "").trim();
@@ -788,11 +805,11 @@ var window = {};
     });
     return true;
   }
-  window.OKSAT_SOURCES = SOURCES;
-  window.OKSATCite = { resolve, chip, brackets, fill };
+  window.QUIZ_SOURCES = SOURCES;
+  window.QuizCite = { resolve, chip, brackets, fill };
 })();
-var Terms = window.OKSATTerms;
-var Cite = window.OKSATCite;
+var Terms = window.QuizTerms;
+var Cite = window.QuizCite;
 
 // abbreviations.ts
 var NOT_FROM_LEXICON = /* @__PURE__ */ new Set(["ES", "EE", "SS", "SE", "KJ", "UW", "A1", "SP", "AR", "PA", "CTA", "M0"]);
@@ -953,7 +970,7 @@ function mark(text, own, shared) {
 }
 
 // citations.ts
-var QUIZ = "https://skflx.github.io/oksat-study.html";
+var QUIZ = "https://skflx.github.io/quiz-study.html";
 var book = (tag, slug = "ear-anatomy") => {
   const hit = Cite.resolve(tag, [slug]);
   if (!hit) throw new Error(`source registry has no "${tag}"`);
@@ -991,7 +1008,7 @@ BOOKS.sort((a, b) => b[0].length - a[0].length);
 var tidyWhere = (s) => s.replace(/^[\s,:]+/, "").replace(/_/g, " ").replace(/\bCh\.?\s*(?=\d)/g, "Ch. ").replace(/\b(pp?)\.\s*(?=\d)/g, "$1. ").trim();
 function resolveSource(raw) {
   const s = raw.trim();
-  const quiz = /^OKSAT ([a-z0-9-]+)\s*(?:\((.*)\))?$/.exec(s);
+  const quiz = /^(?:Quiz|OKSAT) ([a-z0-9-]+)\s*(?:\((.*)\))?$/.exec(s);
   if (quiz) {
     return {
       name: `Quiz module \u201C${quiz[1]}\u201D${quiz[2] ? `, built from: ${quiz[2]}` : ""}`,

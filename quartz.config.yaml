@@ -6,8 +6,8 @@
 # are marked "sk:". Copy this file to the root of the Quartz repo.
 # =============================================================
 configuration:
-  pageTitle: sk.oto # sk:
-  pageTitleSuffix: " · sk.oto" # sk:
+  pageTitle: Wiki # sk:
+  pageTitleSuffix: " · Wiki | skflx.MD" # sk:
   enableSPA: true
   enablePopovers: true
   analytics: null # sk: no trackers, same as the main site

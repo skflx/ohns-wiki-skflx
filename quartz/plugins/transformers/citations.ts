@@ -7,7 +7,7 @@ import { Cite } from "./site-lexicon"
 
 export type Citation = { name: string; where: string; url?: string; book?: boolean }
 /** The Quiz question viewer: ?m=<module>[&q=<item>]. */
-export const QUIZ = "https://skflx.github.io/oksat-study.html"
+export const QUIZ = "https://skflx.github.io/quiz-study.html"
 
 // A registry entry without its chapter template: "…, 2017, Ch. 1" -> "…, 2017"
 const book = (tag: string, slug = "ear-anatomy") => {
@@ -69,7 +69,8 @@ export function identifiers(s: string): { i: number; j: number; url: string }[] 
 /** A line of a note's `sources:` list. */
 export function resolveSource(raw: string): Citation {
   const s = raw.trim()
-  const quiz = /^OKSAT ([a-z0-9-]+)\s*(?:\((.*)\))?$/.exec(s)
+  // "OKSAT": the Quiz's old name, still in the vault's source lines.
+  const quiz = /^(?:Quiz|OKSAT) ([a-z0-9-]+)\s*(?:\((.*)\))?$/.exec(s)
   if (quiz) {
     return {
       name: `Quiz module “${quiz[1]}”${quiz[2] ? `, built from: ${quiz[2]}` : ""}`,

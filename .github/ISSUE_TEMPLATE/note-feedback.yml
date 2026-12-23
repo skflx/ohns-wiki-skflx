@@ -1,12 +1,12 @@
 name: Note correction or suggestion
-description: Report an error, gap or unclear wording in an sk.oto note.
+description: Report an error, gap or unclear wording in a Wiki note.
 title: "[note] "
 labels: ["feedback"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping keep sk.oto accurate. Notes are written in the owner's vault and published here,
+        Thanks for helping keep the Wiki accurate. Notes are written in the owner's vault and published here,
         so changes land in the next publish rather than as a pull request. A source makes a correction quick to verify.
   - type: input
     id: note
