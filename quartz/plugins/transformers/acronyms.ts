@@ -1,61 +1,99 @@
 /**
- * Build-time abbreviation expansion. Wraps known clinical abbreviations in prose as
- * <abbr class="term-abbr" title="FULL NAME">ABBR</abbr>, so the expansion ships in the HTML
- * with no client JS. Terms come from terms.json (snapshot of the OKSAT lexicon, written by
- * scripts/sync-terms.mjs); the build fetches nothing.
+ * Build-time hover cards. In a note's prose:
+ *   - an abbreviation becomes <abbr class="term-abbr" title="FULL NAME"> (meaning: abbreviations.ts);
+ *   - "(Dominas 2020)", "KJLee Ch16 p.318" and a Quiz tag in inline code (`HCA5 p. 65`) become
+ *     <span class="note-cite" title="CITATION"> (citations.ts).
+ * The text ships in `title`, so it works without script; quartz/components/NoteSources.tsx turns it into
+ * the same card the Quiz shows on hover, focus and tap. The build fetches nothing.
  *
- * Rules: whole words only, case-sensitive, longest match first, first occurrence per note,
- * terms under two characters ignored. Never inside headings, links, code, math (KaTeX) or
- * the topbar, and never inside an existing abbr.
+ * Never inside headings, links, code, math (KaTeX) or an existing abbr.
  */
-import type { Element, Root } from "hast"
+import type { Element, ElementContent, Root } from "hast"
 import { findAndReplace } from "hast-util-find-and-replace"
 import type { QuartzTransformerPlugin } from "../types"
-import termsJson from "./terms.json" with { type: "json" }
-
-const TERMS: Record<string, string> = termsJson
-
-const keys = Object.keys(TERMS)
-  .filter((k) => k.length >= 2)
-  .sort((a, b) => b.length - a.length) // longest match first inside the alternation
-const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
-// Whole word: not preceded or followed by a letter or digit. Hyphenated terms match as one token.
-const PATTERN = new RegExp(
-  `(?<![\\p{L}\\p{N}])(?:${keys.map(escapeRe).join("|")})(?![\\p{L}\\p{N}])`,
-  "gu",
-)
+import { definitions, mark, readDictionary, type Dictionary } from "./abbreviations"
+import { BOOK_TAG, NAME_YEAR, cardText, matchNameYear, resolveCode, resolveSource, type Citation } from "./citations"
 
 const SKIP_TAGS = new Set(["a", "abbr", "code", "pre", "kbd", "h1", "h2", "h3", "h4", "h5", "h6", "math", "svg", "script", "style"])
-const SKIP_CLASSES = new Set(["katex", "katex-display", "katex-html", "site-topbar"])
+const SKIP_CLASSES = new Set(["katex", "katex-display", "katex-html", "site-topbar", "note-cite"])
 
 function isSkipped(node: Element): boolean {
   if (SKIP_TAGS.has(node.tagName)) return true
   const cls = node.properties?.className
-  const list = Array.isArray(cls) ? cls : typeof cls === "string" ? cls.split(/\s+/) : []
-  return list.some((c) => SKIP_CLASSES.has(String(c)))
+  return Array.isArray(cls) && cls.some((c) => SKIP_CLASSES.has(String(c)))
 }
 
-const acronymsRehype = () => (tree: Root) => {
-  const seen = new Set<string>() // first occurrence per note
+const cite = (label: string, cs: Citation[]): Element => ({
+  type: "element",
+  tagName: "span",
+  properties: { className: ["note-cite"], title: cardText(cs), tabIndex: 0 },
+  children: [{ type: "text", value: label }],
+})
+
+function citeCode(node: Root | Element) {
+  node.children.forEach((child, i) => {
+    if (child.type !== "element" || child.tagName === "pre" || child.tagName === "a") return
+    const only = child.children[0]
+    if (child.tagName === "code" && child.children.length === 1 && only.type === "text") {
+      const cs = resolveCode(only.value)
+      if (cs) node.children[i] = cite(only.value, cs)
+    } else citeCode(child)
+  })
+}
+
+type NoteFile = {
+  value: unknown
+  data: { relativePath?: string; frontmatter?: Record<string, unknown> }
+}
+export const annotate = (dictionary: Dictionary) => () => (tree: Root, file: NoteFile) => {
+  const listed = file.data.frontmatter?.sources
+  const sources = Array.isArray(listed) ? listed.map(String) : []
+  citeCode(tree)
   findAndReplace(
     tree,
     [
+      [BOOK_TAG, (tag: string) => cite(tag, [resolveSource(tag)])],
       [
-        PATTERN,
-        (match: string): Element | false => {
-          if (seen.has(match)) return false
-          seen.add(match)
-          return {
-            type: "element",
-            tagName: "abbr",
-            properties: { className: ["term-abbr"], title: TERMS[match] },
-            children: [{ type: "text", value: match }],
-          }
+        NAME_YEAR,
+        (label: string, name: string, year: string) => {
+          const cs = matchNameYear(name, year, sources)
+          return cs.length ? cite(label, cs) : false
         },
       ],
     ],
     { ignore: isSkipped },
   )
+
+  const own = definitions(String(file.value))
+  const shared = dictionary.get((file.data.relativePath ?? "").split("/")[0])
+  const reachable = new Set<string>() // the first use of each is a tab stop; the rest answer hover and tap
+  const walk = (node: Root | Element) => {
+    node.children = node.children.flatMap((child): ElementContent[] => {
+      if (child.type === "element" && !isSkipped(child)) walk(child)
+      if (child.type !== "text") return [child as ElementContent]
+      const out: ElementContent[] = []
+      let from = 0
+      for (const { i, j, meaning } of mark(child.value, own, shared)) {
+        const value = child.value.slice(i, j)
+        if (i > from) out.push({ type: "text", value: child.value.slice(from, i) })
+        out.push({
+          type: "element",
+          tagName: "abbr",
+          properties: {
+            className: ["term-abbr"],
+            title: meaning,
+            ...(reachable.has(value) ? {} : { tabIndex: 0 }),
+          },
+          children: [{ type: "text", value }],
+        })
+        reachable.add(value)
+        from = j
+      }
+      if (from < child.value.length || !out.length) out.push({ type: "text", value: child.value.slice(from) })
+      return out
+    }) as typeof node.children
+  }
+  walk(tree)
 }
 
 // Quartz renders the frontmatter title as the article heading, and most notes repeat it as their
@@ -117,11 +155,13 @@ function stripMermaidClassDef(_ctx: unknown, src: string): string {
   return out.join(eol)
 }
 
+let dictionary: Dictionary | undefined // read once per build process
 const Acronyms: QuartzTransformerPlugin = () => ({
   name: "Acronyms",
   textTransform: stripMermaidClassDef,
-  htmlPlugins() {
-    return [() => acronymsRehype(), dropDuplicateTitle]
+  htmlPlugins(ctx) {
+    dictionary ??= readDictionary(ctx.argv.directory)
+    return [annotate(dictionary), dropDuplicateTitle]
   },
 })
 

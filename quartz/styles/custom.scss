@@ -457,13 +457,114 @@ li.section-li > .section .meta {
   text-decoration-color: var(--secondary);
 }
 
-/* Build-time term expansion (quartz/plugins/transformers/acronyms.ts). Underline only:
-   no border or padding, so the text does not move. */
-abbr.term-abbr {
+/* Hover cards (marked by quartz/plugins/transformers/acronyms.ts, shown by NoteSources.tsx), as .lr-term and
+   .lr-tip on the Quiz. Underline only: no border or padding, so the text does not move. */
+abbr.term-abbr,
+.note-cite {
   color: inherit;
   cursor: help;
-  text-decoration: underline 1px dotted;
-  text-underline-offset: 0.15em;
+  text-decoration: underline 1px dotted var(--gray);
+  text-underline-offset: 0.2em;
+
+  &:hover,
+  &[aria-describedby] {
+    text-decoration-color: currentColor;
+  }
+}
+
+.term-tip {
+  position: fixed;
+  z-index: 1000;
+  max-width: min(20rem, calc(100vw - 32px));
+  padding: 0.45rem 0.6rem;
+  border-radius: 4px;
+  background: var(--dark);
+  color: var(--light);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  pointer-events: none;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.term-tip-key {
+  font-weight: 700;
+}
+
+.term-tip-cite,
+.term-tip-where {
+  display: block;
+}
+
+.term-tip-where + .term-tip-cite,
+.term-tip-cite + .term-tip-cite {
+  margin-top: 0.4rem;
+}
+
+.term-tip-where {
+  opacity: 0.8;
+}
+
+/* A closed callout is only clipped: keep its links and cards out of the tab order, and its answer unread. */
+.callout.is-collapsed > .callout-content {
+  visibility: hidden;
+}
+
+/* A note's Quiz questions and sources (NoteSources.tsx) */
+.note-refs {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--lightgray);
+  font-size: 0.875rem;
+  line-height: 1.5;
+
+  h2,
+  summary {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--dark);
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.1rem;
+  }
+
+  li {
+    margin: 0.4rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  p {
+    margin: 0.15rem 0 0;
+  }
+
+  a {
+    color: var(--dark);
+    font-weight: inherit;
+    text-decoration: underline 1px var(--gray);
+    text-underline-offset: 0.2em;
+
+    &:hover {
+      text-decoration-color: var(--secondary);
+    }
+  }
+}
+
+.note-refs-where {
+  display: block;
+  color: var(--darkgray);
+}
+
+.note-quiz {
+  margin-bottom: 1.25rem;
 }
 
 /* Colour meaning, as css/site.css: navigation is ink, red marks only hover and the current item,
@@ -609,6 +710,10 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+
+  &[hidden] {
+    display: none;
+  }
 }
 
 .note-feedback-kinds {

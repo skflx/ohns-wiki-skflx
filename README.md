@@ -16,6 +16,16 @@ Live interactive web knowledge graph: **[skflx.github.io/ohns-wiki-skflx](https:
 
 Palette source of truth is the site repo, `skflx/skflx.github.io` (`css/site.css`); `node scripts/check-signal.mjs` checks this wiki's secondary colours against it.
 
+## Abbreviations, sources and Quiz questions
+
+All three are added at build time; notes need no extra markup.
+
+- **Abbreviations** open a card on hover, focus or tap. The meaning comes from the notes themselves ("opticocarotid recess (OCR)"): first the note's own definition, then the one its folder agrees on, then the Quiz lexicon. An abbreviation with several senses and no local definition stays unmarked (`quartz/plugins/transformers/abbreviations.ts`).
+- **Sources**: the `sources:` list is printed in full under each note, and a tag in the text (`KJLee, Ch16, p.318`, `Dominas 2020`) opens its citation. A tag's citation is set in `quartz/plugins/transformers/citations.ts`; most come from the site's registry.
+- **Quiz questions** that cite a note are listed under it.
+
+The lexicon, registry and questions are a snapshot of `skflx/skflx.github.io`. Refresh it with `node scripts/sync-terms.mjs`, then run `npx tsx scripts/test-acronyms.mjs`. After editing the transformers, run `npm run build` in `quartz/plugins/transformers`; the deploy refuses a stale bundle.
+
 ## Reader feedback
 
 Every note ends with **Suggest a correction**, which opens the GitHub issue form `.github/ISSUE_TEMPLATE/note-feedback.yml` prefilled with the note's link (`quartz/components/NoteFeedback.tsx`). `.github/workflows/feedback-triage.yml` then labels the issue with `scripts/triage-feedback.mjs`: `feedback`, `status:triage` (remove it once reviewed), `kind:*` from the form, `area:*` from the note's folder, and `needs-source` for an error or outdated claim given without a source. Labels are created on first use. Corrections are made in the vault and arrive with the next publish. Factual-error and outdated reports from the site's OKSAT modules and guides also open here (via the same Worker): `### Note` names the linked note (or the issue carries `needs-note`), and `### Also fix on site` locates the module or guide item. Fix the vault note, then open one `skflx/skflx.github.io` PR for the item that says `Fixes skflx/ohns-wiki-skflx#<n>`. Test the labelling with `node scripts/triage-feedback.mjs --self-test`.
