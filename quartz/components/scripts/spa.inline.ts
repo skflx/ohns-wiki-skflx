@@ -58,6 +58,14 @@ function startLoading() {
   }, 100)
 }
 
+// sk: like the browser's own #links, open a closed <details> around the target
+function scrollToHash(url: URL) {
+  const el = document.getElementById(decodeURIComponent(url.hash.substring(1)))
+  const closed = el?.closest("details")
+  if (closed) closed.open = true
+  el?.scrollIntoView()
+}
+
 function stopLoading() {
   const loadingBar = document.querySelector(".navigation-progress")
   if (loadingBar) {
@@ -137,8 +145,7 @@ async function _navigate(url: URL, isBack: boolean = false) {
   // scroll into place and add history
   if (!isBack) {
     if (url.hash) {
-      const el = document.getElementById(decodeURIComponent(url.hash.substring(1)))
-      el?.scrollIntoView()
+      scrollToHash(url)
     } else {
       window.scrollTo({ top: 0 })
     }
@@ -185,8 +192,7 @@ function createRouter() {
       event.preventDefault()
 
       if (isSamePage(url) && url.hash) {
-        const el = document.getElementById(decodeURIComponent(url.hash.substring(1)))
-        el?.scrollIntoView()
+        scrollToHash(url)
         history.pushState({}, "", url)
         return
       }

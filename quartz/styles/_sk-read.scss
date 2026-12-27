@@ -446,10 +446,53 @@ h1.article-title {
 }
 
 summary.after-head {
+  gap: 1rem;
+  min-height: 44px;
+  box-sizing: border-box;
   cursor: pointer;
 
   &::-webkit-details-marker {
     display: none;
+  }
+
+  small {
+    margin-left: auto;
+  }
+
+  &::after {
+    content: "Show";
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--darkgray);
+    text-decoration: underline 1px var(--gray);
+    text-underline-offset: 0.25em;
+  }
+
+  &:hover::after {
+    color: var(--dark);
+  }
+
+  [open] > &::after {
+    content: "Hide";
+  }
+}
+
+// The home note under the rows: its lines keep the reading width, its table and map do not
+#syllabus > article {
+  > :is(p, ul, ol) {
+    max-width: 42rem;
+  }
+
+  > h1 {
+    max-width: 42rem;
+    margin: 1.25rem 0 0;
+    font-size: 1.1875rem;
+    font-weight: 400;
+    font-stretch: 100%;
+    letter-spacing: 0;
+    line-height: 1.45;
+    color: var(--darkgray);
   }
 }
 

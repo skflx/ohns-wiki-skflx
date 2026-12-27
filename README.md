@@ -30,7 +30,7 @@ The lexicon, registry and questions are a snapshot of `skflx/skflx.github.io`. R
 
 The pages use the parts of the site's Quiz page, on Quartz:
 
-- **Home, folder and tag pages** (`quartz/components/NoteList.tsx`): a line that filters the rows under it. A row (`NoteRows.tsx`) is a note's first short alias, its full title and the number of notes that link to it. The home page shows the folders; the text of `index` itself is not shown.
+- **Home, folder and tag pages** (`quartz/components/NoteList.tsx`): a line that filters the rows under it. A row (`NoteRows.tsx`) is a note's first short alias, its full title and the number of notes that link to it. The home page shows the folders, with the text of `index` in a closed section under them.
 - **A note** (`quartz/components/frames/ReadingFrame.tsx`): contents on the left (`NoteContents.tsx`), one column of text, then Quiz questions, sources and the notes that link to it.
 - Styles: `quartz/styles/_sk-read.scss`. The Quartz parts these replace are turned off in `quartz.config.yaml`, each with a `sk:` comment.
 

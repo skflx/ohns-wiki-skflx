@@ -30,7 +30,17 @@ export const ReadingFrame: PageFrame = {
         {!list && <NoteContents {...componentData} />}
         <main class="center">
           {list ? (
-            <NoteList {...componentData} />
+            <>
+              <NoteList {...componentData} />
+              {fileData.slug === "index" && (
+                <details class="after" id="syllabus">
+                  <summary class="after-head">
+                    Full syllabus and on-call topics
+                  </summary>
+                  <Content {...componentData} />
+                </details>
+              )}
+            </>
           ) : (
             <>
               <div class="note-head popover-hint">

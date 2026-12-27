@@ -169,6 +169,7 @@ NoteList.afterDOMLoaded = `
       if (!li.hidden) seen++;
     });
     if (!found) return tell(seen);
+    $('syllabus').hidden = !!q;
     if (!q) { found.replaceChildren(); return tell(0); }
     everyNote().then(function(all) {
       if (my !== turn) return;
@@ -187,7 +188,10 @@ NoteList.afterDOMLoaded = `
   function open() {
     var input = $('finder');
     if (!input) return;
-    input.value = new URLSearchParams(location.search).get('q') || '';
+    // keeps words typed before this script loaded
+    input.value = new URLSearchParams(location.search).get('q') || input.value;
+    // a search hit on the home page is inside its closed syllabus
+    if ($('syllabus') && sessionStorage.getItem('search-term')) $('syllabus').open = true;
     find();
   }
 

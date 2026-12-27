@@ -161,8 +161,7 @@ export function buildContentIndex(
   for (const [tree, file] of content) {
     const data = (file.data ?? {}) as QuartzPluginData
     if (data.unlisted === true) continue
-    // sk: the home page shows the folders (components/NoteList.tsx), not its note's own text
-    const text = data.slug === "index" ? "" : data.text
+    const text = data.text
     if (!(options.includeEmptyFiles ?? true) && !(text && text !== "")) continue
     const slug = data.slug as FullSlug
     const frontmatter = (data.frontmatter ?? {}) as Record<string, unknown>
