@@ -96,11 +96,8 @@ plugins:
   - source: "@quartz-community/table-of-contents"
     enabled: true
     options:
-      maxDepth: 2
+      maxDepth: 2 # sk: the list itself is components/NoteContents.tsx
     order: 50
-    layout:
-      position: right
-      priority: 10
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -175,7 +172,7 @@ plugins:
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
-    enabled: true
+    enabled: false # sk: the Finder on the home and folder pages replaces it (components/NoteList.tsx)
     layout:
       position: left
       priority: 50
@@ -186,23 +183,20 @@ plugins:
       name: lazy-graph
     enabled: true
     layout:
-      position: right
+      position: afterBody
       priority: 60
   - source: "@quartz-community/search"
     enabled: true
     layout:
-      position: left
+      position: left # sk: only its window shows; the top bar and the Finder open it
       priority: 20
-      group: toolbar
-      groupOptions:
-        grow: true
   - source: "@quartz-community/backlinks"
-    enabled: true
+    enabled: false # sk: replaced by "Linked from" under the note (components/NoteRows.tsx)
     layout:
       position: right
       priority: 20
   - source: "@quartz-community/article-title"
-    enabled: true
+    enabled: false # sk: ReadingFrame shows the short name with the full title under it
     layout:
       position: beforeBody
       priority: 10
@@ -212,12 +206,12 @@ plugins:
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
-    enabled: true # sk: tags shown here, since the properties panel is hidden
+    enabled: false # sk: tag pages stay; search finds them with #
     layout:
       position: beforeBody
       priority: 30
   - source: "@quartz-community/page-title"
-    enabled: true
+    enabled: false # sk: the top bar names the page
     layout:
       position: left
       priority: 10
@@ -228,13 +222,13 @@ plugins:
       priority: 30
       group: toolbar
   - source: "@quartz-community/reader-mode"
-    enabled: true
+    enabled: false # sk: it hid the side columns, which are gone
     layout:
       position: left
       priority: 35
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
-    enabled: true
+    enabled: false # sk: the top bar shows the folder
     options:
       showCurrentPage: false
     layout:
@@ -254,6 +248,7 @@ plugins:
     options:
       links:
         # sk:
+        Quiz: https://skflx.github.io/quiz.html
         skflx.MD: https://skflx.github.io/
         Tools: https://skflx.github.io/#tools
     layout:
@@ -262,7 +257,7 @@ plugins:
   - source: "@quartz-community/recent-notes"
     enabled: false
   - source: "@quartz-community/spacer"
-    enabled: true
+    enabled: false
     options: {}
     order: 25
     layout:
@@ -296,27 +291,18 @@ plugins:
       exportPadding: 20
     order: 50
 layout:
-  groups:
-    toolbar:
-      priority: 35
-      direction: row
-      gap: 0.5rem
   byPageType:
     "404":
       positions:
         beforeBody: []
         left: []
         right: []
-    content: {}
+    # sk: components/frames/ReadingFrame.tsx
+    content:
+      template: reading
     folder:
-      exclude:
-        - reader-mode
-      positions:
-        right: []
+      template: reading
     tag:
-      exclude:
-        - reader-mode
-      positions:
-        right: []
+      template: reading
     canvas: {}
     bases: {}

@@ -2,6 +2,7 @@ import { QuartzComponent, QuartzComponentProps } from "./types"
 import { componentRegistry } from "./registry"
 import { QUIZ, identifiers, resolveSource } from "../plugins/transformers/citations"
 import quizQuestions from "./quiz-questions.json"
+import { Row, rowHue } from "./NoteRows"
 
 // Under every note: its Quiz questions, then its sources in full. The script is the hover card for
 // abbreviations and citations in the text (marked by plugins/transformers/acronyms.ts); it behaves
@@ -33,21 +34,25 @@ export const NoteSources: QuartzComponent = ({ fileData }: QuartzComponentProps)
   return (
     <div class="note-refs">
       {questions.length > 0 && (
-        <details class="note-quiz">
-          <summary>Quiz questions on this note ({questions.length})</summary>
-          <ul>
+        <details class="after note-quiz">
+          <summary class="after-head">
+            Quiz questions <small>{questions.length}</small>
+          </summary>
+          <ul class="rows">
             {questions.map(({ m, module, q, stem }) => (
-              <li>
-                <a href={`${QUIZ}?m=${encodeURIComponent(m)}&q=${encodeURIComponent(q)}`}>{stem}</a>
-                <span class="note-refs-where">{module}</span>
-              </li>
+              <Row
+                href={`${QUIZ}?m=${encodeURIComponent(m)}&q=${encodeURIComponent(q)}`}
+                hue={rowHue(fileData.slug)}
+                name={stem}
+                sub={module}
+              />
             ))}
           </ul>
         </details>
       )}
       {byName.size > 0 && (
-        <section class="note-sources" aria-labelledby="note-sources">
-          <h2 id="note-sources">Sources</h2>
+        <section class="after note-sources" aria-labelledby="note-sources">
+          <h2 class="after-head" id="note-sources">Sources</h2>
           <p class="note-refs-where">For the note as a whole. A claim with its own source names it in the text.</p>
           <ul>
             {[...byName].map(([name, { url, where }]) => (
@@ -140,7 +145,7 @@ NoteSources.afterDOMLoaded = `
 })();
 `
 
-// Rendered directly by DefaultFrame; registered so the script is bundled (see NoteFeedback.tsx).
+// Rendered directly by ReadingFrame; registered so the script is bundled (see NoteFeedback.tsx).
 componentRegistry.register("note-sources", () => NoteSources, "quartz/components/NoteSources.tsx")
 
 export default NoteSources

@@ -9,6 +9,7 @@
 @use "./sk-mobile";
 @use "./sk-mermaid";
 @use "./sk-graph";
+@use "./sk-read";
 
 @font-face {
   font-family: "Archivo";
@@ -52,19 +53,12 @@
   border-bottom: 1px solid var(--lightgray);
 }
 
-.site-topbar-left {
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
-}
-
 .site-wordmark {
   display: inline-flex;
   align-items: baseline;
   gap: 0.05em;
   font-family: var(--headerFont);
-  font-weight: 750;
-  font-stretch: 112%;
+  font-weight: 700;
   font-size: 1.05rem;
   letter-spacing: -0.02em;
   color: var(--dark);
@@ -80,53 +74,44 @@
   color: var(--secondary);
 }
 
-.site-topbar-title {
-  font-family: var(--codeFont);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--darkgray);
-  white-space: nowrap;
-  border-left: 1px solid var(--lightgray);
-  padding-left: 1rem;
-}
-
-.site-nav {
+.site-crumbs {
   display: flex;
-  gap: 0.5rem;
   min-width: 0;
+  margin: 0;
+  padding: 0 0 0 1rem;
+  list-style: none;
+  border-left: 1px solid var(--lightgray);
 
-  @media (max-width: 768px) {
-    flex: 1 1 auto;
-    overflow-x: auto;
+  li {
+    line-height: 1.6;
     white-space: nowrap;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
+  }
 
-    &::-webkit-scrollbar {
-      display: none;
+  li + li {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    &::before {
+      content: "/";
+      margin: 0 0.6rem;
+      color: var(--gray);
     }
   }
 }
 
-// Only the current site gets the red underline (aria-current="page", set in SiteTopbar.tsx).
-.site-navlink {
+.site-crumbs a,
+.site-search-btn {
+  text-wrap: nowrap;
   font-family: var(--codeFont);
   font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  font-weight: 400;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--darkgray);
-  padding: 0.5rem 0.6rem;
-  white-space: nowrap;
-  text-decoration: none;
 
   &:hover {
     color: var(--dark);
-  }
-
-  &[aria-current="page"] {
-    color: var(--dark);
-    box-shadow: inset 0 -2px 0 var(--secondary);
   }
 }
 
@@ -138,9 +123,16 @@
   flex-shrink: 0;
 }
 
-// Day/night toggle and search: one glyph each, a hairline ring on hover (never red).
+.site-search-btn {
+  min-height: 36px;
+  padding: 0 0.55rem;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+// Graph and day/night: one glyph each, a hairline ring on hover (never red).
 .site-theme-toggle,
-.site-search-btn,
 .site-graph-btn {
   width: 36px;
   height: 36px;
@@ -161,7 +153,6 @@
   }
 }
 
-.site-search-btn:hover,
 .site-graph-btn:hover,
 .site-theme-toggle:hover {
   border-color: var(--gray);
@@ -176,24 +167,7 @@ html[data-theme="dark"] .site-theme-toggle svg {
   transform: rotate(180deg);
 }
 
-// 2. Sidebar offset: sit below the sticky top bar wherever a sidebar is a sticky column.
-// The right sidebar is a column on desktop only; on tablet it becomes a row under the article.
-@media all and ($desktop) {
-  .sidebar.left,
-  .sidebar.right {
-    top: 52px !important;
-    height: calc(100vh - 52px) !important;
-  }
-}
-
-@media all and ($tablet) {
-  .sidebar.left {
-    top: 52px !important;
-    height: calc(100vh - 52px) !important;
-  }
-}
-
-// 3. Paper & ink links: ink text, grey hairline underline, red on hover
+// 2. Paper & ink links: ink text, grey hairline underline, red on hover
 article a:not(.tag-link) {
   color: var(--dark);
   text-decoration: underline;
@@ -211,7 +185,7 @@ article a.internal:not(.tag-link) {
   padding: 0 !important;
 }
 
-// 4. Reading view: ink body text, a 42rem measure, looser leading
+// 3. Reading view: ink body text, looser leading (the column is in _sk-read.scss)
 article {
   color: var(--dark);
 }
@@ -236,32 +210,9 @@ article .katex {
   color: var(--dark);
 }
 
-#quartz-body > .center > article,
-#quartz-body > .center > .page-header,
-#quartz-body > .center > .page-footer,
-#quartz-body > .center > .note-feedback,
-#quartz-body > .center > .popover-hint {
-  max-width: 42rem;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-// 5. Stretched Archivo headings
-h1.article-title {
-  font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); // note titles are full sentences
-  font-weight: 650;
-  font-stretch: 100%;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-  max-width: 34ch;
-  text-wrap: balance;
-}
-
+// 4. Headings
 .popover h1.article-title {
   font-size: 1.15rem;
-  font-weight: 600;
-  font-stretch: 100%;
-  line-height: 1.25;
 }
 
 h2 {
@@ -276,13 +227,13 @@ h3 {
   letter-spacing: -0.015em;
 }
 
-.content-meta, .breadcrumb-container {
+.content-meta {
   font-family: var(--codeFont);
   font-size: 0.8rem;
   letter-spacing: 0.02em;
 }
 
-// 6. Contrast: Quartz sets muted text to --gray (1.8:1 on paper). Text uses --darkgray instead.
+// 5. Contrast: Quartz sets muted text to --gray (1.8:1 on paper). Text uses --darkgray instead.
 // --gray stays for rules and hover rings only.
 .search > .search-button > p,
 .search .result-card > p,
@@ -307,27 +258,9 @@ h3 {
   opacity: 0.8;
 }
 
-// Quartz dims the footer (0.7) and TOC entries out of view (0.35) to the point of failing 4.5:1.
-// Keep the dimming, with a floor that passes.
+// Quartz dims the footer (0.7) to the point of failing 4.5:1.
 footer {
   opacity: 1;
-}
-
-ul.toc-content.overflow > li > a {
-  opacity: 0.7;
-}
-
-ul.toc-content.overflow > li > a.in-view {
-  opacity: 1;
-}
-
-// Active Recall: collapsed question callouts (red = act) have a ruled frame
-.callout[data-callout="question"] {
-  --color: var(--secondary);
-  --border: var(--lightgray);
-  --bg: transparent;
-  border-width: 1px 1px 1px 3px;
-  border-radius: 3px;
 }
 
 .callout[data-callout="tip"] {
@@ -352,37 +285,6 @@ ul.toc-content.overflow > li > a.in-view {
   }
 }
 
-.breadcrumb-container .breadcrumb-element,
-.breadcrumb-container .breadcrumb-element a,
-.breadcrumb-container .breadcrumb-element p {
-  font-size: 0.8rem;
-  font-weight: 500;
-}
-
-// Tag chips: mono metadata without leading #
-a.internal.tag-link,
-.tags a {
-  font-family: var(--codeFont);
-  font-size: 0.72rem;
-  font-weight: 400;
-  color: var(--darkgray);
-  background: transparent;
-  border: 1px solid var(--lightgray);
-  border-radius: 3px;
-  padding: 0.1rem 0.4rem;
-  white-space: nowrap;
-  transition: color 0.15s ease, border-color 0.15s ease;
-
-  &:hover {
-    color: var(--secondary);
-    border-color: var(--secondary);
-  }
-}
-
-a.internal.tag-link::before {
-  content: none;
-}
-
 // Search results: ink headings, mono tag chips, visible input focus ring
 .search > .search-container > .search-space > input:focus {
   outline: 2px solid var(--secondary);
@@ -394,14 +296,28 @@ a.internal.tag-link::before {
   color: var(--dark);
 }
 
-.search > .search-container > .search-space > .search-layout > .results-container .result-card > h3 {
+.search
+  > .search-container
+  > .search-space
+  > .search-layout
+  > .results-container
+  .result-card
+  > h3 {
   color: var(--dark);
   font-size: 0.95rem;
   font-weight: 600;
   font-stretch: 100%;
 }
 
-.search > .search-container > .search-space > .search-layout > .results-container .result-card > ul > li > p {
+.search
+  > .search-container
+  > .search-space
+  > .search-layout
+  > .results-container
+  .result-card
+  > ul
+  > li
+  > p {
   font-family: var(--codeFont);
   font-size: 0.72rem;
   font-weight: 400;
@@ -413,50 +329,15 @@ a.internal.tag-link::before {
   padding: 0.1rem 0.4rem;
 }
 
-// Folder and tag page lists
-li.section-li > .section > .desc > h3 > a {
-  color: var(--dark);
-  font-size: 1rem;
-  font-weight: 500;
-  font-stretch: 100%;
-  line-height: 1.35;
-  text-decoration: underline;
-  text-decoration-color: var(--gray);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-
-  &:hover {
-    text-decoration-color: var(--secondary);
-  }
-}
-
-li.section-li > .section .meta {
-  opacity: 1;
-  font-family: var(--codeFont);
-  font-size: 0.78rem;
-  color: var(--darkgray);
-}
-
-// 7. Browser surfaces and active-state indicators
+// 6. Browser surfaces and active-state indicators
 ::selection {
   background: var(--secondary);
-  color: #FAFAF7;
+  color: #fafaf7;
 }
 
 :focus-visible {
   outline: 2px solid var(--secondary);
   outline-offset: 3px;
-}
-
-// Table of contents and navigation active & hover states
-.toc a:hover,
-.toc a.in-view {
-  color: var(--secondary);
-}
-
-.backlinks a:hover,
-.recent-notes a:hover {
-  text-decoration-color: var(--secondary);
 }
 
 /* Hover cards (marked by quartz/plugins/transformers/acronyms.ts, shown by NoteSources.tsx), as .lr-term and
@@ -514,28 +395,12 @@ abbr.term-abbr,
   visibility: hidden;
 }
 
-/* A note's Quiz questions and sources (NoteSources.tsx) */
-.note-refs {
-  margin-top: 2.5rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--lightgray);
-  font-size: 0.875rem;
-  line-height: 1.5;
-
-  h2,
-  summary {
-    margin: 0;
-    font-size: 0.95rem;
-    font-weight: 600;
-    color: var(--dark);
-  }
-
-  summary {
-    cursor: pointer;
-  }
+/* A note's sources (NoteSources.tsx) */
+.note-sources {
+  font-size: 0.95rem;
 
   ul {
-    margin: 0.5rem 0 0;
+    margin: 0.75rem 0 0;
     padding-left: 1.1rem;
   }
 
@@ -545,7 +410,7 @@ abbr.term-abbr,
   }
 
   p {
-    margin: 0.15rem 0 0;
+    margin: 0.75rem 0 0;
   }
 
   a {
@@ -562,11 +427,8 @@ abbr.term-abbr,
 
 .note-refs-where {
   display: block;
+  font-size: 0.875rem;
   color: var(--darkgray);
-}
-
-.note-quiz {
-  margin-bottom: 1.25rem;
 }
 
 /* Colour meaning, as css/site.css: navigation is ink, red marks only hover and the current item,
@@ -575,78 +437,10 @@ a:hover {
   color: var(--dark);
 }
 
-.sidebar a,
-.toc a,
-.backlinks a,
-.folder-container div > a,
-.folder-container div > button span,
-.folder-icon {
-  color: var(--darkgray);
-}
-
-.sidebar a:hover,
-.backlinks a:hover,
-.folder-container div > a:hover,
-.folder-icon:hover,
-.page-title a:hover {
-  color: var(--dark);
-}
-
-.page-title a {
-  color: var(--dark);
-}
-
-// Explorer and backlinks rail density: two-line clamp with full title preserved in text
-.explorer-content ul li > a,
-.backlinks a {
-  font-size: 0.875rem;
+footer a {
   font-weight: 400;
-  line-height: 1.35;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.explorer-content ul li + li,
-.backlinks ul li + li {
-  margin-top: 0.4rem;
-}
-
-// Every explorer link carries the same inset, so marking the active one moves nothing
-.explorer-content ul li > a {
-  padding-left: 0.4rem;
-  opacity: 1;
-}
-
-.explorer-content ul li > a.active {
-  font-weight: 600;
-  color: var(--dark);
-  box-shadow: inset 2px 0 0 var(--secondary);
-}
-
-// Active Recall: the question reads in ink; red stays on the icon, label, and left rule
-.callout[data-callout="question"] .callout-title-inner {
-  font-weight: 500;
-  color: var(--dark);
-
-  &::before {
-    content: "RECALL";
-    display: block;
-    font-family: var(--codeFont);
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    color: var(--secondary);
-    margin-bottom: 0.15rem;
-  }
-}
-
-.callout[data-callout="question"] .callout-title-inner p {
-  color: var(--dark);
-}
-
-.breadcrumb-container a,
-.breadcrumb-element p {
+  text-decoration: underline 1px var(--gray);
+  text-underline-offset: 0.2em;
   color: var(--darkgray);
 }
 
@@ -671,18 +465,17 @@ a:hover {
 
 .note-feedback-toggle {
   appearance: none;
-  background: transparent;
-  border: 1px solid var(--lightgray);
-  border-radius: 4px;
-  padding: 0.2rem 0.55rem;
+  background: none;
+  border: 0;
+  padding: 0.4rem 0;
   font: inherit;
   color: var(--dark);
   cursor: pointer;
+  text-decoration: underline 1px var(--gray);
+  text-underline-offset: 0.2em;
 
-  &:hover,
-  &[aria-expanded="true"] {
-    border-color: var(--secondary);
-    color: var(--secondary);
+  &:hover {
+    text-decoration-color: var(--secondary);
   }
 }
 
@@ -788,8 +581,8 @@ a:hover {
 }
 
 .note-feedback-send {
-  background: var(--secondary);
-  border-color: var(--secondary);
+  background: var(--dark);
+  border-color: var(--dark);
   color: var(--light);
 
   &:disabled {
@@ -807,7 +600,7 @@ a:hover {
   color: var(--dark);
 }
 
-// 8. Layering above the sticky top bar (z-index: 1000)
+// 7. Layering above the sticky top bar (z-index: 1000)
 :root {
   --search-z-index: 1100;
 }
@@ -818,10 +611,4 @@ a:hover {
 
 .popover {
   z-index: 1050;
-}
-
-// The TOC leads the right rail: it keeps its height and scrolls itself; backlinks give way instead
-.sidebar.right > .toc {
-  flex-shrink: 0;
-  max-height: 45vh;
 }

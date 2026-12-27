@@ -26,9 +26,17 @@ All three are added at build time; notes need no extra markup.
 
 The lexicon, registry and questions are a snapshot of `skflx/skflx.github.io`. Refresh it with `node scripts/sync-terms.mjs`, then run `npx tsx scripts/test-acronyms.mjs`. After editing the transformers, run `npm run build` in `quartz/plugins/transformers`; the deploy refuses a stale bundle.
 
+## Pages
+
+The pages use the parts of the site's Quiz page, on Quartz:
+
+- **Home, folder and tag pages** (`quartz/components/NoteList.tsx`): a line that filters the rows under it. A row (`NoteRows.tsx`) is a note's first short alias, its full title and the number of notes that link to it. The home page shows the folders; the text of `index` itself is not shown.
+- **A note** (`quartz/components/frames/ReadingFrame.tsx`): contents on the left (`NoteContents.tsx`), one column of text, then Quiz questions, sources and the notes that link to it.
+- Styles: `quartz/styles/_sk-read.scss`. The Quartz parts these replace are turned off in `quartz.config.yaml`, each with a `sk:` comment.
+
 ## Graph and diagrams
 
-- **Graph**: the button in the top bar and beside each note. It shows one note with everything that links to it and that it links to, or a map of the whole Wiki. It is `quartz/plugins/components/lazy-graph/graph.inline.js`, styled by `quartz/styles/_sk-graph.scss`, and loads no outside code. After editing the script, run `npm run build` in its folder and commit `dist/`.
+- **Graph**: the button in the top bar and the link under each note. It shows one note with everything that links to it and that it links to, or a map of the whole Wiki. It is `quartz/plugins/components/lazy-graph/graph.inline.js`, styled by `quartz/styles/_sk-graph.scss`, and loads no outside code. After editing the script, run `npm run build` in its folder and commit `dist/`.
 - **Diagrams**: `quartz/styles/_sk-mermaid.scss` sets the look. The seven classes in the notes (`red`, `orange`, `yellow`, `green`, `cyan`, `blue`, `purple`) each have their own tint, for light and dark.
 
 ## Reader feedback

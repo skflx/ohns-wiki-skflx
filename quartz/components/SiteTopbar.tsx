@@ -4,33 +4,42 @@ import {
   QuartzComponentProps,
 } from "./types";
 
-export const SiteTopbar: QuartzComponent = (_props: QuartzComponentProps) => {
+import { folderOf, groupName } from "./NoteRows";
+
+/* The site's bar: the wordmark, where you are, then the tools. */
+export const SiteTopbar: QuartzComponent = ({
+  cfg,
+  ctx,
+  fileData,
+}: QuartzComponentProps) => {
+  // from the root, so the links also work on the 404 page
+  const home = ctx.argv.serve
+    ? "/"
+    : `${new URL(`https://${cfg.baseUrl}`).pathname}/`;
+  const slug = fileData.slug ?? "";
+  const folder = slug.includes("/") ? folderOf(slug) : undefined;
   return (
     <header class="site-topbar">
-      <div class="site-topbar-left">
-        <a href="https://skflx.github.io/" class="site-wordmark">
-          skflx<span class="wm-md">.MD</span>
-        </a>
-        <span class="site-topbar-title">Wiki</span>
-      </div>
-      <nav class="site-nav" aria-label="Global navigation">
-        <a href="https://skflx.github.io/#about" class="site-navlink">
-          About
-        </a>
-        <a href="https://skflx.github.io/#tools" class="site-navlink">
-          Tools
-        </a>
-        <a href="https://skflx.github.io/quiz.html" class="site-navlink">
-          Quiz
-        </a>
-        <a
-          href="https://skflx.github.io/ohns-wiki-skflx/"
-          class="site-navlink"
-          aria-current="page"
-        >
-          Wiki
-        </a>
-      </nav>
+      <a href="https://skflx.github.io/" class="site-wordmark">
+        skflx<span class="wm-md">.MD</span>
+      </a>
+      <ol class="site-crumbs" aria-label="Where you are">
+        <li>
+          <a href={home} aria-current={slug === "index" ? "page" : undefined}>
+            Wiki
+          </a>
+        </li>
+        {folder && (
+          <li>
+            <a
+              href={`${home}${folder}/`}
+              aria-current={slug === `${folder}/index` ? "page" : undefined}
+            >
+              {groupName(folder)}
+            </a>
+          </li>
+        )}
+      </ol>
       <div class="site-topbar-actions">
         <button
           type="button"
@@ -60,23 +69,10 @@ export const SiteTopbar: QuartzComponent = (_props: QuartzComponentProps) => {
         <button
           type="button"
           class="site-search-btn"
-          aria-label="Search the Wiki"
+          data-search
           title="Search the Wiki (Ctrl/⌘ K)"
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
+          Search
         </button>
         <button
           type="button"
@@ -127,21 +123,40 @@ SiteTopbar.afterDOMLoaded = `
         window.dispatchEvent(ev);
       });
     }
-
-    const searchBtn = document.querySelector('.site-search-btn');
-    if (searchBtn && !searchBtn.__wired) {
-      searchBtn.__wired = true;
-      searchBtn.addEventListener('click', () => {
-        const searchBarBtn = document.querySelector('.search-button');
-        if (searchBarBtn) {
-          searchBarBtn.click();
-        } else {
-          window.location.href = '/ohns-wiki-skflx/';
-        }
-      });
-    }
   }
 
+  // Opens Quartz's search, with the Finder's words. Its index takes a few seconds to load on a
+  // new page, and a click before then does nothing, so the button says so and tries again.
+  let trying = 0;
+  document.addEventListener('click', (e) => {
+    const from = e.target.closest('[data-search]');
+    if (!from || from.ariaBusy) return;
+    const label = from.textContent, words = from.matches('.finder-all') ? document.getElementById('finder').value : '';
+    let tries = 0;
+    const stop = () => { clearInterval(trying); from.textContent = label; from.ariaBusy = null; };
+    const open = () => {
+      const box = document.querySelector('.search');
+      if (!box || !from.isConnected) return stop();
+      // moving between pages while the index loads can stop it for good; a reload starts it again
+      if (++tries > 100) {
+        stop();
+        from.textContent = 'Reload';
+        from.onclick = () => location.reload();
+        return;
+      }
+      box.querySelector('.search-button').click();
+      if (!box.querySelector('.search-container.active')) return;
+      stop();
+      const bar = box.querySelector('.search-bar');
+      bar.value = words;
+      if (words) bar.dispatchEvent(new Event('input', { bubbles: true }));
+    };
+    from.ariaBusy = 'true';
+    from.textContent = 'Loading\u2026';
+    trying = setInterval(open, 200);
+    open();
+    document.addEventListener('nav', stop, { once: true });
+  });
   document.addEventListener('nav', bindTopbar);
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', bindTopbar);
