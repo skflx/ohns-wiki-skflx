@@ -1,7 +1,7 @@
 @use "./variables.scss" as *;
 
 // Topbar already provides search; keep .search mounted so its modal still opens.
-#quartz-body .sidebar.left .search > .search-button {
+#quartz-body .search > .search-button {
   display: none;
 }
 
@@ -17,18 +17,45 @@ code.mermaid:not(:has(svg)) {
 }
 
 @media all and ($mobile) {
-  .page > #quartz-body .sidebar.left {
-    padding-top: 0.75rem;
+  .site-topbar.site-topbar {
+    gap: 0.4rem;
+  }
 
-    .page-title {
-      display: none;
+  // 44px to touch, without moving anything
+  :is(.site-wordmark, .note-list-map a, .note-feedback-toggle, footer a) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .site-topbar .site-crumbs {
+    padding-left: 0.5rem;
+
+    li {
+      line-height: 44px;
+    }
+
+    a {
+      padding-block: 15px;
+      letter-spacing: 0;
+    }
+
+    li + li::before {
+      margin: 0 0.3rem;
     }
   }
 
+  .site-topbar-actions {
+    gap: 0;
+    margin-right: -0.75rem;
+  }
+
   .site-topbar .site-theme-toggle,
+  .site-topbar .site-graph-btn,
   .site-topbar .site-search-btn {
-    width: 44px;
+    min-width: 44px;
     height: 44px;
+    padding: 0;
   }
 
   // Let wide Mermaid charts scroll sideways at readable scale on phones.

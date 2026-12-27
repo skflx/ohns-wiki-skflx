@@ -1,7 +1,5 @@
 import { PageFrame, PageFrameProps } from "./types"
 import HeaderConstructor from "../Header"
-import NoteFeedback from "../NoteFeedback"
-import NoteSources from "../NoteSources"
 
 const Header = HeaderConstructor()
 
@@ -45,8 +43,6 @@ export const DefaultFrame: PageFrame = {
             </div>
           </div>
           <Content {...componentData} />
-          <NoteSources {...componentData} />
-          <NoteFeedback {...componentData} />
           <hr />
           <div class="page-footer">
             {afterBody.map((BodyComponent) => (

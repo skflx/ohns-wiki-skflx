@@ -1,0 +1,522 @@
+@use "./variables.scss" as *;
+
+// The parts shared with the site's Quiz page: Finder, Row and Reading page
+// (components/NoteList.tsx, NoteRows.tsx, NoteContents.tsx, frames/ReadingFrame.tsx).
+
+html {
+  scroll-padding-top: 4.5rem;
+
+  @media (prefers-reduced-motion: reduce) {
+    scroll-behavior: auto;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.page[data-frame="reading"] {
+  max-width: none;
+
+  > #quartz-body {
+    box-sizing: border-box;
+    grid-template: none / 15rem minmax(0, 42rem);
+    column-gap: clamp(2rem, 5vw, 4.5rem);
+    justify-content: center;
+    max-width: 66rem;
+    margin: 0 auto;
+    padding: clamp(1.75rem, 4vw, 3.25rem) clamp(1rem, 0.5rem + 2.5vw, 2.5rem)
+      2.5rem;
+
+    > main,
+    > footer {
+      grid-column: 2;
+      min-width: 0;
+      margin: 0;
+    }
+
+    > main:has(> .note-list),
+    > main:has(> .note-list) ~ footer {
+      grid-column: 1 / -1;
+    }
+
+    > footer {
+      grid-area: auto / 2;
+      margin-top: 4rem;
+      padding-top: 0.75rem;
+      font-size: 0.875rem;
+      border-top: 1px solid var(--lightgray);
+    }
+
+    // the window only: the bar opens it
+    > .search {
+      position: absolute;
+    }
+  }
+
+  @media (max-width: 900px) {
+    > #quartz-body {
+      display: block;
+      padding-top: 1rem;
+    }
+
+    .note-list {
+      padding-top: 1rem;
+    }
+  }
+}
+
+// ---- Finder ----
+.note-list > h1 {
+  margin: 0;
+  font-size: clamp(2rem, 1.3rem + 3vw, 3.4rem);
+  font-weight: 620;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.note-list-map {
+  margin: 0.75rem 0 0;
+
+  a.internal {
+    padding: 0;
+    font-weight: 400;
+    color: var(--dark);
+    background: none;
+    border-radius: 0;
+    text-decoration: underline 1px var(--gray);
+    text-underline-offset: 0.25em;
+
+    &:hover {
+      text-decoration-color: var(--secondary);
+    }
+  }
+}
+
+.finder {
+  margin: 1.5rem 0 1rem;
+
+  input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.6rem 0;
+    font: 500 clamp(1.15rem, 1rem + 1vw, 1.5rem) / 1.2 var(--bodyFont);
+    color: var(--dark);
+    background: none;
+    border: 0;
+    border-bottom: 2px solid var(--dark);
+    border-radius: 0;
+    outline: none;
+    appearance: none;
+
+    &:focus {
+      border-color: var(--secondary);
+    }
+
+    &::placeholder {
+      font-weight: 400;
+      color: var(--darkgray);
+      opacity: 1;
+    }
+  }
+
+  p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 0.25rem 0 0;
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+
+  // without script the rows under it are the page
+  @media (scripting: none) {
+    input,
+    .finder-all {
+      display: none;
+    }
+  }
+}
+
+.finder-all {
+  flex: none;
+  min-height: 44px;
+  padding: 0;
+  font: inherit;
+  color: var(--dark);
+  background: none;
+  border: 0;
+  text-decoration: underline 1px var(--gray);
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration-color: var(--secondary);
+  }
+}
+
+// ---- Row ----
+.rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  .note-list > & {
+    border-top: 1px solid var(--lightgray);
+
+    &:not(:has(> li:not([hidden]))) {
+      display: none;
+    }
+  }
+}
+
+a.row {
+  display: grid;
+  grid-template-columns: 4px minmax(0, 1fr) auto;
+  gap: 0 0.9rem;
+  align-items: center;
+  min-height: 52px;
+  box-sizing: border-box;
+  padding: 0.6rem 0;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--dark);
+  background: none;
+  border-radius: 0;
+  text-decoration: none;
+
+  &::before {
+    content: "";
+    align-self: stretch;
+    background: var(--h);
+  }
+
+  &:hover .row-name {
+    color: var(--secondary);
+  }
+}
+
+.row-name {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  transition: color 0.15s;
+
+  &:not(:has(small)) {
+    font-weight: 500;
+  }
+
+  small {
+    display: block;
+    margin-top: 0.1rem;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--darkgray);
+  }
+}
+
+.row-n,
+.after-head small {
+  font: 400 0.8125rem var(--codeFont);
+  color: var(--darkgray);
+}
+
+// ---- Reading page ----
+.contents {
+  font-size: 0.9rem;
+
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    line-height: 1.3;
+  }
+
+  a {
+    display: block;
+    padding: 0.4rem 0.6rem 0.4rem 0.75rem;
+    font-weight: 400;
+    color: var(--darkgray);
+    border-left: 2px solid var(--lightgray);
+
+    &:hover {
+      color: var(--dark);
+    }
+
+    &[aria-current] {
+      font-weight: 600;
+      color: var(--dark);
+      border-color: var(--secondary);
+    }
+  }
+
+  summary {
+    min-height: 44px;
+    align-content: center;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--dark);
+    cursor: pointer;
+  }
+
+  // Beside the note it is always open. A browser that cannot do that keeps the line that opens it.
+  @media (min-width: 901px) {
+    align-self: start;
+    position: sticky;
+    top: 5rem;
+    max-height: calc(100vh - 7rem);
+    overflow-y: auto;
+
+    @supports selector(::details-content) {
+      summary {
+        display: none;
+      }
+
+      details::details-content {
+        content-visibility: visible;
+      }
+    }
+  }
+
+  @media (max-width: 900px) {
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--lightgray);
+
+    ol {
+      padding-bottom: 0.75rem;
+    }
+
+    a {
+      min-height: 44px;
+      box-sizing: border-box;
+      align-content: center;
+    }
+  }
+}
+
+h1.article-title {
+  margin: 0;
+  font-size: clamp(1.4rem, 1.1rem + 1.2vw, 1.9rem);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.note-lede {
+  margin: 0.5rem 0 0;
+  font-size: 1.1875rem;
+  line-height: 1.45;
+}
+
+.note-head .content-meta {
+  margin: 0.75rem 0 0;
+}
+
+.page[data-frame="reading"] article {
+  h2 {
+    margin: 2.75rem 0 0.75rem;
+    padding-top: 0.75rem;
+    font-size: 1.19rem;
+    font-weight: 700;
+    font-stretch: 100%;
+    letter-spacing: -0.01em;
+    border-top: 1px solid var(--dark);
+  }
+
+  h3 {
+    font-size: 1.0625rem;
+    font-stretch: 100%;
+    letter-spacing: -0.005em;
+  }
+
+  // the heading's own rule is enough
+  hr:has(+ h2) {
+    display: none;
+  }
+
+  // the heading's link mark takes no room, so it never adds a line
+  :is(h2, h3, h4, h5, h6) > [role="anchor"] {
+    position: absolute;
+
+    @media (max-width: 900px) {
+      display: none;
+    }
+  }
+
+  blockquote:not(.callout) {
+    border-left: 1px solid var(--lightgray);
+  }
+
+  .table-container > table {
+    margin: 1rem 0;
+    padding: 0;
+
+    > * {
+      line-height: 1.45;
+    }
+
+    :is(th, td) {
+      padding: 0.5rem 1rem 0.5rem 0;
+      vertical-align: top;
+    }
+  }
+}
+
+// Active Recall: the question is a row, and its answer opens under it
+.callout[data-callout="question"] {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--lightgray);
+  border-radius: 0;
+
+  > .callout-title {
+    gap: 1rem;
+    padding: 0.85rem 0;
+
+    > :is(.callout-icon, .callout-fold) {
+      display: none;
+    }
+
+    > .callout-title-inner {
+      flex: 1;
+      font-weight: 550;
+
+      > p {
+        color: var(--dark);
+      }
+    }
+  }
+
+  &.is-collapsible > .callout-title {
+    cursor: pointer;
+
+    &::after {
+      content: "Hide";
+      flex: none;
+      font-size: 0.9rem;
+      line-height: 1.6rem;
+      color: var(--darkgray);
+      text-decoration: underline 1px var(--gray);
+      text-underline-offset: 0.25em;
+    }
+
+    &:hover::after {
+      color: var(--dark);
+    }
+  }
+
+  &.is-collapsed > .callout-title::after {
+    content: "Reveal";
+  }
+}
+
+// After the text: Quiz questions, sources, the notes that link here
+.after {
+  margin-top: 2.5rem;
+}
+
+.after-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0;
+  padding-bottom: 0.5rem;
+  font-size: 1.19rem;
+  font-weight: 700;
+  font-stretch: 100%;
+  letter-spacing: -0.01em;
+  color: var(--dark);
+  border-bottom: 1px solid var(--dark);
+}
+
+summary.after-head {
+  gap: 1rem;
+  min-height: 44px;
+  box-sizing: border-box;
+  cursor: pointer;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  small {
+    margin-left: auto;
+  }
+
+  &::after {
+    content: "Show";
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--darkgray);
+    text-decoration: underline 1px var(--gray);
+    text-underline-offset: 0.25em;
+  }
+
+  &:hover::after {
+    color: var(--dark);
+  }
+
+  [open] > &::after {
+    content: "Hide";
+  }
+}
+
+// The home note under the rows: its lines keep the reading width, its table and map do not
+#syllabus > article {
+  > :is(p, ul, ol) {
+    max-width: 42rem;
+  }
+
+  > h1 {
+    max-width: 42rem;
+    margin: 1.25rem 0 0;
+    font-size: 1.1875rem;
+    font-weight: 400;
+    font-stretch: 100%;
+    letter-spacing: 0;
+    line-height: 1.45;
+    color: var(--darkgray);
+  }
+}
+
+.after-more summary {
+  min-height: 44px;
+  align-content: center;
+  color: var(--dark);
+  text-decoration: underline 1px var(--gray);
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+}
+
+// The "not found" page keeps the same edges
+.page[data-frame="minimal"] {
+  max-width: 66rem;
+  margin: 0 auto;
+
+  > #quartz-body {
+    padding: 0 clamp(1rem, 0.5rem + 2.5vw, 2.5rem);
+
+    > :is(.center, footer) {
+      width: 100%;
+      min-width: 0;
+      margin-inline: 0;
+    }
+  }
+}

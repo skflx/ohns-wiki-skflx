@@ -20,7 +20,7 @@ export const LazyGraph: QuartzComponentConstructor = () => {
         aria-haspopup="dialog"
         data-graph
       >
-        Graph view
+        See this note in the graph
       </button>
     </div>
   );

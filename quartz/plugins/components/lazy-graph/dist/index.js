@@ -15,7 +15,7 @@ var LazyGraph = () => {
           class: "lazy-graph-toggle",
           "aria-haspopup": "dialog",
           "data-graph": true,
-          children: "Graph view"
+          children: "See this note in the graph"
         }
       )
     }

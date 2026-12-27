@@ -242,7 +242,7 @@ NoteFeedback.afterDOMLoaded = `
 })();
 `
 
-// Rendered directly by DefaultFrame (not via the layout), so register it or its
+// Rendered directly by ReadingFrame (not via the layout), so register it or its
 // afterDOMLoaded script is never bundled and the form never appears.
 componentRegistry.register("note-feedback", () => NoteFeedback, "quartz/components/NoteFeedback.tsx")
 
