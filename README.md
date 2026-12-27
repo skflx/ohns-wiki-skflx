@@ -26,6 +26,11 @@ All three are added at build time; notes need no extra markup.
 
 The lexicon, registry and questions are a snapshot of `skflx/skflx.github.io`. Refresh it with `node scripts/sync-terms.mjs`, then run `npx tsx scripts/test-acronyms.mjs`. After editing the transformers, run `npm run build` in `quartz/plugins/transformers`; the deploy refuses a stale bundle.
 
+## Graph and diagrams
+
+- **Graph**: the button in the top bar and beside each note. It shows one note with everything that links to it and that it links to, or a map of the whole Wiki. It is `quartz/plugins/components/lazy-graph/graph.inline.js`, styled by `quartz/styles/_sk-graph.scss`, and loads no outside code. After editing the script, run `npm run build` in its folder and commit `dist/`.
+- **Diagrams**: `quartz/styles/_sk-mermaid.scss` sets the look. The seven classes in the notes (`red`, `orange`, `yellow`, `green`, `cyan`, `blue`, `purple`) each have their own tint, for light and dark.
+
 ## Reader feedback
 
 Every note ends with **Suggest a correction**, which opens the GitHub issue form `.github/ISSUE_TEMPLATE/note-feedback.yml` prefilled with the note's link (`quartz/components/NoteFeedback.tsx`). `.github/workflows/feedback-triage.yml` then labels the issue with `scripts/triage-feedback.mjs`: `feedback`, `status:triage` (remove it once reviewed), `kind:*` from the form, `area:*` from the note's folder, and `needs-source` for an error or outdated claim given without a source. Labels are created on first use. Corrections are made in the vault and arrive with the next publish. Factual-error and outdated reports from the site's Quiz modules and guides also open here (via the same Worker): `### Note` names the linked note (or the issue carries `needs-note`), and `### Also fix on site` locates the module or guide item. Fix the vault note, then open one `skflx/skflx.github.io` PR for the item that says `Fixes skflx/ohns-wiki-skflx#<n>`. Test the labelling with `node scripts/triage-feedback.mjs --self-test`.
