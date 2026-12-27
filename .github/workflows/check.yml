@@ -1,0 +1,11 @@
+name: Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  shared-rules:
+    uses: skflx/skflx.github.io/.github/workflows/shared-rules.yml@master
