@@ -16,13 +16,6 @@ code.mermaid:not(:has(svg)) {
   padding: 0 0.3em;
 }
 
-// Keep diagram pan/zoom control visible on touch devices without hover.
-@media (hover: none) {
-  pre > .expand-button {
-    opacity: 0.85;
-  }
-}
-
 @media all and ($mobile) {
   .page > #quartz-body .sidebar.left {
     padding-top: 0.75rem;

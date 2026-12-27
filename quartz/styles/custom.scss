@@ -140,7 +140,8 @@
 
 // Day/night toggle and search: one glyph each, a hairline ring on hover (never red).
 .site-theme-toggle,
-.site-search-btn {
+.site-search-btn,
+.site-graph-btn {
   width: 36px;
   height: 36px;
   padding: 0;
@@ -161,6 +162,7 @@
 }
 
 .site-search-btn:hover,
+.site-graph-btn:hover,
 .site-theme-toggle:hover {
   border-color: var(--gray);
 }

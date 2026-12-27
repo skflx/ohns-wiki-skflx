@@ -1,120 +1,141 @@
-// Two-signal Mermaid palette: beats Mermaid's #mermaid-id theme rules via #quartz-body specificity.
+@use "./variables.scss" as *;
+
+// Diagrams (pele): the site's type and paper, with one tint for each of the seven classes the notes use.
+// Shape carries the step: a solid pill starts the path, a gray diamond asks, a box acts or concludes.
 :root {
-  --sk-outcome-bg: #E3EDDF;
-  --sk-outcome-line: #5C7A55;
-  --sk-caution-bg: #EFE6D8;
-  --sk-caution-line: #8A6A43;
+  --sk-n-fill: #fafaf7;
+  --sk-n-ask: #e7e8e1;
+  --sk-n-line: #8b8f92;
+  --sk-n-tint: 9%;
+  --sk-n-red: #941b1b;
+  --sk-n-orange: #a85a1e;
+  --sk-n-yellow: #8a6d12;
+  --sk-n-green: #1b7049;
+  --sk-n-cyan: #1f6e78;
+  --sk-n-blue: #2445b0;
+  --sk-n-purple: #6b3f8c;
 }
 
 html[saved-theme="dark"] {
-  --sk-outcome-bg: #1A2A1E;
-  --sk-outcome-line: #8FB287;
-  --sk-caution-bg: #2A2219;
-  --sk-caution-line: #C9A57A;
+  --sk-n-fill: #16181b;
+  --sk-n-ask: #22252a;
+  --sk-n-line: #6f757e;
+  --sk-n-tint: 16%;
+  --sk-n-red: #ff7a82;
+  --sk-n-orange: #f0a56b;
+  --sk-n-yellow: #dcc15a;
+  --sk-n-green: #6ccb9c;
+  --sk-n-cyan: #6cc5d1;
+  --sk-n-blue: #8ea7ff;
+  --sk-n-purple: #c9a2ea;
 }
 
-// Pele (diagramRenderer: pele) writes classDef colours as inline styles, so classed rules below need !important to win.
-#quartz-body .mermaid svg {
-  // Default (unclassed) nodes
-  .pele-node rect,
-  .pele-node polygon,
-  .pele-node circle,
-  .pele-node path,
-  .node rect,
-  .node polygon,
-  .node circle,
-  .node path {
-    fill: var(--light);
-    stroke: var(--gray);
-    stroke-width: 1px;
+// The page and the full-screen view (.mermaid-content). Pele measures labels in this font.
+#quartz-body :is(code.mermaid, .mermaid-content) {
+  --pele-font: var(--bodyFont);
+  --pele-fg: var(--dark);
+  --pele-line: var(--sk-n-line);
+  --pele-border: var(--sk-n-line);
+  --pele-surface: var(--sk-n-fill);
+  --pele-surface-alt: var(--sk-n-ask);
+  --pele-radius: 6px;
+  font-family: var(--bodyFont);
+
+  .pele-label {
+    font-weight: 500;
   }
 
-  // Action nodes
-  .node.red,
-  .node.orange,
-  .pele-node.red,
-  .pele-node.orange {
-    rect,
-    polygon,
-    circle,
-    path {
-      fill: var(--light) !important;
-      stroke: var(--secondary) !important;
-      stroke-width: 1.5px;
-    }
-  }
-
-  // Science / anatomy nodes
-  .node.blue,
-  .node.purple,
-  .node.cyan,
-  .pele-node.blue,
-  .pele-node.purple,
-  .pele-node.cyan {
-    rect,
-    polygon,
-    circle,
-    path {
-      fill: var(--highlight) !important;
-      stroke: var(--tertiary) !important;
-      stroke-width: 1px;
-    }
-  }
-
-  // Outcome nodes
-  .node.green,
-  .pele-node.green {
-    rect,
-    polygon,
-    circle,
-    path {
-      fill: var(--sk-outcome-bg) !important;
-      stroke: var(--sk-outcome-line) !important;
-      stroke-width: 1px;
-    }
-  }
-
-  // Caution / pearl nodes
-  .node.yellow,
-  .pele-node.yellow {
-    rect,
-    polygon,
-    circle,
-    path {
-      fill: var(--sk-caution-bg) !important;
-      stroke: var(--sk-caution-line) !important;
-      stroke-width: 1px;
-    }
-  }
-
-  // Node labels
-  .nodeLabel,
-  .node text,
-  .pele-label,
-  foreignObject div {
-    color: var(--dark) !important;
-    fill: var(--dark) !important;
-    font-family: var(--codeFont);
-  }
-
-  // Edges, arrowheads, and edge label backgrounds
-  .edgePath .path,
-  .flowchart-link,
   .pele-edge path:not(.pele-marker) {
-    stroke: var(--darkgray);
+    stroke-width: 1.5px;
   }
 
-  .marker,
-  .arrowheadPath,
-  .pele-marker {
+  .pele-edge-label text {
     fill: var(--darkgray);
-    stroke: var(--darkgray);
   }
 
-  .edgeLabel rect,
-  .labelBkg,
-  .pele-edge-label rect {
-    fill: var(--light);
-    background-color: var(--light);
+  .pele-zoom {
+    border-color: var(--lightgray) !important; // pele sets it inline
+  }
+
+  .pele-flowchart .pele-node {
+    --line: var(--sk-n-line);
+    --fill: var(--sk-n-fill);
+
+    // classDef colors arrive as inline styles, so these need !important
+    :is(rect, polygon, circle, path) {
+      fill: var(--fill) !important;
+      stroke: var(--line) !important;
+      stroke-width: 1.5px !important;
+      stroke-linejoin: round;
+    }
+
+    .pele-label {
+      fill: var(--dark) !important;
+    }
+
+    &.pele-shape-diam {
+      --fill: var(--sk-n-ask);
+    }
+
+    &.pele-shape-stadium {
+      --line: var(--dark);
+      --fill: var(--dark);
+
+      .pele-label {
+        fill: var(--light) !important;
+      }
+    }
+
+    @each $c in red, orange, yellow, green, cyan, blue, purple {
+      &.#{$c} {
+        --line: var(--sk-n-#{$c});
+        --fill: color-mix(
+          in srgb,
+          var(--line) var(--sk-n-tint),
+          var(--sk-n-fill)
+        );
+
+        .pele-label {
+          fill: var(--dark) !important;
+        }
+      }
+    }
+  }
+}
+
+// The full-screen button always shows: wide diagrams are only comfortable to read there.
+#quartz-body pre > .expand-button {
+  opacity: 1;
+  color: var(--dark);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+
+  &:hover {
+    border-color: var(--dark);
+  }
+
+  > svg {
+    fill: currentColor;
+    filter: none;
+  }
+}
+
+#quartz-body #mermaid-container > #mermaid-space {
+  width: 96vw;
+  height: 88vh;
+  top: calc(50% + 26px); // centered below the top bar
+  border-radius: 6px;
+}
+
+// On phones: one zoom control (the full-screen one), opening at a readable size to pan around
+@media all and ($mobile) {
+  #quartz-body {
+    code.mermaid .pele-zoom {
+      display: none !important;
+    }
+
+    .mermaid-content svg {
+      min-width: 46rem;
+    }
   }
 }
