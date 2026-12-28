@@ -21,11 +21,11 @@ export const LABELS = {
   "kind:display": { color: "D6D7D0", description: "Broken link or display" },
   "kind:suggestion": { color: "D6D7D0", description: "Suggestion" },
   "area:fprs": { color: "2445B0", description: "Facial plastic & reconstructive" },
-  "area:head-and-neck": { color: "2445B0", description: "Head & neck" },
+  "area:hn-onc": { color: "2445B0", description: "Head & neck" },
   "area:laryngology": { color: "2445B0", description: "Laryngology" },
   "area:otology": { color: "2445B0", description: "Otology & neurotology" },
   "area:pediatrics": { color: "2445B0", description: "Pediatrics" },
-  "area:sinus": { color: "2445B0", description: "Rhinology & skull base" },
+  "area:rhinology": { color: "2445B0", description: "Rhinology & skull base" },
   "area:trauma": { color: "2445B0", description: "Craniomaxillofacial trauma" },
 }
 
@@ -39,11 +39,11 @@ const KINDS = [
 ]
 const AREAS = {
   fprs: "area:fprs",
-  head_and_neck: "area:head-and-neck",
+  head_and_neck: "area:hn-onc",
   laryngology: "area:laryngology",
   otology: "area:otology",
   pediatrics: "area:pediatrics",
-  sinus: "area:sinus",
+  sinus: "area:rhinology",
   trauma: "area:trauma",
 }
 
@@ -90,7 +90,7 @@ function selfTest() {
   eq(labelsFor(body(N, "Factual error", "Smith 2020")), ["feedback", "status:triage", "kind:error", "area:fprs"], "error with source")
   eq(
     labelsFor(body("https://skflx.github.io/ohns-wiki-skflx/head_and_neck/x", "Unclear wording")),
-    ["feedback", "status:triage", "kind:wording", "area:head-and-neck"],
+    ["feedback", "status:triage", "kind:wording", "area:hn-onc"],
     "area from folder",
   )
   eq(labelsFor(body("not a url", "Suggestion")), ["feedback", "status:triage", "kind:suggestion"], "bad URL")
