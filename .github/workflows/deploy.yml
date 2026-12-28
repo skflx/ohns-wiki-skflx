@@ -1,6 +1,8 @@
 name: Deploy the Wiki to GitHub Pages
 
+# A pull request runs the build job only; upload and deploy happen on main.
 on:
+  pull_request:
   push:
     branches:
       - main
@@ -8,11 +10,9 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
   cancel-in-progress: false
 
 jobs:
@@ -55,6 +55,13 @@ jobs:
             echo "::error::Personal Notes section found in content/ — re-run sync_vault.py --publish"; exit 1; fi
           if [ -e content/data_sources ] || [ -e content/_drafts ] || [ -e content/.agents ]; then
             echo "::error::private vault folder found in content/"; exit 1; fi
+          # parity/ drafts keep the template's empty heading: fail only when text follows it
+          filled=$(find parity -name '*.md' -exec awk '
+            FNR == 1 { on = 0 }
+            /^##? / { on = ($0 ~ /^##? Personal Notes/); next }
+            on && NF && !/^```/ { print FILENAME; on = 0 }' {} +)
+          if [ -n "$filled" ]; then
+            echo "$filled"; echo "::error::text under Personal Notes in parity/"; exit 1; fi
 
       - name: Palette sync (advisory)
         continue-on-error: true
@@ -64,12 +71,17 @@ jobs:
         run: npx quartz build
 
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
